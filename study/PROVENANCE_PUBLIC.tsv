@@ -1,9 +1,10 @@
 file	sha256 of the file as it was used	difference
-DATA_SOURCES.md	8c23a710b9e7310fcadbb0d69292297014a5417dd9b40dcb6b3f5b16895382b1	words replaced in comments and texts, the program is the same
-README.md	403756959cde776d9cf6067b339b6fb4e17c228de61feb164e578d4bc33c205c	front page of the experiments, written for the public repository
+DATA_SOURCES.md	584607ea7ec9957275a3dac2e59c57849586cd74a06f7ed3c5429474619be312	words replaced in comments and texts, the program is the same
+README.md	70197a5d01738d78a1872012f78e934622979bfd7bdd43d1e0798e736395cecd	front page of the experiments, written for the public repository
 plans/PLAN_KINDS_ADDENDUM_1.md	649205848a6ddcd8290297ff79639793f04e9d033faa01da53cbcdfd0c93c769	words replaced in comments and texts, the program is the same
 plans/PLAN_KINDS_ADDENDUM_10.md	5bd82173dddfc8ea641eb967bb2878ebe51120628888a263af33b8400c955cde	words replaced in comments and texts, the program is the same
-plans/PLAN_MEM18.md	4318d1a403232a8593b686f50ba2efbdc34746cd4e080730a53000a3042a00d5	words replaced in comments and texts, the program is the same
+plans/PLAN_MEM18.md	e1322b3d587ed7e3c8ed565564dc8b3a2b083499ac5ccae484b0f971c584bfe7	words replaced in comments and texts, the program is the same
+plans/PLAN_MEM_R1.md	9e6ad37d94e2ae3f9ea386da68f38d828ffe4730456690c8c6b1bea2034213e1	words replaced in comments and texts, the program is the same
 plans/PLAN_MEM_S4.md	db197ada651af7d0acd14da45bdc0776b650c1a2ec0c012004597b5c08609a63	words replaced in comments and texts, the program is the same
 plans/PLAN_SEALED.md	e44ba101ed54f387b541cfcb490c38c62078ec4d0cdd193461731837b8946334	words replaced in comments and texts, the program is the same
 plans/PLAN_SEALED_AMENDMENT_2.md	4d978f5ccd47233a8f7dcb3020c60dfcb1bf5cf17c72bb9ad45e20d4bddc2770	words replaced in comments and texts, the program is the same

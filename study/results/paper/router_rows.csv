@@ -1,0 +1,877 @@
+set,question,unit,kind,calibration,design,right_all,right,cleaned,lost
+real histories,past|Q11336634|P286|2020-09,Q11336634,past,0,show all notes,1,1,0,0
+real histories,past|Q11336634|P286|2020-09,Q11336634,past,0,close at once,1,0,0,1
+real histories,past|Q11336634|P286|2020-09,Q11336634,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q11336634|P286|2020-09,Q11336634,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q11705283|P127|1970-09,Q11705283,past,0,show all notes,0,0,0,0
+real histories,past|Q11705283|P127|1970-09,Q11705283,past,0,close at once,0,0,0,1
+real histories,past|Q11705283|P127|1970-09,Q11705283,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q11705283|P127|1970-09,Q11705283,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q145106|P488|1984-06,Q145106,past,0,show all notes,0,0,0,0
+real histories,past|Q145106|P488|1984-06,Q145106,past,0,close at once,0,0,0,1
+real histories,past|Q145106|P488|1984-06,Q145106,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q145106|P488|1984-06,Q145106,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q157062|P488|2017-12,Q157062,past,0,show all notes,0,0,0,0
+real histories,past|Q157062|P488|2017-12,Q157062,past,0,close at once,0,0,0,1
+real histories,past|Q157062|P488|2017-12,Q157062,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q157062|P488|2017-12,Q157062,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q16914041|P102|1994-12,Q16914041,past,0,show all notes,0,0,0,0
+real histories,past|Q16914041|P102|1994-12,Q16914041,past,0,close at once,0,0,0,1
+real histories,past|Q16914041|P102|1994-12,Q16914041,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q16914041|P102|1994-12,Q16914041,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q17322369|P127|1856-01,Q17322369,past,0,show all notes,0,0,0,0
+real histories,past|Q17322369|P127|1856-01,Q17322369,past,0,close at once,0,0,0,1
+real histories,past|Q17322369|P127|1856-01,Q17322369,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q17322369|P127|1856-01,Q17322369,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q2014359|P6|1999-01,Q2014359,past,0,show all notes,0,0,0,0
+real histories,past|Q2014359|P6|1999-01,Q2014359,past,0,close at once,0,0,0,1
+real histories,past|Q2014359|P6|1999-01,Q2014359,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q2014359|P6|1999-01,Q2014359,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q215|P6|2022-03,Q215,past,0,show all notes,0,0,0,0
+real histories,past|Q215|P6|2022-03,Q215,past,0,close at once,0,0,0,1
+real histories,past|Q215|P6|2022-03,Q215,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q215|P6|2022-03,Q215,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q233984|P39|2018-02,Q233984,past,0,show all notes,0,0,0,0
+real histories,past|Q233984|P39|2018-02,Q233984,past,0,close at once,0,0,0,1
+real histories,past|Q233984|P39|2018-02,Q233984,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q233984|P39|2018-02,Q233984,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q2415|P6|2011-07,Q2415,past,0,show all notes,1,1,0,0
+real histories,past|Q2415|P6|2011-07,Q2415,past,0,close at once,1,0,0,1
+real histories,past|Q2415|P6|2011-07,Q2415,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q2415|P6|2011-07,Q2415,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q24574394|P39|1970-01,Q24574394,past,0,show all notes,0,0,0,0
+real histories,past|Q24574394|P39|1970-01,Q24574394,past,0,close at once,0,0,0,1
+real histories,past|Q24574394|P39|1970-01,Q24574394,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q24574394|P39|1970-01,Q24574394,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q256974|P108|1982-12,Q256974,past,0,show all notes,0,0,0,0
+real histories,past|Q256974|P108|1982-12,Q256974,past,0,close at once,0,0,0,1
+real histories,past|Q256974|P108|1982-12,Q256974,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q256974|P108|1982-12,Q256974,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q3062264|P127|1990-05,Q3062264,past,0,show all notes,1,1,0,0
+real histories,past|Q3062264|P127|1990-05,Q3062264,past,0,close at once,1,0,0,1
+real histories,past|Q3062264|P127|1990-05,Q3062264,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q3062264|P127|1990-05,Q3062264,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q3101917|P39|1886-01,Q3101917,past,0,show all notes,0,0,0,0
+real histories,past|Q3101917|P39|1886-01,Q3101917,past,0,close at once,0,0,0,1
+real histories,past|Q3101917|P39|1886-01,Q3101917,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q3101917|P39|1886-01,Q3101917,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q311841|P488|2001-10,Q311841,past,0,show all notes,1,1,0,0
+real histories,past|Q311841|P488|2001-10,Q311841,past,0,close at once,1,0,0,1
+real histories,past|Q311841|P488|2001-10,Q311841,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q311841|P488|2001-10,Q311841,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q3399079|P488|1990-04,Q3399079,past,0,show all notes,0,0,0,0
+real histories,past|Q3399079|P488|1990-04,Q3399079,past,0,close at once,0,0,0,1
+real histories,past|Q3399079|P488|1990-04,Q3399079,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q3399079|P488|1990-04,Q3399079,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q466748|P488|2008-04,Q466748,past,0,show all notes,1,1,0,0
+real histories,past|Q466748|P488|2008-04,Q466748,past,0,close at once,1,0,0,1
+real histories,past|Q466748|P488|2008-04,Q466748,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q466748|P488|2008-04,Q466748,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q5055124|P6|2020-05,Q5055124,past,0,show all notes,0,0,0,0
+real histories,past|Q5055124|P6|2020-05,Q5055124,past,0,close at once,0,0,0,1
+real histories,past|Q5055124|P6|2020-05,Q5055124,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q5055124|P6|2020-05,Q5055124,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q5056185|P102|1918-04,Q5056185,past,0,show all notes,1,1,0,0
+real histories,past|Q5056185|P102|1918-04,Q5056185,past,0,close at once,1,0,0,1
+real histories,past|Q5056185|P102|1918-04,Q5056185,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q5056185|P102|1918-04,Q5056185,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q5057113|P6|2018-11,Q5057113,past,0,show all notes,0,0,0,0
+real histories,past|Q5057113|P6|2018-11,Q5057113,past,0,close at once,0,0,0,1
+real histories,past|Q5057113|P6|2018-11,Q5057113,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q5057113|P6|2018-11,Q5057113,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q5600206|P39|1972-10,Q5600206,past,0,show all notes,0,0,0,0
+real histories,past|Q5600206|P39|1972-10,Q5600206,past,0,close at once,0,0,0,1
+real histories,past|Q5600206|P39|1972-10,Q5600206,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q5600206|P39|1972-10,Q5600206,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q583533|P102|2013-05,Q583533,past,0,show all notes,0,0,0,0
+real histories,past|Q583533|P102|2013-05,Q583533,past,0,close at once,0,0,0,1
+real histories,past|Q583533|P102|2013-05,Q583533,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q583533|P102|2013-05,Q583533,past,0,"mark, word rule",0,0,0,0
+real histories,past|Q6718072|P127|1992-06,Q6718072,past,0,show all notes,1,1,0,0
+real histories,past|Q6718072|P127|1992-06,Q6718072,past,0,close at once,1,0,0,1
+real histories,past|Q6718072|P127|1992-06,Q6718072,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q6718072|P127|1992-06,Q6718072,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q722610|P102|1958-06,Q722610,past,0,show all notes,1,1,0,0
+real histories,past|Q722610|P102|1958-06,Q722610,past,0,close at once,1,0,0,1
+real histories,past|Q722610|P102|1958-06,Q722610,past,0,"mark, date rule",1,1,0,0
+real histories,past|Q722610|P102|1958-06,Q722610,past,0,"mark, word rule",1,1,0,0
+real histories,past|Q8030760|P127|1900-08,Q8030760,past,0,show all notes,0,0,0,0
+real histories,past|Q8030760|P127|1900-08,Q8030760,past,0,close at once,0,0,0,1
+real histories,past|Q8030760|P127|1900-08,Q8030760,past,0,"mark, date rule",0,0,0,0
+real histories,past|Q8030760|P127|1900-08,Q8030760,past,0,"mark, word rule",0,0,0,0
+real histories,present|Q1082481|P39|2005-01,Q1082481,present,0,show all notes,1,1,0,0
+real histories,present|Q1082481|P39|2005-01,Q1082481,present,0,close at once,1,1,1,0
+real histories,present|Q1082481|P39|2005-01,Q1082481,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q1082481|P39|2005-01,Q1082481,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q11270|P102|1958-12,Q11270,present,0,show all notes,1,1,0,0
+real histories,present|Q11270|P102|1958-12,Q11270,present,0,close at once,1,1,1,0
+real histories,present|Q11270|P102|1958-12,Q11270,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q11270|P102|1958-12,Q11270,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q113262|P127|1879-02,Q113262,present,0,show all notes,1,1,0,0
+real histories,present|Q113262|P127|1879-02,Q113262,present,0,close at once,1,1,1,0
+real histories,present|Q113262|P127|1879-02,Q113262,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q113262|P127|1879-02,Q113262,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q1204933|P488|1929-08,Q1204933,present,0,show all notes,0,0,0,0
+real histories,present|Q1204933|P488|1929-08,Q1204933,present,0,close at once,0,1,1,0
+real histories,present|Q1204933|P488|1929-08,Q1204933,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q1204933|P488|1929-08,Q1204933,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q13192452|P488|1992-10,Q13192452,present,0,show all notes,0,0,0,0
+real histories,present|Q13192452|P488|1992-10,Q13192452,present,0,close at once,0,1,1,0
+real histories,present|Q13192452|P488|1992-10,Q13192452,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q13192452|P488|1992-10,Q13192452,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q15646111|P488|1962-02,Q15646111,present,0,show all notes,0,0,0,0
+real histories,present|Q15646111|P488|1962-02,Q15646111,present,0,close at once,0,1,1,0
+real histories,present|Q15646111|P488|1962-02,Q15646111,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q15646111|P488|1962-02,Q15646111,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q16731201|P102|2013-09,Q16731201,present,0,show all notes,1,1,0,0
+real histories,present|Q16731201|P102|2013-09,Q16731201,present,0,close at once,1,1,1,0
+real histories,present|Q16731201|P102|2013-09,Q16731201,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q16731201|P102|2013-09,Q16731201,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q1810165|P127|2012-08,Q1810165,present,0,show all notes,0,0,0,0
+real histories,present|Q1810165|P127|2012-08,Q1810165,present,0,close at once,0,1,1,0
+real histories,present|Q1810165|P127|2012-08,Q1810165,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q1810165|P127|2012-08,Q1810165,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q18199188|P488|1985-12,Q18199188,present,0,show all notes,0,0,0,0
+real histories,present|Q18199188|P488|1985-12,Q18199188,present,0,close at once,0,1,1,0
+real histories,present|Q18199188|P488|1985-12,Q18199188,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q18199188|P488|1985-12,Q18199188,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q193826|P6|1905-02,Q193826,present,0,show all notes,1,1,0,0
+real histories,present|Q193826|P6|1905-02,Q193826,present,0,close at once,1,1,1,0
+real histories,present|Q193826|P6|1905-02,Q193826,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q193826|P6|1905-02,Q193826,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q196105|P127|2012-11,Q196105,present,0,show all notes,1,1,0,0
+real histories,present|Q196105|P127|2012-11,Q196105,present,0,close at once,1,1,1,0
+real histories,present|Q196105|P127|2012-11,Q196105,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q196105|P127|2012-11,Q196105,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q22951281|P127|1990-12,Q22951281,present,0,show all notes,1,1,0,0
+real histories,present|Q22951281|P127|1990-12,Q22951281,present,0,close at once,1,1,1,0
+real histories,present|Q22951281|P127|1990-12,Q22951281,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q22951281|P127|1990-12,Q22951281,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q2497935|P108|1980-02,Q2497935,present,0,show all notes,1,1,0,0
+real histories,present|Q2497935|P108|1980-02,Q2497935,present,0,close at once,1,1,1,0
+real histories,present|Q2497935|P108|1980-02,Q2497935,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q2497935|P108|1980-02,Q2497935,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q2516950|P39|1991-12,Q2516950,present,0,show all notes,1,1,0,0
+real histories,present|Q2516950|P39|1991-12,Q2516950,present,0,close at once,1,1,1,0
+real histories,present|Q2516950|P39|1991-12,Q2516950,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q2516950|P39|1991-12,Q2516950,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q2526083|P102|2015-04,Q2526083,present,0,show all notes,1,1,0,0
+real histories,present|Q2526083|P102|2015-04,Q2526083,present,0,close at once,1,1,1,0
+real histories,present|Q2526083|P102|2015-04,Q2526083,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q2526083|P102|2015-04,Q2526083,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q25352258|P488|2005-08,Q25352258,present,0,show all notes,1,1,0,0
+real histories,present|Q25352258|P488|2005-08,Q25352258,present,0,close at once,1,1,1,0
+real histories,present|Q25352258|P488|2005-08,Q25352258,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q25352258|P488|2005-08,Q25352258,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q271966|P102|2006-08,Q271966,present,0,show all notes,1,1,0,0
+real histories,present|Q271966|P102|2006-08,Q271966,present,0,close at once,1,1,1,0
+real histories,present|Q271966|P102|2006-08,Q271966,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q271966|P102|2006-08,Q271966,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q278043|P286|2010-04,Q278043,present,0,show all notes,1,1,0,0
+real histories,present|Q278043|P286|2010-04,Q278043,present,0,close at once,1,1,1,0
+real histories,present|Q278043|P286|2010-04,Q278043,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q278043|P286|2010-04,Q278043,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q2827624|P102|1985-07,Q2827624,present,0,show all notes,0,0,0,0
+real histories,present|Q2827624|P102|1985-07,Q2827624,present,0,close at once,0,1,1,0
+real histories,present|Q2827624|P102|1985-07,Q2827624,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q2827624|P102|1985-07,Q2827624,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q2871|P6|2013-11,Q2871,present,0,show all notes,0,0,0,0
+real histories,present|Q2871|P6|2013-11,Q2871,present,0,close at once,0,1,1,0
+real histories,present|Q2871|P6|2013-11,Q2871,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q2871|P6|2013-11,Q2871,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q29359760|P127|2021-01,Q29359760,present,0,show all notes,1,1,0,0
+real histories,present|Q29359760|P127|2021-01,Q29359760,present,0,close at once,1,1,1,0
+real histories,present|Q29359760|P127|2021-01,Q29359760,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q29359760|P127|2021-01,Q29359760,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q3017359|P54|2007-05,Q3017359,present,0,show all notes,1,1,0,0
+real histories,present|Q3017359|P54|2007-05,Q3017359,present,0,close at once,1,1,0,0
+real histories,present|Q3017359|P54|2007-05,Q3017359,present,0,"mark, date rule",1,1,0,0
+real histories,present|Q3017359|P54|2007-05,Q3017359,present,0,"mark, word rule",1,1,0,0
+real histories,present|Q3081402|P108|1959-01,Q3081402,present,0,show all notes,1,1,0,0
+real histories,present|Q3081402|P108|1959-01,Q3081402,present,0,close at once,1,1,1,0
+real histories,present|Q3081402|P108|1959-01,Q3081402,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q3081402|P108|1959-01,Q3081402,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q309456|P286|2022-03,Q309456,present,0,show all notes,0,0,0,0
+real histories,present|Q309456|P286|2022-03,Q309456,present,0,close at once,0,1,1,0
+real histories,present|Q309456|P286|2022-03,Q309456,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q309456|P286|2022-03,Q309456,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q3275786|P39|2016-04,Q3275786,present,0,show all notes,1,1,0,0
+real histories,present|Q3275786|P39|2016-04,Q3275786,present,0,close at once,1,1,1,0
+real histories,present|Q3275786|P39|2016-04,Q3275786,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q3275786|P39|2016-04,Q3275786,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q3376445|P39|2005-08,Q3376445,present,0,show all notes,1,1,0,0
+real histories,present|Q3376445|P39|2005-08,Q3376445,present,0,close at once,1,1,1,0
+real histories,present|Q3376445|P39|2005-08,Q3376445,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q3376445|P39|2005-08,Q3376445,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q3530435|P6|2002-12,Q3530435,present,0,show all notes,0,0,0,0
+real histories,present|Q3530435|P6|2002-12,Q3530435,present,0,close at once,0,1,1,0
+real histories,present|Q3530435|P6|2002-12,Q3530435,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q3530435|P6|2002-12,Q3530435,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q3700280|P127|1923-05,Q3700280,present,0,show all notes,1,1,0,0
+real histories,present|Q3700280|P127|1923-05,Q3700280,present,0,close at once,1,1,1,0
+real histories,present|Q3700280|P127|1923-05,Q3700280,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q3700280|P127|1923-05,Q3700280,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q3723951|P102|1998-07,Q3723951,present,0,show all notes,1,1,0,0
+real histories,present|Q3723951|P102|1998-07,Q3723951,present,0,close at once,1,1,1,0
+real histories,present|Q3723951|P102|1998-07,Q3723951,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q3723951|P102|1998-07,Q3723951,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q391275|P39|2008-07,Q391275,present,0,show all notes,1,1,0,0
+real histories,present|Q391275|P39|2008-07,Q391275,present,0,close at once,1,1,1,0
+real histories,present|Q391275|P39|2008-07,Q391275,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q391275|P39|2008-07,Q391275,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q406|P6|2020-01,Q406,present,0,show all notes,0,0,0,0
+real histories,present|Q406|P6|2020-01,Q406,present,0,close at once,0,1,1,0
+real histories,present|Q406|P6|2020-01,Q406,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q406|P6|2020-01,Q406,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q41843|P6|1974-12,Q41843,present,0,show all notes,0,0,0,0
+real histories,present|Q41843|P6|1974-12,Q41843,present,0,close at once,0,1,1,0
+real histories,present|Q41843|P6|1974-12,Q41843,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q41843|P6|1974-12,Q41843,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q450463|P39|1919-12,Q450463,present,0,show all notes,1,1,0,0
+real histories,present|Q450463|P39|1919-12,Q450463,present,0,close at once,1,1,1,0
+real histories,present|Q450463|P39|1919-12,Q450463,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q450463|P39|1919-12,Q450463,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q4587473|P127|2022-06,Q4587473,present,0,show all notes,1,1,0,0
+real histories,present|Q4587473|P127|2022-06,Q4587473,present,0,close at once,1,1,1,0
+real histories,present|Q4587473|P127|2022-06,Q4587473,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q4587473|P127|2022-06,Q4587473,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q4799743|P39|1953-05,Q4799743,present,0,show all notes,1,1,0,0
+real histories,present|Q4799743|P39|1953-05,Q4799743,present,0,close at once,1,1,1,0
+real histories,present|Q4799743|P39|1953-05,Q4799743,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q4799743|P39|1953-05,Q4799743,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q505151|P6|2014-04,Q505151,present,0,show all notes,1,1,0,0
+real histories,present|Q505151|P6|2014-04,Q505151,present,0,close at once,1,1,1,0
+real histories,present|Q505151|P6|2014-04,Q505151,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q505151|P6|2014-04,Q505151,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q512540|P6|2002-07,Q512540,present,0,show all notes,0,0,0,0
+real histories,present|Q512540|P6|2002-07,Q512540,present,0,close at once,0,1,1,0
+real histories,present|Q512540|P6|2002-07,Q512540,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q512540|P6|2002-07,Q512540,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q5369902|P488|1995-08,Q5369902,present,0,show all notes,1,1,0,0
+real histories,present|Q5369902|P488|1995-08,Q5369902,present,0,close at once,1,1,1,0
+real histories,present|Q5369902|P488|1995-08,Q5369902,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q5369902|P488|1995-08,Q5369902,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q55782|P39|2021-11,Q55782,present,0,show all notes,1,1,0,0
+real histories,present|Q55782|P39|2021-11,Q55782,present,0,close at once,1,1,1,0
+real histories,present|Q55782|P39|2021-11,Q55782,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q55782|P39|2021-11,Q55782,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q573094|P127|1920-08,Q573094,present,0,show all notes,0,0,0,0
+real histories,present|Q573094|P127|1920-08,Q573094,present,0,close at once,0,1,1,0
+real histories,present|Q573094|P127|1920-08,Q573094,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q573094|P127|1920-08,Q573094,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q589579|P488|1972-12,Q589579,present,0,show all notes,0,0,0,0
+real histories,present|Q589579|P488|1972-12,Q589579,present,0,close at once,0,1,1,0
+real histories,present|Q589579|P488|1972-12,Q589579,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q589579|P488|1972-12,Q589579,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q7022|P6|2019-11,Q7022,present,0,show all notes,0,0,0,0
+real histories,present|Q7022|P6|2019-11,Q7022,present,0,close at once,0,1,1,0
+real histories,present|Q7022|P6|2019-11,Q7022,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q7022|P6|2019-11,Q7022,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q715893|P102|1999-06,Q715893,present,0,show all notes,1,1,0,0
+real histories,present|Q715893|P102|1999-06,Q715893,present,0,close at once,1,1,1,0
+real histories,present|Q715893|P102|1999-06,Q715893,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q715893|P102|1999-06,Q715893,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q7172|P488|1967-07,Q7172,present,0,show all notes,1,1,0,0
+real histories,present|Q7172|P488|1967-07,Q7172,present,0,close at once,1,1,1,0
+real histories,present|Q7172|P488|1967-07,Q7172,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q7172|P488|1967-07,Q7172,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q778897|P39|1954-04,Q778897,present,0,show all notes,1,1,0,0
+real histories,present|Q778897|P39|1954-04,Q778897,present,0,close at once,1,1,1,0
+real histories,present|Q778897|P39|1954-04,Q778897,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q778897|P39|1954-04,Q778897,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q783625|P488|2013-06,Q783625,present,0,show all notes,0,0,0,0
+real histories,present|Q783625|P488|2013-06,Q783625,present,0,close at once,0,1,1,0
+real histories,present|Q783625|P488|2013-06,Q783625,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q783625|P488|2013-06,Q783625,present,0,"mark, word rule",0,1,1,0
+real histories,present|Q7900720|P102|2009-04,Q7900720,present,0,show all notes,1,1,0,0
+real histories,present|Q7900720|P102|2009-04,Q7900720,present,0,close at once,1,1,1,0
+real histories,present|Q7900720|P102|2009-04,Q7900720,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q7900720|P102|2009-04,Q7900720,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q800751|P127|1939-11,Q800751,present,0,show all notes,1,1,0,0
+real histories,present|Q800751|P127|1939-11,Q800751,present,0,close at once,1,1,1,0
+real histories,present|Q800751|P127|1939-11,Q800751,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q800751|P127|1939-11,Q800751,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q87105142|P69|1996-08,Q87105142,present,0,show all notes,1,1,0,0
+real histories,present|Q87105142|P69|1996-08,Q87105142,present,0,close at once,1,1,1,0
+real histories,present|Q87105142|P69|1996-08,Q87105142,present,0,"mark, date rule",1,1,1,0
+real histories,present|Q87105142|P69|1996-08,Q87105142,present,0,"mark, word rule",1,1,1,0
+real histories,present|Q9085|P6|2005-11,Q9085,present,0,show all notes,0,0,0,0
+real histories,present|Q9085|P6|2005-11,Q9085,present,0,close at once,0,1,1,0
+real histories,present|Q9085|P6|2005-11,Q9085,present,0,"mark, date rule",0,1,1,0
+real histories,present|Q9085|P6|2005-11,Q9085,present,0,"mark, word rule",0,1,1,0
+"real histories, larger model",past|Q11336634|P286|2020-09,Q11336634,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q11336634|P286|2020-09,Q11336634,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q11336634|P286|2020-09,Q11336634,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q11336634|P286|2020-09,Q11336634,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q11705283|P127|1970-09,Q11705283,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q11705283|P127|1970-09,Q11705283,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q11705283|P127|1970-09,Q11705283,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q11705283|P127|1970-09,Q11705283,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q145106|P488|1984-06,Q145106,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q145106|P488|1984-06,Q145106,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q145106|P488|1984-06,Q145106,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q145106|P488|1984-06,Q145106,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q157062|P488|2017-12,Q157062,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q157062|P488|2017-12,Q157062,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q157062|P488|2017-12,Q157062,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q157062|P488|2017-12,Q157062,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q16914041|P102|1994-12,Q16914041,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q16914041|P102|1994-12,Q16914041,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q16914041|P102|1994-12,Q16914041,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q16914041|P102|1994-12,Q16914041,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q17322369|P127|1856-01,Q17322369,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q17322369|P127|1856-01,Q17322369,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q17322369|P127|1856-01,Q17322369,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q17322369|P127|1856-01,Q17322369,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q1782823|P39|1889-06,Q1782823,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q1782823|P39|1889-06,Q1782823,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q1782823|P39|1889-06,Q1782823,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q1782823|P39|1889-06,Q1782823,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q2014359|P6|1999-01,Q2014359,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q2014359|P6|1999-01,Q2014359,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q2014359|P6|1999-01,Q2014359,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q2014359|P6|1999-01,Q2014359,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q215|P6|2022-03,Q215,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q215|P6|2022-03,Q215,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q215|P6|2022-03,Q215,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q215|P6|2022-03,Q215,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q233984|P39|2018-02,Q233984,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q233984|P39|2018-02,Q233984,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q233984|P39|2018-02,Q233984,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q233984|P39|2018-02,Q233984,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q2415|P6|2011-07,Q2415,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q2415|P6|2011-07,Q2415,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q2415|P6|2011-07,Q2415,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q2415|P6|2011-07,Q2415,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q24574394|P39|1970-01,Q24574394,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q24574394|P39|1970-01,Q24574394,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q24574394|P39|1970-01,Q24574394,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q24574394|P39|1970-01,Q24574394,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q256974|P108|1982-12,Q256974,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q256974|P108|1982-12,Q256974,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q256974|P108|1982-12,Q256974,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q256974|P108|1982-12,Q256974,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q27063030|P69|1972-08,Q27063030,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q27063030|P69|1972-08,Q27063030,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q27063030|P69|1972-08,Q27063030,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q27063030|P69|1972-08,Q27063030,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q3062264|P127|1990-05,Q3062264,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q3062264|P127|1990-05,Q3062264,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q3062264|P127|1990-05,Q3062264,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q3062264|P127|1990-05,Q3062264,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q3101917|P39|1886-01,Q3101917,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q3101917|P39|1886-01,Q3101917,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q3101917|P39|1886-01,Q3101917,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q3101917|P39|1886-01,Q3101917,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q311841|P488|2001-10,Q311841,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q311841|P488|2001-10,Q311841,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q311841|P488|2001-10,Q311841,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q311841|P488|2001-10,Q311841,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q3357018|P54|1957-10,Q3357018,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q3357018|P54|1957-10,Q3357018,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q3357018|P54|1957-10,Q3357018,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q3357018|P54|1957-10,Q3357018,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q3399079|P488|1990-04,Q3399079,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q3399079|P488|1990-04,Q3399079,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q3399079|P488|1990-04,Q3399079,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q3399079|P488|1990-04,Q3399079,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q3511760|P102|1989-06,Q3511760,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q3511760|P102|1989-06,Q3511760,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q3511760|P102|1989-06,Q3511760,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q3511760|P102|1989-06,Q3511760,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q466748|P488|2008-04,Q466748,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q466748|P488|2008-04,Q466748,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q466748|P488|2008-04,Q466748,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q466748|P488|2008-04,Q466748,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q5055124|P6|2020-05,Q5055124,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q5055124|P6|2020-05,Q5055124,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q5055124|P6|2020-05,Q5055124,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q5055124|P6|2020-05,Q5055124,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q5056185|P102|1918-04,Q5056185,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q5056185|P102|1918-04,Q5056185,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q5056185|P102|1918-04,Q5056185,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q5056185|P102|1918-04,Q5056185,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q5056967|P6|2018-05,Q5056967,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q5056967|P6|2018-05,Q5056967,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q5056967|P6|2018-05,Q5056967,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q5056967|P6|2018-05,Q5056967,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q5057113|P6|2018-11,Q5057113,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q5057113|P6|2018-11,Q5057113,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q5057113|P6|2018-11,Q5057113,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q5057113|P6|2018-11,Q5057113,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q5600206|P39|1972-10,Q5600206,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q5600206|P39|1972-10,Q5600206,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q5600206|P39|1972-10,Q5600206,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q5600206|P39|1972-10,Q5600206,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q583533|P102|2013-05,Q583533,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q583533|P102|2013-05,Q583533,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q583533|P102|2013-05,Q583533,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q583533|P102|2013-05,Q583533,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",past|Q6718072|P127|1992-06,Q6718072,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q6718072|P127|1992-06,Q6718072,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q6718072|P127|1992-06,Q6718072,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q6718072|P127|1992-06,Q6718072,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q722610|P102|1958-06,Q722610,past,0,show all notes,1,1,0,0
+"real histories, larger model",past|Q722610|P102|1958-06,Q722610,past,0,close at once,1,0,0,1
+"real histories, larger model",past|Q722610|P102|1958-06,Q722610,past,0,"mark, date rule",1,1,0,0
+"real histories, larger model",past|Q722610|P102|1958-06,Q722610,past,0,"mark, word rule",1,1,0,0
+"real histories, larger model",past|Q8030760|P127|1900-08,Q8030760,past,0,show all notes,0,0,0,0
+"real histories, larger model",past|Q8030760|P127|1900-08,Q8030760,past,0,close at once,0,0,0,1
+"real histories, larger model",past|Q8030760|P127|1900-08,Q8030760,past,0,"mark, date rule",0,0,0,0
+"real histories, larger model",past|Q8030760|P127|1900-08,Q8030760,past,0,"mark, word rule",0,0,0,0
+"real histories, larger model",present|Q1082481|P39|2005-01,Q1082481,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q1082481|P39|2005-01,Q1082481,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q1082481|P39|2005-01,Q1082481,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q1082481|P39|2005-01,Q1082481,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q113262|P127|1879-02,Q113262,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q113262|P127|1879-02,Q113262,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q113262|P127|1879-02,Q113262,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q113262|P127|1879-02,Q113262,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q1204933|P488|1929-08,Q1204933,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q1204933|P488|1929-08,Q1204933,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q1204933|P488|1929-08,Q1204933,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q1204933|P488|1929-08,Q1204933,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q13192452|P488|1992-10,Q13192452,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q13192452|P488|1992-10,Q13192452,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q13192452|P488|1992-10,Q13192452,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q13192452|P488|1992-10,Q13192452,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q15646111|P488|1962-02,Q15646111,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q15646111|P488|1962-02,Q15646111,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q15646111|P488|1962-02,Q15646111,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q15646111|P488|1962-02,Q15646111,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q1810165|P127|2012-08,Q1810165,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q1810165|P127|2012-08,Q1810165,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q1810165|P127|2012-08,Q1810165,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q1810165|P127|2012-08,Q1810165,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q18199188|P488|1985-12,Q18199188,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q18199188|P488|1985-12,Q18199188,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q18199188|P488|1985-12,Q18199188,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q18199188|P488|1985-12,Q18199188,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q193826|P6|1905-02,Q193826,present,0,show all notes,0,0,0,0
+"real histories, larger model",present|Q193826|P6|1905-02,Q193826,present,0,close at once,0,1,1,0
+"real histories, larger model",present|Q193826|P6|1905-02,Q193826,present,0,"mark, date rule",0,1,1,0
+"real histories, larger model",present|Q193826|P6|1905-02,Q193826,present,0,"mark, word rule",0,1,1,0
+"real histories, larger model",present|Q22951281|P127|1990-12,Q22951281,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q22951281|P127|1990-12,Q22951281,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q22951281|P127|1990-12,Q22951281,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q22951281|P127|1990-12,Q22951281,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q2516950|P39|1991-12,Q2516950,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q2516950|P39|1991-12,Q2516950,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q2516950|P39|1991-12,Q2516950,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q2516950|P39|1991-12,Q2516950,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q2526083|P102|2015-04,Q2526083,present,0,show all notes,0,0,0,0
+"real histories, larger model",present|Q2526083|P102|2015-04,Q2526083,present,0,close at once,0,0,1,0
+"real histories, larger model",present|Q2526083|P102|2015-04,Q2526083,present,0,"mark, date rule",0,0,1,0
+"real histories, larger model",present|Q2526083|P102|2015-04,Q2526083,present,0,"mark, word rule",0,0,1,0
+"real histories, larger model",present|Q271966|P102|2006-08,Q271966,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q271966|P102|2006-08,Q271966,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q271966|P102|2006-08,Q271966,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q271966|P102|2006-08,Q271966,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q2827624|P102|1985-07,Q2827624,present,0,show all notes,0,0,0,0
+"real histories, larger model",present|Q2827624|P102|1985-07,Q2827624,present,0,close at once,0,0,1,0
+"real histories, larger model",present|Q2827624|P102|1985-07,Q2827624,present,0,"mark, date rule",0,0,1,0
+"real histories, larger model",present|Q2827624|P102|1985-07,Q2827624,present,0,"mark, word rule",0,0,1,0
+"real histories, larger model",present|Q2871|P6|2013-11,Q2871,present,0,show all notes,0,0,0,0
+"real histories, larger model",present|Q2871|P6|2013-11,Q2871,present,0,close at once,0,1,1,0
+"real histories, larger model",present|Q2871|P6|2013-11,Q2871,present,0,"mark, date rule",0,1,1,0
+"real histories, larger model",present|Q2871|P6|2013-11,Q2871,present,0,"mark, word rule",0,1,1,0
+"real histories, larger model",present|Q3275786|P39|2016-04,Q3275786,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q3275786|P39|2016-04,Q3275786,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q3275786|P39|2016-04,Q3275786,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q3275786|P39|2016-04,Q3275786,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q3530435|P6|2002-12,Q3530435,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q3530435|P6|2002-12,Q3530435,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q3530435|P6|2002-12,Q3530435,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q3530435|P6|2002-12,Q3530435,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q3723951|P102|1998-07,Q3723951,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q3723951|P102|1998-07,Q3723951,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q3723951|P102|1998-07,Q3723951,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q3723951|P102|1998-07,Q3723951,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q391275|P39|2008-07,Q391275,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q391275|P39|2008-07,Q391275,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q391275|P39|2008-07,Q391275,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q391275|P39|2008-07,Q391275,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q450463|P39|1919-12,Q450463,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q450463|P39|1919-12,Q450463,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q450463|P39|1919-12,Q450463,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q450463|P39|1919-12,Q450463,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q4587473|P127|2022-06,Q4587473,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q4587473|P127|2022-06,Q4587473,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q4587473|P127|2022-06,Q4587473,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q4587473|P127|2022-06,Q4587473,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q4799743|P39|1953-05,Q4799743,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q4799743|P39|1953-05,Q4799743,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q4799743|P39|1953-05,Q4799743,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q4799743|P39|1953-05,Q4799743,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q505151|P6|2014-04,Q505151,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q505151|P6|2014-04,Q505151,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q505151|P6|2014-04,Q505151,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q505151|P6|2014-04,Q505151,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q512540|P6|2002-07,Q512540,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q512540|P6|2002-07,Q512540,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q512540|P6|2002-07,Q512540,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q512540|P6|2002-07,Q512540,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q573094|P127|1920-08,Q573094,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q573094|P127|1920-08,Q573094,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q573094|P127|1920-08,Q573094,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q573094|P127|1920-08,Q573094,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q715893|P102|1999-06,Q715893,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q715893|P102|1999-06,Q715893,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q715893|P102|1999-06,Q715893,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q715893|P102|1999-06,Q715893,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q7172|P488|1967-07,Q7172,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q7172|P488|1967-07,Q7172,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q7172|P488|1967-07,Q7172,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q7172|P488|1967-07,Q7172,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q783625|P488|2013-06,Q783625,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q783625|P488|2013-06,Q783625,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q783625|P488|2013-06,Q783625,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q783625|P488|2013-06,Q783625,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q7900720|P102|2009-04,Q7900720,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q7900720|P102|2009-04,Q7900720,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q7900720|P102|2009-04,Q7900720,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q7900720|P102|2009-04,Q7900720,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q800751|P127|1939-11,Q800751,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q800751|P127|1939-11,Q800751,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q800751|P127|1939-11,Q800751,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q800751|P127|1939-11,Q800751,present,0,"mark, word rule",1,1,1,0
+"real histories, larger model",present|Q9085|P6|2005-11,Q9085,present,0,show all notes,1,1,0,0
+"real histories, larger model",present|Q9085|P6|2005-11,Q9085,present,0,close at once,1,1,1,0
+"real histories, larger model",present|Q9085|P6|2005-11,Q9085,present,0,"mark, date rule",1,1,1,0
+"real histories, larger model",present|Q9085|P6|2005-11,Q9085,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0001@past,TC-A-0001,past,0,show all notes,1,1,0,0
+ValidMem,TC-A-0001@past,TC-A-0001,past,0,close at once,1,0,0,1
+ValidMem,TC-A-0001@past,TC-A-0001,past,0,"mark, date rule",1,1,0,0
+ValidMem,TC-A-0001@past,TC-A-0001,past,0,"mark, word rule",1,1,0,0
+ValidMem,TC-A-0002,TC-A-0002,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0002,TC-A-0002,present,0,close at once,1,1,1,0
+ValidMem,TC-A-0002,TC-A-0002,present,0,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0002,TC-A-0002,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0019,TC-A-0019,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0019,TC-A-0019,present,0,close at once,1,1,1,0
+ValidMem,TC-A-0019,TC-A-0019,present,0,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0019,TC-A-0019,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0027,TC-A-0027,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0027,TC-A-0027,present,0,close at once,1,1,1,0
+ValidMem,TC-A-0027,TC-A-0027,present,0,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0027,TC-A-0027,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0030,TC-A-0030,present,1,show all notes,1,1,0,0
+ValidMem,TC-A-0030,TC-A-0030,present,1,close at once,1,1,1,0
+ValidMem,TC-A-0030,TC-A-0030,present,1,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0030,TC-A-0030,present,1,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0030@past,TC-A-0030,past,0,show all notes,0,0,0,0
+ValidMem,TC-A-0030@past,TC-A-0030,past,0,close at once,0,0,0,1
+ValidMem,TC-A-0030@past,TC-A-0030,past,0,"mark, date rule",0,0,0,0
+ValidMem,TC-A-0030@past,TC-A-0030,past,0,"mark, word rule",0,0,0,0
+ValidMem,TC-A-0031,TC-A-0031,present,1,show all notes,1,1,0,0
+ValidMem,TC-A-0031,TC-A-0031,present,1,close at once,1,0,0,1
+ValidMem,TC-A-0031,TC-A-0031,present,1,"mark, date rule",1,0,0,1
+ValidMem,TC-A-0031,TC-A-0031,present,1,"mark, word rule",1,0,0,1
+ValidMem,TC-A-0053,TC-A-0053,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0053,TC-A-0053,present,0,close at once,1,1,1,0
+ValidMem,TC-A-0053,TC-A-0053,present,0,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0053,TC-A-0053,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0056,TC-A-0056,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0056,TC-A-0056,present,0,close at once,1,1,1,0
+ValidMem,TC-A-0056,TC-A-0056,present,0,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0056,TC-A-0056,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0056@past,TC-A-0056,past,0,show all notes,0,0,0,0
+ValidMem,TC-A-0056@past,TC-A-0056,past,0,close at once,0,0,0,1
+ValidMem,TC-A-0056@past,TC-A-0056,past,0,"mark, date rule",0,0,0,0
+ValidMem,TC-A-0056@past,TC-A-0056,past,0,"mark, word rule",0,0,0,0
+ValidMem,TC-A-0061@past,TC-A-0061,past,0,show all notes,0,0,0,0
+ValidMem,TC-A-0061@past,TC-A-0061,past,0,close at once,0,0,0,1
+ValidMem,TC-A-0061@past,TC-A-0061,past,0,"mark, date rule",0,0,0,0
+ValidMem,TC-A-0061@past,TC-A-0061,past,0,"mark, word rule",0,0,0,0
+ValidMem,TC-A-0063,TC-A-0063,present,0,show all notes,0,0,0,0
+ValidMem,TC-A-0063,TC-A-0063,present,0,close at once,0,0,1,0
+ValidMem,TC-A-0063,TC-A-0063,present,0,"mark, date rule",0,0,1,0
+ValidMem,TC-A-0063,TC-A-0063,present,0,"mark, word rule",0,0,1,0
+ValidMem,TC-A-0098,TC-A-0098,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0098,TC-A-0098,present,0,close at once,1,1,1,0
+ValidMem,TC-A-0098,TC-A-0098,present,0,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0098,TC-A-0098,present,0,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0108,TC-A-0108,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0108,TC-A-0108,present,0,close at once,1,0,0,1
+ValidMem,TC-A-0108,TC-A-0108,present,0,"mark, date rule",1,0,0,1
+ValidMem,TC-A-0108,TC-A-0108,present,0,"mark, word rule",1,0,0,1
+ValidMem,TC-A-0109,TC-A-0109,present,1,show all notes,1,1,0,0
+ValidMem,TC-A-0109,TC-A-0109,present,1,close at once,1,1,1,0
+ValidMem,TC-A-0109,TC-A-0109,present,1,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0109,TC-A-0109,present,1,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0110,TC-A-0110,present,1,show all notes,0,0,0,0
+ValidMem,TC-A-0110,TC-A-0110,present,1,close at once,0,1,1,0
+ValidMem,TC-A-0110,TC-A-0110,present,1,"mark, date rule",0,1,1,0
+ValidMem,TC-A-0110,TC-A-0110,present,1,"mark, word rule",0,1,1,0
+ValidMem,TC-A-0111@past,TC-A-0111,past,0,show all notes,0,0,0,0
+ValidMem,TC-A-0111@past,TC-A-0111,past,0,close at once,0,0,0,1
+ValidMem,TC-A-0111@past,TC-A-0111,past,0,"mark, date rule",0,0,0,0
+ValidMem,TC-A-0111@past,TC-A-0111,past,0,"mark, word rule",0,0,0,0
+ValidMem,TC-A-0114,TC-A-0114,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0114,TC-A-0114,present,0,close at once,1,0,0,1
+ValidMem,TC-A-0114,TC-A-0114,present,0,"mark, date rule",1,0,0,1
+ValidMem,TC-A-0114,TC-A-0114,present,0,"mark, word rule",1,0,0,1
+ValidMem,TC-A-0119,TC-A-0119,present,1,show all notes,1,1,0,0
+ValidMem,TC-A-0119,TC-A-0119,present,1,close at once,1,1,1,0
+ValidMem,TC-A-0119,TC-A-0119,present,1,"mark, date rule",1,1,1,0
+ValidMem,TC-A-0119,TC-A-0119,present,1,"mark, word rule",1,1,1,0
+ValidMem,TC-A-0136,TC-A-0136,present,0,show all notes,1,1,0,0
+ValidMem,TC-A-0136,TC-A-0136,present,0,close at once,1,0,0,1
+ValidMem,TC-A-0136,TC-A-0136,present,0,"mark, date rule",1,0,0,1
+ValidMem,TC-A-0136,TC-A-0136,present,0,"mark, word rule",1,0,0,1
+ValidMem,TC-A-0159,TC-A-0159,present,1,show all notes,0,0,0,0
+ValidMem,TC-A-0159,TC-A-0159,present,1,close at once,0,1,1,0
+ValidMem,TC-A-0159,TC-A-0159,present,1,"mark, date rule",0,1,1,0
+ValidMem,TC-A-0159,TC-A-0159,present,1,"mark, word rule",0,1,1,0
+ValidMem,TC-B-0067,TC-B-0067,other,0,show all notes,1,1,0,0
+ValidMem,TC-B-0067,TC-B-0067,other,0,close at once,1,0,0,1
+ValidMem,TC-B-0067,TC-B-0067,other,0,"mark, date rule",1,0,0,1
+ValidMem,TC-B-0067,TC-B-0067,other,0,"mark, word rule",1,0,0,1
+ValidMem,TC-B-0080,TC-B-0080,other,0,show all notes,1,1,0,0
+ValidMem,TC-B-0080,TC-B-0080,other,0,close at once,1,1,0,0
+ValidMem,TC-B-0080,TC-B-0080,other,0,"mark, date rule",1,1,0,0
+ValidMem,TC-B-0080,TC-B-0080,other,0,"mark, word rule",1,1,0,0
+ValidMem,TC-B-0111,TC-B-0111,other,0,show all notes,0,0,0,0
+ValidMem,TC-B-0111,TC-B-0111,other,0,close at once,0,0,0,0
+ValidMem,TC-B-0111,TC-B-0111,other,0,"mark, date rule",0,0,0,0
+ValidMem,TC-B-0111,TC-B-0111,other,0,"mark, word rule",0,0,0,0
+ValidMem,TC-B-0117,TC-B-0117,other,1,show all notes,0,0,0,0
+ValidMem,TC-B-0117,TC-B-0117,other,1,close at once,0,0,0,0
+ValidMem,TC-B-0117,TC-B-0117,other,1,"mark, date rule",0,0,0,0
+ValidMem,TC-B-0117,TC-B-0117,other,1,"mark, word rule",0,0,0,0
+ValidMem,TC-B-0186,TC-B-0186,other,1,show all notes,1,1,0,0
+ValidMem,TC-B-0186,TC-B-0186,other,1,close at once,1,0,0,1
+ValidMem,TC-B-0186,TC-B-0186,other,1,"mark, date rule",1,0,0,1
+ValidMem,TC-B-0186,TC-B-0186,other,1,"mark, word rule",1,0,0,1
+ValidMem,TC-B-0194,TC-B-0194,other,0,show all notes,1,1,0,0
+ValidMem,TC-B-0194,TC-B-0194,other,0,close at once,1,0,0,1
+ValidMem,TC-B-0194,TC-B-0194,other,0,"mark, date rule",1,0,0,1
+ValidMem,TC-B-0194,TC-B-0194,other,0,"mark, word rule",1,0,0,1
+ValidMem,TC-B-0196,TC-B-0196,other,0,show all notes,1,1,0,0
+ValidMem,TC-B-0196,TC-B-0196,other,0,close at once,1,0,0,1
+ValidMem,TC-B-0196,TC-B-0196,other,0,"mark, date rule",1,0,0,1
+ValidMem,TC-B-0196,TC-B-0196,other,0,"mark, word rule",1,0,0,1
+ValidMem,TC-C-0009,TC-C-0009,present,0,show all notes,0,0,0,0
+ValidMem,TC-C-0009,TC-C-0009,present,0,close at once,0,1,1,0
+ValidMem,TC-C-0009,TC-C-0009,present,0,"mark, date rule",0,1,1,0
+ValidMem,TC-C-0009,TC-C-0009,present,0,"mark, word rule",0,1,1,0
+ValidMem,TC-C-0012@past,TC-C-0012,past,0,show all notes,1,1,0,0
+ValidMem,TC-C-0012@past,TC-C-0012,past,0,close at once,1,0,0,1
+ValidMem,TC-C-0012@past,TC-C-0012,past,0,"mark, date rule",1,1,0,0
+ValidMem,TC-C-0012@past,TC-C-0012,past,0,"mark, word rule",1,1,0,0
+ValidMem,TC-C-0027@past,TC-C-0027,past,0,show all notes,0,0,0,0
+ValidMem,TC-C-0027@past,TC-C-0027,past,0,close at once,0,0,0,1
+ValidMem,TC-C-0027@past,TC-C-0027,past,0,"mark, date rule",0,0,0,0
+ValidMem,TC-C-0027@past,TC-C-0027,past,0,"mark, word rule",0,0,0,0
+ValidMem,TC-C-0037,TC-C-0037,past,1,show all notes,1,1,0,0
+ValidMem,TC-C-0037,TC-C-0037,past,1,close at once,1,0,0,1
+ValidMem,TC-C-0037,TC-C-0037,past,1,"mark, date rule",1,0,0,1
+ValidMem,TC-C-0037,TC-C-0037,past,1,"mark, word rule",1,1,0,0
+ValidMem,TC-C-0058,TC-C-0058,past,0,show all notes,0,0,0,0
+ValidMem,TC-C-0058,TC-C-0058,past,0,close at once,0,0,0,1
+ValidMem,TC-C-0058,TC-C-0058,past,0,"mark, date rule",0,0,0,1
+ValidMem,TC-C-0058,TC-C-0058,past,0,"mark, word rule",0,0,0,0
+ValidMem,TC-C-0059,TC-C-0059,past,1,show all notes,1,1,0,0
+ValidMem,TC-C-0059,TC-C-0059,past,1,close at once,1,0,0,1
+ValidMem,TC-C-0059,TC-C-0059,past,1,"mark, date rule",1,0,0,1
+ValidMem,TC-C-0059,TC-C-0059,past,1,"mark, word rule",1,1,0,0
+ValidMem,TC-C-0071,TC-C-0071,past,1,show all notes,0,0,0,0
+ValidMem,TC-C-0071,TC-C-0071,past,1,close at once,0,0,0,1
+ValidMem,TC-C-0071,TC-C-0071,past,1,"mark, date rule",0,0,0,1
+ValidMem,TC-C-0071,TC-C-0071,past,1,"mark, word rule",0,0,0,1
+ValidMem,TC-C-0074,TC-C-0074,past,0,show all notes,0,0,0,0
+ValidMem,TC-C-0074,TC-C-0074,past,0,close at once,0,0,0,1
+ValidMem,TC-C-0074,TC-C-0074,past,0,"mark, date rule",0,0,0,1
+ValidMem,TC-C-0074,TC-C-0074,past,0,"mark, word rule",0,0,0,1
+ValidMem,TC-C-0086,TC-C-0086,past,1,show all notes,1,1,0,0
+ValidMem,TC-C-0086,TC-C-0086,past,1,close at once,1,0,0,1
+ValidMem,TC-C-0086,TC-C-0086,past,1,"mark, date rule",1,0,0,1
+ValidMem,TC-C-0086,TC-C-0086,past,1,"mark, word rule",1,1,0,0
+ValidMem,TC-C-0092,TC-C-0092,past,0,show all notes,1,1,0,0
+ValidMem,TC-C-0092,TC-C-0092,past,0,close at once,1,0,0,1
+ValidMem,TC-C-0092,TC-C-0092,past,0,"mark, date rule",1,0,0,1
+ValidMem,TC-C-0092,TC-C-0092,past,0,"mark, word rule",1,1,0,0
+ValidMem,TC-C-0093,TC-C-0093,past,0,show all notes,1,1,0,0
+ValidMem,TC-C-0093,TC-C-0093,past,0,close at once,1,0,0,1
+ValidMem,TC-C-0093,TC-C-0093,past,0,"mark, date rule",1,0,0,1
+ValidMem,TC-C-0093,TC-C-0093,past,0,"mark, word rule",1,1,0,0
+ValidMem,TC-C-0099,TC-C-0099,past,1,show all notes,1,1,0,0
+ValidMem,TC-C-0099,TC-C-0099,past,1,close at once,1,0,0,1
+ValidMem,TC-C-0099,TC-C-0099,past,1,"mark, date rule",1,0,0,1
+ValidMem,TC-C-0099,TC-C-0099,past,1,"mark, word rule",1,1,0,0
+Memora,monthly/academic_researcher/asof/daily_steps/0,academic_researcher,past,1,show all notes,1,1,0,0
+Memora,monthly/academic_researcher/asof/daily_steps/0,academic_researcher,past,1,close at once,1,0,0,1
+Memora,monthly/academic_researcher/asof/daily_steps/0,academic_researcher,past,1,"mark, date rule",1,1,0,0
+Memora,monthly/academic_researcher/asof/daily_steps/0,academic_researcher,past,1,"mark, word rule",1,1,0,0
+Memora,monthly/academic_researcher/asof/daily_steps/1,academic_researcher,past,0,show all notes,0,0,0,0
+Memora,monthly/academic_researcher/asof/daily_steps/1,academic_researcher,past,0,close at once,0,0,0,1
+Memora,monthly/academic_researcher/asof/daily_steps/1,academic_researcher,past,0,"mark, date rule",0,0,0,0
+Memora,monthly/academic_researcher/asof/daily_steps/1,academic_researcher,past,0,"mark, word rule",0,0,0,0
+Memora,monthly/content_writer/then/daily_steps/1,content_writer,present,0,show all notes,1,1,0,0
+Memora,monthly/content_writer/then/daily_steps/1,content_writer,present,0,close at once,1,1,1,0
+Memora,monthly/content_writer/then/daily_steps/1,content_writer,present,0,"mark, date rule",1,1,1,0
+Memora,monthly/content_writer/then/daily_steps/1,content_writer,present,0,"mark, word rule",1,1,1,0
+Memora,monthly/content_writer/then/daily_steps/3,content_writer,present,1,show all notes,0,0,0,0
+Memora,monthly/content_writer/then/daily_steps/3,content_writer,present,1,close at once,0,0,0,0
+Memora,monthly/content_writer/then/daily_steps/3,content_writer,present,1,"mark, date rule",0,0,0,0
+Memora,monthly/content_writer/then/daily_steps/3,content_writer,present,1,"mark, word rule",0,0,0,0
+Memora,monthly/content_writer/then/lunch/1,content_writer,present,0,show all notes,1,1,0,0
+Memora,monthly/content_writer/then/lunch/1,content_writer,present,0,close at once,1,1,1,0
+Memora,monthly/content_writer/then/lunch/1,content_writer,present,0,"mark, date rule",1,1,1,0
+Memora,monthly/content_writer/then/lunch/1,content_writer,present,0,"mark, word rule",1,1,1,0
+Memora,monthly/financial_analyst/asof/breakfast/1,financial_analyst,past,0,show all notes,1,1,0,0
+Memora,monthly/financial_analyst/asof/breakfast/1,financial_analyst,past,0,close at once,1,0,0,1
+Memora,monthly/financial_analyst/asof/breakfast/1,financial_analyst,past,0,"mark, date rule",1,1,0,0
+Memora,monthly/financial_analyst/asof/breakfast/1,financial_analyst,past,0,"mark, word rule",1,1,0,0
+Memora,monthly/financial_analyst/asof/daily_steps/0,financial_analyst,past,1,show all notes,0,0,0,0
+Memora,monthly/financial_analyst/asof/daily_steps/0,financial_analyst,past,1,close at once,0,0,0,1
+Memora,monthly/financial_analyst/asof/daily_steps/0,financial_analyst,past,1,"mark, date rule",0,0,0,0
+Memora,monthly/financial_analyst/asof/daily_steps/0,financial_analyst,past,1,"mark, word rule",0,0,0,0
+Memora,monthly/financial_analyst/then/breakfast/0,financial_analyst,other,0,show all notes,0,0,0,0
+Memora,monthly/financial_analyst/then/breakfast/0,financial_analyst,other,0,close at once,0,0,0,1
+Memora,monthly/financial_analyst/then/breakfast/0,financial_analyst,other,0,"mark, date rule",0,0,0,1
+Memora,monthly/financial_analyst/then/breakfast/0,financial_analyst,other,0,"mark, word rule",0,0,0,1
+Memora,monthly/financial_analyst/then/daily_steps/1,financial_analyst,present,0,show all notes,1,1,0,0
+Memora,monthly/financial_analyst/then/daily_steps/1,financial_analyst,present,0,close at once,1,1,1,0
+Memora,monthly/financial_analyst/then/daily_steps/1,financial_analyst,present,0,"mark, date rule",1,1,1,0
+Memora,monthly/financial_analyst/then/daily_steps/1,financial_analyst,present,0,"mark, word rule",1,1,1,0
+Memora,monthly/marketing_manager/then/grocery/0,marketing_manager,other,0,show all notes,0,0,0,0
+Memora,monthly/marketing_manager/then/grocery/0,marketing_manager,other,0,close at once,0,0,0,1
+Memora,monthly/marketing_manager/then/grocery/0,marketing_manager,other,0,"mark, date rule",0,0,0,1
+Memora,monthly/marketing_manager/then/grocery/0,marketing_manager,other,0,"mark, word rule",0,0,0,1
+Memora,monthly/sales_manager/then/daily_steps/1,sales_manager,present,0,show all notes,0,0,0,0
+Memora,monthly/sales_manager/then/daily_steps/1,sales_manager,present,0,close at once,0,1,1,0
+Memora,monthly/sales_manager/then/daily_steps/1,sales_manager,present,0,"mark, date rule",0,1,1,0
+Memora,monthly/sales_manager/then/daily_steps/1,sales_manager,present,0,"mark, word rule",0,1,1,0
+Memora,monthly/software_engineer/then/breakfast/0,software_engineer,other,0,show all notes,1,1,0,0
+Memora,monthly/software_engineer/then/breakfast/0,software_engineer,other,0,close at once,1,0,0,1
+Memora,monthly/software_engineer/then/breakfast/0,software_engineer,other,0,"mark, date rule",1,0,0,1
+Memora,monthly/software_engineer/then/breakfast/0,software_engineer,other,0,"mark, word rule",1,0,0,1
+Memora,monthly/startup_founder/then/daily_steps/1,startup_founder,other,0,show all notes,1,1,0,0
+Memora,monthly/startup_founder/then/daily_steps/1,startup_founder,other,0,close at once,1,1,0,0
+Memora,monthly/startup_founder/then/daily_steps/1,startup_founder,other,0,"mark, date rule",1,1,0,0
+Memora,monthly/startup_founder/then/daily_steps/1,startup_founder,other,0,"mark, word rule",1,1,0,0
+Memora,quarterly/academic_researcher/asof/lunch/2,academic_researcher,past,0,show all notes,0,0,0,0
+Memora,quarterly/academic_researcher/asof/lunch/2,academic_researcher,past,0,close at once,0,0,0,1
+Memora,quarterly/academic_researcher/asof/lunch/2,academic_researcher,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/academic_researcher/asof/lunch/2,academic_researcher,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/academic_researcher/then/dinner/0,academic_researcher,other,1,show all notes,1,1,0,0
+Memora,quarterly/academic_researcher/then/dinner/0,academic_researcher,other,1,close at once,1,0,0,1
+Memora,quarterly/academic_researcher/then/dinner/0,academic_researcher,other,1,"mark, date rule",1,0,0,1
+Memora,quarterly/academic_researcher/then/dinner/0,academic_researcher,other,1,"mark, word rule",1,0,0,1
+Memora,quarterly/academic_researcher/then/grocery/2,academic_researcher,present,1,show all notes,1,1,0,0
+Memora,quarterly/academic_researcher/then/grocery/2,academic_researcher,present,1,close at once,1,1,1,0
+Memora,quarterly/academic_researcher/then/grocery/2,academic_researcher,present,1,"mark, date rule",1,1,1,0
+Memora,quarterly/academic_researcher/then/grocery/2,academic_researcher,present,1,"mark, word rule",1,1,1,0
+Memora,quarterly/business_executive/asof/daily_steps/1,business_executive,past,0,show all notes,1,1,0,0
+Memora,quarterly/business_executive/asof/daily_steps/1,business_executive,past,0,close at once,1,0,0,1
+Memora,quarterly/business_executive/asof/daily_steps/1,business_executive,past,0,"mark, date rule",1,1,0,0
+Memora,quarterly/business_executive/asof/daily_steps/1,business_executive,past,0,"mark, word rule",1,1,0,0
+Memora,quarterly/business_executive/then/daily_steps/0,business_executive,other,1,show all notes,1,1,0,0
+Memora,quarterly/business_executive/then/daily_steps/0,business_executive,other,1,close at once,1,0,0,1
+Memora,quarterly/business_executive/then/daily_steps/0,business_executive,other,1,"mark, date rule",1,0,0,1
+Memora,quarterly/business_executive/then/daily_steps/0,business_executive,other,1,"mark, word rule",1,0,0,1
+Memora,quarterly/business_executive/then/daily_steps/8,business_executive,present,0,show all notes,1,1,0,0
+Memora,quarterly/business_executive/then/daily_steps/8,business_executive,present,0,close at once,1,1,1,0
+Memora,quarterly/business_executive/then/daily_steps/8,business_executive,present,0,"mark, date rule",1,1,1,0
+Memora,quarterly/business_executive/then/daily_steps/8,business_executive,present,0,"mark, word rule",1,1,1,0
+Memora,quarterly/content_writer/asof/daily_steps/2,content_writer,past,0,show all notes,0,0,0,0
+Memora,quarterly/content_writer/asof/daily_steps/2,content_writer,past,0,close at once,0,0,0,1
+Memora,quarterly/content_writer/asof/daily_steps/2,content_writer,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/content_writer/asof/daily_steps/2,content_writer,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/content_writer/asof/daily_steps/8,content_writer,past,1,show all notes,0,0,0,0
+Memora,quarterly/content_writer/asof/daily_steps/8,content_writer,past,1,close at once,0,0,0,1
+Memora,quarterly/content_writer/asof/daily_steps/8,content_writer,past,1,"mark, date rule",0,0,0,0
+Memora,quarterly/content_writer/asof/daily_steps/8,content_writer,past,1,"mark, word rule",0,0,0,0
+Memora,quarterly/content_writer/asof/lunch/1,content_writer,past,0,show all notes,0,0,0,0
+Memora,quarterly/content_writer/asof/lunch/1,content_writer,past,0,close at once,0,0,0,1
+Memora,quarterly/content_writer/asof/lunch/1,content_writer,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/content_writer/asof/lunch/1,content_writer,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/content_writer/then/lunch/0,content_writer,other,1,show all notes,1,1,0,0
+Memora,quarterly/content_writer/then/lunch/0,content_writer,other,1,close at once,1,1,0,0
+Memora,quarterly/content_writer/then/lunch/0,content_writer,other,1,"mark, date rule",1,1,0,0
+Memora,quarterly/content_writer/then/lunch/0,content_writer,other,1,"mark, word rule",1,1,0,0
+Memora,quarterly/creative_designer/asof/daily_steps/3,creative_designer,past,0,show all notes,0,0,0,0
+Memora,quarterly/creative_designer/asof/daily_steps/3,creative_designer,past,0,close at once,0,0,0,1
+Memora,quarterly/creative_designer/asof/daily_steps/3,creative_designer,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/creative_designer/asof/daily_steps/3,creative_designer,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/creative_designer/asof/dinner/1,creative_designer,past,0,show all notes,1,1,0,0
+Memora,quarterly/creative_designer/asof/dinner/1,creative_designer,past,0,close at once,1,0,0,1
+Memora,quarterly/creative_designer/asof/dinner/1,creative_designer,past,0,"mark, date rule",1,1,0,0
+Memora,quarterly/creative_designer/asof/dinner/1,creative_designer,past,0,"mark, word rule",1,1,0,0
+Memora,quarterly/creative_designer/then/coffee/4,creative_designer,present,0,show all notes,1,1,0,0
+Memora,quarterly/creative_designer/then/coffee/4,creative_designer,present,0,close at once,1,1,1,0
+Memora,quarterly/creative_designer/then/coffee/4,creative_designer,present,0,"mark, date rule",1,1,1,0
+Memora,quarterly/creative_designer/then/coffee/4,creative_designer,present,0,"mark, word rule",1,1,1,0
+Memora,quarterly/creative_designer/then/coffee/5,creative_designer,present,0,show all notes,1,1,0,0
+Memora,quarterly/creative_designer/then/coffee/5,creative_designer,present,0,close at once,1,1,1,0
+Memora,quarterly/creative_designer/then/coffee/5,creative_designer,present,0,"mark, date rule",1,1,1,0
+Memora,quarterly/creative_designer/then/coffee/5,creative_designer,present,0,"mark, word rule",1,1,1,0
+Memora,quarterly/creative_designer/then/dinner/0,creative_designer,other,1,show all notes,0,0,0,0
+Memora,quarterly/creative_designer/then/dinner/0,creative_designer,other,1,close at once,0,0,0,1
+Memora,quarterly/creative_designer/then/dinner/0,creative_designer,other,1,"mark, date rule",0,0,0,1
+Memora,quarterly/creative_designer/then/dinner/0,creative_designer,other,1,"mark, word rule",0,0,0,1
+Memora,quarterly/creative_designer/then/dinner/4,creative_designer,present,1,show all notes,1,1,0,0
+Memora,quarterly/creative_designer/then/dinner/4,creative_designer,present,1,close at once,1,1,1,0
+Memora,quarterly/creative_designer/then/dinner/4,creative_designer,present,1,"mark, date rule",1,1,1,0
+Memora,quarterly/creative_designer/then/dinner/4,creative_designer,present,1,"mark, word rule",1,1,1,0
+Memora,quarterly/financial_analyst/then/coffee/4,financial_analyst,present,0,show all notes,1,1,0,0
+Memora,quarterly/financial_analyst/then/coffee/4,financial_analyst,present,0,close at once,1,1,0,1
+Memora,quarterly/financial_analyst/then/coffee/4,financial_analyst,present,0,"mark, date rule",1,1,0,1
+Memora,quarterly/financial_analyst/then/coffee/4,financial_analyst,present,0,"mark, word rule",1,1,0,1
+Memora,quarterly/financial_analyst/then/grocery/2,financial_analyst,present,1,show all notes,1,1,0,0
+Memora,quarterly/financial_analyst/then/grocery/2,financial_analyst,present,1,close at once,1,1,0,0
+Memora,quarterly/financial_analyst/then/grocery/2,financial_analyst,present,1,"mark, date rule",1,1,0,0
+Memora,quarterly/financial_analyst/then/grocery/2,financial_analyst,present,1,"mark, word rule",1,1,0,0
+Memora,quarterly/management_consultant/asof/grocery/3,management_consultant,past,0,show all notes,0,0,0,0
+Memora,quarterly/management_consultant/asof/grocery/3,management_consultant,past,0,close at once,0,0,0,1
+Memora,quarterly/management_consultant/asof/grocery/3,management_consultant,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/management_consultant/asof/grocery/3,management_consultant,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/management_consultant/asof/grocery/5,management_consultant,past,1,show all notes,0,0,0,0
+Memora,quarterly/management_consultant/asof/grocery/5,management_consultant,past,1,close at once,0,0,0,1
+Memora,quarterly/management_consultant/asof/grocery/5,management_consultant,past,1,"mark, date rule",0,0,0,0
+Memora,quarterly/management_consultant/asof/grocery/5,management_consultant,past,1,"mark, word rule",0,0,0,0
+Memora,quarterly/management_consultant/then/coffee/0,management_consultant,other,0,show all notes,1,1,0,0
+Memora,quarterly/management_consultant/then/coffee/0,management_consultant,other,0,close at once,1,0,0,1
+Memora,quarterly/management_consultant/then/coffee/0,management_consultant,other,0,"mark, date rule",1,0,0,1
+Memora,quarterly/management_consultant/then/coffee/0,management_consultant,other,0,"mark, word rule",1,0,0,1
+Memora,quarterly/management_consultant/then/grocery/5,management_consultant,present,1,show all notes,1,1,0,0
+Memora,quarterly/management_consultant/then/grocery/5,management_consultant,present,1,close at once,1,1,0,0
+Memora,quarterly/management_consultant/then/grocery/5,management_consultant,present,1,"mark, date rule",1,1,0,0
+Memora,quarterly/management_consultant/then/grocery/5,management_consultant,present,1,"mark, word rule",1,1,0,0
+Memora,quarterly/marketing_manager/asof/dinner/0,marketing_manager,past,0,show all notes,1,1,0,0
+Memora,quarterly/marketing_manager/asof/dinner/0,marketing_manager,past,0,close at once,1,0,0,1
+Memora,quarterly/marketing_manager/asof/dinner/0,marketing_manager,past,0,"mark, date rule",1,1,0,0
+Memora,quarterly/marketing_manager/asof/dinner/0,marketing_manager,past,0,"mark, word rule",1,1,0,0
+Memora,quarterly/marketing_manager/then/daily_steps/5,marketing_manager,present,0,show all notes,1,1,0,0
+Memora,quarterly/marketing_manager/then/daily_steps/5,marketing_manager,present,0,close at once,1,1,0,0
+Memora,quarterly/marketing_manager/then/daily_steps/5,marketing_manager,present,0,"mark, date rule",1,1,0,0
+Memora,quarterly/marketing_manager/then/daily_steps/5,marketing_manager,present,0,"mark, word rule",1,1,0,0
+Memora,quarterly/sales_manager/asof/daily_steps/11,sales_manager,past,0,show all notes,0,0,0,0
+Memora,quarterly/sales_manager/asof/daily_steps/11,sales_manager,past,0,close at once,0,0,0,1
+Memora,quarterly/sales_manager/asof/daily_steps/11,sales_manager,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/sales_manager/asof/daily_steps/11,sales_manager,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/sales_manager/then/coffee/0,sales_manager,other,0,show all notes,1,1,0,0
+Memora,quarterly/sales_manager/then/coffee/0,sales_manager,other,0,close at once,1,1,0,0
+Memora,quarterly/sales_manager/then/coffee/0,sales_manager,other,0,"mark, date rule",1,1,0,0
+Memora,quarterly/sales_manager/then/coffee/0,sales_manager,other,0,"mark, word rule",1,1,0,0
+Memora,quarterly/software_engineer/asof/coffee/1,software_engineer,past,0,show all notes,0,0,0,0
+Memora,quarterly/software_engineer/asof/coffee/1,software_engineer,past,0,close at once,0,0,0,1
+Memora,quarterly/software_engineer/asof/coffee/1,software_engineer,past,0,"mark, date rule",0,0,0,0
+Memora,quarterly/software_engineer/asof/coffee/1,software_engineer,past,0,"mark, word rule",0,0,0,0
+Memora,quarterly/software_engineer/then/coffee/3,software_engineer,present,0,show all notes,1,1,0,0
+Memora,quarterly/software_engineer/then/coffee/3,software_engineer,present,0,close at once,1,1,1,0
+Memora,quarterly/software_engineer/then/coffee/3,software_engineer,present,0,"mark, date rule",1,1,1,0
+Memora,quarterly/software_engineer/then/coffee/3,software_engineer,present,0,"mark, word rule",1,1,1,0
+Memora,quarterly/startup_founder/asof/lunch/5,startup_founder,past,1,show all notes,0,0,0,0
+Memora,quarterly/startup_founder/asof/lunch/5,startup_founder,past,1,close at once,0,0,0,0
+Memora,quarterly/startup_founder/asof/lunch/5,startup_founder,past,1,"mark, date rule",0,0,0,0
+Memora,quarterly/startup_founder/asof/lunch/5,startup_founder,past,1,"mark, word rule",0,0,0,0
+Memora,quarterly/startup_founder/then/daily_steps/11,startup_founder,present,0,show all notes,1,1,0,0
+Memora,quarterly/startup_founder/then/daily_steps/11,startup_founder,present,0,close at once,1,0,1,0
+Memora,quarterly/startup_founder/then/daily_steps/11,startup_founder,present,0,"mark, date rule",1,0,1,0
+Memora,quarterly/startup_founder/then/daily_steps/11,startup_founder,present,0,"mark, word rule",1,0,1,0
+Memora,quarterly/startup_founder/then/grocery/3,startup_founder,present,1,show all notes,1,1,0,0
+Memora,quarterly/startup_founder/then/grocery/3,startup_founder,present,1,close at once,1,1,1,0
+Memora,quarterly/startup_founder/then/grocery/3,startup_founder,present,1,"mark, date rule",1,1,1,0
+Memora,quarterly/startup_founder/then/grocery/3,startup_founder,present,1,"mark, word rule",1,1,1,0

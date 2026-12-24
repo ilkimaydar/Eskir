@@ -38,6 +38,27 @@ cut.validmem.false,60,0,100,fraction,final,results/paper/revision.json,needed no
 cut.validmem.found,100,0,100,fraction,final,results/paper/revision.json,outdated notes that the test marks on arrival at the cut of zero
 cut.validmem.router,55,0,100,fraction,final,results/paper/revision.json,pairs in which a question about the present scores higher than one about the past
 cut.validmem.zero,0.40,2,1,fraction,final,results/paper/revision.json,difference of the two
+day.memora.sign.after,41,0,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router with the day"
+day.memora.sign.after.hi,64,0,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.memora.sign.after.lo,19,0,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.memora.sign.before,49,0,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router without the day"
+day.real.close,-1.6,1,1,points,final,results/reading/MEM-R1/numbers.json,marks with the router that knows the day minus closing at once
+day.real.close.hi,0.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.real.close.lo,-5.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.real.sign.after,1.0,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router with the day"
+day.real.sign.after.hi,3.2,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.real.sign.after.lo,0.0,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.real.sign.before,0.5,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router without the day"
+day.real.wrong.present.after,12,0,1,questions,final,results/reading/MEM-R1/numbers.json,questions that the router reads wrongly
+day.real4b.close,0.0,1,1,points,final,results/reading/MEM-R1/numbers.json,marks with the router that knows the day minus closing at once
+day.real4b.sign.after,61.8,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router with the day"
+day.real4b.sign.after.hi,76.3,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.real4b.sign.after.lo,46.3,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.real4b.sign.before,2.7,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router without the day"
+day.validmem.sign.after,59,0,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router with the day"
+day.validmem.sign.after.hi,79,0,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.validmem.sign.after.lo,39,0,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+day.validmem.sign.before,55,0,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router without the day"
 diff.4o.low.hi,3.0,1,1,points,final,results/paper/intervals.json,end of the 95 percent interval
 diff.4o.low.lo,-3.4,1,1,points,final,results/paper/intervals.json,end of the 95 percent interval
 diff.4o.show.hi,2.9,1,1,points,final,results/paper/intervals.json,end of the 95 percent interval
@@ -253,6 +274,7 @@ q17.threshold.lo,7,0,100,fraction,final,results/losses/threshold_qwen3-1.7b.json
 ratio.both,0.26,2,1,ratio,final,results/paper/intervals.json,"StaleBench, both names, 28 cells: error over that of constant accuracy"
 ratio.both.hi,0.42,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
 ratio.both.lo,0.18,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
+ratio.mem0,0.80,2,1,ratio,final,results/paper/systems_short.csv,"error of the cost model over that of constant accuracy, the four runs of Mem0, short names"
 ratio.other,0.33,2,1,ratio,final,results/paper/intervals.json,"own designs, losses other sets: error over that of constant accuracy"
 ratio.other.hi,0.51,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
 ratio.other.lo,0.29,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
@@ -280,6 +302,31 @@ real.open.present,12,0,1,questions,final,results/paper/revision.json,"questions 
 router.memora.share,61,0,100,fraction,final,results/paper/revision.json,router.memora.aside divided by read.memora
 router.now.share,65,0,100,fraction,final,results/paper/revision.json,router.now.yes divided by router.now.n
 router.past.share,70,0,100,fraction,final,results/paper/revision.json,router.past.yes divided by router.past.n
+rule.date.lme.present,1,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
+rule.date.memora.close,7.3,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
+rule.date.memora.close.hi,13.9,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.date.memora.close.lo,1.8,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.date.real4b.close,9.4,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
+rule.date.real4b.close.hi,13.5,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.date.real4b.close.lo,5.6,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.date.validmem.close,4.0,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
+rule.date.validmem.close.hi,9.7,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.date.validmem.close.lo,0.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.date.validmem.past,7,0,1,questions,final,results/paper/router.json,questions of ValidMem about the past that the rule takes for such
+rule.word.gpt4o,65,0,1,answers,final,results/paper/router.json,right answers of gpt-4o if the word rule decides whether the older session is hidden
+rule.word.gpt4o.less.hide,2.6,1,1,points,final,results/paper/router.json,right answers with the word rule minus those with both sessions (show) or with the newer one alone (hide)
+rule.word.gpt4o.less.hide.hi,11.5,1,1,points,final,results/paper/router.json,end of the 95 percent interval
+rule.word.gpt4o.less.hide.lo,-6.4,1,1,points,final,results/paper/router.json,end of the 95 percent interval
+rule.word.gpt4o.less.show,5.1,1,1,points,final,results/paper/router.json,right answers with the word rule minus those with both sessions (show) or with the newer one alone (hide)
+rule.word.gpt4o.less.show.hi,12.8,1,1,points,final,results/paper/router.json,end of the 95 percent interval
+rule.word.gpt4o.less.show.lo,-1.3,1,1,points,final,results/paper/router.json,end of the 95 percent interval
+rule.word.lme.past,14,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
+rule.word.lme.present,14,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
+rule.word.validmem.close,7.9,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
+rule.word.validmem.close.hi,14.5,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.word.validmem.close.lo,2.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+rule.word.validmem.other,1,0,1,questions,final,results/paper/router.json,questions of ValidMem about other facts that the word rule takes for questions about the past
+rule.word.validmem.past,14,0,1,questions,final,results/paper/router.json,questions of ValidMem about the past that the rule takes for such
 rules.close.p1.hi,20,0,100,fraction,final,results/published/MEM-18/table5.csv,smallest and largest rate of the four rules that close on arrival
 rules.close.p3.hi,45,0,100,fraction,final,results/published/MEM-18/table5.csv,smallest and largest rate of the four rules that close on arrival
 rules.expect.all,7,0,1,expectations,final,results/published/MEM-18/T5_rates.json,
@@ -293,19 +340,17 @@ rules.fr.stores,136,0,1,stores,final,results/published/MEM-18/T5_rates.json,
 rules.notes.n.now,54,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.other,90,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.past,55,0,1,questions,final,results/published/MEM-18/table5.csv,
-run.hours,14,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up"
+run.hours,15,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up"
 run.memory,51,0,1,GB,final,results/paper/runtime.json,
 s4.error,7.8,1,1,points,final,results/reading/final_4b/numbers.json,
 s4.n,60,0,1,questions,final,results/reading/final_4b/eval_s4.json,present and past questions together
 s4.nothing,23.3,1,1,points,final,results/reading/final_4b/numbers.json,
 s4.now,30,0,1,questions,final,results/reading/final_4b/eval_s4.json,
+s4.pairs,230,0,1,pairs,final,results/reading/final_4b/eval_s4.json,pairs of notes that the larger model compared on arrival; it called the older note outdated in all of them
 s4.past,30,0,1,questions,final,results/reading/final_4b/eval_s4.json,
 s4.told,5.2,1,1,points,final,results/reading/final_4b/eval_s4.json,
 s4.told.hi,10.8,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
 s4.told.lo,0.0,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
-s4.waiting,-4.2,1,1,points,final,results/reading/final_4b/eval_s4.json,
-s4.waiting.hi,0.0,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
-s4.waiting.lo,-11.2,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
 sec.arrive,1.02,2,1,seconds,final,results/reading/final/extra.json,
 sec.ask,1.47,2,1,seconds,final,results/reading/final/extra.json,
 sec.notes,29,0,1,notes,final,results/reading/final/extra.json,60 tests when asked take as long as 3 tests for each of this many notes

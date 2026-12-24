@@ -1,0 +1,836 @@
+{
+ "made": "2026-12-24T16:03:45Z",
+ "job_sha256": "4acc709f9c1aead7eeb22825773a34555c1f6e49dc76299c1d0e9197fbc76320",
+ "outcomes": {
+  "real.q17": "C",
+  "real.q4b": "B",
+  "validmem.q17": "C",
+  "memora.q17": "C"
+ },
+ "numbers": {
+  "r1.real.q17.wrong.present.before": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.real.q17.wrongshare.present.before": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.134760017861414,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q17.n.present": {
+   "value": 50,
+   "unit": "questions"
+  },
+  "r1.real.q17.wrong.past.before": {
+   "value": 25,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.real.q17.wrongshare.past.before": {
+   "value": 100.0,
+   "lo": 86.6807747239609,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q17.n.past": {
+   "value": 25,
+   "unit": "questions"
+  },
+  "r1.real.q17.sign.before": {
+   "value": 0.48,
+   "lo": 0.0,
+   "hi": 1.6,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.real.q17.wrong.present.after": {
+   "value": 12,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.real.q17.wrongshare.present.after": {
+   "value": 24.0,
+   "lo": 14.297391337326584,
+   "hi": 37.41268387196135,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q17.wrong.past.after": {
+   "value": 25,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.real.q17.wrongshare.past.after": {
+   "value": 100.0,
+   "lo": 86.6807747239609,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q17.sign.after": {
+   "value": 0.96,
+   "lo": 0.0,
+   "hi": 3.201999999999971,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.real.q17.sign.difference": {
+   "value": 0.48,
+   "lo": -0.56,
+   "hi": 2.3200000000000003,
+   "unit": "points"
+  },
+  "r1.real.q17.daterule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the date rule reads as past, of 50"
+  },
+  "r1.real.q17.daterule.readpast.past": {
+   "value": 25,
+   "unit": "questions",
+   "how": "past questions that the date rule reads as past, of 25"
+  },
+  "r1.real.q17.wordrule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the word rule reads as past, of 50"
+  },
+  "r1.real.q17.wordrule.readpast.past": {
+   "value": 25,
+   "unit": "questions",
+   "how": "past questions that the word rule reads as past, of 25"
+  },
+  "r1.real.q17.mark.stored.close": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q17.mark.stored.show": {
+   "value": 19.615384615384617,
+   "lo": 8.674632901013712,
+   "hi": 30.565963172260012,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q17.mark.before.close": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q17.mark.before.show": {
+   "value": 19.615384615384617,
+   "lo": 8.674632901013712,
+   "hi": 30.565963172260012,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q17.mark.after.close": {
+   "value": -1.5641025641025657,
+   "lo": -4.991816693944351,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q17.mark.after.show": {
+   "value": 18.05128205128205,
+   "lo": 7.185481686203179,
+   "hi": 28.825007191911123,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q17.mark.daterule.close": {
+   "value": 6.9743589743589745,
+   "lo": 3.006189213085765,
+   "hi": 10.897435897435898,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q17.mark.daterule.show": {
+   "value": 26.58974358974359,
+   "lo": 15.960230245944532,
+   "hi": 36.802413273001505,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q17.mark.wordrule.close": {
+   "value": 6.9743589743589745,
+   "lo": 3.006189213085765,
+   "hi": 10.897435897435898,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q17.mark.wordrule.show": {
+   "value": 26.58974358974359,
+   "lo": 15.960230245944532,
+   "hi": 36.802413273001505,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q17.mark.told.close": {
+   "value": 6.9743589743589745,
+   "lo": 3.006189213085765,
+   "hi": 10.897435897435898,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q17.mark.told.show": {
+   "value": 26.58974358974359,
+   "lo": 15.960230245944532,
+   "hi": 36.802413273001505,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q17.close.show": {
+   "value": 19.615384615384617,
+   "lo": 8.674632901013712,
+   "hi": 30.565963172260012,
+   "unit": "points",
+   "how": "closing at once minus showing all notes"
+  },
+  "r1.real.q4b.wrong.present.before": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.real.q4b.wrongshare.present.before": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 11.351339476145204,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q4b.n.present": {
+   "value": 30,
+   "unit": "questions"
+  },
+  "r1.real.q4b.wrong.past.before": {
+   "value": 30,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.real.q4b.wrongshare.past.before": {
+   "value": 100.0,
+   "lo": 88.6486605238548,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q4b.n.past": {
+   "value": 30,
+   "unit": "questions"
+  },
+  "r1.real.q4b.sign.before": {
+   "value": 2.666666666666667,
+   "lo": 0.4444444444444444,
+   "hi": 6.666666666666667,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.real.q4b.wrong.present.after": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.real.q4b.wrongshare.present.after": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 11.351339476145204,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q4b.wrong.past.after": {
+   "value": 30,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.real.q4b.wrongshare.past.after": {
+   "value": 100.0,
+   "lo": 88.6486605238548,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.real.q4b.sign.after": {
+   "value": 61.77777777777778,
+   "lo": 46.33055555555556,
+   "hi": 76.33333333333333,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.real.q4b.sign.difference": {
+   "value": 59.111111111111114,
+   "lo": 44.0,
+   "hi": 73.55555555555556,
+   "unit": "points"
+  },
+  "r1.real.q4b.daterule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the date rule reads as past, of 30"
+  },
+  "r1.real.q4b.daterule.readpast.past": {
+   "value": 30,
+   "unit": "questions",
+   "how": "past questions that the date rule reads as past, of 30"
+  },
+  "r1.real.q4b.wordrule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the word rule reads as past, of 30"
+  },
+  "r1.real.q4b.wordrule.readpast.past": {
+   "value": 30,
+   "unit": "questions",
+   "how": "past questions that the word rule reads as past, of 30"
+  },
+  "r1.real.q4b.mark.stored.close": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.stored.show": {
+   "value": -4.23076923076923,
+   "lo": -11.227661227661228,
+   "hi": 4.691294565163328,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.before.close": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.before.show": {
+   "value": -4.23076923076923,
+   "lo": -11.227661227661228,
+   "hi": 4.691294565163328,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.after.close": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.after.show": {
+   "value": -4.23076923076923,
+   "lo": -11.227661227661228,
+   "hi": 4.691294565163328,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.daterule.close": {
+   "value": 9.444444444444443,
+   "lo": 5.649871335355206,
+   "hi": 13.462301587301582,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.daterule.show": {
+   "value": 5.213675213675214,
+   "lo": 0.0,
+   "hi": 13.800904977375566,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.wordrule.close": {
+   "value": 9.444444444444443,
+   "lo": 5.649871335355206,
+   "hi": 13.462301587301582,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.wordrule.show": {
+   "value": 5.213675213675214,
+   "lo": 0.0,
+   "hi": 13.800904977375566,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.told.close": {
+   "value": 9.444444444444443,
+   "lo": 5.649871335355206,
+   "hi": 13.462301587301582,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus closing at once, 17/78 past questions"
+  },
+  "r1.real.q4b.mark.told.show": {
+   "value": 5.213675213675214,
+   "lo": 0.0,
+   "hi": 13.800904977375566,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus showing all notes, 17/78 past questions"
+  },
+  "r1.real.q4b.close.show": {
+   "value": -4.23076923076923,
+   "lo": -11.227661227661228,
+   "hi": 4.691294565163328,
+   "unit": "points",
+   "how": "closing at once minus showing all notes"
+  },
+  "r1.validmem.q17.wrong.present.before": {
+   "value": 2,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.validmem.q17.wrongshare.present.before": {
+   "value": 11.764705882352942,
+   "lo": 3.2879773465990114,
+   "hi": 34.33635080603935,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.validmem.q17.n.present": {
+   "value": 17,
+   "unit": "questions"
+  },
+  "r1.validmem.q17.wrong.past.before": {
+   "value": 15,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.validmem.q17.wrongshare.past.before": {
+   "value": 93.75,
+   "lo": 71.67126220185179,
+   "hi": 98.88806553587528,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.validmem.q17.n.past": {
+   "value": 16,
+   "unit": "questions"
+  },
+  "r1.validmem.q17.wrong.other.before": {
+   "value": 2,
+   "unit": "questions",
+   "how": "other questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.validmem.q17.wrongshare.other.before": {
+   "value": 28.571428571428573,
+   "lo": 8.22189232492833,
+   "hi": 64.10655504689458,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.validmem.q17.n.other": {
+   "value": 7,
+   "unit": "questions"
+  },
+  "r1.validmem.q17.sign.before": {
+   "value": 55.14705882352941,
+   "lo": 34.9264705882353,
+   "hi": 75.73529411764706,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.validmem.q17.wrong.present.after": {
+   "value": 2,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.validmem.q17.wrongshare.present.after": {
+   "value": 11.764705882352942,
+   "lo": 3.2879773465990114,
+   "hi": 34.33635080603935,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.validmem.q17.wrong.past.after": {
+   "value": 15,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.validmem.q17.wrongshare.past.after": {
+   "value": 93.75,
+   "lo": 71.67126220185179,
+   "hi": 98.88806553587528,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.validmem.q17.wrong.other.after": {
+   "value": 1,
+   "unit": "questions",
+   "how": "other questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.validmem.q17.wrongshare.other.after": {
+   "value": 14.285714285714286,
+   "lo": 2.5679624057823904,
+   "hi": 51.312783213922486,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.validmem.q17.sign.after": {
+   "value": 58.82352941176471,
+   "lo": 38.60294117647059,
+   "hi": 78.67647058823529,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.validmem.q17.sign.difference": {
+   "value": 3.676470588235297,
+   "lo": -3.308823529411768,
+   "hi": 10.661764705882362,
+   "unit": "points"
+  },
+  "r1.validmem.q17.daterule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the date rule reads as past, of 17"
+  },
+  "r1.validmem.q17.daterule.readpast.past": {
+   "value": 7,
+   "unit": "questions",
+   "how": "past questions that the date rule reads as past, of 16"
+  },
+  "r1.validmem.q17.daterule.readpast.other": {
+   "value": 0,
+   "unit": "questions",
+   "how": "other questions that the date rule reads as past, of 7"
+  },
+  "r1.validmem.q17.wordrule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the word rule reads as past, of 17"
+  },
+  "r1.validmem.q17.wordrule.readpast.past": {
+   "value": 14,
+   "unit": "questions",
+   "how": "past questions that the word rule reads as past, of 16"
+  },
+  "r1.validmem.q17.wordrule.readpast.other": {
+   "value": 1,
+   "unit": "questions",
+   "how": "other questions that the word rule reads as past, of 7"
+  },
+  "r1.validmem.q17.mark.stored.close": {
+   "value": 7.109557109557109,
+   "lo": 0.0,
+   "hi": 23.461538461538467,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus closing at once, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.stored.show": {
+   "value": -28.671328671328673,
+   "lo": -56.58139616793463,
+   "hi": -0.2519649154264764,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus showing all notes, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.before.close": {
+   "value": 7.109557109557109,
+   "lo": 0.0,
+   "hi": 23.461538461538467,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus closing at once, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.before.show": {
+   "value": -28.671328671328673,
+   "lo": -56.58139616793463,
+   "hi": -0.2519649154264764,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus showing all notes, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.after.close": {
+   "value": 7.109557109557109,
+   "lo": 0.0,
+   "hi": 23.461538461538467,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus closing at once, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.after.show": {
+   "value": -28.671328671328673,
+   "lo": -56.58139616793463,
+   "hi": -0.2519649154264764,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus showing all notes, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.daterule.close": {
+   "value": 3.9627039627039657,
+   "lo": 0.0,
+   "hi": 9.686609686609685,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.daterule.show": {
+   "value": -31.818181818181817,
+   "lo": -61.63639601139601,
+   "hi": -0.2162247474747768,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.wordrule.close": {
+   "value": 7.925407925407928,
+   "lo": 1.981351981351981,
+   "hi": 14.529914529914528,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.wordrule.show": {
+   "value": -27.855477855477854,
+   "lo": -57.81468531468531,
+   "hi": 3.3175158175158175,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.told.close": {
+   "value": 7.925407925407928,
+   "lo": 1.981351981351981,
+   "hi": 14.529914529914528,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus closing at once, 17/78 past questions"
+  },
+  "r1.validmem.q17.mark.told.show": {
+   "value": -27.855477855477854,
+   "lo": -57.81468531468531,
+   "hi": 3.3175158175158175,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus showing all notes, 17/78 past questions"
+  },
+  "r1.validmem.q17.close.show": {
+   "value": -35.78088578088578,
+   "lo": -65.82639582639581,
+   "hi": -3.231099918599932,
+   "unit": "points",
+   "how": "closing at once minus showing all notes"
+  },
+  "r1.memora.q17.wrong.present.before": {
+   "value": 10,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.memora.q17.wrongshare.present.before": {
+   "value": 58.8235294117647,
+   "lo": 36.00544248492146,
+   "hi": 78.38894332600815,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.memora.q17.n.present": {
+   "value": 17,
+   "unit": "questions"
+  },
+  "r1.memora.q17.wrong.past.before": {
+   "value": 8,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.memora.q17.wrongshare.past.before": {
+   "value": 47.05882352941177,
+   "lo": 26.16510631137911,
+   "hi": 69.03676508497767,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.memora.q17.n.past": {
+   "value": 17,
+   "unit": "questions"
+  },
+  "r1.memora.q17.wrong.other.before": {
+   "value": 8,
+   "unit": "questions",
+   "how": "other questions that the router reads wrongly, prompt without the day"
+  },
+  "r1.memora.q17.wrongshare.other.before": {
+   "value": 80.0,
+   "lo": 49.01624691221323,
+   "hi": 94.33178490622332,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.memora.q17.n.other": {
+   "value": 10,
+   "unit": "questions"
+  },
+  "r1.memora.q17.sign.before": {
+   "value": 48.78892733564014,
+   "lo": 32.773109243697476,
+   "hi": 65.71428571428571,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.memora.q17.wrong.present.after": {
+   "value": 10,
+   "unit": "questions",
+   "how": "present questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.memora.q17.wrongshare.present.after": {
+   "value": 58.8235294117647,
+   "lo": 36.00544248492146,
+   "hi": 78.38894332600815,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.memora.q17.wrong.past.after": {
+   "value": 16,
+   "unit": "questions",
+   "how": "past questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.memora.q17.wrongshare.past.after": {
+   "value": 94.11764705882354,
+   "lo": 73.01796914154302,
+   "hi": 98.95395991310501,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.memora.q17.wrong.other.after": {
+   "value": 6,
+   "unit": "questions",
+   "how": "other questions that the router reads wrongly, prompt with the day"
+  },
+  "r1.memora.q17.wrongshare.other.after": {
+   "value": 60.0,
+   "lo": 31.267376792119535,
+   "hi": 83.18196714735932,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "r1.memora.q17.sign.after": {
+   "value": 41.17647058823529,
+   "lo": 18.75,
+   "hi": 64.28571428571429,
+   "unit": "percent",
+   "how": "pairs of a present and a past question in which the present one scores higher; 50 is chance"
+  },
+  "r1.memora.q17.sign.difference": {
+   "value": -7.612456747404849,
+   "lo": -22.222222222222225,
+   "hi": 12.5,
+   "unit": "points"
+  },
+  "r1.memora.q17.daterule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the date rule reads as past, of 17"
+  },
+  "r1.memora.q17.daterule.readpast.past": {
+   "value": 17,
+   "unit": "questions",
+   "how": "past questions that the date rule reads as past, of 17"
+  },
+  "r1.memora.q17.daterule.readpast.other": {
+   "value": 0,
+   "unit": "questions",
+   "how": "other questions that the date rule reads as past, of 10"
+  },
+  "r1.memora.q17.wordrule.readpast.present": {
+   "value": 0,
+   "unit": "questions",
+   "how": "present questions that the word rule reads as past, of 17"
+  },
+  "r1.memora.q17.wordrule.readpast.past": {
+   "value": 17,
+   "unit": "questions",
+   "how": "past questions that the word rule reads as past, of 17"
+  },
+  "r1.memora.q17.wordrule.readpast.other": {
+   "value": 0,
+   "unit": "questions",
+   "how": "other questions that the word rule reads as past, of 10"
+  },
+  "r1.memora.q17.mark.stored.close": {
+   "value": 14.144370122630992,
+   "lo": 4.662545787545787,
+   "hi": 23.436056696926258,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus closing at once, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.stored.show": {
+   "value": -1.816239316239316,
+   "lo": -24.39781746031746,
+   "hi": 21.332459207459184,
+   "unit": "points",
+   "how": "mark and route with router 'stored' minus showing all notes, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.before.close": {
+   "value": 14.144370122630992,
+   "lo": 4.662545787545787,
+   "hi": 23.436056696926258,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus closing at once, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.before.show": {
+   "value": -1.816239316239316,
+   "lo": -24.39781746031746,
+   "hi": 21.332459207459184,
+   "unit": "points",
+   "how": "mark and route with router 'before' minus showing all notes, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.after.close": {
+   "value": 8.695652173913043,
+   "lo": 0.0,
+   "hi": 19.565217391304344,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus closing at once, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.after.show": {
+   "value": -7.264957264957264,
+   "lo": -30.448717948717952,
+   "hi": 17.74152930402927,
+   "unit": "points",
+   "how": "mark and route with router 'after' minus showing all notes, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.daterule.close": {
+   "value": 7.264957264957264,
+   "lo": 1.8162393162393151,
+   "hi": 13.869463869463868,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.daterule.show": {
+   "value": -8.695652173913043,
+   "lo": -32.59023132664437,
+   "hi": 16.93979933110368,
+   "unit": "points",
+   "how": "mark and route with router 'date rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.wordrule.close": {
+   "value": 7.264957264957264,
+   "lo": 1.8162393162393151,
+   "hi": 13.869463869463868,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus closing at once, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.wordrule.show": {
+   "value": -8.695652173913043,
+   "lo": -32.59023132664437,
+   "hi": 16.93979933110368,
+   "unit": "points",
+   "how": "mark and route with router 'word rule' minus showing all notes, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.told.close": {
+   "value": 7.264957264957264,
+   "lo": 1.8162393162393151,
+   "hi": 13.869463869463868,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus closing at once, 17/78 past questions"
+  },
+  "r1.memora.q17.mark.told.show": {
+   "value": -8.695652173913043,
+   "lo": -32.59023132664437,
+   "hi": 16.93979933110368,
+   "unit": "points",
+   "how": "mark and route with router 'told' minus showing all notes, 17/78 past questions"
+  },
+  "r1.memora.q17.close.show": {
+   "value": -15.960609438870307,
+   "lo": -38.6965840118014,
+   "hi": 10.87351054742355,
+   "unit": "points",
+   "how": "closing at once minus showing all notes"
+  }
+ }
+}

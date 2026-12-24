@@ -71,7 +71,7 @@ print([n.text for n in m.ask("Who did Ada work for in 2021?")])            # bot
 |---|---|---|
 | package, verification, tables, figures | any computer with two processors | minutes |
 | cost model on published answers, counts on TempReason | the same, 200 MB of public files | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 14.8 hours together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 14.9 hours together |
 
 No graphics processor was used. The language models are Qwen3 files of 1.7 and 4 billion parameters that run on the processor.
 
@@ -105,6 +105,7 @@ python verify_eskir_harness.py      # modules, stored predictions, unit tests, r
 | MEM-S2 | ValidMem: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | 17.9 |
 | MEM-S3a | Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | 19.2 |
 | MEM-S3b | Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | 18.9 |
+| MEM-R1 | the router once more, with the day of asking in its prompt: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | 5.7 |
 
 ### 3. Tables and figures from the stored results
 
@@ -132,7 +133,7 @@ python plot_eskir_figures.py        # results_eskir/figures/*.pdf and *.png
 * **Many questions concern the past.** A memory that hides notes on arrival then loses more than it gains, whatever its test is worth.
 * **Single memories can miss the forecast by far.** For Mem0 2.0.11 with short names the model foretold a change of -7.7 points, and +15.1 were measured.
 * **Our own check is small.** On the held-back questions the designs that the model chose lost 2.6 points less than showing all notes, and the 95 percent interval from -0.2 to 5.2 holds zero. On published answers of gpt-4o the interval of the same difference holds zero as well.
-* **Marking needs a model that can tell a question about the past.** On histories of real facts (TempReason) both Qwen3 models of our runs took every question about the past for one about the present, the larger one 30 of 30. A mark on the old note was then worth no more than hiding it. Told which questions look back, the larger model would have gained 5.2 points (95 percent interval 0.0 to 10.8).
+* **Marking needs something that tells a question about the past from one about the present.** On histories of real facts (TempReason) both Qwen3 models of our runs took every past question for a present one, the larger one 30 of 30. A mark on the old note was then worth no more than hiding it, and the day of the question in the prompt did not mend this. A plain rule that looks for a date in the question (`study/src/evaluation/router_rules.py`) made no error there: with it the larger model gained 9.4 points over hiding at once (95 percent interval 5.6 to 13.5). We tried the rule after all results were known, and our past questions name a date, which people seldom do. In the 78 update questions of LongMemEval it found none of the 17 about the past.
 * The rates have to be counted on questions like those of the later use, and the losses belong to one reading model and one way of printing the notes.
 
 ## Citation

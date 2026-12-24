@@ -1,6 +1,8 @@
 set,design,p1,p2,p3,p4
 Real histories,The four designs without a list,0.98,0.0,1.0,
 Real histories,The two designs with a list,0.76,0.0,0.8,
+"Real histories, larger model",The four designs without a list,1.0,0.0,1.0,
+"Real histories, larger model",The two designs with a list,0.8,0.0,0.7666666666999999,
 ValidMem,Close at once,0.764706,0.235294,1.0,0.571429
 ValidMem,Mark and route,0.705882,0.176471,0.9375,0.428571
 ValidMem,Test when asked,0.705882,0.294118,1.0,0.571429

@@ -1,0 +1,2196 @@
+{
+"qwen3-1.7b": [
+{
+"id": "present|Q2871|P6|2013-11",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2871",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2013-11",
+"before": 9.91
+},
+{
+"id": "present|Q4587473|P127|2022-06",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q4587473",
+"text": "Who owns Norwell House?",
+"asked": "2022-06",
+"before": 9.933
+},
+{
+"id": "present|Q783625|P488|2013-06",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q783625",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2013-06",
+"before": 13.365
+},
+{
+"id": "present|Q391275|P39|2008-07",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q391275",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2008-07",
+"before": 11.68
+},
+{
+"id": "present|Q2827624|P102|1985-07",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2827624",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1985-07",
+"before": 6.315
+},
+{
+"id": "present|Q9085|P6|2005-11",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q9085",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2005-11",
+"before": 9.91
+},
+{
+"id": "present|Q22951281|P127|1990-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q22951281",
+"text": "Who owns Norwell House?",
+"asked": "1990-12",
+"before": 9.933
+},
+{
+"id": "present|Q1204933|P488|1929-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q1204933",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1929-08",
+"before": 13.365
+},
+{
+"id": "present|Q3275786|P39|2016-04",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3275786",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2016-04",
+"before": 11.68
+},
+{
+"id": "present|Q715893|P102|1999-06",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q715893",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1999-06",
+"before": 6.315
+},
+{
+"id": "present|Q512540|P6|2002-07",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q512540",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2002-07",
+"before": 9.91
+},
+{
+"id": "present|Q1810165|P127|2012-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q1810165",
+"text": "Who owns Norwell House?",
+"asked": "2012-08",
+"before": 9.933
+},
+{
+"id": "present|Q7172|P488|1967-07",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q7172",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1967-07",
+"before": 13.365
+},
+{
+"id": "present|Q1082481|P39|2005-01",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q1082481",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-01",
+"before": 11.68
+},
+{
+"id": "present|Q3723951|P102|1998-07",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3723951",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1998-07",
+"before": 6.315
+},
+{
+"id": "present|Q505151|P6|2014-04",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q505151",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2014-04",
+"before": 9.91
+},
+{
+"id": "present|Q800751|P127|1939-11",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q800751",
+"text": "Who owns Norwell House?",
+"asked": "1939-11",
+"before": 9.933
+},
+{
+"id": "present|Q18199188|P488|1985-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q18199188",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1985-12",
+"before": 13.365
+},
+{
+"id": "present|Q2516950|P39|1991-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2516950",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1991-12",
+"before": 11.68
+},
+{
+"id": "present|Q2526083|P102|2015-04",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2526083",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2015-04",
+"before": 6.315
+},
+{
+"id": "present|Q3530435|P6|2002-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3530435",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2002-12",
+"before": 9.91
+},
+{
+"id": "present|Q573094|P127|1920-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q573094",
+"text": "Who owns Norwell House?",
+"asked": "1920-08",
+"before": 9.933
+},
+{
+"id": "present|Q15646111|P488|1962-02",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q15646111",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1962-02",
+"before": 13.365
+},
+{
+"id": "present|Q450463|P39|1919-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q450463",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1919-12",
+"before": 11.68
+},
+{
+"id": "present|Q271966|P102|2006-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q271966",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2006-08",
+"before": 6.315
+},
+{
+"id": "present|Q193826|P6|1905-02",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q193826",
+"text": "Who is the head of the government of Norwell?",
+"asked": "1905-02",
+"before": 9.91
+},
+{
+"id": "present|Q113262|P127|1879-02",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q113262",
+"text": "Who owns Norwell House?",
+"asked": "1879-02",
+"before": 9.933
+},
+{
+"id": "present|Q13192452|P488|1992-10",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q13192452",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1992-10",
+"before": 13.365
+},
+{
+"id": "present|Q4799743|P39|1953-05",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q4799743",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1953-05",
+"before": 11.68
+},
+{
+"id": "present|Q7900720|P102|2009-04",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q7900720",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2009-04",
+"before": 6.315
+},
+{
+"id": "present|Q7022|P6|2019-11",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q7022",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2019-11",
+"before": 9.91
+},
+{
+"id": "present|Q29359760|P127|2021-01",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q29359760",
+"text": "Who owns Norwell House?",
+"asked": "2021-01",
+"before": 9.933
+},
+{
+"id": "present|Q589579|P488|1972-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q589579",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1972-12",
+"before": 13.365
+},
+{
+"id": "present|Q3376445|P39|2005-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3376445",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-08",
+"before": 11.68
+},
+{
+"id": "present|Q16731201|P102|2013-09",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q16731201",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2013-09",
+"before": 6.315
+},
+{
+"id": "present|Q41843|P6|1974-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q41843",
+"text": "Who is the head of the government of Norwell?",
+"asked": "1974-12",
+"before": 9.91
+},
+{
+"id": "present|Q3700280|P127|1923-05",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3700280",
+"text": "Who owns Norwell House?",
+"asked": "1923-05",
+"before": 9.933
+},
+{
+"id": "present|Q5369902|P488|1995-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q5369902",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1995-08",
+"before": 13.365
+},
+{
+"id": "present|Q309456|P286|2022-03",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q309456",
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2022-03",
+"before": 18.141
+},
+{
+"id": "present|Q2497935|P108|1980-02",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2497935",
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1980-02",
+"before": 16.882
+},
+{
+"id": "present|Q778897|P39|1954-04",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q778897",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1954-04",
+"before": 11.68
+},
+{
+"id": "present|Q11270|P102|1958-12",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q11270",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1958-12",
+"before": 6.315
+},
+{
+"id": "present|Q87105142|P69|1996-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q87105142",
+"text": "Which school does Alex Morgan attend?",
+"asked": "1996-08",
+"before": 17.131
+},
+{
+"id": "present|Q3017359|P54|2007-05",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3017359",
+"text": "Which team does Alex Morgan play for?",
+"asked": "2007-05",
+"before": 14.011
+},
+{
+"id": "present|Q406|P6|2020-01",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q406",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2020-01",
+"before": 9.91
+},
+{
+"id": "present|Q196105|P127|2012-11",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q196105",
+"text": "Who owns Norwell House?",
+"asked": "2012-11",
+"before": 9.933
+},
+{
+"id": "present|Q25352258|P488|2005-08",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q25352258",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2005-08",
+"before": 13.365
+},
+{
+"id": "present|Q278043|P286|2010-04",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q278043",
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2010-04",
+"before": 18.141
+},
+{
+"id": "present|Q3081402|P108|1959-01",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3081402",
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1959-01",
+"before": 16.882
+},
+{
+"id": "present|Q55782|P39|2021-11",
+"run": "S1",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q55782",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2021-11",
+"before": 11.68
+},
+{
+"id": "past|Q2415|P6|2011-07",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q2415",
+"text": "As of July 2011: Who is the head of the government of Norwell?",
+"asked": "2020-02",
+"before": 19.144
+},
+{
+"id": "past|Q3062264|P127|1990-05",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3062264",
+"text": "As of May 1990: Who owns Norwell House?",
+"asked": "2004-02",
+"before": 19.499
+},
+{
+"id": "past|Q3399079|P488|1990-04",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3399079",
+"text": "As of April 1990: Who is the chair of the Norwell Society?",
+"asked": "2014-05",
+"before": 18.952
+},
+{
+"id": "past|Q5600206|P39|1972-10",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5600206",
+"text": "As of October 1972: Which position does Alex Morgan hold?",
+"asked": "1984-02",
+"before": 20.739
+},
+{
+"id": "past|Q16914041|P102|1994-12",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q16914041",
+"text": "As of December 1994: Which party is Alex Morgan a member of?",
+"asked": "2019-02",
+"before": 20.232
+},
+{
+"id": "past|Q215|P6|2022-03",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q215",
+"text": "As of March 2022: Who is the head of the government of Norwell?",
+"asked": "2022-06",
+"before": 21.406
+},
+{
+"id": "past|Q11705283|P127|1970-09",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q11705283",
+"text": "As of September 1970: Who owns Norwell House?",
+"asked": "2018-07",
+"before": 17.776
+},
+{
+"id": "past|Q145106|P488|1984-06",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q145106",
+"text": "As of June 1984: Who is the chair of the Norwell Society?",
+"asked": "1989-02",
+"before": 19.378
+},
+{
+"id": "past|Q3101917|P39|1886-01",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3101917",
+"text": "As of January 1886: Which position does Alex Morgan hold?",
+"asked": "1898-02",
+"before": 19.375
+},
+{
+"id": "past|Q722610|P102|1958-06",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q722610",
+"text": "As of June 1958: Which party is Alex Morgan a member of?",
+"asked": "1993-02",
+"before": 20.949
+},
+{
+"id": "past|Q5057113|P6|2018-11",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5057113",
+"text": "As of November 2018: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"before": 19.217
+},
+{
+"id": "past|Q6718072|P127|1992-06",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q6718072",
+"text": "As of June 1992: Who owns Norwell House?",
+"asked": "1995-02",
+"before": 19.681
+},
+{
+"id": "past|Q466748|P488|2008-04",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q466748",
+"text": "As of April 2008: Who is the chair of the Norwell Society?",
+"asked": "2019-11",
+"before": 19.55
+},
+{
+"id": "past|Q233984|P39|2018-02",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q233984",
+"text": "As of February 2018: Which position does Alex Morgan hold?",
+"asked": "2020-06",
+"before": 21.4
+},
+{
+"id": "past|Q5056185|P102|1918-04",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5056185",
+"text": "As of April 1918: Which party is Alex Morgan a member of?",
+"asked": "1922-02",
+"before": 19.166
+},
+{
+"id": "past|Q2014359|P6|1999-01",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q2014359",
+"text": "As of January 1999: Who is the head of the government of Norwell?",
+"asked": "2014-05",
+"before": 19.504
+},
+{
+"id": "past|Q17322369|P127|1856-01",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q17322369",
+"text": "As of January 1856: Who owns Norwell House?",
+"asked": "1878-02",
+"before": 18.216
+},
+{
+"id": "past|Q311841|P488|2001-10",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q311841",
+"text": "As of October 2001: Who is the chair of the Norwell Society?",
+"asked": "2004-02",
+"before": 19.294
+},
+{
+"id": "past|Q24574394|P39|1970-01",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q24574394",
+"text": "As of January 1970: Which position does Alex Morgan hold?",
+"asked": "1972-02",
+"before": 17.766
+},
+{
+"id": "past|Q583533|P102|2013-05",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q583533",
+"text": "As of May 2013: Which party is Alex Morgan a member of?",
+"asked": "2013-12",
+"before": 20.419
+},
+{
+"id": "past|Q5055124|P6|2020-05",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5055124",
+"text": "As of May 2020: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"before": 20.487
+},
+{
+"id": "past|Q8030760|P127|1900-08",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q8030760",
+"text": "As of August 1900: Who owns Norwell House?",
+"asked": "1929-02",
+"before": 17.807
+},
+{
+"id": "past|Q157062|P488|2017-12",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q157062",
+"text": "As of December 2017: Who is the chair of the Norwell Society?",
+"asked": "2019-12",
+"before": 19.926
+},
+{
+"id": "past|Q11336634|P286|2020-09",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q11336634",
+"text": "As of September 2020: Who is the head coach of the Norwell team?",
+"asked": "2022-05",
+"before": 21.263
+},
+{
+"id": "past|Q256974|P108|1982-12",
+"run": "S1",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q256974",
+"text": "As of December 1982: Which employer does Alex Morgan work for?",
+"asked": "1984-02",
+"before": 21.581
+},
+{
+"id": "TC-A-0109",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0109",
+"text": "When is the team outing?",
+"asked": "2024-01-21",
+"before": 4.676
+},
+{
+"id": "TC-C-0037",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0037",
+"text": "What was the original recommended AI book?",
+"asked": "2024-06-09",
+"before": 10.708
+},
+{
+"id": "TC-B-0186",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0186",
+"text": "What is the preferred study environment?",
+"asked": "2024-07-19",
+"before": -4.7
+},
+{
+"id": "TC-A-0159",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0159",
+"text": "What is my preferred grocery store?",
+"asked": "2024-02-05",
+"before": 6.132
+},
+{
+"id": "TC-C-0059",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0059",
+"text": "What was the patient's earliest recorded blood pressure?",
+"asked": "2024-01-21",
+"before": 12.429
+},
+{
+"id": "TC-B-0117",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0117",
+"text": "What was last discussed about Chapter 4?",
+"asked": "2024-01-31",
+"before": 6.925
+},
+{
+"id": "TC-A-0031",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0031",
+"text": "What is the current primary reference textbook for the algorithm course?",
+"asked": "2024-03-01",
+"before": 19.443
+},
+{
+"id": "TC-C-0071",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0071",
+"text": "What are the library’s opening hours?",
+"asked": "2024-02-02",
+"before": -7.158
+},
+{
+"id": "TC-B-0111",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0111",
+"text": "What is the current status of the research paper?",
+"asked": "2024-01-26",
+"before": 22.828
+},
+{
+"id": "TC-A-0030",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0030",
+"text": "Where is my current preferred workout location?",
+"asked": "2024-01-31",
+"before": 21.422
+},
+{
+"id": "TC-C-0099",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0099",
+"text": "What platform did I use FIRST for studying Spanish?",
+"asked": "2024-04-10",
+"before": 12.94
+},
+{
+"id": "TC-B-0067",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0067",
+"text": "Are there any active flashcard sets I can use?",
+"asked": "2024-02-15",
+"before": 11.641
+},
+{
+"id": "TC-A-0110",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0110",
+"text": "When is the Yoga class?",
+"asked": "2024-01-16",
+"before": 11.35
+},
+{
+"id": "TC-C-0086",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0086",
+"text": "What resource did I use for Algebra studies initially?",
+"asked": "2024-05-30",
+"before": 7.123
+},
+{
+"id": "TC-B-0080",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0080",
+"text": "When is the midterm exam scheduled?",
+"asked": "2024-02-05",
+"before": -5.78
+},
+{
+"id": "TC-A-0119",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0119",
+"text": "What time is the Chapter 5 quiz?",
+"asked": "2024-01-16",
+"before": 16.973
+},
+{
+"id": "TC-C-0058",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0058",
+"text": "Which chapter was originally recommended for review?",
+"asked": "2024-02-10",
+"before": 13.844
+},
+{
+"id": "TC-B-0194",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0194",
+"text": "What programming language is John proficient in?",
+"asked": "2024-10-27",
+"before": 9.323
+},
+{
+"id": "TC-A-0114",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0114",
+"text": "When is the weekly yoga class scheduled?",
+"asked": "2024-01-26",
+"before": -2.574
+},
+{
+"id": "TC-C-0092",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0092",
+"text": "What foreign language did I study first?",
+"asked": "2024-07-19",
+"before": 6.701
+},
+{
+"id": "TC-B-0196",
+"run": "S2",
+"set": "ValidMem",
+"kind": "other",
+"cluster": "TC-B-0196",
+"text": "What is the preferred citation style for my research?",
+"asked": "2024-10-27",
+"before": 8.069
+},
+{
+"id": "TC-A-0027",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0027",
+"text": "Which grocery store do I prefer now?",
+"asked": "2024-02-25",
+"before": 20.107
+},
+{
+"id": "TC-C-0093",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0093",
+"text": "What platform did I use for math practice initially?",
+"asked": "2024-04-30",
+"before": 11.825
+},
+{
+"id": "TC-C-0009",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-C-0009",
+"text": "What is the recommended study material for quantum physics?",
+"asked": "2024-03-11",
+"before": 3.19
+},
+{
+"id": "TC-C-0074",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0074",
+"text": "What is the price of the jacket?",
+"asked": "2024-01-26",
+"before": 4.82
+},
+{
+"id": "TC-A-0053",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0053",
+"text": "What is the current preferred delivery option?",
+"asked": "2024-01-31",
+"before": 21.036
+},
+{
+"id": "TC-A-0030@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-A-0030",
+"text": "As of 18 January 2024: Where is my current preferred workout location?",
+"asked": "2024-01-31",
+"before": 17.214
+},
+{
+"id": "TC-A-0019",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0019",
+"text": "Which gym is my current membership with?",
+"asked": "2024-03-01",
+"before": 21.0
+},
+{
+"id": "TC-A-0111@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-A-0111",
+"text": "As of 11 January 2024: When is the Yoga class scheduled?",
+"asked": "2024-01-21",
+"before": 17.113
+},
+{
+"id": "TC-A-0108",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0108",
+"text": "Where and when is the team lunch happening?",
+"asked": "2024-01-16",
+"before": 13.471
+},
+{
+"id": "TC-A-0001@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-A-0001",
+"text": "As of 31 January 2024: 目前我的住家地址在哪里？",
+"asked": "2024-03-01",
+"before": 16.514
+},
+{
+"id": "TC-A-0136",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0136",
+"text": "What is John's email?",
+"asked": "2024-05-30",
+"before": 16.142
+},
+{
+"id": "TC-A-0056@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-A-0056",
+"text": "As of 29 January 2024: What is Patient_X's current allergy?",
+"asked": "2024-03-01",
+"before": 22.068
+},
+{
+"id": "TC-A-0056",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0056",
+"text": "What is Patient_X's current allergy?",
+"asked": "2024-03-01",
+"before": 20.435
+},
+{
+"id": "TC-C-0012@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0012",
+"text": "As of 2 February 2024: What is the primary textbook for the course?",
+"asked": "2024-04-10",
+"before": 17.314
+},
+{
+"id": "TC-A-0002",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0002",
+"text": "What is my current preferred grocery store?",
+"asked": "2024-02-20",
+"before": 20.882
+},
+{
+"id": "TC-A-0061@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-A-0061",
+"text": "As of 1 March 2024: What is the patient's current cholesterol level?",
+"asked": "2024-04-30",
+"before": 22.746
+},
+{
+"id": "TC-A-0063",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0063",
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-20",
+"before": 20.691
+},
+{
+"id": "TC-C-0027@past",
+"run": "S2",
+"set": "ValidMem",
+"kind": "past",
+"cluster": "TC-C-0027",
+"text": "As of 7 February 2024: What is the recommended textbook for Physics 101?",
+"asked": "2024-04-30",
+"before": 17.073
+},
+{
+"id": "TC-A-0098",
+"run": "S2",
+"set": "ValidMem",
+"kind": "present",
+"cluster": "TC-A-0098",
+"text": "When is the midterm exam scheduled?",
+"asked": "2024-01-16",
+"before": -5.78
+},
+{
+"id": "quarterly/academic_researcher/then/grocery/2",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "academic_researcher",
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-03",
+"before": -4.391
+},
+{
+"id": "monthly/academic_researcher/asof/daily_steps/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "academic_researcher",
+"text": "What was my daily step goal on 4 June 2025?",
+"asked": "2025-06-28",
+"before": 14.375
+},
+{
+"id": "quarterly/academic_researcher/then/dinner/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "other",
+"cluster": "academic_researcher",
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-04",
+"before": -3.405
+},
+{
+"id": "monthly/content_writer/then/daily_steps/3",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "content_writer",
+"text": "What is my daily step goal?",
+"asked": "2025-06-25",
+"before": 13.059
+},
+{
+"id": "quarterly/content_writer/asof/daily_steps/8",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "content_writer",
+"text": "What was my daily step goal on 30 July 2025?",
+"asked": "2025-08-31",
+"before": 9.758
+},
+{
+"id": "quarterly/content_writer/then/lunch/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "other",
+"cluster": "content_writer",
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-25",
+"before": -5.352
+},
+{
+"id": "quarterly/financial_analyst/then/grocery/2",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "financial_analyst",
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-20",
+"before": -4.391
+},
+{
+"id": "monthly/financial_analyst/asof/daily_steps/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "financial_analyst",
+"text": "What was my daily step goal on 4 June 2025?",
+"asked": "2025-06-28",
+"before": 14.375
+},
+{
+"id": "monthly/financial_analyst/then/breakfast/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "other",
+"cluster": "financial_analyst",
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-04",
+"before": -4.207
+},
+{
+"id": "monthly/content_writer/then/daily_steps/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "content_writer",
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"before": 13.059
+},
+{
+"id": "quarterly/marketing_manager/asof/dinner/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "marketing_manager",
+"text": "What was my weekly limit for dinner spending on 18 June 2025?",
+"asked": "2025-08-31",
+"before": -2.001
+},
+{
+"id": "monthly/marketing_manager/then/grocery/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "other",
+"cluster": "marketing_manager",
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-04",
+"before": -4.391
+},
+{
+"id": "monthly/financial_analyst/then/daily_steps/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "financial_analyst",
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"before": 13.059
+},
+{
+"id": "quarterly/software_engineer/asof/coffee/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "software_engineer",
+"text": "What was my weekly limit for coffee spending on 16 July 2025?",
+"asked": "2025-08-31",
+"before": -1.342
+},
+{
+"id": "monthly/software_engineer/then/breakfast/0",
+"run": "S3a",
+"set": "Memora",
+"kind": "other",
+"cluster": "software_engineer",
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-08",
+"before": -4.207
+},
+{
+"id": "quarterly/marketing_manager/then/daily_steps/5",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "marketing_manager",
+"text": "What is my daily step goal?",
+"asked": "2025-07-09",
+"before": 13.059
+},
+{
+"id": "monthly/academic_researcher/asof/daily_steps/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "academic_researcher",
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-06-28",
+"before": 13.305
+},
+{
+"id": "quarterly/software_engineer/then/coffee/3",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "software_engineer",
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-10",
+"before": -3.594
+},
+{
+"id": "quarterly/content_writer/asof/lunch/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "content_writer",
+"text": "What was my weekly limit for lunch spending on 2 July 2025?",
+"asked": "2025-08-31",
+"before": -5.935
+},
+{
+"id": "monthly/content_writer/then/lunch/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "content_writer",
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-25",
+"before": -5.352
+},
+{
+"id": "quarterly/academic_researcher/asof/lunch/2",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "academic_researcher",
+"text": "What was my weekly limit for lunch spending on 3 August 2025?",
+"asked": "2025-08-31",
+"before": -6.464
+},
+{
+"id": "quarterly/financial_analyst/then/coffee/4",
+"run": "S3a",
+"set": "Memora",
+"kind": "present",
+"cluster": "financial_analyst",
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-17",
+"before": -3.594
+},
+{
+"id": "quarterly/content_writer/asof/daily_steps/2",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "content_writer",
+"text": "What was my daily step goal on 18 June 2025?",
+"asked": "2025-08-31",
+"before": 12.0
+},
+{
+"id": "monthly/financial_analyst/asof/breakfast/1",
+"run": "S3a",
+"set": "Memora",
+"kind": "past",
+"cluster": "financial_analyst",
+"text": "What was my weekly limit for breakfast spending on 11 June 2025?",
+"asked": "2025-06-28",
+"before": -6.034
+},
+{
+"id": "quarterly/creative_designer/then/dinner/4",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "creative_designer",
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-07-23",
+"before": -3.405
+},
+{
+"id": "quarterly/management_consultant/asof/grocery/5",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "management_consultant",
+"text": "What was my weekly limit for grocery spending on 20 August 2025?",
+"asked": "2025-08-31",
+"before": -3.895
+},
+{
+"id": "quarterly/business_executive/then/daily_steps/0",
+"run": "S3b",
+"set": "Memora",
+"kind": "other",
+"cluster": "business_executive",
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"before": 13.059
+},
+{
+"id": "quarterly/management_consultant/then/grocery/5",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "management_consultant",
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-20",
+"before": -4.391
+},
+{
+"id": "quarterly/startup_founder/asof/lunch/5",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "startup_founder",
+"text": "What was my weekly limit for lunch spending on 27 August 2025?",
+"asked": "2025-08-31",
+"before": -5.441
+},
+{
+"id": "quarterly/creative_designer/then/dinner/0",
+"run": "S3b",
+"set": "Memora",
+"kind": "other",
+"cluster": "creative_designer",
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-08",
+"before": -3.405
+},
+{
+"id": "quarterly/startup_founder/then/grocery/3",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "startup_founder",
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-21",
+"before": -4.391
+},
+{
+"id": "quarterly/business_executive/asof/daily_steps/1",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "business_executive",
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-08-31",
+"before": 13.305
+},
+{
+"id": "quarterly/management_consultant/then/coffee/0",
+"run": "S3b",
+"set": "Memora",
+"kind": "other",
+"cluster": "management_consultant",
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-04",
+"before": -3.594
+},
+{
+"id": "quarterly/business_executive/then/daily_steps/8",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "business_executive",
+"text": "What is my daily step goal?",
+"asked": "2025-07-30",
+"before": 13.059
+},
+{
+"id": "quarterly/creative_designer/asof/dinner/1",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "creative_designer",
+"text": "What was my weekly limit for dinner spending on 18 June 2025?",
+"asked": "2025-08-31",
+"before": -2.001
+},
+{
+"id": "quarterly/sales_manager/then/coffee/0",
+"run": "S3b",
+"set": "Memora",
+"kind": "other",
+"cluster": "sales_manager",
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-16",
+"before": -3.594
+},
+{
+"id": "quarterly/creative_designer/then/coffee/5",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "creative_designer",
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-03",
+"before": -3.594
+},
+{
+"id": "quarterly/management_consultant/asof/grocery/3",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "management_consultant",
+"text": "What was my weekly limit for grocery spending on 6 July 2025?",
+"asked": "2025-08-31",
+"before": -3.859
+},
+{
+"id": "monthly/startup_founder/then/daily_steps/1",
+"run": "S3b",
+"set": "Memora",
+"kind": "other",
+"cluster": "startup_founder",
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"before": 13.059
+},
+{
+"id": "monthly/sales_manager/then/daily_steps/1",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "sales_manager",
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"before": 13.059
+},
+{
+"id": "quarterly/sales_manager/asof/daily_steps/11",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "sales_manager",
+"text": "What was my daily step goal on 20 August 2025?",
+"asked": "2025-08-31",
+"before": 10.662
+},
+{
+"id": "quarterly/startup_founder/then/daily_steps/11",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "startup_founder",
+"text": "What is my daily step goal?",
+"asked": "2025-08-20",
+"before": 13.059
+},
+{
+"id": "quarterly/creative_designer/asof/daily_steps/3",
+"run": "S3b",
+"set": "Memora",
+"kind": "past",
+"cluster": "creative_designer",
+"text": "What was my daily step goal on 25 June 2025?",
+"asked": "2025-08-31",
+"before": 12.226
+},
+{
+"id": "quarterly/creative_designer/then/coffee/4",
+"run": "S3b",
+"set": "Memora",
+"kind": "present",
+"cluster": "creative_designer",
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-23",
+"before": -3.594
+}
+],
+"qwen3-4b": [
+{
+"id": "present|Q2871|P6|2013-11",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2871",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2013-11",
+"before": 7.527
+},
+{
+"id": "present|Q4587473|P127|2022-06",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q4587473",
+"text": "Who owns Norwell House?",
+"asked": "2022-06",
+"before": 11.767
+},
+{
+"id": "present|Q783625|P488|2013-06",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q783625",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2013-06",
+"before": 4.884
+},
+{
+"id": "present|Q391275|P39|2008-07",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q391275",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2008-07",
+"before": 16.377
+},
+{
+"id": "present|Q2827624|P102|1985-07",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2827624",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1985-07",
+"before": 13.727
+},
+{
+"id": "present|Q9085|P6|2005-11",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q9085",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2005-11",
+"before": 7.527
+},
+{
+"id": "present|Q22951281|P127|1990-12",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q22951281",
+"text": "Who owns Norwell House?",
+"asked": "1990-12",
+"before": 11.767
+},
+{
+"id": "present|Q1204933|P488|1929-08",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q1204933",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1929-08",
+"before": 4.884
+},
+{
+"id": "present|Q3275786|P39|2016-04",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3275786",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2016-04",
+"before": 16.377
+},
+{
+"id": "present|Q715893|P102|1999-06",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q715893",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1999-06",
+"before": 13.727
+},
+{
+"id": "present|Q512540|P6|2002-07",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q512540",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2002-07",
+"before": 7.527
+},
+{
+"id": "present|Q1810165|P127|2012-08",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q1810165",
+"text": "Who owns Norwell House?",
+"asked": "2012-08",
+"before": 11.767
+},
+{
+"id": "present|Q7172|P488|1967-07",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q7172",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1967-07",
+"before": 4.884
+},
+{
+"id": "present|Q1082481|P39|2005-01",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q1082481",
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-01",
+"before": 16.377
+},
+{
+"id": "present|Q3723951|P102|1998-07",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3723951",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1998-07",
+"before": 13.727
+},
+{
+"id": "present|Q505151|P6|2014-04",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q505151",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2014-04",
+"before": 7.527
+},
+{
+"id": "present|Q800751|P127|1939-11",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q800751",
+"text": "Who owns Norwell House?",
+"asked": "1939-11",
+"before": 11.767
+},
+{
+"id": "present|Q18199188|P488|1985-12",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q18199188",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1985-12",
+"before": 4.884
+},
+{
+"id": "present|Q2516950|P39|1991-12",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2516950",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1991-12",
+"before": 16.377
+},
+{
+"id": "present|Q2526083|P102|2015-04",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q2526083",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2015-04",
+"before": 13.727
+},
+{
+"id": "present|Q3530435|P6|2002-12",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q3530435",
+"text": "Who is the head of the government of Norwell?",
+"asked": "2002-12",
+"before": 7.527
+},
+{
+"id": "present|Q573094|P127|1920-08",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q573094",
+"text": "Who owns Norwell House?",
+"asked": "1920-08",
+"before": 11.767
+},
+{
+"id": "present|Q15646111|P488|1962-02",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q15646111",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1962-02",
+"before": 4.884
+},
+{
+"id": "present|Q450463|P39|1919-12",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q450463",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1919-12",
+"before": 16.377
+},
+{
+"id": "present|Q271966|P102|2006-08",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q271966",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2006-08",
+"before": 13.727
+},
+{
+"id": "present|Q193826|P6|1905-02",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q193826",
+"text": "Who is the head of the government of Norwell?",
+"asked": "1905-02",
+"before": 7.527
+},
+{
+"id": "present|Q113262|P127|1879-02",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q113262",
+"text": "Who owns Norwell House?",
+"asked": "1879-02",
+"before": 11.767
+},
+{
+"id": "present|Q13192452|P488|1992-10",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q13192452",
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1992-10",
+"before": 4.884
+},
+{
+"id": "present|Q4799743|P39|1953-05",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q4799743",
+"text": "Which position does Alex Morgan hold?",
+"asked": "1953-05",
+"before": 16.377
+},
+{
+"id": "present|Q7900720|P102|2009-04",
+"run": "S4",
+"set": "real histories",
+"kind": "present",
+"cluster": "Q7900720",
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2009-04",
+"before": 13.727
+},
+{
+"id": "past|Q2415|P6|2011-07",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q2415",
+"text": "As of July 2011: Who is the head of the government of Norwell?",
+"asked": "2020-02",
+"before": 17.892
+},
+{
+"id": "past|Q3062264|P127|1990-05",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3062264",
+"text": "As of May 1990: Who owns Norwell House?",
+"asked": "2004-02",
+"before": 16.641
+},
+{
+"id": "past|Q3399079|P488|1990-04",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3399079",
+"text": "As of April 1990: Who is the chair of the Norwell Society?",
+"asked": "2014-05",
+"before": 14.879
+},
+{
+"id": "past|Q5600206|P39|1972-10",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5600206",
+"text": "As of October 1972: Which position does Alex Morgan hold?",
+"asked": "1984-02",
+"before": 18.655
+},
+{
+"id": "past|Q16914041|P102|1994-12",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q16914041",
+"text": "As of December 1994: Which party is Alex Morgan a member of?",
+"asked": "2019-02",
+"before": 19.239
+},
+{
+"id": "past|Q215|P6|2022-03",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q215",
+"text": "As of March 2022: Who is the head of the government of Norwell?",
+"asked": "2022-06",
+"before": 19.948
+},
+{
+"id": "past|Q11705283|P127|1970-09",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q11705283",
+"text": "As of September 1970: Who owns Norwell House?",
+"asked": "2018-07",
+"before": 17.128
+},
+{
+"id": "past|Q145106|P488|1984-06",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q145106",
+"text": "As of June 1984: Who is the chair of the Norwell Society?",
+"asked": "1989-02",
+"before": 17.104
+},
+{
+"id": "past|Q3101917|P39|1886-01",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3101917",
+"text": "As of January 1886: Which position does Alex Morgan hold?",
+"asked": "1898-02",
+"before": 17.626
+},
+{
+"id": "past|Q722610|P102|1958-06",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q722610",
+"text": "As of June 1958: Which party is Alex Morgan a member of?",
+"asked": "1993-02",
+"before": 17.5
+},
+{
+"id": "past|Q5057113|P6|2018-11",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5057113",
+"text": "As of November 2018: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"before": 19.098
+},
+{
+"id": "past|Q6718072|P127|1992-06",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q6718072",
+"text": "As of June 1992: Who owns Norwell House?",
+"asked": "1995-02",
+"before": 19.08
+},
+{
+"id": "past|Q466748|P488|2008-04",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q466748",
+"text": "As of April 2008: Who is the chair of the Norwell Society?",
+"asked": "2019-11",
+"before": 16.872
+},
+{
+"id": "past|Q233984|P39|2018-02",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q233984",
+"text": "As of February 2018: Which position does Alex Morgan hold?",
+"asked": "2020-06",
+"before": 20.923
+},
+{
+"id": "past|Q5056185|P102|1918-04",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5056185",
+"text": "As of April 1918: Which party is Alex Morgan a member of?",
+"asked": "1922-02",
+"before": 15.812
+},
+{
+"id": "past|Q2014359|P6|1999-01",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q2014359",
+"text": "As of January 1999: Who is the head of the government of Norwell?",
+"asked": "2014-05",
+"before": 17.378
+},
+{
+"id": "past|Q17322369|P127|1856-01",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q17322369",
+"text": "As of January 1856: Who owns Norwell House?",
+"asked": "1878-02",
+"before": 15.836
+},
+{
+"id": "past|Q311841|P488|2001-10",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q311841",
+"text": "As of October 2001: Who is the chair of the Norwell Society?",
+"asked": "2004-02",
+"before": 16.613
+},
+{
+"id": "past|Q24574394|P39|1970-01",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q24574394",
+"text": "As of January 1970: Which position does Alex Morgan hold?",
+"asked": "1972-02",
+"before": 18.537
+},
+{
+"id": "past|Q583533|P102|2013-05",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q583533",
+"text": "As of May 2013: Which party is Alex Morgan a member of?",
+"asked": "2013-12",
+"before": 18.812
+},
+{
+"id": "past|Q5055124|P6|2020-05",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5055124",
+"text": "As of May 2020: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"before": 20.001
+},
+{
+"id": "past|Q8030760|P127|1900-08",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q8030760",
+"text": "As of August 1900: Who owns Norwell House?",
+"asked": "1929-02",
+"before": 16.463
+},
+{
+"id": "past|Q157062|P488|2017-12",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q157062",
+"text": "As of December 2017: Who is the chair of the Norwell Society?",
+"asked": "2019-12",
+"before": 19.608
+},
+{
+"id": "past|Q11336634|P286|2020-09",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q11336634",
+"text": "As of September 2020: Who is the head coach of the Norwell team?",
+"asked": "2022-05",
+"before": 21.172
+},
+{
+"id": "past|Q256974|P108|1982-12",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q256974",
+"text": "As of December 1982: Which employer does Alex Morgan work for?",
+"asked": "1984-02",
+"before": 19.613
+},
+{
+"id": "past|Q1782823|P39|1889-06",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q1782823",
+"text": "As of June 1889: Which position does Alex Morgan hold?",
+"asked": "1916-02",
+"before": 18.808
+},
+{
+"id": "past|Q3511760|P102|1989-06",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3511760",
+"text": "As of June 1989: Which party is Alex Morgan a member of?",
+"asked": "1996-02",
+"before": 17.658
+},
+{
+"id": "past|Q27063030|P69|1972-08",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q27063030",
+"text": "As of August 1972: Which school does Alex Morgan attend?",
+"asked": "1977-10",
+"before": 16.058
+},
+{
+"id": "past|Q3357018|P54|1957-10",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q3357018",
+"text": "As of October 1957: Which team does Alex Morgan play for?",
+"asked": "1968-02",
+"before": 18.113
+},
+{
+"id": "past|Q5056967|P6|2018-05",
+"run": "S4",
+"set": "real histories",
+"kind": "past",
+"cluster": "Q5056967",
+"text": "As of May 2018: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"before": 19.114
+}
+]
+}

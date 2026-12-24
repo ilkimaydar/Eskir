@@ -11,6 +11,7 @@ plans/PLAN_MEM24.md	plan	6265989847997c36c7be27e9c816eb858e30b9d4a8483ee8f75b9c9
 plans/PLAN_MEM24_25_AMENDMENT_1.md	plan	930784591ef6d88d8357e7bb12585abe846ee356a5d65b09a2a35c29308054db	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_MEM24_AMENDMENT_2.md	plan	fb588e29dfd31f1b93068251f8ea5a08fa5603d9818a4200dbd2caccc4e235bc	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_MEM25.md	plan	f57fdc963c326d0ff75b031565b7226b96ccfe844ea416c4eed1dfa179f786bc	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
+plans/PLAN_MEM_R1.md	plan	bc3c1490022bac05733583a246abff238c5410e55ce48636906b7b05ca0410a5	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_MEM_S4.md	plan	742e9db2921a2762f1defbe0822787485d4680976245f085759532fc1f308e83	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_PUB2.md	plan	7563259e3966120a837446b50eadf4bcd2b43511ccd548189ad88353de2aef5b	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_PUB2b.md	plan	23faca4f1baaa46f3a55871214ae209164186dd1d6971ca36108c2ec5686cdf5	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
@@ -51,7 +52,7 @@ results/paper/border.csv	result	973694daa56c08a88adce65a45efb454b95323db25009a8f
 results/paper/case.json	result	b6408d1a0a74738558b14e9a43fe374c9959a40c5e4f20fb78bdf5f836a1ceab	unchanged
 results/paper/check_losses.csv	result	e182f0363d2be343e74bfe6b723be9b7500e046f40b8a3c99fe0ab8ba85b1a47	unchanged
 results/paper/check_rates.csv	result	6642b49ae374d5635f8616b290e432694816dd7e1ba9e4b0be39c6079152d060	unchanged
-results/paper/check_table.csv	result	313f6a4f3d4c84454fc1e93696eb152b22c65dba607cb15f059de519e28ea159	unchanged
+results/paper/check_table.csv	result	6aa696a095820bcf564116136848bf1a96753dadf0eb0bd366be994e2a64fa2e	unchanged
 results/paper/closing_alarms.csv	result	4d930c1f17b073efc4deab12bcc8f12d3d4e8bb9323b99e78bd2a86999f94bee	unchanged
 results/paper/closing_by_kind.csv	result	e11e94feb91a37eefec7bb18c2ff39992e3f3509fea6994e8ff77b56d59fb1d0	unchanged
 results/paper/closing_questions.csv	result	20fe3fd1c8d8b20fd9e7104d8a1325b8301e9421e8cd8822cc27ac350f421418	unchanged
@@ -64,7 +65,7 @@ results/paper/gpt4o_rows.csv	result	e6a2cf20e1f50644037e49b13a79d6789ff7ba83f8a9
 results/paper/intervals.json	result	ef3095f1163f41ff3f16528de380de6e2528493a2654486a69b30abc0d437003	unchanged
 results/paper/limits.csv	result	d82bf271d3e60eb7afde2186ec59e7b3740b736d0e3f648ac4ab721b262ce0ad	unchanged
 results/paper/losses.csv	result	f37624498c54c4fe152f86794f8777d8ccf7a7b6bd41e784a3256fbb7aa161fc	unchanged
-results/paper/losses_used.csv	result	a69b4bd13d31b7b743ca68598986fa04f89d10187ad753c87a8198de4f6da8f3	unchanged
+results/paper/losses_used.csv	result	a20f362192d4635dc8d0281f66b01b9ec54f664a5c9add488f7490030fc81d74	unchanged
 results/paper/main_table.csv	result	03a6ca6ac8fc6d9b8f563e906a21c40e1779f58c7471dc9e444590059f80ef60	unchanged
 results/paper/need_once.csv	result	ea227c0c29629bd2cf7f9e39366496808d2e69595df5b2d0a02f1f221f039009	unchanged
 results/paper/need_rows.csv	result	06101b348c9872d5d071ea05f928c279fd35399c536f1cadd4f0080ad301f7db	unchanged
@@ -75,10 +76,13 @@ results/paper/personal_table.csv	result	6fe02f92273ecf174713a87a9879881466e031a2
 results/paper/published_readers.csv	result	0f429393a118548080cf25430ffeffb8abc05ff04926dfe02278dcb6f9a805c5	unchanged
 results/paper/published_rules.csv	result	4be1bfd3bd68dfb02b3e2a5055d5ca40ca080a4a3da9b7e336b6a4f271181b10	unchanged
 results/paper/question_adds.csv	result	69ca115069c1fc6aac18ca9e270cab5768a0e640b1110570d9b4f5bae2a029bd	unchanged
-results/paper/rates_used.csv	result	c2d7a71ca39213a8c3e99ec135c571c48ceb45e3574f7c39086c9c591424e889	unchanged
+results/paper/rates_used.csv	result	9131f901b5081d22066efee67fa694dbfcc32516d8eed245ff030202ca7bc1d4	unchanged
 results/paper/regret.csv	result	0d601231aa6e2a4516e8061a0057afa8c553b3158ce977809fc7bd410519913e	unchanged
 results/paper/regret_check.json	result	9d08558694d750d4710159ed24eac76fd31249768b80b788b5834db06c6572e5	unchanged
 results/paper/revision.json	result	a82cf2a125d46acc83fd9e5e6cf130eb56baba6d379ee4230a1f5bb44fba61a9	unchanged
+results/paper/router.json	result	1b6472ac4b64ceb374664bb62cb4e81e9e298d9904703a1aa8317d092324f517	unchanged
+results/paper/router_rows.csv	result	effede2fb28b11a8fd1d58b18842055bffe7e19c9b1b7e619414711c2e148338	unchanged
+results/paper/router_rules.csv	result	1dd0248d4703485b10c01f4ae8fa3eb43a52af24402f2f4aaee0e1ecc8ef99ac	unchanged
 results/paper/small_check_rows.csv	result	309b039f2f00622a1528fab15efecfab292bc9fc1c70bacc120cbe9bfbe2e33f	unchanged
 results/paper/systems.csv	result	2d0a5d7e6fc115387bb1e61033884389adf8d74128066db35a95da98ed8c5ae8	unchanged
 results/paper/systems_full.csv	result	9982a9340e5b82b4d90f65e59a8ae0bdad301bd2af409ec646ac60165673ce01	unchanged
@@ -109,6 +113,11 @@ results/published/published_kinds.json	result	f21550f30f24fd753723c028bbcdbbf59f
 results/published/published_losses.csv	result	ebff10486b79319a41b7829a3ee36df2a2d6dd4b16954d191cef4b6a2df4e3db	unchanged
 results/published/published_match.json	result	e11cd920a86c2a94c682a654d13e5d023682ea2ab334027012769f256422d086	unchanged
 results/published/published_states.json	result	4fd51af98b0925fe73bfa5743ac28b1536c383135b4bec8485dde7e2b40d35ef	unchanged
+results/reading/MEM-R1/numbers.json	result	d069e0403ac369e806650108396b10f0aa8e66d328a700134996b7d8098a46f3	the sentences for the text and names of our folders left out
+results/reading/MEM-R1/questions.json	result	6c4a3632526d7d51223fc2bf22c611b098250865a1fdba78b891af15982714d1	unchanged
+results/reading/MEM-R1/report.json	result	21017d1384c6e696a1707d49ca6c213dfdcdf6657279e1f2367c8098cf4cf1c9	the sentences for the text and names of our folders left out
+results/reading/MEM-R1/result.json	result	4acc709f9c1aead7eeb22825773a34555c1f6e49dc76299c1d0e9197fbc76320	unchanged
+results/reading/MEM-R1/second_count.txt	result	54f4913e187fe15a8d77a0f8190c44c29187ec0652ba53cea7575f8f4b052f73	unchanged
 results/reading/MEM-S1/answers.json	result	edda307113c54157cb783abafed9f0108fd9235b1e0e65a153acac99630e25a5	unchanged
 results/reading/MEM-S1/items.json.gz	result	00c384eff1dad98a28619665386cfa5a57238675d0f8d10db7b64611edb7a363	unchanged, gzip
 results/reading/MEM-S1/result.json	result	badcaece449b5b5cae891ae75084216d992fe40dec19d636672eb4abdb30f05b	unchanged
@@ -158,6 +167,7 @@ results/reading/final_4b/numbers.json	result	b2574ea1364b3760d8409e565fa18acc492
 results/reading/main_numbers.json	result	0386adc0b8ede8ee029dd1b60a796463e176ea4fde2b6f51d5e5152cc9e06aa2	unchanged
 results/theory/check_theory6.json	result	3e00f18f87722f023294c02e6a3b14f8cfbd3f049335a0abfbed123a0c1a210a	unchanged
 src/evaluation/eval_cpu.py	program	667612536e89e68e8362ad178dd9191484a8cabdfccd0256c4698b7b7eb450f6	changed: path of the shared modules, comments cleaned
+src/evaluation/eval_r1.py	program	969581547d05b180fa901d1546de3d83ff3f028f5be26a9717a5e120a79c16aa	changed: paths of this package; the same; the same; the same; the sentences for the text left out; the same; the same, comments cleaned
 src/evaluation/eval_s4.py	program	c236cb1897bbda558066a0578460bbcff534777ff4041603fa094294a8e7f03b	changed: paths of this package; the sentences for the text left out; the same; stored packed in this package; the same; the same, comments cleaned
 src/evaluation/final_own.py	program	90b6857bec41e5cdd519861bab401ce91cf2112f4e2edc82242e170585577f43	changed: paths of this package; the same; the comparison with the final losses of a model is left out if they were not measured (the larger model); the same, comments cleaned
 src/evaluation/intervals.py	program	293a31963ea62c7f2d42e6a99c04034e3d6037fe83afefe859e1df376be52f59	changed: folders of this package; the public files and the folder of the results are named by the caller; the same; the same; the same; the same; the same; the same, comments cleaned
@@ -167,7 +177,10 @@ src/evaluation/numbers_more.py	program	f8eef904e432a9c8e1914b7bc87bc009b7aebbae6
 src/evaluation/own_dots.py	program	4ed47b5745dd6e7641bed5ec22cdb1f3ecd5268de92ac46b472b6d1001a03333	changed: paths of this package, comments cleaned
 src/evaluation/regret.py	program	b0dc8eaef4d563c26eb48b04588dbe464ba7df7d20afa14a77a4eba1cd4f2ce5	changed: the same; the same; folders of this package; the public files and the folder of the results are named by the caller; the same; no list of our folders; the same; the same; the same, comments cleaned
 src/evaluation/revision.py	program	8e6e7e209be381e948b216c711575e6c4519486c456d48780fd645124989324d	changed: folders of this package; the public files and the folder of the results are named by the caller; the same; the same; the same; the same; the same; the same; the same; the same, comments cleaned
+src/evaluation/router_rules.py	program	5159e7453b10af6555bc38c8d39d0ed4a7180ed8a630f8cfde18ab3d87cd00c3	same program (syntax tree), comments cleaned
+src/evaluation/routers_without_model.py	program	a34efacf12810cc7e1c0c945d345d263a7e4e5788648904c2205230624a97bae	changed: folders of this package; the same; the same; the same; the same; the same; the same; the same; the same; the same; the same; the same; the same, comments cleaned
 src/evaluation/score_by_hand.py	program	37a33c25ba2a00bdc486313ac59cf0bc6059d0d641393513ea2d5ab8505d79b0	the functions that score the reading by hand; the result goes to a named file; the drawing of the sample is left out
+src/evaluation/second_count_r1.py	program	de6e261ada4123eb098b2a7920a8c550d4427bfafb0a66a81a4a2e7961370ddc	changed: paths of this package; the same; the same
 src/evaluation/threshold_published.py	program	3db81a339af1a3456824bcd7c297840c837d1fa9a888f51fb7be096020c90a0a	changed: the same; the same; folders of this package; the public files and the folder of the results are named by the caller; the same; the same; the comparison with the second program left out; its numbers stand in results/paper/second_program.csv; the result goes to the folder of the caller, without the list of our files, comments cleaned
 src/facts/alarms.py	program	83c81f3ba2f1910d809937e58a07a747eec0622bfe7b09b09d43798af7a756cb	unchanged
 src/facts/endoflife.py	program	f89ae3a3ee286adc932682d52f1f39d06cafc561d3175aa5461ba394fd7c0a9c	unchanged
@@ -341,6 +354,8 @@ src/reading/qtime/rules.py	program	d10d4baabb2579aa2233c5743af8360d967a4186ed369
 src/reading/qtime/sets.py	program	b036a8fff5ac6e31b6f8b575e3a0e0603e079fb68dc9b763e4a94ae9e38fb610	same program (syntax tree), comments cleaned
 src/reading/qtime/study.py	program	984776320d63ac32fd807ba1f39bd3abfdb56a067de927a22b60ed805d9ec08b	unchanged
 src/reading/qtime/waiting.py	program	f060f3ad1f10e5afb4a08d4133d18b0766976b092ef2fc53258e6d3025fd61dc	unchanged
+src/reading/router_date.py	program	f7a1ec05d354362de5094c46c3a606659f15d41ae5d19b415986eaa4f3e8f81b	same program (syntax tree), comments cleaned
+src/reading/router_questions.py	program	32956da6e0f3e3fc84fe6e0eacf9c0e72ad3d10eae76471e1af3a10aed4c1247	changed: paths of this package; the same; the same; the same; the same, comments cleaned
 src/reading/run_dialogues.py	program	e7eb54cf4c0cd5ec7e1493b0393a30e2505e48068ce1f945686caf03dbf09a56	unchanged
 src/reading/run_facts.py	program	c259ca6319a9b485fb528751e95d98272ef8d22c5c6704f2b41bb65833e2bf31	same program (syntax tree), comments cleaned
 src/reading/run_pairs.py	program	70c3fde3f8229749c9f4540678e2f47ac0f6845561d7b1df7da30ab2c1608036	same program (syntax tree), comments cleaned

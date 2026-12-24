@@ -93,6 +93,12 @@
    "what": "Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
    "minutes": 18.9
+  },
+  {
+   "name": "MEM-R1",
+   "what": "the router once more, with the day of asking in its prompt: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 router_date.py 18.5",
+   "minutes": 5.7
   }
  ]
 }

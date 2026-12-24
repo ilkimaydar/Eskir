@@ -1,0 +1,61 @@
+real.q17 50 25 0
+   r1.real.q17.sign.before                       0.48 mine    0.48 agrees
+   r1.real.q17.wrong.present.before              0.00 mine    0.00 agrees
+   r1.real.q17.wrong.past.before                25.00 mine   25.00 agrees
+   r1.real.q17.mark.before.close                 0.00 mine    0.00 agrees
+       interval printed [0.0, 0.0], mine [0.0, 0.0]
+   r1.real.q17.mark.before.show                 19.62 mine   19.62 agrees
+       interval printed [8.7, 30.6], mine [8.8, 31.3]
+   r1.real.q17.sign.after                        0.96 mine    0.96 agrees
+   r1.real.q17.wrong.present.after              12.00 mine   12.00 agrees
+   r1.real.q17.wrong.past.after                 25.00 mine   25.00 agrees
+   r1.real.q17.mark.after.close                 -1.56 mine   -1.56 agrees
+       interval printed [-5.0, 0.0], mine [-4.7, 0.0]
+   r1.real.q17.mark.after.show                  18.05 mine   18.05 agrees
+       interval printed [7.2, 28.8], mine [7.1, 28.5]
+real.q4b 30 30 0
+   r1.real.q4b.sign.before                       2.67 mine    2.67 agrees
+   r1.real.q4b.wrong.present.before              0.00 mine    0.00 agrees
+   r1.real.q4b.wrong.past.before                30.00 mine   30.00 agrees
+   r1.real.q4b.mark.before.close                 0.00 mine    0.00 agrees
+       interval printed [0.0, 0.0], mine [0.0, 0.0]
+   r1.real.q4b.mark.before.show                 -4.23 mine   -4.23 agrees
+       interval printed [-11.2, 4.7], mine [-11.2, 4.6]
+   r1.real.q4b.sign.after                       61.78 mine   61.78 agrees
+   r1.real.q4b.wrong.present.after               0.00 mine    0.00 agrees
+   r1.real.q4b.wrong.past.after                 30.00 mine   30.00 agrees
+   r1.real.q4b.mark.after.close                  0.00 mine    0.00 agrees
+       interval printed [0.0, 0.0], mine [0.0, 0.0]
+   r1.real.q4b.mark.after.show                  -4.23 mine   -4.23 agrees
+       interval printed [-11.2, 4.7], mine [-11.6, 4.3]
+validmem.q17 17 16 7
+   r1.validmem.q17.sign.before                  55.15 mine   55.15 agrees
+   r1.validmem.q17.wrong.present.before          2.00 mine    2.00 agrees
+   r1.validmem.q17.wrong.past.before            15.00 mine   15.00 agrees
+   r1.validmem.q17.mark.before.close             7.11 mine    7.11 agrees
+       interval printed [0.0, 23.5], mine [0.0, 21.3]
+   r1.validmem.q17.mark.before.show            -28.67 mine  -28.67 agrees
+       interval printed [-56.6, -0.3], mine [-54.5, -1.6]
+   r1.validmem.q17.sign.after                   58.82 mine   58.82 agrees
+   r1.validmem.q17.wrong.present.after           2.00 mine    2.00 agrees
+   r1.validmem.q17.wrong.past.after             15.00 mine   15.00 agrees
+   r1.validmem.q17.mark.after.close              7.11 mine    7.11 agrees
+       interval printed [0.0, 23.5], mine [0.0, 21.3]
+   r1.validmem.q17.mark.after.show             -28.67 mine  -28.67 agrees
+       interval printed [-56.6, -0.3], mine [-55.1, -2.8]
+memora.q17 17 17 10
+   r1.memora.q17.sign.before                    48.79 mine   48.79 agrees
+   r1.memora.q17.wrong.present.before           10.00 mine   10.00 agrees
+   r1.memora.q17.wrong.past.before               8.00 mine    8.00 agrees
+   r1.memora.q17.mark.before.close              14.14 mine   14.14 agrees
+       interval printed [4.7, 23.4], mine [4.4, 22.9]
+   r1.memora.q17.mark.before.show               -1.82 mine   -1.82 agrees
+       interval printed [-24.4, 21.3], mine [-23.8, 19.6]
+   r1.memora.q17.sign.after                     41.18 mine   41.18 agrees
+   r1.memora.q17.wrong.present.after            10.00 mine   10.00 agrees
+   r1.memora.q17.wrong.past.after               16.00 mine   16.00 agrees
+   r1.memora.q17.mark.after.close                8.70 mine    8.70 agrees
+       interval printed [0.0, 19.6], mine [0.0, 19.6]
+   r1.memora.q17.mark.after.show                -7.26 mine   -7.26 agrees
+       interval printed [-30.4, 17.7], mine [-30.6, 18.0]
+values that differ: 0

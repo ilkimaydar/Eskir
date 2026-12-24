@@ -9,7 +9,7 @@ Haghifam2026STAM,"false archival of the full write-time pipeline on MedMemoryBen
 chen2026halumem,"updates made wrongly, highest value over six systems and two sets, percent (wrong)",1.15,Section 6.2.1 and Table 2,https://aclanthology.org/2026.emnlp-main.220.pdf,"the writing step 2026-12-24, fetch tool; the same in the findings of the citation check, E09"
 chen2026halumem,"updates left out, lowest value, percent (low)",34.47,Section 6.2.1 and Table 2,https://aclanthology.org/2026.emnlp-main.220.pdf,"the writing step 2026-12-24, fetch tool"
 chen2026halumem,"updates left out, highest value, percent (high)",98.51,Section 6.2.1 and Table 2,https://aclanthology.org/2026.emnlp-main.220.pdf,"the writing step 2026-12-24, fetch tool"
-Qin2026PMem,"accuracy on all 500 questions of LongMemEval without pruning, percent (show)",52.6,"Table 9, Appendix C",https://arxiv.org/pdf/2609.25054,"the writing step 2026-12-24, fetch tool; named by the referee as well"
+Qin2026PMem,"accuracy on all 500 questions of LongMemEval without pruning, percent (show)",52.6,"Table 9, Appendix C",https://arxiv.org/pdf/2609.25054,"the writing step 2026-12-24, fetch tool; named by the blind reader as well"
 Qin2026PMem,"the same, pruning before every answer (prune)",45.6,"Table 9, Appendix C",https://arxiv.org/pdf/2609.25054,"the writing step 2026-12-24, fetch tool"
 Qin2026PMem,"the same, router that reads the question alone, 35 billion parameters (route)",51.8,"Table 9, Appendix C",https://arxiv.org/pdf/2609.25054,"the writing step 2026-12-24, fetch tool"
 Qin2026PMem,billion parameters of this router (size),35,"Table 9, Appendix B",https://arxiv.org/pdf/2609.25054,"the writing step 2026-12-24, fetch tool"

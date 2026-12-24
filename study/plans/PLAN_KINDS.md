@@ -14,7 +14,7 @@
 **Statistics.** Intervals: 10,000 resamples of subjects, percentile, 95 percent. Differences between policies are paired. No test is made of the fact that closing fewer kinds loses fewer right facts (true by construction); what is measured is how much is saved and what is paid.
 **What would speak against closing by kind.** If S keeps an outdated fact in more than half of all questions, or if the finer kinds do no better on half B than the relation alone, this is said in the first line of the report.
 
-**Three questions of a referee, answered with counts (no choice hangs on them).**
+**Three questions of a blind reader, answered with counts (no choice hangs on them).**
 (a) Relation alone, or relation and size? Rate of wrong closings by number of facts of the key (2, 3, 4-5, 6-9, 10 and more), share of the wrong closings that comes from the tenth of subjects with most of them, and by wording of the two values.
 (b) Does the month grid make overlaps? Length of the overlaps in months, share of begins and ends in January (a bare year may stand as January), rate when only years are compared, and the rate among pairs of the tkbc archive whose two dates are exact to the day.
 (c) Is "ended before the next began" missing data? Length of the gaps by relation; gaps of a year and more for offices that are never empty that long (head of state, head of government); the same counts for a complete register (seats of the US Congress).
