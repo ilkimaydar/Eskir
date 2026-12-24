@@ -25,7 +25,7 @@ def main():
     r = run("-m", "eskir.selftest")
     check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1])
     r = run("sync_metadata.py", "--check")
-    check("title, authors, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
+    check("name, author, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
     import importlib
     import pkgutil
 

@@ -60,7 +60,7 @@ def badges(p):
     if at["github"]:
         r = at["github"].rstrip("/").replace("https://github.com/", "")
         b += ["[![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)", f"[![verification](https://github.com/{r}/actions/workflows/ci.yml/badge.svg)](https://github.com/{r}/actions/workflows/ci.yml)"]
-        b += [f"[![{t} in Colab](https://img.shields.io/badge/Colab-{t}-F9AB00)](https://colab.research.google.com/github/{r}/blob/main/{p['name']}_{t}.ipynb)" for t in ("Quickstart", "Benchmarks")]
+        b += [f"[![{t} in Colab](https://img.shields.io/badge/Colab-{t}-F9AB00)](https://colab.research.google.com/github/{r}/blob/main/{p['name']}_{t}.ipynb)" for t in p["notebooks"]]
     if at["space"]:
         b.append(f"[![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)]({at['space']})")
     return "\n".join(b) or f"Version {p['version']}"

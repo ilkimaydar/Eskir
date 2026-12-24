@@ -122,7 +122,7 @@ python plot_eskir_figures.py        # results_eskir/figures/*.pdf and *.png
 
 * `eskir/`: the package. `design.py` (cost model, threshold, choice), `waiting.py` (value of waiting for the question; module of the experiments), `limit.py` (cut with a promised limit; module of the experiments), `memory.py` (the designs), `selftest.py`.
 * `study/`: programs, plans, prompts, tests and results of the experiments; start with `study/README.md` and `study/DATA_SOURCES.md` (addresses, versions, checksums and licences of all public data).
-* `project.json` with title, authors, version and addresses; `sync_metadata.py` writes them into all other files.
+* `project.json` with name, author, version and addresses; `sync_metadata.py` writes them into all other files.
 * `verify_eskir_theory.py`, `verify_eskir_harness.py`, `run_eskir_benchmarks.py`, `export_eskir_tables.py`, `plot_eskir_figures.py`, `figures/` (one program per figure).
 
 ## Where it does not help

@@ -5,16 +5,16 @@ Written by `export_eskir_tables.py` from the files in this folder. "open": this 
 
 | Set and designs | Predicted, losses: dev. sets | Predicted, losses: own | Measured |
 |---|---|---|---|
-| **Real histories**, all notes shown** | open | open | 66 / 32 |
+| **Real histories**, all notes shown** | – | – | 66 / 32 [–, –] |
 | Four designs without a list | 3.8 | -1.4 | 19.6 [8.7, 30.6] |
 | Two designs with a list | 2.8 | -1.3 | 19.6 [8.7, 30.6] |
 | Told, and by labels | 9.9 | 5.1 | 26.6 [16.0, 36.8] |
-| **ValidMem**, all notes shown** | open | open | 82 / 36 |
+| **ValidMem**, all notes shown** | – | – | 82 / 36 [–, –] |
 | Close at once, test when asked | -23.3 | -19.5 | -35.8 [-66.1, -5.4] |
 | Mark and route, test and route | -19.8 | -17.1 | -28.7 [-57.3, -1.3] |
 | Told, test at either moment | -16.0 | -2.1 | -27.9 [-57.7, 1.4] |
 | By labels | 9.4 | 26.1 | 7.1 [0.0, 22.3] |
-| **Memora**, all notes shown** | open | open | 91 / 33 |
+| **Memora**, all notes shown** | – | – | 91 / 33 [–, –] |
 | Close at once | -16.5 | -12.7 | -16.0 [-38.7, 10.2] |
 | Mark and route | 1.2 | 4.1 | -1.8 [-24.6, 21.3] |
 | Mark and route, told | -9.3 | -8.3 | -8.7 [-31.1, 15.8] |
@@ -76,8 +76,8 @@ Written by `export_eskir_tables.py` from the files in this folder. "open": this 
 
 | Set | Design | $p_1$ | $p_2$ | $p_3$ | $p_4$ |
 |---|---|---|---|---|---|
-| Real histories | The four designs without a list | 98 | 0 | 100 | open |
-|  | The two designs with a list | 76 | 0 | 80 | open |
+| Real histories | The four designs without a list | 98 | 0 | 100 | – |
+|  | The two designs with a list | 76 | 0 | 80 | – |
 | ValidMem | Close at once | 76 | 24 | 100 | 57 |
 |  | Mark and route | 71 | 18 | 94 | 43 |
 |  | Test when asked | 71 | 29 | 100 | 57 |
@@ -139,7 +139,7 @@ Written by `export_eskir_tables.py` from the files in this folder. "open": this 
 | routine | no | 28 | 0 | 3 |
 | home or place | no | 12 | 0 | 1 |
 | person or relation | yes | 6 | 0 | 0 |
-| All kinds | open | 771 | 28 | 15 |
+| All kinds | – | 771 | 28 | 15 |
 
 **closing wikidata** (`closing_wikidata.csv`)
 

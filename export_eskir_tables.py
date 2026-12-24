@@ -26,6 +26,8 @@ def number(v):
 def shown(v, rule, scale=1.0):
     """printed form of a value: .1f, d, ,d, sig3 (three digits that count), pct0 (percent), text"""
     x = number(v)
+    if v in ("", None):
+        return "\u2013"                                                    # there is nothing to say in this cell
     if v in EMPTY:
         return "open"
     if x is None or rule in (None, "text"):

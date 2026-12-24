@@ -66,8 +66,6 @@ drawn.validmem,385,0,1,questions,final,results/reading/final/extra.json,
 eol.changes,"8,561",0,1,changes,final,results/facts/MEM-33/result.json,
 eol.early,82,0,100,fraction,final,results/facts/MEM-33/result.json,
 eol.products,481,0,1,products,final,results/facts/MEM-33/result.json,
-fr.open.category.share,89,0,100,fraction,final,results/published/published_keys.json,fr.open.category divided by fr.open.n
-fr.open.every.share,85,0,100,fraction,final,results/published/published_keys.json,fr.open.every divided by fr.open.n
 fr.open.n,46,0,1,pairs,final,results/published/published_keys.json,
 h2.chance,8.8,1,1,points,final,results/reading/final/chance_own.json,"mean distance between a new draw of the questions and the measured change, over the same cells"
 h2.other.covariance,4.4,1,1,points,final,results/reading/main_numbers.json,
@@ -99,8 +97,6 @@ hand.vm.n,82,0,1,answers,final,results/reading/by_hand/ValidMem/score.json,
 hand.vm.same,79,0,1,answers,final,results/reading/by_hand/ValidMem/score.json,
 harm.floor,30,0,1,times,final,results/paper/revision.json,"both ratios c1 / b of the one-line facts with the year printed, 31.9 and 177, lie above this round number"
 hist.q17.b,34,0,100,points,final,results/reading/dots_own.csv,held-back real histories: accuracy without minus with the outdated notes on present questions (b); with minus without the older notes on past questions (c)
-hist.q17.b.hi,48,0,100,points,final,results/reading/dots_own.csv,end of the 95 percent interval
-hist.q17.b.lo,22,0,100,points,final,results/reading/dots_own.csv,end of the 95 percent interval
 kw.day.head_of_state,2.0,1,100,fraction,final,results/paper/closing_wikidata.csv,older facts that still hold divided by changes
 kw.day.highest,30,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.day.lowest,1,0,100,fraction,final,results/paper/closing_wikidata.csv,
@@ -111,8 +107,6 @@ kw.n,10,0,1,relations,final,results/paper/closing_wikidata.csv,
 kw.n.but1,9,0,1,relations,final,results/paper/closing_wikidata.csv,relations other than position held
 kw.need.employer,8.4,1,100,fraction,final,results/paper/closing_wikidata.csv,questions that lose their fact divided by these plus the questions freed of every outdated fact that keep it
 kw.need.position_held,24.7,1,100,fraction,final,results/paper/closing_wikidata.csv,questions that lose their fact divided by these plus the questions freed of every outdated fact that keep it
-kw.need.position_held.hi,26.2,1,100,fraction,final,results/paper/closing_wikidata.csv,end of the 95 percent interval
-kw.need.position_held.lo,23.3,1,100,fraction,final,results/paper/closing_wikidata.csv,end of the 95 percent interval
 kw.need.rest,3.6,1,100,fraction,final,results/paper/closing_wikidata.csv,"largest need of the seven relations other than position held, sports team and employer"
 kw.need.sports_team,10.3,1,100,fraction,final,results/paper/closing_wikidata.csv,questions that lose their fact divided by these plus the questions freed of every outdated fact that keep it
 kw.noend.max,14,0,100,fraction,final,results/paper/closing_wikidata.csv,
@@ -198,7 +192,6 @@ pub.ledger.n,93,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
 pub.ledger.rewrite,27,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
 pub.lili.with,73,0,1,questions,final,"read in the cited paper, see the text","percent of the 78 update questions of LongMemEval, converted"
 pub.lili.without,64,0,1,questions,final,"read in the cited paper, see the text","percent of the 78 update questions of LongMemEval, converted"
-pub.mom.n,500,0,1,questions,final,results/paper/numbers_of_other_papers_2.csv,
 pub.mom.prune,45.6,1,1,percent,final,results/paper/numbers_of_other_papers_2.csv,
 pub.mom.route,51.8,1,1,percent,final,results/paper/numbers_of_other_papers_2.csv,
 pub.mom.show,52.6,1,1,percent,final,results/paper/numbers_of_other_papers_2.csv,
@@ -241,17 +234,14 @@ pub3.b.lo,20,0,100,fraction,final,results/published/PUB3/published_validmem.json
 pub3.chance,7.2,1,1,points,final,results/published/PUB3/published_validmem.json,
 pub3.error,9.0,1,1,points,final,results/published/PUB3/published_validmem.json,
 pub3.models,10,0,1,models,final,results/published/PUB3/published_validmem.json,
+pub3.nothing,11.7,1,1,points,final,results/published/PUB3/published_validmem.json,
 pub3.past.error,11.5,1,1,points,final,results/published/PUB3/published_validmem.json,mean over the ten models
 pub3.past.n,52,0,1,questions,final,results/published/PUB3/published_validmem.json,
 pub3.past.nothing,9.6,1,1,points,final,results/published/PUB3/published_validmem.json,mean over the ten models
-q.all.lost,3.3,1,100,fraction,final,results/paper/closing_questions.csv,
-q.all.outdated,11.3,1,100,fraction,final,results/paper/closing_questions.csv,
 q.half.lost,2.3,1,100,fraction,final,results/facts/tables/table2_questions.csv,
 q.half.outdated,6.9,1,100,fraction,final,results/facts/tables/table2_questions.csv,
 q.list.ratio,6.2,1,1,times,final,results/paper/closing_questions.csv,"further questions freed divided by further facts lost, from the seven listed relations to all ten: the c / b from which on the list gains more"
-q.safe.lost,0.6,1,100,fraction,final,results/paper/closing_questions.csv,
 q.safe.n,7,0,1,relations,final,results/facts/tables/table1_tempreason.csv,
-q.safe.outdated,28.7,1,100,fraction,final,results/paper/closing_questions.csv,
 q.strict.lost,3.2,1,1,percent,final,results/paper/second_program.csv,"second program, a fact over in the month of its end and closed as soon as the new one begins"
 q.strict.outdated,4.5,1,1,percent,final,results/paper/second_program.csv,the same
 q17.limit,6,0,100,fraction,final,results/losses/threshold_qwen3-1.7b.json,largest share of old facts that still hold at 17 of 78 past questions

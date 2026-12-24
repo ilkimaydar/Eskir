@@ -176,7 +176,7 @@ src/facts/make_table3.py	program	037792bbb123f69a5e23b057dbb95eb5c6555081b65b42f
 src/facts/need_two.py	program	8d8f0343dcb0a360d020c4d39e9d2b8f80303d8ef785d3f6aba7b88187ecabe6	same program (syntax tree), comments cleaned
 src/facts/official.py	program	2e4cdf9930c06b05fd01b6ceea86dedb162d5e4385d89b3c2a4c9b613a17fa0e	same program (syntax tree), comments cleaned
 src/facts/prediction.tsv	program	41806a66ac35a81bbe2a5eb8846ea6c62dadabd8305647fc46198aacb3ee4103	unchanged
-src/facts/run.py	program	c75028ac6f6326d4f145d721a5073ed28992324fb90e1274673a29cc8f0de57a	same program (syntax tree), comments cleaned
+src/facts/run.py	program	c75028ac6f6326d4f145d721a5073ed28992324fb90e1274673a29cc8f0de57a	changed: tr.py and loaders.py lie in src/reading here, comments cleaned
 src/facts/unfiltered.py	program	45171124ab94e5275366fde7853e90f50efa72c9fee17de3cd87507b218ef608	unchanged
 src/facts/wd.py	program	59d53b3db8ca0ee670d2c5816ad63eeacc278821c098b4d2aec189ebd3fb0380	unchanged
 src/losses/labels/lme_ku_versions.json	program	34dbf68e6e16cd96d0addf2185bc6816751221d83b3b3a50f6c84bc33aea3fd8	words cleaned

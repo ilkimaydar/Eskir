@@ -35,7 +35,7 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/dots.csv` | `src/published/published_account.py`, `stale_readers.py`, `dots_f8.py`; our runs: `src/evaluation/own_dots.py` |
 | `results/paper/regret.csv` | `src/published/choice_halves.py`; our runs: `src/evaluation/final_own.py` |
 | `results/paper/main_table.csv` | `src/reading/run_facts.py`, `run_dialogues.py`, then `src/evaluation/final_own.py` |
-| `results/figures/model.data.csv` | formula of the cost model with the losses of Fig. 4 |
+| `results/figures/model.data.csv` | formula of the cost model with the losses in `results/paper/losses.csv` |
 | `results/paper/question_adds.csv` | `src/reading/qtime/waiting.py` |
 | `results/paper/check_losses.csv` | `src/losses/measure_losses.py`, `src/evaluation/final_own.py`, `revision.py` |
 | `results/paper/check_rates.csv` | `src/evaluation/revision.py` |
@@ -84,13 +84,13 @@ pip install -r requirements.txt                              # exact versions of
 python3 -m pytest -q tests                                   # unit tests, under a minute
 python3 src/fetch_public.py public stalebench merge-accountability memfsm      # 66 MB
 S=public/stalebench; mkdir -p out/pub2 out/pub3; export PYTHONPATH=src/reading
-python3 src/published/published_account.py $S/results $S/release $S/stalebench/templama.py out/pub2      # Table S13
+python3 src/published/published_account.py $S/results $S/release $S/stalebench/templama.py out/pub2      # published answers of fourteen memories
 python3 src/published/exact_account.py $S/results $S/release $S/stalebench/templama.py out/pub2         # the same without rounding
 python3 src/published/stale_readers.py results/published/MEM-17f/lists.json $S/release $S/stalebench/templama.py out/pub2/stale_readers.json
 python3 src/published/published_validmem.py public/memfsm out/pub3
 python3 src/losses/threshold_own.py qwen3-1.7b out/threshold.json                                       # threshold of the small model
 python3 src/evaluation/score_by_hand.py results/reading/by_hand/ValidMem                                # value match against a reading by hand
-R=results/reading; python3 src/evaluation/final_own.py out/final - real $R/MEM-S1 $R/MEM-S2 $R/MEM-S3a $R/MEM-S3b      # Table 3 and Fig. 6, our designs
+R=results/reading; python3 src/evaluation/final_own.py out/final - real $R/MEM-S1 $R/MEM-S2 $R/MEM-S3a $R/MEM-S3b      # our own designs, error rates, choice and regret
 for f in intervals revision; do python3 src/evaluation/$f.py public/stalebench out/paper; done      # intervals and further counts, as in results/paper
 for f in regret threshold_published; do python3 src/evaluation/$f.py public/merge-accountability out/paper; done; python3 src/evaluation/need_once.py out/paper
 python3 src/tables/recount.py --public public                # main numbers, PASS or FAIL

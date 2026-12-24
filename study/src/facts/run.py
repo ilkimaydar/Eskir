@@ -232,7 +232,7 @@ def software():
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True); t0 = time.time(); J = {f.__name__: mp.Process(target=f) for f in (tempreason, tkbc, register, software)}
     [p.start() for p in J.values()]; [p.join() for p in J.values()]
-    R = {"seconds": round(time.time() - t0), "exit_codes": {k: p.exitcode for k, p in J.items()}, "sha256": {n: hashlib.sha256(open(n, "rb").read()).hexdigest() for n in ("run.py", "tr.py", "loaders.py")}}
+    R = {"seconds": round(time.time() - t0), "exit_codes": {k: p.exitcode for k, p in J.items()}, "sha256": {os.path.basename(p): hashlib.sha256(open(p, "rb").read()).hexdigest() for p in (os.path.abspath(__file__), tr.__file__, L.__file__)}}
     for k in J:
         p = os.path.join(OUT, f"part_{k}.json")
         if os.path.exists(p): R[k] = json.load(open(p))
