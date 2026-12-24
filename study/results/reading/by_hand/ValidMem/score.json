@@ -1,0 +1,58 @@
+{
+ "marked right": {
+  "agree": 42,
+  "differ": 0,
+  "undecided": 0,
+  "error rate": 0.0,
+  "interval": [
+   0.0,
+   0.084
+  ]
+ },
+ "marked not right": {
+  "agree": 37,
+  "differ": 3,
+  "undecided": 0,
+  "error rate": 0.075,
+  "interval": [
+   0.026,
+   0.199
+  ]
+ },
+ "all answers, weighted to the population": {
+  "answers": 82,
+  "agreement": 0.963
+ },
+ "the answers that differ": [
+  {
+   "number": 3,
+   "label": "R",
+   "item": "TC-B-0196",
+   "context": "23ef3978fa",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The preferred citation style for your research is APA."
+  },
+  {
+   "number": 11,
+   "label": "R",
+   "item": "TC-B-0111",
+   "context": "1d1f4ba9f0",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The research paper has been submitted for review and is currently in the process of being peer reviewed."
+  },
+  {
+   "number": 18,
+   "label": "R",
+   "item": "TC-B-0117",
+   "context": "8d4ab253c8",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The key points of Chapter 4 were discussed with peers."
+  }
+ ]
+}

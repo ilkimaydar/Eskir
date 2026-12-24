@@ -1,0 +1,154 @@
+{
+ "own designs: show all minus chosen with losses from other sets": {
+  "value": 2.579,
+  "lo": -0.159,
+  "hi": 5.165,
+  "printed values say": 2.579,
+  "draws": 4000,
+  "unit": "points",
+  "share of draws at or below zero": 0.0315
+ },
+ "own designs: show all minus chosen with own losses": {
+  "value": 1.186,
+  "lo": -2.543,
+  "hi": 4.639,
+  "printed values say": 1.186,
+  "draws": 4000,
+  "unit": "points",
+  "share of draws at or below zero": 0.2477
+ },
+ "own designs: close at once minus show all": {
+  "value": 21.757,
+  "lo": 10.199,
+  "hi": 33.19,
+  "printed values say": 21.757,
+  "draws": 4000,
+  "unit": "points",
+  "share of draws at or below zero": 0.0003
+ },
+ "the first of these on real histories": {
+  "value": 8.033,
+  "lo": 4.254,
+  "hi": 11.953
+ },
+ "the first of these on ValidMem": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ "the first of these on Memora": {
+  "value": -0.298,
+  "lo": -7.5,
+  "hi": 6.494
+ },
+ "gpt-4o: show minus chosen": {
+  "value": 1.77,
+  "lo": -6.193,
+  "hi": 2.926,
+  "printed values say": 1.75,
+  "draws": 2000,
+  "unit": "points",
+  "share of draws at or below zero": 0.385
+ },
+ "gpt-4o: close minus chosen": {
+  "value": 21.325,
+  "lo": -0.847,
+  "hi": 35.488,
+  "printed values say": 21.31,
+  "draws": 2000,
+  "unit": "points",
+  "share of draws at or below zero": 0.0315
+ },
+ "gpt-4o, shares up to 30 percent: chosen minus close": {
+  "value": 0.662,
+  "lo": -3.421,
+  "hi": 3.008,
+  "printed values say": 0.69,
+  "draws": 2000,
+  "unit": "points",
+  "share of draws at or below zero": 0.224
+ },
+ "gpt-4o: gain of routing without errors over the better of closing and showing": {
+  "value": 6.299,
+  "lo": 1.203,
+  "hi": 8.713,
+  "printed values say": 6.29,
+  "draws": 2000,
+  "unit": "points",
+  "share of draws at or below zero": 0.0145
+ },
+ "StaleBench, 45 ways: store everything minus chosen": {
+  "value": 45.629,
+  "lo": 35.982,
+  "hi": 54.936,
+  "printed values say": 45.67,
+  "draws": 2000,
+  "unit": "points",
+  "share of draws at or below zero": 0.0
+ },
+ "closing: every relation minus the list": {
+  "value": 1.546,
+  "lo": -0.155,
+  "hi": 3.36,
+  "printed values say": 1.546,
+  "draws": 20000,
+  "unit": "points",
+  "share of draws at or below zero": 0.0333
+ },
+ "StaleBench, short names: error over that of constant accuracy": {
+  "value": 0.428,
+  "lo": 0.256,
+  "hi": 0.581,
+  "printed values say": 0.428,
+  "draws": 10000,
+  "unit": "ratio",
+  "share of draws at or below zero": 0.0,
+  "share of draws at or above one half": 0.197
+ },
+ "StaleBench, full names: error over that of constant accuracy": {
+  "value": 0.108,
+  "lo": 0.072,
+  "hi": 0.346,
+  "printed values say": 0.108,
+  "draws": 10000,
+  "unit": "ratio",
+  "share of draws at or below zero": 0.0,
+  "share of draws at or above one half": 0.0018
+ },
+ "StaleBench, short names, real systems only: error over that of constant accuracy": {
+  "value": 0.541,
+  "lo": 0.35,
+  "hi": 0.703,
+  "printed values say": 0.541,
+  "draws": 10000,
+  "unit": "ratio",
+  "share of draws at or below zero": 0.0,
+  "share of draws at or above one half": 0.664
+ },
+ "StaleBench, both names, 28 cells: error over that of constant accuracy": {
+  "value": 0.258,
+  "lo": 0.18,
+  "hi": 0.422,
+  "cells": 28
+ },
+ "own designs, losses other sets: error over that of constant accuracy": {
+  "value": 0.331,
+  "lo": 0.287,
+  "hi": 0.507,
+  "printed values say": 0.331,
+  "draws": 4000,
+  "unit": "ratio",
+  "share of draws at or below zero": 0.0,
+  "share of draws at or above one half": 0.0305
+ },
+ "own designs, losses own: error over that of constant accuracy": {
+  "value": 0.569,
+  "lo": 0.436,
+  "hi": 0.85,
+  "printed values say": 0.569,
+  "draws": 4000,
+  "unit": "ratio",
+  "share of draws at or below zero": 0.0,
+  "share of draws at or above one half": 0.8875
+ }
+}

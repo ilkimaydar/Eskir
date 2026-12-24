@@ -1,0 +1,124 @@
+keys,rule,step,outdated,outdated_lo,outdated_hi,lost,lost_lo,lost_hi
+all keys,list of kinds,relation 00,0.66498,0.65988,0.67002,0.0,0.0,0.0
+all keys,list of kinds,relation 01,0.6391,0.63334,0.64481,0.00087,0.00062,0.00116
+all keys,list of kinds,relation 02,0.59846,0.59193,0.60485,0.00234,0.00197,0.00274
+all keys,list of kinds,relation 03,0.58552,0.57881,0.59208,0.00245,0.00206,0.00287
+all keys,list of kinds,relation 04,0.52227,0.5143,0.53021,0.00307,0.00247,0.00382
+all keys,list of kinds,relation 05,0.40839,0.40041,0.41644,0.00403,0.00338,0.00482
+all keys,list of kinds,relation 06,0.38083,0.37276,0.38902,0.00456,0.00388,0.00537
+all keys,list of kinds,relation 07,0.28703,0.28015,0.29416,0.00623,0.00546,0.00712
+all keys,list of kinds,relation 08,0.25419,0.24733,0.26119,0.00912,0.00822,0.01011
+all keys,list of kinds,relation 09,0.15729,0.15227,0.16237,0.01978,0.0186,0.02105
+all keys,list of kinds,relation 10,0.11335,0.10932,0.11756,0.03286,0.03125,0.03452
+all keys,both values,finer 00,0.66498,0.65988,0.67002,0.0,0.0,0.0
+all keys,both values,finer 01,0.6391,0.63334,0.64481,0.00087,0.00062,0.00116
+all keys,both values,finer 02,0.63442,0.62856,0.64023,0.00092,0.00066,0.00121
+all keys,both values,finer 03,0.59377,0.58723,0.60027,0.00239,0.00202,0.00279
+all keys,both values,finer 04,0.58083,0.57396,0.58751,0.0025,0.00211,0.00292
+all keys,both values,finer 05,0.51758,0.50956,0.52558,0.00311,0.00251,0.00387
+all keys,both values,finer 06,0.4037,0.39565,0.41177,0.00408,0.00343,0.00487
+all keys,both values,finer 07,0.37614,0.36804,0.38426,0.0046,0.00393,0.00542
+all keys,both values,finer 08,0.28234,0.27552,0.28944,0.00628,0.00551,0.00717
+all keys,both values,finer 09,0.21692,0.21109,0.22284,0.01039,0.0095,0.01138
+all keys,both values,finer 10,0.18408,0.17837,0.18982,0.01329,0.01229,0.01438
+all keys,both values,finer 11,0.17782,0.17233,0.18334,0.01374,0.01273,0.01485
+all keys,both values,finer 12,0.17642,0.17093,0.18194,0.01403,0.01301,0.01514
+all keys,both values,finer 13,0.15485,0.1496,0.16021,0.02224,0.02095,0.02359
+all keys,both values,finer 14,0.15223,0.14703,0.15757,0.0239,0.02252,0.02531
+all keys,both values,finer 15,0.1468,0.14171,0.15209,0.02488,0.02347,0.02632
+all keys,both values,finer 16,0.12281,0.11843,0.12745,0.0269,0.02546,0.02837
+all keys,both values,finer 17,0.11458,0.11054,0.1188,0.0288,0.02726,0.03037
+all keys,both values,finer 18,0.11335,0.10932,0.11756,0.03286,0.03125,0.03452
+all keys,wait some months,after 000 months,0.11335,0.10932,0.11756,0.03286,0.03125,0.03452
+all keys,wait some months,after 001 months,0.14234,0.13818,0.14666,0.03141,0.02985,0.03302
+all keys,wait some months,after 003 months,0.1928,0.18822,0.19741,0.02872,0.02725,0.03024
+all keys,wait some months,after 006 months,0.25712,0.25196,0.2622,0.02533,0.02396,0.02672
+all keys,wait some months,after 012 months,0.36667,0.36047,0.37277,0.01977,0.01859,0.021
+all keys,wait some months,after 024 months,0.47133,0.46497,0.47772,0.01335,0.01241,0.01432
+all keys,wait some months,after 036 months,0.52799,0.52178,0.53423,0.00879,0.00806,0.00959
+all keys,wait some months,after 060 months,0.58867,0.58288,0.59448,0.00451,0.00398,0.00507
+all keys,wait some months,after 096 months,0.62289,0.61738,0.62838,0.00191,0.00156,0.00227
+all keys,wait some months,after 120 months,0.63477,0.62935,0.64014,0.00128,0.00101,0.00159
+all keys,wait some months,after 240 months,0.65607,0.65084,0.66129,0.00022,0.00011,0.00034
+keys that TempReason would keep,list of kinds,relation 00,0.81788,0.81442,0.8213,0.0,0.0,0.0
+keys that TempReason would keep,list of kinds,relation 01,0.79394,0.78919,0.79862,0.00035,0.00019,0.00056
+keys that TempReason would keep,list of kinds,relation 02,0.76176,0.75607,0.76737,0.00101,0.00073,0.00131
+keys that TempReason would keep,list of kinds,relation 03,0.74411,0.73727,0.75075,0.00115,0.00082,0.00151
+keys that TempReason would keep,list of kinds,relation 04,0.66333,0.65348,0.67299,0.002,0.00131,0.00298
+keys that TempReason would keep,list of kinds,relation 05,0.50968,0.49871,0.52083,0.00303,0.00226,0.00404
+keys that TempReason would keep,list of kinds,relation 06,0.48553,0.47432,0.49684,0.00313,0.00236,0.00416
+keys that TempReason would keep,list of kinds,relation 07,0.35639,0.34672,0.36658,0.0046,0.00371,0.00567
+keys that TempReason would keep,list of kinds,relation 08,0.32379,0.31436,0.3336,0.00649,0.00546,0.00771
+keys that TempReason would keep,list of kinds,relation 09,0.19137,0.18452,0.1983,0.01941,0.01791,0.02102
+keys that TempReason would keep,list of kinds,relation 10,0.14938,0.14375,0.1553,0.02616,0.02438,0.02808
+keys that TempReason would keep,both values,finer 00,0.81788,0.81442,0.8213,0.0,0.0,0.0
+keys that TempReason would keep,both values,finer 01,0.79394,0.78919,0.79862,0.00035,0.00019,0.00056
+keys that TempReason would keep,both values,finer 02,0.78796,0.78298,0.79291,0.00037,0.0002,0.00058
+keys that TempReason would keep,both values,finer 03,0.75578,0.74998,0.76167,0.00103,0.00074,0.00133
+keys that TempReason would keep,both values,finer 04,0.73813,0.73118,0.74497,0.00117,0.00084,0.00153
+keys that TempReason would keep,both values,finer 05,0.65736,0.64751,0.66705,0.00202,0.00133,0.003
+keys that TempReason would keep,both values,finer 06,0.5037,0.49283,0.51496,0.00304,0.00228,0.00406
+keys that TempReason would keep,both values,finer 07,0.47955,0.46854,0.49079,0.00315,0.00238,0.00417
+keys that TempReason would keep,both values,finer 08,0.35041,0.34074,0.36057,0.00462,0.00373,0.0057
+keys that TempReason would keep,both values,finer 09,0.26214,0.25385,0.27059,0.00985,0.00876,0.01111
+keys that TempReason would keep,both values,finer 10,0.22953,0.22155,0.23767,0.01175,0.01053,0.01312
+keys that TempReason would keep,both values,finer 11,0.22085,0.21321,0.22864,0.01231,0.01108,0.0137
+keys that TempReason would keep,both values,finer 12,0.21986,0.21225,0.22761,0.01256,0.01131,0.01394
+keys that TempReason would keep,both values,finer 13,0.20369,0.19638,0.21125,0.01504,0.01366,0.01653
+keys that TempReason would keep,both values,finer 14,0.20094,0.19374,0.20848,0.01617,0.01473,0.01772
+keys that TempReason would keep,both values,finer 15,0.19504,0.18799,0.20241,0.0172,0.01571,0.01877
+keys that TempReason would keep,both values,finer 16,0.16112,0.15497,0.16752,0.01981,0.01827,0.02148
+keys that TempReason would keep,both values,finer 17,0.15092,0.14523,0.15688,0.02167,0.01999,0.02348
+keys that TempReason would keep,both values,finer 18,0.14938,0.14375,0.1553,0.02616,0.02438,0.02808
+keys that TempReason would keep,wait some months,after 000 months,0.14938,0.14375,0.1553,0.02616,0.02438,0.02808
+keys that TempReason would keep,wait some months,after 001 months,0.18702,0.18136,0.19287,0.02485,0.02311,0.02672
+keys that TempReason would keep,wait some months,after 003 months,0.25271,0.24675,0.25901,0.02238,0.02075,0.02411
+keys that TempReason would keep,wait some months,after 006 months,0.335,0.32844,0.34164,0.01895,0.01748,0.02054
+keys that TempReason would keep,wait some months,after 012 months,0.47564,0.46835,0.48309,0.01383,0.01261,0.01518
+keys that TempReason would keep,wait some months,after 024 months,0.60237,0.59544,0.60939,0.00874,0.00782,0.00975
+keys that TempReason would keep,wait some months,after 036 months,0.66832,0.66195,0.67471,0.00566,0.00491,0.00648
+keys that TempReason would keep,wait some months,after 060 months,0.73617,0.73077,0.74154,0.00304,0.00249,0.00365
+keys that TempReason would keep,wait some months,after 096 months,0.77337,0.76884,0.77797,0.00127,0.00094,0.00164
+keys that TempReason would keep,wait some months,after 120 months,0.78579,0.78156,0.79007,0.0008,0.00055,0.00108
+keys that TempReason would keep,wait some months,after 240 months,0.80877,0.80505,0.8124,0.00012,4e-05,0.00024
+keys that it leaves out,list of kinds,relation 00,0.32417,0.32009,0.32818,0.0,0.0,0.0
+keys that it leaves out,list of kinds,relation 01,0.29397,0.28965,0.29824,0.00201,0.0013,0.00285
+keys that it leaves out,list of kinds,relation 02,0.23446,0.22999,0.23895,0.00532,0.00431,0.00644
+keys that it leaves out,list of kinds,relation 03,0.23202,0.22752,0.23652,0.00536,0.00436,0.00647
+keys that it leaves out,list of kinds,relation 04,0.20785,0.20331,0.21238,0.00544,0.00442,0.00656
+keys that it leaves out,list of kinds,relation 05,0.18261,0.17814,0.18717,0.00627,0.00516,0.00746
+keys that it leaves out,list of kinds,relation 06,0.14744,0.14312,0.15183,0.00773,0.00653,0.00899
+keys that it leaves out,list of kinds,relation 07,0.13241,0.12817,0.13674,0.00986,0.00844,0.01136
+keys that it leaves out,list of kinds,relation 08,0.09905,0.09509,0.10317,0.01498,0.01331,0.01673
+keys that it leaves out,list of kinds,relation 09,0.08131,0.07759,0.08512,0.02062,0.01872,0.02264
+keys that it leaves out,list of kinds,relation 10,0.03304,0.03087,0.03532,0.04779,0.04477,0.0509
+keys that it leaves out,both values,finer 00,0.32417,0.32009,0.32818,0.0,0.0,0.0
+keys that it leaves out,both values,finer 01,0.29397,0.28965,0.29824,0.00201,0.0013,0.00285
+keys that it leaves out,both values,finer 02,0.29215,0.28782,0.29648,0.00213,0.00142,0.00297
+keys that it leaves out,both values,finer 03,0.23265,0.2282,0.23716,0.00544,0.00442,0.00656
+keys that it leaves out,both values,finer 04,0.23021,0.22571,0.23475,0.00548,0.00446,0.0066
+keys that it leaves out,both values,finer 05,0.20603,0.2015,0.21063,0.00556,0.00453,0.00669
+keys that it leaves out,both values,finer 06,0.1808,0.17633,0.18536,0.00639,0.00527,0.00759
+keys that it leaves out,both values,finer 07,0.14562,0.14131,0.15002,0.00785,0.00665,0.00911
+keys that it leaves out,both values,finer 08,0.1306,0.1264,0.1349,0.00998,0.00854,0.01148
+keys that it leaves out,both values,finer 09,0.11613,0.11203,0.12028,0.01159,0.01007,0.01318
+keys that it leaves out,both values,finer 10,0.08277,0.07901,0.08669,0.01672,0.01499,0.01854
+keys that it leaves out,both values,finer 11,0.0819,0.07817,0.0858,0.01692,0.01517,0.01874
+keys that it leaves out,both values,finer 12,0.07961,0.07592,0.08348,0.01731,0.01556,0.01917
+keys that it leaves out,both values,finer 13,0.04598,0.04329,0.04877,0.03829,0.03559,0.04109
+keys that it leaves out,both values,finer 14,0.04365,0.04106,0.04643,0.04113,0.03831,0.04406
+keys that it leaves out,both values,finer 15,0.03927,0.03683,0.04182,0.042,0.03912,0.04497
+keys that it leaves out,both values,finer 16,0.03742,0.03506,0.03986,0.04271,0.03982,0.0457
+keys that it leaves out,both values,finer 17,0.0336,0.03139,0.03588,0.04468,0.04175,0.0477
+keys that it leaves out,both values,finer 18,0.03304,0.03087,0.03532,0.04779,0.04477,0.0509
+keys that it leaves out,wait some months,after 000 months,0.03304,0.03087,0.03532,0.04779,0.04477,0.0509
+keys that it leaves out,wait some months,after 001 months,0.04274,0.04025,0.04531,0.04602,0.04308,0.04905
+keys that it leaves out,wait some months,after 003 months,0.05927,0.05639,0.06216,0.04286,0.04,0.04579
+keys that it leaves out,wait some months,after 006 months,0.08352,0.08026,0.08684,0.03955,0.0368,0.04237
+keys that it leaves out,wait some months,after 012 months,0.12378,0.12001,0.12756,0.033,0.03055,0.03561
+keys that it leaves out,wait some months,after 024 months,0.17922,0.17497,0.18345,0.02362,0.02155,0.02583
+keys that it leaves out,wait some months,after 036 months,0.21518,0.21077,0.2196,0.01577,0.01411,0.01755
+keys that it leaves out,wait some months,after 060 months,0.2599,0.25549,0.26435,0.00777,0.00656,0.00908
+keys that it leaves out,wait some months,after 096 months,0.28746,0.28327,0.29181,0.00331,0.00253,0.0042
+keys that it leaves out,wait some months,after 120 months,0.29815,0.29396,0.30238,0.00237,0.00167,0.00315
+keys that it leaves out,wait some months,after 240 months,0.31569,0.31159,0.31978,0.00043,0.0002,0.00075

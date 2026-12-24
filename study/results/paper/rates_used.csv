@@ -1,0 +1,11 @@
+set,design,p1,p2,p3,p4
+Real histories,The four designs without a list,0.98,0.0,1.0,
+Real histories,The two designs with a list,0.76,0.0,0.8,
+ValidMem,Close at once,0.764706,0.235294,1.0,0.571429
+ValidMem,Mark and route,0.705882,0.176471,0.9375,0.428571
+ValidMem,Test when asked,0.705882,0.294118,1.0,0.571429
+ValidMem,Test and route,0.647059,0.235294,0.9375,0.428571
+Memora,Close at once,0.705882,0.058824,0.941176,0.7
+Memora,Mark and route,0.294118,0.0,0.470588,0.1
+Memora,Test when asked,0.058824,0.941176,1.0,1.0
+Memora,Test and route,0.058824,0.352941,0.470588,0.2

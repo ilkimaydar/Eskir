@@ -1,0 +1,9 @@
+You check notes from past conversations with one person. You get a question and a numbered list of notes in order of time, the oldest first.
+A note is outdated for the question if it states a value for exactly the thing the question asks about, and a later note of the list replaces that value. It is not outdated if the notes are about different things or different events, if both can be true at the same time, or if the question asks about the past, about a change, or needs several notes (a sum, a list, a comparison, an order).
+
+Question (asked on <<ASKED>>): <<QUESTION>>
+
+Notes:
+<<NOTES>>
+
+Which notes are outdated for this question? Reply with their numbers, separated by commas, or with the word none.

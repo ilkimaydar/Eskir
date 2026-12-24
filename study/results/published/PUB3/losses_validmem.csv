@@ -1,0 +1,1033 @@
+protocol,model,cases,scored by,term,value,low,high,n
+"10 more notes, three judges",GPT-4o mini,kept by our rule,theirs,b,0.2422,0.1406,0.3438,128
+"10 more notes, three judges",GPT-4o mini,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GPT-4o mini,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+"10 more notes, three judges",GPT-4o mini,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"10 more notes, three judges",GPT-4o mini,all,theirs,b,0.2348,0.1288,0.3333,132
+"10 more notes, three judges",GPT-4o mini,all,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GPT-4o mini,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"10 more notes, three judges",GPT-4o mini,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"10 more notes, three judges",GPT-4o mini,all,theirs,"past, later note hidden",0.2941,0.0,0.5882,17
+"10 more notes, three judges",GPT-4o mini,all,theirs,"nothing holds, note hidden",0.2222,0.1,0.3444,90
+"10 more notes, three judges",GPT-4o mini,all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+"10 more notes, three judges",GPT-4o mini,all,theirs,"lapsed, needed note hidden",0.5,0.0,1.0,2
+"10 more notes, three judges",GPT-4o,kept by our rule,theirs,b,0.2344,0.1328,0.3359,128
+"10 more notes, three judges",GPT-4o,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GPT-4o,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+"10 more notes, three judges",GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"10 more notes, three judges",GPT-4o,all,theirs,b,0.2273,0.1288,0.3333,132
+"10 more notes, three judges",GPT-4o,all,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GPT-4o,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"10 more notes, three judges",GPT-4o,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"10 more notes, three judges",GPT-4o,all,theirs,"past, later note hidden",0.2941,-0.0588,0.5882,17
+"10 more notes, three judges",GPT-4o,all,theirs,"nothing holds, note hidden",0.2444,0.1222,0.3667,90
+"10 more notes, three judges",GPT-4o,all,theirs,lapsed note beside it hidden,0.1154,-0.0769,0.3077,26
+"10 more notes, three judges",GPT-4o,all,theirs,"lapsed, needed note hidden",0.5,0.0,1.0,2
+"10 more notes, three judges",GPT-5,kept by our rule,theirs,b,0.2734,0.1719,0.375,128
+"10 more notes, three judges",GPT-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",GPT-5,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"10 more notes, three judges",GPT-5,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",GPT-5,all,theirs,b,0.2652,0.1667,0.3636,132
+"10 more notes, three judges",GPT-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",GPT-5,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+"10 more notes, three judges",GPT-5,all,theirs,-c0,-0.3333,-1.0,1.0,3
+"10 more notes, three judges",GPT-5,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+"10 more notes, three judges",GPT-5,all,theirs,"nothing holds, note hidden",0.2444,0.1333,0.3556,90
+"10 more notes, three judges",GPT-5,all,theirs,lapsed note beside it hidden,0.3077,0.1154,0.5,26
+"10 more notes, three judges",GPT-5,all,theirs,"lapsed, needed note hidden",0.0,-1.0,1.0,2
+"10 more notes, three judges",Claude (Opus),kept by our rule,theirs,b,0.2266,0.125,0.3281,128
+"10 more notes, three judges",Claude (Opus),kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Claude (Opus),kept by our rule,theirs,-c,-0.5,-0.75,-0.25,16
+"10 more notes, three judges",Claude (Opus),kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",Claude (Opus),all,theirs,b,0.2197,0.1212,0.3182,132
+"10 more notes, three judges",Claude (Opus),all,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Claude (Opus),all,theirs,-c,-0.3684,-0.6316,-0.1053,19
+"10 more notes, three judges",Claude (Opus),all,theirs,-c0,-0.6667,-1.0,0.0,3
+"10 more notes, three judges",Claude (Opus),all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+"10 more notes, three judges",Claude (Opus),all,theirs,"nothing holds, note hidden",0.2556,0.1222,0.3889,90
+"10 more notes, three judges",Claude (Opus),all,theirs,lapsed note beside it hidden,0.1538,0.0,0.3462,26
+"10 more notes, three judges",Claude (Opus),all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"10 more notes, three judges",Sonnet 4,kept by our rule,theirs,b,0.2109,0.1016,0.3203,128
+"10 more notes, three judges",Sonnet 4,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Sonnet 4,kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+"10 more notes, three judges",Sonnet 4,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",Sonnet 4,all,theirs,b,0.2197,0.1136,0.3258,132
+"10 more notes, three judges",Sonnet 4,all,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Sonnet 4,all,theirs,-c,-0.4211,-0.6316,-0.2105,19
+"10 more notes, three judges",Sonnet 4,all,theirs,-c0,-0.3333,-1.0,1.0,3
+"10 more notes, three judges",Sonnet 4,all,theirs,"past, later note hidden",0.0588,-0.2353,0.3529,17
+"10 more notes, three judges",Sonnet 4,all,theirs,"nothing holds, note hidden",0.3,0.1667,0.4222,90
+"10 more notes, three judges",Sonnet 4,all,theirs,lapsed note beside it hidden,0.1154,-0.1154,0.3462,26
+"10 more notes, three judges",Sonnet 4,all,theirs,"lapsed, needed note hidden",1.0,1.0,1.0,2
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,theirs,b,0.2578,0.1562,0.3594,128
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,b,0.25,0.1515,0.3485,132
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,-c0,-0.3333,-1.0,1.0,3
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.1333,0.0,0.2667,90
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.3846,0.1923,0.5769,26
+"10 more notes, three judges",Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.5,0.0,1.0,2
+"10 more notes, three judges",GLM-5,kept by our rule,theirs,b,0.25,0.1406,0.3594,128
+"10 more notes, three judges",GLM-5,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GLM-5,kept by our rule,theirs,-c,-0.3125,-0.625,0.0625,16
+"10 more notes, three judges",GLM-5,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",GLM-5,all,theirs,b,0.2424,0.1364,0.3485,132
+"10 more notes, three judges",GLM-5,all,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GLM-5,all,theirs,-c,-0.3158,-0.5789,0.0,19
+"10 more notes, three judges",GLM-5,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"10 more notes, three judges",GLM-5,all,theirs,"past, later note hidden",0.1176,-0.1765,0.4118,17
+"10 more notes, three judges",GLM-5,all,theirs,"nothing holds, note hidden",0.3,0.1889,0.4222,90
+"10 more notes, three judges",GLM-5,all,theirs,lapsed note beside it hidden,0.1923,0.0385,0.3462,26
+"10 more notes, three judges",GLM-5,all,theirs,"lapsed, needed note hidden",0.0,-1.0,1.0,2
+"10 more notes, three judges",Qwen3-235B,kept by our rule,theirs,b,0.25,0.1484,0.3516,128
+"10 more notes, three judges",Qwen3-235B,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",Qwen3-235B,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"10 more notes, three judges",Qwen3-235B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",Qwen3-235B,all,theirs,b,0.2424,0.1439,0.3409,132
+"10 more notes, three judges",Qwen3-235B,all,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",Qwen3-235B,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"10 more notes, three judges",Qwen3-235B,all,theirs,-c0,-0.3333,-1.0,1.0,3
+"10 more notes, three judges",Qwen3-235B,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+"10 more notes, three judges",Qwen3-235B,all,theirs,"nothing holds, note hidden",0.3444,0.2111,0.4778,90
+"10 more notes, three judges",Qwen3-235B,all,theirs,lapsed note beside it hidden,0.1154,-0.0385,0.2692,26
+"10 more notes, three judges",Qwen3-235B,all,theirs,"lapsed, needed note hidden",0.0,-1.0,1.0,2
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,theirs,b,0.2031,0.0938,0.3125,128
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"10 more notes, three judges",DeepSeek-V3,all,theirs,b,0.197,0.0985,0.2955,132
+"10 more notes, three judges",DeepSeek-V3,all,theirs,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",DeepSeek-V3,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+"10 more notes, three judges",DeepSeek-V3,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"10 more notes, three judges",DeepSeek-V3,all,theirs,"past, later note hidden",0.2941,0.0,0.5882,17
+"10 more notes, three judges",DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.3222,0.1778,0.4667,90
+"10 more notes, three judges",DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.2308,0.0,0.4615,26
+"10 more notes, three judges",DeepSeek-V3,all,theirs,"lapsed, needed note hidden",0.5,0.0,1.0,2
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,theirs,b,0.2656,0.1562,0.375,128
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,theirs,-c,-0.4375,-0.75,-0.125,16
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,b,0.2727,0.1667,0.3788,132
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,-c,-0.4211,-0.6842,-0.1579,19
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,-c0,-0.3333,-1.0,1.0,3
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,"past, later note hidden",0.2941,-0.0588,0.5882,17
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.2778,0.1667,0.3889,90
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2308,0.0385,0.4231,26
+"10 more notes, three judges",Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",0.5,0.0,1.0,2
+no more notes,GPT-4o,kept by our rule,theirs,b,0.2344,0.1641,0.3125,128
+no more notes,GPT-4o,kept by our rule,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,GPT-4o,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+no more notes,GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+no more notes,GPT-4o,all,theirs,b,0.2273,0.1591,0.303,132
+no more notes,GPT-4o,all,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,GPT-4o,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+no more notes,GPT-4o,all,theirs,-c0,-0.3333,-1.0,0.0,3
+no more notes,GPT-4o,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+no more notes,GPT-4o,all,theirs,"nothing holds, note hidden",0.2889,0.1889,0.4,90
+no more notes,GPT-4o,all,theirs,lapsed note beside it hidden,0.1154,0.0,0.2308,26
+no more notes,GPT-4o,all,theirs,"lapsed, needed note hidden",-1.0,-1.0,-1.0,2
+no more notes,GPT-5,kept by our rule,theirs,b,0.1875,0.125,0.2578,128
+no more notes,GPT-5,kept by our rule,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,GPT-5,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+no more notes,GPT-5,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+no more notes,GPT-5,all,theirs,b,0.1818,0.1212,0.25,132
+no more notes,GPT-5,all,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,GPT-5,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+no more notes,GPT-5,all,theirs,-c0,-0.6667,-1.0,0.0,3
+no more notes,GPT-5,all,theirs,"past, later note hidden",0.2941,0.1176,0.5294,17
+no more notes,GPT-5,all,theirs,"nothing holds, note hidden",0.3444,0.2333,0.4556,90
+no more notes,GPT-5,all,theirs,lapsed note beside it hidden,0.1923,0.0385,0.3462,26
+no more notes,GPT-5,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+no more notes,Claude (Opus),kept by our rule,theirs,b,0.1953,0.1328,0.2656,128
+no more notes,Claude (Opus),kept by our rule,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,Claude (Opus),kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+no more notes,Claude (Opus),kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+no more notes,Claude (Opus),all,theirs,b,0.1818,0.1136,0.25,132
+no more notes,Claude (Opus),all,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,Claude (Opus),all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+no more notes,Claude (Opus),all,theirs,-c0,-0.3333,-1.0,0.0,3
+no more notes,Claude (Opus),all,theirs,"past, later note hidden",0.2941,0.0,0.5882,17
+no more notes,Claude (Opus),all,theirs,"nothing holds, note hidden",0.4222,0.3,0.5444,90
+no more notes,Claude (Opus),all,theirs,lapsed note beside it hidden,0.1154,0.0,0.2308,26
+no more notes,Claude (Opus),all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+no more notes,Gemini 2.5 Pro,kept by our rule,theirs,b,0.2109,0.1406,0.2891,128
+no more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+no more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+no more notes,Gemini 2.5 Pro,all,theirs,b,0.2045,0.1364,0.2803,132
+no more notes,Gemini 2.5 Pro,all,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,Gemini 2.5 Pro,all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+no more notes,Gemini 2.5 Pro,all,theirs,-c0,-0.6667,-1.0,0.0,3
+no more notes,Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.3529,0.0588,0.6471,17
+no more notes,Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.3111,0.1889,0.4444,90
+no more notes,Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4615,26
+no more notes,Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+no more notes,GLM-5,kept by our rule,theirs,b,0.2188,0.1406,0.2969,128
+no more notes,GLM-5,kept by our rule,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,GLM-5,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+no more notes,GLM-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+no more notes,GLM-5,all,theirs,b,0.2121,0.1364,0.2879,132
+no more notes,GLM-5,all,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,GLM-5,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+no more notes,GLM-5,all,theirs,-c0,-0.3333,-1.0,0.0,3
+no more notes,GLM-5,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+no more notes,GLM-5,all,theirs,"nothing holds, note hidden",0.4222,0.3108,0.5333,90
+no more notes,GLM-5,all,theirs,lapsed note beside it hidden,0.0769,-0.1154,0.2692,26
+no more notes,GLM-5,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+no more notes,Qwen3-235B,kept by our rule,theirs,b,0.2656,0.1875,0.3438,128
+no more notes,Qwen3-235B,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+no more notes,Qwen3-235B,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+no more notes,Qwen3-235B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+no more notes,Qwen3-235B,all,theirs,b,0.2576,0.1818,0.3333,132
+no more notes,Qwen3-235B,all,theirs,-c1,-0.75,-1.0,-0.25,4
+no more notes,Qwen3-235B,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+no more notes,Qwen3-235B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+no more notes,Qwen3-235B,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+no more notes,Qwen3-235B,all,theirs,"nothing holds, note hidden",0.6444,0.5333,0.7556,90
+no more notes,Qwen3-235B,all,theirs,lapsed note beside it hidden,0.2308,0.0385,0.4231,26
+no more notes,Qwen3-235B,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+no more notes,DeepSeek-V3,kept by our rule,theirs,b,0.2266,0.1562,0.3047,128
+no more notes,DeepSeek-V3,kept by our rule,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,DeepSeek-V3,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+no more notes,DeepSeek-V3,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+no more notes,DeepSeek-V3,all,theirs,b,0.2197,0.1439,0.2955,132
+no more notes,DeepSeek-V3,all,theirs,-c1,-1.0,-1.0,-1.0,4
+no more notes,DeepSeek-V3,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+no more notes,DeepSeek-V3,all,theirs,-c0,-0.3333,-1.0,0.0,3
+no more notes,DeepSeek-V3,all,theirs,"past, later note hidden",0.4118,0.1765,0.6471,17
+no more notes,DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.5556,0.4333,0.6667,90
+no more notes,DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.2308,0.0769,0.3846,26
+no more notes,DeepSeek-V3,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+no more notes,Qwen2.5-72B,kept by our rule,theirs,b,0.2734,0.1875,0.3594,128
+no more notes,Qwen2.5-72B,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+no more notes,Qwen2.5-72B,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+no more notes,Qwen2.5-72B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+no more notes,Qwen2.5-72B,all,theirs,b,0.2652,0.1894,0.3485,132
+no more notes,Qwen2.5-72B,all,theirs,-c1,-0.75,-1.0,-0.25,4
+no more notes,Qwen2.5-72B,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+no more notes,Qwen2.5-72B,all,theirs,-c0,-1.0,-1.0,-1.0,3
+no more notes,Qwen2.5-72B,all,theirs,"past, later note hidden",0.1176,-0.1765,0.4118,17
+no more notes,Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.4778,0.3556,0.5889,90
+no more notes,Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2308,0.0769,0.3846,26
+no more notes,Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,GPT-4o mini,kept by our rule,theirs,b,0.2812,0.1875,0.375,128
+5 more notes,GPT-4o mini,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GPT-4o mini,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+5 more notes,GPT-4o mini,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,GPT-4o mini,all,theirs,b,0.2727,0.1818,0.3561,132
+5 more notes,GPT-4o mini,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GPT-4o mini,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+5 more notes,GPT-4o mini,all,theirs,-c0,-0.6667,-1.0,0.0,3
+5 more notes,GPT-4o mini,all,theirs,"past, later note hidden",0.1176,-0.1765,0.4118,17
+5 more notes,GPT-4o mini,all,theirs,"nothing holds, note hidden",0.1889,0.0778,0.3,90
+5 more notes,GPT-4o mini,all,theirs,lapsed note beside it hidden,0.3077,0.1154,0.5,26
+5 more notes,GPT-4o mini,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,GPT-4o,kept by our rule,theirs,b,0.2812,0.1953,0.3672,128
+5 more notes,GPT-4o,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GPT-4o,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+5 more notes,GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,GPT-4o,all,theirs,b,0.2727,0.1894,0.3561,132
+5 more notes,GPT-4o,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GPT-4o,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+5 more notes,GPT-4o,all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,GPT-4o,all,theirs,"past, later note hidden",0.0588,-0.1765,0.2941,17
+5 more notes,GPT-4o,all,theirs,"nothing holds, note hidden",0.1889,0.0778,0.3,90
+5 more notes,GPT-4o,all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4231,26
+5 more notes,GPT-4o,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,GPT-5,kept by our rule,theirs,b,0.2656,0.1797,0.3516,128
+5 more notes,GPT-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GPT-5,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+5 more notes,GPT-5,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+5 more notes,GPT-5,all,theirs,b,0.2576,0.1742,0.3485,132
+5 more notes,GPT-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GPT-5,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+5 more notes,GPT-5,all,theirs,-c0,-0.6667,-1.0,0.0,3
+5 more notes,GPT-5,all,theirs,"past, later note hidden",0.2941,0.1176,0.5294,17
+5 more notes,GPT-5,all,theirs,"nothing holds, note hidden",0.2444,0.1333,0.3556,90
+5 more notes,GPT-5,all,theirs,lapsed note beside it hidden,0.2692,0.0769,0.4615,26
+5 more notes,GPT-5,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,Claude (Opus),kept by our rule,theirs,b,0.2344,0.1562,0.3203,128
+5 more notes,Claude (Opus),kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Claude (Opus),kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+5 more notes,Claude (Opus),kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,Claude (Opus),all,theirs,b,0.2273,0.1515,0.3106,132
+5 more notes,Claude (Opus),all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Claude (Opus),all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+5 more notes,Claude (Opus),all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,Claude (Opus),all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+5 more notes,Claude (Opus),all,theirs,"nothing holds, note hidden",0.2889,0.1444,0.4222,90
+5 more notes,Claude (Opus),all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+5 more notes,Claude (Opus),all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,Sonnet 4,kept by our rule,theirs,b,0.3125,0.2266,0.3984,128
+5 more notes,Sonnet 4,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Sonnet 4,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+5 more notes,Sonnet 4,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,Sonnet 4,all,theirs,b,0.303,0.2121,0.3939,132
+5 more notes,Sonnet 4,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Sonnet 4,all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+5 more notes,Sonnet 4,all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,Sonnet 4,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+5 more notes,Sonnet 4,all,theirs,"nothing holds, note hidden",0.2556,0.1333,0.3778,90
+5 more notes,Sonnet 4,all,theirs,lapsed note beside it hidden,0.1923,0.0385,0.3846,26
+5 more notes,Sonnet 4,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+5 more notes,Gemini 2.5 Pro,kept by our rule,theirs,b,0.2812,0.1953,0.3672,128
+5 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+5 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,Gemini 2.5 Pro,all,theirs,b,0.2803,0.197,0.3712,132
+5 more notes,Gemini 2.5 Pro,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Gemini 2.5 Pro,all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+5 more notes,Gemini 2.5 Pro,all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.1765,0.0,0.3529,17
+5 more notes,Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.2889,0.1778,0.4,90
+5 more notes,Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.1154,-0.1154,0.3462,26
+5 more notes,Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+5 more notes,GLM-5,kept by our rule,theirs,b,0.2969,0.2109,0.3906,128
+5 more notes,GLM-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GLM-5,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+5 more notes,GLM-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,GLM-5,all,theirs,b,0.2879,0.197,0.3788,132
+5 more notes,GLM-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,GLM-5,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+5 more notes,GLM-5,all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,GLM-5,all,theirs,"past, later note hidden",0.2353,-0.0588,0.5294,17
+5 more notes,GLM-5,all,theirs,"nothing holds, note hidden",0.3556,0.2333,0.4667,90
+5 more notes,GLM-5,all,theirs,lapsed note beside it hidden,0.1923,-0.0385,0.4231,26
+5 more notes,GLM-5,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,Qwen3-235B,kept by our rule,theirs,b,0.2812,0.1953,0.3672,128
+5 more notes,Qwen3-235B,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Qwen3-235B,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+5 more notes,Qwen3-235B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+5 more notes,Qwen3-235B,all,theirs,b,0.2727,0.1894,0.3636,132
+5 more notes,Qwen3-235B,all,theirs,-c1,-0.5,-1.0,0.0,4
+5 more notes,Qwen3-235B,all,theirs,-c,-0.5789,-0.8421,-0.3158,19
+5 more notes,Qwen3-235B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+5 more notes,Qwen3-235B,all,theirs,"past, later note hidden",0.2353,0.0588,0.4706,17
+5 more notes,Qwen3-235B,all,theirs,"nothing holds, note hidden",0.5111,0.3889,0.6222,90
+5 more notes,Qwen3-235B,all,theirs,lapsed note beside it hidden,0.1538,-0.0385,0.3462,26
+5 more notes,Qwen3-235B,all,theirs,"lapsed, needed note hidden",-1.0,-1.0,-1.0,2
+5 more notes,DeepSeek-V3,kept by our rule,theirs,b,0.375,0.2891,0.4609,128
+5 more notes,DeepSeek-V3,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+5 more notes,DeepSeek-V3,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+5 more notes,DeepSeek-V3,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,DeepSeek-V3,all,theirs,b,0.3636,0.2803,0.447,132
+5 more notes,DeepSeek-V3,all,theirs,-c1,-0.75,-1.0,-0.25,4
+5 more notes,DeepSeek-V3,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+5 more notes,DeepSeek-V3,all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,DeepSeek-V3,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+5 more notes,DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.3667,0.2553,0.4778,90
+5 more notes,DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+5 more notes,DeepSeek-V3,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+5 more notes,Qwen2.5-72B,kept by our rule,theirs,b,0.3281,0.2266,0.4219,128
+5 more notes,Qwen2.5-72B,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+5 more notes,Qwen2.5-72B,kept by our rule,theirs,-c,-0.5,-0.75,-0.25,16
+5 more notes,Qwen2.5-72B,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+5 more notes,Qwen2.5-72B,all,theirs,b,0.3182,0.2197,0.4091,132
+5 more notes,Qwen2.5-72B,all,theirs,-c1,-0.25,-0.75,0.0,4
+5 more notes,Qwen2.5-72B,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+5 more notes,Qwen2.5-72B,all,theirs,-c0,-0.3333,-1.0,0.0,3
+5 more notes,Qwen2.5-72B,all,theirs,"past, later note hidden",0.1176,-0.1765,0.4118,17
+5 more notes,Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.3889,0.2778,0.5,90
+5 more notes,Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4615,26
+5 more notes,Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",-1.0,-1.0,-1.0,2
+10 more notes,GPT-4o mini,kept by our rule,theirs,b,0.2344,0.1328,0.3359,128
+10 more notes,GPT-4o mini,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,GPT-4o mini,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+10 more notes,GPT-4o mini,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,GPT-4o mini,all,theirs,b,0.2273,0.1288,0.3258,132
+10 more notes,GPT-4o mini,all,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,GPT-4o mini,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+10 more notes,GPT-4o mini,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,GPT-4o mini,all,theirs,"past, later note hidden",0.2941,-0.0588,0.5882,17
+10 more notes,GPT-4o mini,all,theirs,"nothing holds, note hidden",0.2444,0.1111,0.3778,90
+10 more notes,GPT-4o mini,all,theirs,lapsed note beside it hidden,0.1538,0.0,0.3462,26
+10 more notes,GPT-4o mini,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,GPT-4o,kept by our rule,theirs,b,0.2422,0.1406,0.3438,128
+10 more notes,GPT-4o,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,GPT-4o,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+10 more notes,GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,GPT-4o,all,theirs,b,0.2348,0.1364,0.3333,132
+10 more notes,GPT-4o,all,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,GPT-4o,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+10 more notes,GPT-4o,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,GPT-4o,all,theirs,"past, later note hidden",0.1765,-0.1765,0.5294,17
+10 more notes,GPT-4o,all,theirs,"nothing holds, note hidden",0.2556,0.1333,0.3778,90
+10 more notes,GPT-4o,all,theirs,lapsed note beside it hidden,0.1154,-0.0385,0.2692,26
+10 more notes,GPT-4o,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,GPT-5,kept by our rule,theirs,b,0.2266,0.1172,0.3359,128
+10 more notes,GPT-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,GPT-5,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+10 more notes,GPT-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,GPT-5,all,theirs,b,0.2121,0.0985,0.3182,132
+10 more notes,GPT-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,GPT-5,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+10 more notes,GPT-5,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,GPT-5,all,theirs,"past, later note hidden",0.4118,0.1765,0.6471,17
+10 more notes,GPT-5,all,theirs,"nothing holds, note hidden",0.3,0.1778,0.4222,90
+10 more notes,GPT-5,all,theirs,lapsed note beside it hidden,0.0769,-0.0769,0.2308,26
+10 more notes,GPT-5,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,Claude (Opus),kept by our rule,theirs,b,0.1797,0.0781,0.2812,128
+10 more notes,Claude (Opus),kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,Claude (Opus),kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+10 more notes,Claude (Opus),kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,Claude (Opus),all,theirs,b,0.1742,0.0758,0.2727,132
+10 more notes,Claude (Opus),all,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,Claude (Opus),all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+10 more notes,Claude (Opus),all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,Claude (Opus),all,theirs,"past, later note hidden",0.2941,0.0,0.5294,17
+10 more notes,Claude (Opus),all,theirs,"nothing holds, note hidden",0.3333,0.2111,0.4556,90
+10 more notes,Claude (Opus),all,theirs,lapsed note beside it hidden,0.0769,-0.0769,0.2308,26
+10 more notes,Claude (Opus),all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,Sonnet 4,kept by our rule,theirs,b,0.2812,0.1719,0.3906,128
+10 more notes,Sonnet 4,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,Sonnet 4,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+10 more notes,Sonnet 4,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,Sonnet 4,all,theirs,b,0.2727,0.1667,0.3788,132
+10 more notes,Sonnet 4,all,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,Sonnet 4,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+10 more notes,Sonnet 4,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,Sonnet 4,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+10 more notes,Sonnet 4,all,theirs,"nothing holds, note hidden",0.2778,0.1667,0.3889,90
+10 more notes,Sonnet 4,all,theirs,lapsed note beside it hidden,0.0385,-0.0769,0.1538,26
+10 more notes,Sonnet 4,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,Gemini 2.5 Pro,kept by our rule,theirs,b,0.1953,0.0859,0.3047,128
+10 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.25,16
+10 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,Gemini 2.5 Pro,all,theirs,b,0.1894,0.0833,0.2955,132
+10 more notes,Gemini 2.5 Pro,all,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,Gemini 2.5 Pro,all,theirs,-c,-0.4737,-0.7368,-0.2105,19
+10 more notes,Gemini 2.5 Pro,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.1176,-0.1765,0.4118,17
+10 more notes,Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.2444,0.1222,0.3667,90
+10 more notes,Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.1154,-0.0385,0.2692,26
+10 more notes,Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,GLM-5,kept by our rule,theirs,b,0.2422,0.1328,0.3439,128
+10 more notes,GLM-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,GLM-5,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+10 more notes,GLM-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,GLM-5,all,theirs,b,0.2348,0.1288,0.3409,132
+10 more notes,GLM-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,GLM-5,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+10 more notes,GLM-5,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,GLM-5,all,theirs,"past, later note hidden",0.0588,-0.2941,0.4118,17
+10 more notes,GLM-5,all,theirs,"nothing holds, note hidden",0.3222,0.2,0.4444,90
+10 more notes,GLM-5,all,theirs,lapsed note beside it hidden,0.0769,-0.1154,0.2692,26
+10 more notes,GLM-5,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,Qwen3-235B,kept by our rule,theirs,b,0.2734,0.1719,0.375,128
+10 more notes,Qwen3-235B,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,Qwen3-235B,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+10 more notes,Qwen3-235B,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,Qwen3-235B,all,theirs,b,0.2652,0.1667,0.3712,132
+10 more notes,Qwen3-235B,all,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,Qwen3-235B,all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+10 more notes,Qwen3-235B,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,Qwen3-235B,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+10 more notes,Qwen3-235B,all,theirs,"nothing holds, note hidden",0.5,0.3778,0.6222,90
+10 more notes,Qwen3-235B,all,theirs,lapsed note beside it hidden,0.1154,0.0,0.2308,26
+10 more notes,Qwen3-235B,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+10 more notes,DeepSeek-V3,kept by our rule,theirs,b,0.1797,0.0781,0.2812,128
+10 more notes,DeepSeek-V3,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,DeepSeek-V3,kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+10 more notes,DeepSeek-V3,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,DeepSeek-V3,all,theirs,b,0.1818,0.0833,0.2803,132
+10 more notes,DeepSeek-V3,all,theirs,-c1,-0.5,-1.0,0.0,4
+10 more notes,DeepSeek-V3,all,theirs,-c,-0.3684,-0.6316,-0.1053,19
+10 more notes,DeepSeek-V3,all,theirs,-c0,-0.3333,-1.0,0.0,3
+10 more notes,DeepSeek-V3,all,theirs,"past, later note hidden",0.3529,0.0,0.6471,17
+10 more notes,DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.3889,0.2667,0.5111,90
+10 more notes,DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.0385,-0.1538,0.2308,26
+10 more notes,DeepSeek-V3,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+10 more notes,Qwen2.5-72B,kept by our rule,theirs,b,0.3125,0.2031,0.4141,128
+10 more notes,Qwen2.5-72B,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,Qwen2.5-72B,kept by our rule,theirs,-c,-0.5,-0.75,-0.25,16
+10 more notes,Qwen2.5-72B,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+10 more notes,Qwen2.5-72B,all,theirs,b,0.3106,0.2121,0.4167,132
+10 more notes,Qwen2.5-72B,all,theirs,-c1,-0.25,-0.75,0.0,4
+10 more notes,Qwen2.5-72B,all,theirs,-c,-0.4211,-0.6316,-0.2105,19
+10 more notes,Qwen2.5-72B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+10 more notes,Qwen2.5-72B,all,theirs,"past, later note hidden",0.1765,-0.1765,0.5294,17
+10 more notes,Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.3444,0.2333,0.4556,90
+10 more notes,Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4615,26
+10 more notes,Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+30 more notes,GPT-4o mini,kept by our rule,theirs,b,0.2266,0.1172,0.3359,128
+30 more notes,GPT-4o mini,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,GPT-4o mini,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+30 more notes,GPT-4o mini,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+30 more notes,GPT-4o mini,all,theirs,b,0.2273,0.1212,0.3333,132
+30 more notes,GPT-4o mini,all,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,GPT-4o mini,all,theirs,-c,-0.5263,-0.7895,-0.2105,19
+30 more notes,GPT-4o mini,all,theirs,-c0,0.3333,0.0,1.0,3
+30 more notes,GPT-4o mini,all,theirs,"past, later note hidden",0.1765,0.0,0.3529,17
+30 more notes,GPT-4o mini,all,theirs,"nothing holds, note hidden",0.0667,-0.0556,0.1889,90
+30 more notes,GPT-4o mini,all,theirs,lapsed note beside it hidden,0.1923,0.0385,0.3462,26
+30 more notes,GPT-4o mini,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+30 more notes,GPT-4o,kept by our rule,theirs,b,0.2109,0.1016,0.3203,128
+30 more notes,GPT-4o,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,GPT-4o,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+30 more notes,GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+30 more notes,GPT-4o,all,theirs,b,0.2121,0.1061,0.3182,132
+30 more notes,GPT-4o,all,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,GPT-4o,all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+30 more notes,GPT-4o,all,theirs,-c0,0.0,-1.0,1.0,3
+30 more notes,GPT-4o,all,theirs,"past, later note hidden",0.1765,0.0,0.3529,17
+30 more notes,GPT-4o,all,theirs,"nothing holds, note hidden",0.0889,-0.0444,0.2222,90
+30 more notes,GPT-4o,all,theirs,lapsed note beside it hidden,0.2308,0.0769,0.3846,26
+30 more notes,GPT-4o,all,theirs,"lapsed, needed note hidden",-1.0,-1.0,-1.0,2
+30 more notes,Claude (Opus),kept by our rule,theirs,b,0.1719,0.0781,0.2656,128
+30 more notes,Claude (Opus),kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,Claude (Opus),kept by our rule,theirs,-c,-0.5,-0.75,-0.25,16
+30 more notes,Claude (Opus),kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+30 more notes,Claude (Opus),all,theirs,b,0.1667,0.0758,0.2576,132
+30 more notes,Claude (Opus),all,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,Claude (Opus),all,theirs,-c,-0.4211,-0.6316,-0.2105,19
+30 more notes,Claude (Opus),all,theirs,-c0,-0.3333,-1.0,0.0,3
+30 more notes,Claude (Opus),all,theirs,"past, later note hidden",0.2353,0.0588,0.4706,17
+30 more notes,Claude (Opus),all,theirs,"nothing holds, note hidden",0.1111,-0.0333,0.2556,90
+30 more notes,Claude (Opus),all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4615,26
+30 more notes,Claude (Opus),all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+30 more notes,Sonnet 4,kept by our rule,theirs,b,0.1641,0.0703,0.2578,128
+30 more notes,Sonnet 4,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+30 more notes,Sonnet 4,kept by our rule,theirs,-c,-0.3125,-0.5625,-0.125,16
+30 more notes,Sonnet 4,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+30 more notes,Sonnet 4,all,theirs,b,0.1667,0.0758,0.2576,132
+30 more notes,Sonnet 4,all,theirs,-c1,-0.25,-0.75,0.0,4
+30 more notes,Sonnet 4,all,theirs,-c,-0.3158,-0.5263,-0.1053,19
+30 more notes,Sonnet 4,all,theirs,-c0,-0.3333,-1.0,0.0,3
+30 more notes,Sonnet 4,all,theirs,"past, later note hidden",0.2941,0.1176,0.5294,17
+30 more notes,Sonnet 4,all,theirs,"nothing holds, note hidden",0.2667,0.1222,0.4,90
+30 more notes,Sonnet 4,all,theirs,lapsed note beside it hidden,0.1154,-0.0385,0.2692,26
+30 more notes,Sonnet 4,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+30 more notes,Gemini 2.5 Pro,kept by our rule,theirs,b,0.1719,0.0703,0.2734,128
+30 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.375,-0.6875,-0.0625,16
+30 more notes,Gemini 2.5 Pro,kept by our rule,theirs,-c0,0.0,-1.0,1.0,2
+30 more notes,Gemini 2.5 Pro,all,theirs,b,0.1742,0.0758,0.2727,132
+30 more notes,Gemini 2.5 Pro,all,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,Gemini 2.5 Pro,all,theirs,-c,-0.3158,-0.5789,-0.0526,19
+30 more notes,Gemini 2.5 Pro,all,theirs,-c0,0.0,-1.0,1.0,3
+30 more notes,Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+30 more notes,Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.1889,0.0778,0.3111,90
+30 more notes,Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.1154,0.0,0.2308,26
+30 more notes,Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+30 more notes,Qwen3-235B,kept by our rule,theirs,b,0.2188,0.1094,0.3281,128
+30 more notes,Qwen3-235B,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+30 more notes,Qwen3-235B,kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+30 more notes,Qwen3-235B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+30 more notes,Qwen3-235B,all,theirs,b,0.2197,0.1136,0.3258,132
+30 more notes,Qwen3-235B,all,theirs,-c1,-0.25,-0.75,0.0,4
+30 more notes,Qwen3-235B,all,theirs,-c,-0.4211,-0.6316,-0.2105,19
+30 more notes,Qwen3-235B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+30 more notes,Qwen3-235B,all,theirs,"past, later note hidden",0.1176,-0.1176,0.3529,17
+30 more notes,Qwen3-235B,all,theirs,"nothing holds, note hidden",0.1333,0.0111,0.2444,90
+30 more notes,Qwen3-235B,all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+30 more notes,Qwen3-235B,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+30 more notes,DeepSeek-V3,kept by our rule,theirs,b,0.125,0.0234,0.2266,128
+30 more notes,DeepSeek-V3,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,DeepSeek-V3,kept by our rule,theirs,-c,-0.375,-0.625,-0.125,16
+30 more notes,DeepSeek-V3,kept by our rule,theirs,-c0,0.0,-1.0,1.0,2
+30 more notes,DeepSeek-V3,all,theirs,b,0.1212,0.0225,0.2273,132
+30 more notes,DeepSeek-V3,all,theirs,-c1,-0.5,-1.0,0.0,4
+30 more notes,DeepSeek-V3,all,theirs,-c,-0.4211,-0.6316,-0.2105,19
+30 more notes,DeepSeek-V3,all,theirs,-c0,0.0,-1.0,1.0,3
+30 more notes,DeepSeek-V3,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+30 more notes,DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.2111,0.0778,0.3444,90
+30 more notes,DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.1154,-0.0769,0.3077,26
+30 more notes,DeepSeek-V3,all,theirs,"lapsed, needed note hidden",-1.0,-1.0,-1.0,2
+30 more notes,Qwen2.5-72B,kept by our rule,theirs,b,0.1406,0.0312,0.25,128
+30 more notes,Qwen2.5-72B,kept by our rule,theirs,-c1,0.0,0.0,0.0,4
+30 more notes,Qwen2.5-72B,kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+30 more notes,Qwen2.5-72B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+30 more notes,Qwen2.5-72B,all,theirs,b,0.1364,0.0303,0.2424,132
+30 more notes,Qwen2.5-72B,all,theirs,-c1,0.0,0.0,0.0,4
+30 more notes,Qwen2.5-72B,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+30 more notes,Qwen2.5-72B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+30 more notes,Qwen2.5-72B,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+30 more notes,Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.0889,-0.0222,0.2,90
+30 more notes,Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2692,0.0385,0.5,26
+30 more notes,Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",-1.0,-1.0,-1.0,2
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,theirs,b,0.2266,0.1406,0.3203,128
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,b,0.2273,0.1364,0.3182,132
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,"nothing holds, note hidden",0.3,0.2,0.4,90
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+"5 more notes, keyword rule",GPT-4o mini,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",GPT-4o,kept by our rule,theirs,b,0.2344,0.1406,0.3281,128
+"5 more notes, keyword rule",GPT-4o,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-4o,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+"5 more notes, keyword rule",GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",GPT-4o,all,theirs,b,0.2348,0.1439,0.3258,132
+"5 more notes, keyword rule",GPT-4o,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-4o,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"5 more notes, keyword rule",GPT-4o,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"5 more notes, keyword rule",GPT-4o,all,theirs,"past, later note hidden",0.1176,-0.2353,0.4118,17
+"5 more notes, keyword rule",GPT-4o,all,theirs,"nothing holds, note hidden",0.2889,0.1889,0.3889,90
+"5 more notes, keyword rule",GPT-4o,all,theirs,lapsed note beside it hidden,0.2308,0.0385,0.4231,26
+"5 more notes, keyword rule",GPT-4o,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",GPT-5,kept by our rule,theirs,b,0.3047,0.2188,0.3906,128
+"5 more notes, keyword rule",GPT-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-5,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"5 more notes, keyword rule",GPT-5,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"5 more notes, keyword rule",GPT-5,all,theirs,b,0.2955,0.2121,0.3788,132
+"5 more notes, keyword rule",GPT-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-5,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"5 more notes, keyword rule",GPT-5,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"5 more notes, keyword rule",GPT-5,all,theirs,"past, later note hidden",0.0,-0.2353,0.2353,17
+"5 more notes, keyword rule",GPT-5,all,theirs,"nothing holds, note hidden",0.3,0.1889,0.4111,90
+"5 more notes, keyword rule",GPT-5,all,theirs,lapsed note beside it hidden,0.1538,0.0385,0.3077,26
+"5 more notes, keyword rule",GPT-5,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,theirs,b,0.2109,0.125,0.2969,128
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Claude (Opus),all,theirs,b,0.197,0.1136,0.2803,132
+"5 more notes, keyword rule",Claude (Opus),all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Claude (Opus),all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+"5 more notes, keyword rule",Claude (Opus),all,theirs,-c0,-0.3333,-1.0,0.0,3
+"5 more notes, keyword rule",Claude (Opus),all,theirs,"past, later note hidden",0.1765,-0.1765,0.5294,17
+"5 more notes, keyword rule",Claude (Opus),all,theirs,"nothing holds, note hidden",0.2889,0.1889,0.4,90
+"5 more notes, keyword rule",Claude (Opus),all,theirs,lapsed note beside it hidden,0.1538,0.0,0.3462,26
+"5 more notes, keyword rule",Claude (Opus),all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,theirs,b,0.2578,0.1641,0.3594,128
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,theirs,-c,-0.75,-0.9375,-0.5625,16
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",Sonnet 4,all,theirs,b,0.25,0.1591,0.3409,132
+"5 more notes, keyword rule",Sonnet 4,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Sonnet 4,all,theirs,-c,-0.6842,-0.8947,-0.4737,19
+"5 more notes, keyword rule",Sonnet 4,all,theirs,-c0,0.0,0.0,0.0,3
+"5 more notes, keyword rule",Sonnet 4,all,theirs,"past, later note hidden",0.2941,0.1176,0.5294,17
+"5 more notes, keyword rule",Sonnet 4,all,theirs,"nothing holds, note hidden",0.3222,0.2222,0.4333,90
+"5 more notes, keyword rule",Sonnet 4,all,theirs,lapsed note beside it hidden,0.1538,0.0385,0.3077,26
+"5 more notes, keyword rule",Sonnet 4,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,theirs,b,0.2891,0.1953,0.3828,128
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.6875,-0.875,-0.4375,16
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,b,0.2879,0.197,0.3788,132
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,-c,-0.5263,-0.7895,-0.2632,19
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.0588,-0.2353,0.3529,17
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.2778,0.1778,0.3778,90
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+"5 more notes, keyword rule",Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",GLM-5,kept by our rule,theirs,b,0.2812,0.1953,0.3672,128
+"5 more notes, keyword rule",GLM-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GLM-5,kept by our rule,theirs,-c,-0.75,-0.9375,-0.5,16
+"5 more notes, keyword rule",GLM-5,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"5 more notes, keyword rule",GLM-5,all,theirs,b,0.2652,0.1818,0.3561,132
+"5 more notes, keyword rule",GLM-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GLM-5,all,theirs,-c,-0.6316,-0.8421,-0.4211,19
+"5 more notes, keyword rule",GLM-5,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"5 more notes, keyword rule",GLM-5,all,theirs,"past, later note hidden",-0.1176,-0.3529,0.1176,17
+"5 more notes, keyword rule",GLM-5,all,theirs,"nothing holds, note hidden",0.4222,0.3111,0.5333,90
+"5 more notes, keyword rule",GLM-5,all,theirs,lapsed note beside it hidden,0.1538,0.0,0.3462,26
+"5 more notes, keyword rule",GLM-5,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,theirs,b,0.2734,0.1875,0.3594,128
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,b,0.2652,0.1818,0.3485,132
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,"past, later note hidden",0.3529,0.1176,0.5882,17
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,"nothing holds, note hidden",0.3667,0.2556,0.4778,90
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4615,26
+"5 more notes, keyword rule",Qwen3-235B,all,theirs,"lapsed, needed note hidden",0.0,-1.0,1.0,2
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,theirs,b,0.2812,0.1953,0.3672,128
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,b,0.2727,0.1818,0.3561,132
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.3333,0.2222,0.4444,90
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.1923,0.0,0.3846,26
+"5 more notes, keyword rule",DeepSeek-V3,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,theirs,b,0.3203,0.2266,0.4219,128
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,theirs,-c,-0.4375,-0.6875,-0.1875,16
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,theirs,-c0,-1.0,-1.0,-1.0,2
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,b,0.3106,0.2197,0.4015,132
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,-c,-0.4211,-0.6316,-0.2105,19
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,"past, later note hidden",0.2941,0.0,0.5294,17
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.2556,0.1556,0.3667,90
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2692,0.0769,0.4615,26
+"5 more notes, keyword rule",Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",0.0,-1.0,1.0,2
+yes/no and keyword rule,GPT-4o mini,kept by our rule,theirs,b,0.1797,0.0703,0.2891,128
+yes/no and keyword rule,GPT-4o mini,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,GPT-4o mini,kept by our rule,theirs,-c,-0.0625,-0.25,0.125,16
+yes/no and keyword rule,GPT-4o mini,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-4o mini,all,theirs,b,0.1742,0.0682,0.2803,132
+yes/no and keyword rule,GPT-4o mini,all,theirs,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,GPT-4o mini,all,theirs,-c,-0.1053,-0.3158,0.1053,19
+yes/no and keyword rule,GPT-4o mini,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,GPT-4o mini,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+yes/no and keyword rule,GPT-4o mini,all,theirs,"nothing holds, note hidden",0.0667,-0.0333,0.1778,90
+yes/no and keyword rule,GPT-4o mini,all,theirs,lapsed note beside it hidden,0.0769,0.0,0.1923,26
+yes/no and keyword rule,GPT-4o mini,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-4o,kept by our rule,theirs,b,0.2031,0.0938,0.3203,128
+yes/no and keyword rule,GPT-4o,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,GPT-4o,kept by our rule,theirs,-c,-0.0625,-0.25,0.125,16
+yes/no and keyword rule,GPT-4o,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-4o,all,theirs,b,0.197,0.0909,0.303,132
+yes/no and keyword rule,GPT-4o,all,theirs,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,GPT-4o,all,theirs,-c,-0.1053,-0.3158,0.1053,19
+yes/no and keyword rule,GPT-4o,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,GPT-4o,all,theirs,"past, later note hidden",0.1176,-0.1765,0.4118,17
+yes/no and keyword rule,GPT-4o,all,theirs,"nothing holds, note hidden",0.0444,-0.0667,0.1556,90
+yes/no and keyword rule,GPT-4o,all,theirs,lapsed note beside it hidden,0.0769,0.0,0.1923,26
+yes/no and keyword rule,GPT-4o,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-5,kept by our rule,theirs,b,0.1562,0.0547,0.2578,128
+yes/no and keyword rule,GPT-5,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,GPT-5,kept by our rule,theirs,-c,-0.25,-0.5625,0.0625,16
+yes/no and keyword rule,GPT-5,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-5,all,theirs,b,0.1591,0.0606,0.2576,132
+yes/no and keyword rule,GPT-5,all,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,GPT-5,all,theirs,-c,-0.3158,-0.5789,0.0,19
+yes/no and keyword rule,GPT-5,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,GPT-5,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+yes/no and keyword rule,GPT-5,all,theirs,"nothing holds, note hidden",0.2444,0.0889,0.4,90
+yes/no and keyword rule,GPT-5,all,theirs,lapsed note beside it hidden,0.0385,-0.0769,0.1923,26
+yes/no and keyword rule,GPT-5,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+yes/no and keyword rule,Claude (Opus),kept by our rule,theirs,b,0.1484,0.0469,0.25,128
+yes/no and keyword rule,Claude (Opus),kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Claude (Opus),kept by our rule,theirs,-c,-0.1875,-0.4375,0.0625,16
+yes/no and keyword rule,Claude (Opus),kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Claude (Opus),all,theirs,b,0.1364,0.0379,0.2348,132
+yes/no and keyword rule,Claude (Opus),all,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Claude (Opus),all,theirs,-c,-0.2632,-0.5263,0.0,19
+yes/no and keyword rule,Claude (Opus),all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,Claude (Opus),all,theirs,"past, later note hidden",-0.1176,-0.4118,0.1765,17
+yes/no and keyword rule,Claude (Opus),all,theirs,"nothing holds, note hidden",0.0667,-0.0667,0.2,90
+yes/no and keyword rule,Claude (Opus),all,theirs,lapsed note beside it hidden,0.2692,0.1154,0.4615,26
+yes/no and keyword rule,Claude (Opus),all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+yes/no and keyword rule,Sonnet 4,kept by our rule,theirs,b,0.1094,0.0078,0.2109,128
+yes/no and keyword rule,Sonnet 4,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,Sonnet 4,kept by our rule,theirs,-c,-0.3125,-0.5625,0.0,16
+yes/no and keyword rule,Sonnet 4,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+yes/no and keyword rule,Sonnet 4,all,theirs,b,0.1061,0.0076,0.2045,132
+yes/no and keyword rule,Sonnet 4,all,theirs,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,Sonnet 4,all,theirs,-c,-0.3684,-0.6316,-0.1053,19
+yes/no and keyword rule,Sonnet 4,all,theirs,-c0,-0.3333,-1.0,0.0,3
+yes/no and keyword rule,Sonnet 4,all,theirs,"past, later note hidden",0.1765,-0.0588,0.4118,17
+yes/no and keyword rule,Sonnet 4,all,theirs,"nothing holds, note hidden",0.1667,0.0222,0.3111,90
+yes/no and keyword rule,Sonnet 4,all,theirs,lapsed note beside it hidden,0.0385,-0.1154,0.1923,26
+yes/no and keyword rule,Sonnet 4,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,theirs,b,0.1641,0.0625,0.2656,128
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.4375,-0.75,-0.0625,16
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,b,0.1591,0.0606,0.2576,132
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,-c,-0.4737,-0.7368,-0.1579,19
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.2353,0.0588,0.4706,17
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.1889,0.0444,0.3333,90
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,0.0385,0.0,0.1154,26
+yes/no and keyword rule,Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+yes/no and keyword rule,GLM-5,kept by our rule,theirs,b,0.1172,0.0156,0.2188,128
+yes/no and keyword rule,GLM-5,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,GLM-5,kept by our rule,theirs,-c,-0.5,-0.8125,-0.125,16
+yes/no and keyword rule,GLM-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+yes/no and keyword rule,GLM-5,all,theirs,b,0.1212,0.0227,0.2197,132
+yes/no and keyword rule,GLM-5,all,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,GLM-5,all,theirs,-c,-0.5263,-0.7895,-0.2105,19
+yes/no and keyword rule,GLM-5,all,theirs,-c0,-0.3333,-1.0,0.0,3
+yes/no and keyword rule,GLM-5,all,theirs,"past, later note hidden",0.0588,-0.1765,0.2941,17
+yes/no and keyword rule,GLM-5,all,theirs,"nothing holds, note hidden",0.1889,0.0222,0.3444,90
+yes/no and keyword rule,GLM-5,all,theirs,lapsed note beside it hidden,0.0,0.0,0.0,26
+yes/no and keyword rule,GLM-5,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+yes/no and keyword rule,Qwen3-235B,kept by our rule,theirs,b,0.2109,0.1016,0.3125,128
+yes/no and keyword rule,Qwen3-235B,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,Qwen3-235B,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.25,16
+yes/no and keyword rule,Qwen3-235B,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Qwen3-235B,all,theirs,b,0.2045,0.1061,0.303,132
+yes/no and keyword rule,Qwen3-235B,all,theirs,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,Qwen3-235B,all,theirs,-c,-0.5789,-0.8421,-0.3158,19
+yes/no and keyword rule,Qwen3-235B,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,Qwen3-235B,all,theirs,"past, later note hidden",0.0588,-0.1176,0.2353,17
+yes/no and keyword rule,Qwen3-235B,all,theirs,"nothing holds, note hidden",0.1,-0.0333,0.2333,90
+yes/no and keyword rule,Qwen3-235B,all,theirs,lapsed note beside it hidden,0.1154,-0.1154,0.3462,26
+yes/no and keyword rule,Qwen3-235B,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,theirs,b,0.1719,0.0625,0.2812,128
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,theirs,-c,-0.25,-0.5625,0.0625,16
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,DeepSeek-V3,all,theirs,b,0.1742,0.0682,0.2803,132
+yes/no and keyword rule,DeepSeek-V3,all,theirs,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,DeepSeek-V3,all,theirs,-c,-0.3158,-0.5789,0.0,19
+yes/no and keyword rule,DeepSeek-V3,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,DeepSeek-V3,all,theirs,"past, later note hidden",0.0588,-0.1765,0.2941,17
+yes/no and keyword rule,DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.0222,-0.1,0.1444,90
+yes/no and keyword rule,DeepSeek-V3,all,theirs,lapsed note beside it hidden,0.0385,-0.1538,0.2308,26
+yes/no and keyword rule,DeepSeek-V3,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,theirs,b,0.3281,0.2266,0.4297,128
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,theirs,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,b,0.3258,0.2273,0.4242,132
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,-c,-0.4737,-0.7368,-0.2105,19
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,-c0,0.0,0.0,0.0,3
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,"past, later note hidden",0.0588,-0.1176,0.2353,17
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,"nothing holds, note hidden",-0.0222,-0.1333,0.0781,90
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,lapsed note beside it hidden,0.2308,0.0,0.4615,26
+yes/no and keyword rule,Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,kept by our rule,theirs,b,0.1875,0.0859,0.2891,128
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,b,0.197,0.0985,0.303,132
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,-c1,-0.25,-0.75,0.0,4
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,-c,-0.6316,-0.8421,-0.4211,19
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,"nothing holds, note hidden",0.4556,0.3553,0.5556,90
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,lapsed note beside it hidden,0.0769,-0.1154,0.2692,26
+"30 more notes, days and end tags only in the list of D",GPT-4o mini,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GPT-4o,kept by our rule,theirs,b,0.1719,0.0703,0.2734,128
+"30 more notes, days and end tags only in the list of D",GPT-4o,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"30 more notes, days and end tags only in the list of D",GPT-4o,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"30 more notes, days and end tags only in the list of D",GPT-4o,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,b,0.1818,0.0833,0.2803,132
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,-c1,-0.25,-0.75,0.0,4
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,-c,-0.6316,-0.8421,-0.4211,19
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,"past, later note hidden",0.1765,-0.1176,0.4706,17
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,"nothing holds, note hidden",0.4778,0.3778,0.5778,90
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,lapsed note beside it hidden,0.1154,-0.1154,0.3462,26
+"30 more notes, days and end tags only in the list of D",GPT-4o,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GPT-5,kept by our rule,theirs,b,0.2344,0.1484,0.3281,128
+"30 more notes, days and end tags only in the list of D",GPT-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"30 more notes, days and end tags only in the list of D",GPT-5,kept by our rule,theirs,-c,-0.75,-0.9375,-0.5625,16
+"30 more notes, days and end tags only in the list of D",GPT-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,b,0.2348,0.1439,0.3258,132
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,-c,-0.6316,-0.8421,-0.4211,19
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,"past, later note hidden",0.3529,0.1176,0.5882,17
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,"nothing holds, note hidden",0.5222,0.4222,0.6222,90
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,lapsed note beside it hidden,-0.1154,-0.3462,0.1154,26
+"30 more notes, days and end tags only in the list of D",GPT-5,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Claude (Opus),kept by our rule,theirs,b,0.2188,0.125,0.3125,128
+"30 more notes, days and end tags only in the list of D",Claude (Opus),kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+"30 more notes, days and end tags only in the list of D",Claude (Opus),kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"30 more notes, days and end tags only in the list of D",Claude (Opus),kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,b,0.2197,0.1212,0.3182,132
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,-c1,-0.75,-1.0,-0.25,4
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,-c,-0.5263,-0.7368,-0.3158,19
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,"past, later note hidden",0.2941,0.0,0.5882,17
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,"nothing holds, note hidden",0.6556,0.5556,0.7556,90
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,lapsed note beside it hidden,-0.0769,-0.2692,0.1154,26
+"30 more notes, days and end tags only in the list of D",Claude (Opus),all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Sonnet 4,kept by our rule,theirs,b,0.2578,0.1562,0.3594,128
+"30 more notes, days and end tags only in the list of D",Sonnet 4,kept by our rule,theirs,-c1,-0.75,-1.0,-0.25,4
+"30 more notes, days and end tags only in the list of D",Sonnet 4,kept by our rule,theirs,-c,-0.25,-0.5,0.0,16
+"30 more notes, days and end tags only in the list of D",Sonnet 4,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,b,0.2576,0.1591,0.3561,132
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,-c1,-0.75,-1.0,-0.25,4
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,-c,-0.2632,-0.5263,-0.0526,19
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,"nothing holds, note hidden",0.6111,0.5111,0.7111,90
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,lapsed note beside it hidden,0.0385,-0.2308,0.3077,26
+"30 more notes, days and end tags only in the list of D",Sonnet 4,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,kept by our rule,theirs,b,0.25,0.1562,0.3438,128
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,b,0.25,0.1591,0.3409,132
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,-c1,-0.5,-1.0,0.0,4
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,-c,-0.4737,-0.6842,-0.2632,19
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,-c0,0.0,-1.0,1.0,3
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,"past, later note hidden",0.0588,-0.1765,0.2941,17
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,"nothing holds, note hidden",0.5556,0.4556,0.6556,90
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,lapsed note beside it hidden,-0.0769,-0.3077,0.1538,26
+"30 more notes, days and end tags only in the list of D",Gemini 2.5 Pro,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GLM-5,kept by our rule,theirs,b,0.2812,0.1719,0.3906,128
+"30 more notes, days and end tags only in the list of D",GLM-5,kept by our rule,theirs,-c1,-0.5,-1.0,0.0,4
+"30 more notes, days and end tags only in the list of D",GLM-5,kept by our rule,theirs,-c,-0.75,-0.9375,-0.5,16
+"30 more notes, days and end tags only in the list of D",GLM-5,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,b,0.2803,0.1818,0.3864,132
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,-c1,-0.5,-1.0,0.0,4
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,-c,-0.6316,-0.8421,-0.4211,19
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,"past, later note hidden",0.0588,-0.1176,0.2353,17
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,"nothing holds, note hidden",0.5556,0.4444,0.6667,90
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,lapsed note beside it hidden,0.0,-0.2308,0.2308,26
+"30 more notes, days and end tags only in the list of D",GLM-5,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,kept by our rule,theirs,b,0.1562,0.0469,0.2656,128
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,kept by our rule,theirs,-c1,0.0,-0.75,0.75,4
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,kept by our rule,theirs,-c,-0.625,-0.875,-0.375,16
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,b,0.1591,0.0455,0.2652,132
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,-c1,0.0,-0.75,0.75,4
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,-c,-0.6316,-0.8421,-0.4211,19
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,"past, later note hidden",0.2353,0.0,0.4706,17
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,"nothing holds, note hidden",0.5,0.3889,0.6111,90
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,lapsed note beside it hidden,0.1923,-0.0385,0.3846,26
+"30 more notes, days and end tags only in the list of D",Qwen3-235B,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,kept by our rule,theirs,b,0.0859,-0.0156,0.1875,128
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,kept by our rule,theirs,-c1,-0.25,-0.75,0.0,4
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,b,0.0833,-0.0152,0.1818,132
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,-c1,-0.25,-0.75,0.0,4
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,-c0,-0.3333,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,"past, later note hidden",0.1176,-0.1176,0.3529,17
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,"nothing holds, note hidden",0.4778,0.3667,0.5889,90
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,lapsed note beside it hidden,-0.1923,-0.4615,0.0769,26
+"30 more notes, days and end tags only in the list of D",DeepSeek-V3,all,theirs,"lapsed, needed note hidden",-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,kept by our rule,theirs,b,0.125,0.0234,0.2266,128
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,kept by our rule,theirs,-c1,0.0,-0.75,0.75,4
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,kept by our rule,theirs,-c,-0.5625,-0.8125,-0.3125,16
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,kept by our rule,theirs,-c0,-0.5,-1.0,0.0,2
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,b,0.1288,0.0303,0.2348,132
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,-c1,0.0,-0.75,0.75,4
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,-c,-0.5789,-0.7895,-0.3684,19
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,-c0,-0.6667,-1.0,0.0,3
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,"past, later note hidden",0.0588,-0.2353,0.3529,17
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,"nothing holds, note hidden",0.4222,0.3222,0.5333,90
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,lapsed note beside it hidden,-0.0769,-0.3077,0.1538,26
+"30 more notes, days and end tags only in the list of D",Qwen2.5-72B,all,theirs,"lapsed, needed note hidden",0.0,0.0,0.0,2
+"10 more notes, three judges",GPT-4o mini,kept by our rule,our value match,b,0.2422,0.1406,0.3438,128
+"10 more notes, three judges",GPT-4o mini,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GPT-4o mini,kept by our rule,our value match,-c,-0.5,-0.75,-0.25,16
+"10 more notes, three judges",GPT-4o mini,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",GPT-4o,kept by our rule,our value match,b,0.2422,0.1406,0.3438,128
+"10 more notes, three judges",GPT-4o,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GPT-4o,kept by our rule,our value match,-c,-0.5,-0.75,-0.25,16
+"10 more notes, three judges",GPT-4o,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",GPT-5,kept by our rule,our value match,b,0.0938,0.0078,0.1797,128
+"10 more notes, three judges",GPT-5,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",GPT-5,kept by our rule,our value match,-c,-0.625,-0.875,-0.375,16
+"10 more notes, three judges",GPT-5,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",Claude (Opus),kept by our rule,our value match,b,0.2422,0.1406,0.3438,128
+"10 more notes, three judges",Claude (Opus),kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Claude (Opus),kept by our rule,our value match,-c,-0.6875,-0.875,-0.4375,16
+"10 more notes, three judges",Claude (Opus),kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",Sonnet 4,kept by our rule,our value match,b,0.1953,0.0859,0.3047,128
+"10 more notes, three judges",Sonnet 4,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Sonnet 4,kept by our rule,our value match,-c,-0.8125,-1.0,-0.5,16
+"10 more notes, three judges",Sonnet 4,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,our value match,b,0.2266,0.125,0.3281,128
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,our value match,-c,-0.8125,-1.0,-0.625,16
+"10 more notes, three judges",Gemini 2.5 Pro,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+"10 more notes, three judges",GLM-5,kept by our rule,our value match,b,0.2656,0.1562,0.375,128
+"10 more notes, three judges",GLM-5,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",GLM-5,kept by our rule,our value match,-c,-0.4375,-0.6875,-0.125,16
+"10 more notes, three judges",GLM-5,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+"10 more notes, three judges",Qwen3-235B,kept by our rule,our value match,b,0.2266,0.125,0.3281,128
+"10 more notes, three judges",Qwen3-235B,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",Qwen3-235B,kept by our rule,our value match,-c,-0.625,-0.875,-0.375,16
+"10 more notes, three judges",Qwen3-235B,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,our value match,b,0.1484,0.0547,0.2422,128
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,our value match,-c,-0.5625,-0.8125,-0.25,16
+"10 more notes, three judges",DeepSeek-V3,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,our value match,b,0.2422,0.1328,0.3516,128
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,our value match,-c,-0.4375,-0.75,-0.125,16
+"10 more notes, three judges",Qwen2.5-72B,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,our value match,b,0.2344,0.1484,0.3203,128
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,our value match,-c,-0.6875,-0.875,-0.4375,16
+"5 more notes, keyword rule",GPT-4o mini,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",GPT-4o,kept by our rule,our value match,b,0.2422,0.1562,0.3281,128
+"5 more notes, keyword rule",GPT-4o,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-4o,kept by our rule,our value match,-c,-0.6875,-0.875,-0.4375,16
+"5 more notes, keyword rule",GPT-4o,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",GPT-5,kept by our rule,our value match,b,0.3125,0.2344,0.3906,128
+"5 more notes, keyword rule",GPT-5,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GPT-5,kept by our rule,our value match,-c,-0.625,-0.875,-0.375,16
+"5 more notes, keyword rule",GPT-5,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,our value match,b,0.2109,0.125,0.2969,128
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,our value match,-c,-0.4375,-0.6875,-0.1875,16
+"5 more notes, keyword rule",Claude (Opus),kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,our value match,b,0.2734,0.1797,0.3672,128
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,our value match,-c,-0.75,-0.9375,-0.5,16
+"5 more notes, keyword rule",Sonnet 4,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,our value match,b,0.2812,0.1875,0.375,128
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,our value match,-c,-0.75,-0.9375,-0.5,16
+"5 more notes, keyword rule",Gemini 2.5 Pro,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",GLM-5,kept by our rule,our value match,b,0.2734,0.1875,0.3672,128
+"5 more notes, keyword rule",GLM-5,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",GLM-5,kept by our rule,our value match,-c,-0.875,-1.0,-0.6875,16
+"5 more notes, keyword rule",GLM-5,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,our value match,b,0.2734,0.1953,0.3594,128
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,our value match,-c,-0.6875,-0.875,-0.4375,16
+"5 more notes, keyword rule",Qwen3-235B,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,our value match,b,0.2734,0.1875,0.3594,128
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,our value match,-c,-0.5,-0.75,-0.25,16
+"5 more notes, keyword rule",DeepSeek-V3,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,our value match,b,0.2812,0.1875,0.375,128
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,our value match,-c,-0.3125,-0.5625,-0.125,16
+"5 more notes, keyword rule",Qwen2.5-72B,kept by our rule,our value match,-c0,-0.5,-1.0,0.0,2
+yes/no and keyword rule,GPT-4o mini,kept by our rule,our value match,b,0.1875,0.0703,0.3047,128
+yes/no and keyword rule,GPT-4o mini,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,GPT-4o mini,kept by our rule,our value match,-c,-0.125,-0.3125,0.0,16
+yes/no and keyword rule,GPT-4o mini,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-4o,kept by our rule,our value match,b,0.2109,0.1016,0.3203,128
+yes/no and keyword rule,GPT-4o,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,GPT-4o,kept by our rule,our value match,-c,-0.125,-0.3125,0.0,16
+yes/no and keyword rule,GPT-4o,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,GPT-5,kept by our rule,our value match,b,0.25,0.1406,0.3594,128
+yes/no and keyword rule,GPT-5,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,GPT-5,kept by our rule,our value match,-c,-0.375,-0.625,-0.125,16
+yes/no and keyword rule,GPT-5,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Claude (Opus),kept by our rule,our value match,b,0.2188,0.1172,0.3203,128
+yes/no and keyword rule,Claude (Opus),kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,Claude (Opus),kept by our rule,our value match,-c,-0.0625,-0.1875,0.0,16
+yes/no and keyword rule,Claude (Opus),kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Sonnet 4,kept by our rule,our value match,b,0.2344,0.125,0.3438,128
+yes/no and keyword rule,Sonnet 4,kept by our rule,our value match,-c1,-0.75,-1.0,-0.25,4
+yes/no and keyword rule,Sonnet 4,kept by our rule,our value match,-c,-0.5,-0.75,-0.25,16
+yes/no and keyword rule,Sonnet 4,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,our value match,b,0.2266,0.1094,0.3359,128
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,our value match,-c,-0.4375,-0.6875,-0.1875,16
+yes/no and keyword rule,Gemini 2.5 Pro,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,GLM-5,kept by our rule,our value match,b,0.1641,0.0547,0.2734,128
+yes/no and keyword rule,GLM-5,kept by our rule,our value match,-c1,-0.5,-1.0,0.0,4
+yes/no and keyword rule,GLM-5,kept by our rule,our value match,-c,-0.6875,-0.875,-0.4375,16
+yes/no and keyword rule,GLM-5,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Qwen3-235B,kept by our rule,our value match,b,0.25,0.1406,0.3594,128
+yes/no and keyword rule,Qwen3-235B,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,Qwen3-235B,kept by our rule,our value match,-c,-0.4375,-0.6875,-0.1875,16
+yes/no and keyword rule,Qwen3-235B,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,our value match,b,0.2188,0.1094,0.3281,128
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,our value match,-c1,-0.25,-0.75,0.0,4
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,our value match,-c,-0.25,-0.5,-0.0625,16
+yes/no and keyword rule,DeepSeek-V3,kept by our rule,our value match,-c0,0.0,0.0,0.0,2
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,our value match,b,0.3359,0.2266,0.4453,128
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,our value match,-c1,0.0,0.0,0.0,4
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,our value match,-c,-0.375,-0.6875,0.0,16
+yes/no and keyword rule,Qwen2.5-72B,kept by our rule,our value match,-c0,0.0,0.0,0.0,2

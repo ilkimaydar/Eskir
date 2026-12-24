@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eskir"
+version = "0.1.0"
+description = "whether an assistant should hide an old note at once or decide when a question comes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE*", "THIRD_PARTY*"]
+authors = [{name = "Ilkim Aydar"}]
+keywords = ["agent memory", "large language models", "temporal databases", "cost model", "outdated facts"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["scipy>=1.10", "matplotlib>=3.7", "pytest>=7", "hypothesis>=6"]
+
+[project.urls]
+Homepage = "https://github.com/ilkimaydar/Eskir"
+Repository = "https://github.com/ilkimaydar/Eskir"
+Demo = "https://huggingface.co/spaces/ilkimaydar/Eskir-demo"
+
+[tool.setuptools]
+packages = ["eskir"]

@@ -1,0 +1,28 @@
+{
+ "version": "1",
+ "note": "Closed list of kinds of personal facts (paper MEM). Examples are made up, so that they can stand in a prompt without touching a test set. several = can two different values hold for one person at the same time? new_value = what the arrival of a new value says about the old one.",
+ "kinds": [
+  {"id": "home",     "letter": "A", "name": "home or place",            "definition": "where a person lives or stays, or where a thing is kept",                                             "several": "no",  "new_value": "ends the old one",                     "example": "I live in Lyon -> I moved to Nice"},
+  {"id": "data",     "letter": "B", "name": "fixed personal data",      "definition": "name, birthday, age, height, origin, phone number, address of a person",                            "several": "no",  "new_value": "corrects the old one",                 "example": "her birthday is 3 May -> sorry, it is 5 May"},
+  {"id": "money",    "letter": "C", "name": "price or budget",          "definition": "a price, cost, budget, income or other sum of money",                                                 "several": "no",  "new_value": "ends the old one",                     "example": "the rent is 900 -> the rent went up to 950"},
+  {"id": "plan",     "letter": "D", "name": "plan, date or goal",       "definition": "when, where or how something planned will take place; a decision, deadline, goal or limit",           "several": "no",  "new_value": "ends the old one",                     "example": "the exam is on Monday -> the exam was moved to Friday"},
+  {"id": "routine",  "letter": "E", "name": "routine",                  "definition": "how often, at what time or how long something is done regularly",                                     "several": "no",  "new_value": "ends the old one",                     "example": "I swim twice a week -> I swim every day now"},
+  {"id": "total",    "letter": "F", "name": "running total or progress","definition": "how much, how many or how long so far, or whether something is done; it only grows",                  "several": "no",  "new_value": "passes the old one",                   "example": "I have read 40 pages -> I am on page 90"},
+  {"id": "level",    "letter": "G", "name": "count or level at present","definition": "how many there are or how high something is right now; it can go up and down",                       "several": "no",  "new_value": "ends the old one",                     "example": "we have six chairs -> we have four chairs left"},
+  {"id": "setting",  "letter": "H", "name": "setting or property",      "definition": "how a device, program, recipe, room or rule is set up; version, size, colour",                       "several": "no",  "new_value": "ends the old one",                     "example": "the oven is set to 180 -> I changed it to 200"},
+  {"id": "work",     "letter": "I", "name": "work or study",            "definition": "employer, position, school, course or membership of a person",                                        "several": "yes", "new_value": "may stand beside the old one",         "example": "I work at a bakery -> I started at a cafe"},
+  {"id": "relation", "letter": "J", "name": "person or relation",       "definition": "who is somebody's partner, friend, doctor, teacher or teammate; marital status",                     "several": "yes", "new_value": "may stand beside the old one",         "example": "my tutor is Ines -> Omar teaches me now"},
+  {"id": "liking",   "letter": "K", "name": "preference or thing used", "definition": "what a person likes, chooses, owns or uses: hobby, brand, diet, app, car, current project",           "several": "yes", "new_value": "may stand beside the old one",         "example": "I play chess -> I have taken up fencing"},
+  {"id": "event",    "letter": "L", "name": "result or event",          "definition": "one of a series, true for its own date: a score, record, measurement, purchase or trip",              "several": "yes", "new_value": "both stay true, only the latest changes","example": "I scored 71 in the quiz -> today I scored 84"}
+ ],
+ "rules_for_doubtful_cases": [
+  "Ask what the two notes give a value for, not what the sentence talks about.",
+  "A number: only grows and counts what was done so far -> F; can fall -> G; a sum of money -> C; belongs to one dated try or occasion -> L.",
+  "How long something has lasted -> F. How long something takes each time -> E. How long a planned event will last -> D.",
+  "Something that has not happened yet, or a target, limit or decision -> D, also if it is a time or a place. Money for a plan -> C.",
+  "Which thing a person has or uses -> K. How many of them -> G.",
+  "A record or a best value, a purchase, a visit, a reading of an instrument on a day -> L. A technical value that is measured again and again (speed, load, share) -> G.",
+  "A value that somebody or something sets (quota, limit of a program, amount in a recipe) -> H.",
+  "If two kinds fit, take the one that comes first in this order: C, D, L, F, G, E, H, I, J, K, A, B."
+ ]
+}

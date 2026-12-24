@@ -1,0 +1,45 @@
+{
+ "name": "Eskir",
+ "package": "eskir",
+ "summary": "whether an assistant should hide an old note at once or decide when a question comes",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "agent memory",
+  "large language models",
+  "temporal databases",
+  "cost model",
+  "outdated facts"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24"
+ ],
+ "dev": [
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6"
+ ],
+ "packages": [
+  "eskir"
+ ],
+ "package_data": {},
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Eskir",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Eskir-demo"
+ }
+}

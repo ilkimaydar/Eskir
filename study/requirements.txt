@@ -1,0 +1,6 @@
+# The versions that our runs on Google Colab wrote down (Python 3.13.18, December 2026); pytest and hypothesis as in our tests. They need Python 3.11 or newer.
+# Small run and tests:   pip install -r requirements.txt
+numpy==2.4.6
+scipy==1.16.3
+pytest==9.1.1
+hypothesis==6.170.17

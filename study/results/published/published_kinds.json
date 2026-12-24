@@ -1,0 +1,306 @@
+{
+ "longmemeval_banks": {
+  "HOBBIES_RECREATION": {
+   "facts": 844,
+   "switched off": 304,
+   "share off": 0.3602,
+   "interval": [
+    0.3156,
+    0.405
+   ],
+   "confidence of at least 0.95": 0.7322,
+   "meets an active fact of its slot": 0.404
+  },
+  "HEALTH_WELLBEING": {
+   "facts": 270,
+   "switched off": 115,
+   "share off": 0.4259,
+   "interval": [
+    0.3379,
+    0.5118
+   ],
+   "confidence of at least 0.95": 0.6889,
+   "meets an active fact of its slot": 0.4852
+  },
+  "PROJECTS_ENDEAVORS": {
+   "facts": 427,
+   "switched off": 157,
+   "share off": 0.3677,
+   "interval": [
+    0.2984,
+    0.4253
+   ],
+   "confidence of at least 0.95": 0.6745,
+   "meets an active fact of its slot": 0.3724
+  },
+  "PREFERENCES_HABITS": {
+   "facts": 316,
+   "switched off": 105,
+   "share off": 0.3323,
+   "interval": [
+    0.2441,
+    0.4075
+   ],
+   "confidence of at least 0.95": 0.5759,
+   "meets an active fact of its slot": 0.3354
+  },
+  "LOGISTICAL_CONTEXT": {
+   "facts": 137,
+   "switched off": 58,
+   "share off": 0.4234,
+   "interval": [
+    0.2903,
+    0.5044
+   ],
+   "confidence of at least 0.95": 0.6788,
+   "meets an active fact of its slot": 0.4453
+  },
+  "RELATIONAL_BONDS": {
+   "facts": 155,
+   "switched off": 68,
+   "share off": 0.4387,
+   "interval": [
+    0.2222,
+    0.5617
+   ],
+   "confidence of at least 0.95": 0.6839,
+   "meets an active fact of its slot": 0.5097
+  },
+  "OBLIGATIONS": {
+   "facts": 98,
+   "switched off": 45,
+   "share off": 0.4592,
+   "interval": [
+    0.2812,
+    0.6078
+   ],
+   "confidence of at least 0.95": 0.6735,
+   "meets an active fact of its slot": 0.4898
+  },
+  "FINANCIAL_MATERIAL": {
+   "facts": 58,
+   "switched off": 32,
+   "share off": 0.5517,
+   "interval": [
+    0.2857,
+    0.6346
+   ],
+   "confidence of at least 0.95": 0.7931,
+   "meets an active fact of its slot": 0.5
+  },
+  "IDENTITY_SELF_CONCEPT": {
+   "facts": 9,
+   "switched off": 5,
+   "share off": 0.5556,
+   "interval": [
+    0.0,
+    0.9
+   ],
+   "confidence of at least 0.95": 0.5556,
+   "meets an active fact of its slot": 0.5556
+  },
+  "INTELLECTUAL_INTERESTS": {
+   "facts": 245,
+   "switched off": 33,
+   "share off": 0.1347,
+   "interval": [
+    0.0812,
+    0.184
+   ],
+   "confidence of at least 0.95": 0.8286,
+   "meets an active fact of its slot": 0.1592
+  },
+  "OTHER": {
+   "facts": 1,
+   "switched off": 1,
+   "share off": 1.0,
+   "interval": [
+    0.0,
+    1.0
+   ],
+   "confidence of at least 0.95": 1.0,
+   "meets an active fact of its slot": 1.0
+  },
+  "ACCUMULATE (five categories)": {
+   "facts": 1523,
+   "switched off": 525,
+   "share off": 0.3447,
+   "interval": [
+    0.3007,
+    0.3866
+   ],
+   "confidence of at least 0.95": 0.7341,
+   "meets an active fact of its slot": 0.3907
+  },
+  "REPLACE (the other five)": {
+   "facts": 1036,
+   "switched off": 397,
+   "share off": 0.3832,
+   "interval": [
+    0.3387,
+    0.4229
+   ],
+   "confidence of at least 0.95": 0.6515,
+   "meets an active fact of its slot": 0.389
+  },
+  "difference, accumulate minus replace": [
+   -0.0385,
+   [
+    -0.0984,
+    0.0221
+   ]
+  ]
+ },
+ "longmemeval_s_banks": {
+  "HOBBIES_RECREATION": {
+   "facts": 7367,
+   "switched off": 2188,
+   "share off": 0.297,
+   "interval": [
+    0.2817,
+    0.3116
+   ],
+   "confidence of at least 0.95": 0.7219,
+   "meets an active fact of its slot": 0.3381
+  },
+  "HEALTH_WELLBEING": {
+   "facts": 2338,
+   "switched off": 859,
+   "share off": 0.3674,
+   "interval": [
+    0.3318,
+    0.4062
+   ],
+   "confidence of at least 0.95": 0.66,
+   "meets an active fact of its slot": 0.42
+  },
+  "PROJECTS_ENDEAVORS": {
+   "facts": 5195,
+   "switched off": 1510,
+   "share off": 0.2907,
+   "interval": [
+    0.2721,
+    0.3091
+   ],
+   "confidence of at least 0.95": 0.65,
+   "meets an active fact of its slot": 0.2976
+  },
+  "PREFERENCES_HABITS": {
+   "facts": 5796,
+   "switched off": 1350,
+   "share off": 0.2329,
+   "interval": [
+    0.2171,
+    0.2482
+   ],
+   "confidence of at least 0.95": 0.5719,
+   "meets an active fact of its slot": 0.2374
+  },
+  "LOGISTICAL_CONTEXT": {
+   "facts": 1376,
+   "switched off": 458,
+   "share off": 0.3328,
+   "interval": [
+    0.2935,
+    0.3711
+   ],
+   "confidence of at least 0.95": 0.7057,
+   "meets an active fact of its slot": 0.3379
+  },
+  "RELATIONAL_BONDS": {
+   "facts": 2660,
+   "switched off": 805,
+   "share off": 0.3026,
+   "interval": [
+    0.2736,
+    0.3321
+   ],
+   "confidence of at least 0.95": 0.7124,
+   "meets an active fact of its slot": 0.3571
+  },
+  "OBLIGATIONS": {
+   "facts": 1359,
+   "switched off": 414,
+   "share off": 0.3046,
+   "interval": [
+    0.2659,
+    0.3412
+   ],
+   "confidence of at least 0.95": 0.7152,
+   "meets an active fact of its slot": 0.2907
+  },
+  "FINANCIAL_MATERIAL": {
+   "facts": 1750,
+   "switched off": 747,
+   "share off": 0.4269,
+   "interval": [
+    0.3818,
+    0.4752
+   ],
+   "confidence of at least 0.95": 0.8331,
+   "meets an active fact of its slot": 0.4246
+  },
+  "IDENTITY_SELF_CONCEPT": {
+   "facts": 718,
+   "switched off": 307,
+   "share off": 0.4276,
+   "interval": [
+    0.3653,
+    0.4859
+   ],
+   "confidence of at least 0.95": 0.8552,
+   "meets an active fact of its slot": 0.4526
+  },
+  "INTELLECTUAL_INTERESTS": {
+   "facts": 2082,
+   "switched off": 247,
+   "share off": 0.1186,
+   "interval": [
+    0.1033,
+    0.1332
+   ],
+   "confidence of at least 0.95": 0.7099,
+   "meets an active fact of its slot": 0.1503
+  },
+  "OTHER": {
+   "facts": 825,
+   "switched off": 14,
+   "share off": 0.017,
+   "interval": [
+    0.0088,
+    0.0283
+   ],
+   "confidence of at least 0.95": 0.8691,
+   "meets an active fact of its slot": 0.0133
+  },
+  "ACCUMULATE (five categories)": {
+   "facts": 15165,
+   "switched off": 4406,
+   "share off": 0.2905,
+   "interval": [
+    0.2774,
+    0.3041
+   ],
+   "confidence of at least 0.95": 0.7153,
+   "meets an active fact of its slot": 0.3337
+  },
+  "REPLACE (the other five)": {
+   "facts": 15476,
+   "switched off": 4479,
+   "share off": 0.2894,
+   "interval": [
+    0.2772,
+    0.3015
+   ],
+   "confidence of at least 0.95": 0.6522,
+   "meets an active fact of its slot": 0.2924
+  },
+  "difference, accumulate minus replace": [
+   0.0011,
+   [
+    -0.0155,
+    0.0179
+   ]
+  ]
+ }
+}

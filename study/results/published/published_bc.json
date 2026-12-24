@@ -1,0 +1,82 @@
+{
+ "source": "github.com/mnemoverse/merge-accountability 7f575c1799",
+ "sha256": {
+  "invalidated": "d1e1c9dfdc3ca9a6999b8b9142d5d677883833ff89e5f371577ce975e1c5d350",
+  "store_both": "6ff5acf0e0e508484a97d9db8c6fb54529a060f6d89ca34e1e435ada4ecaaddf"
+ },
+ "order": "newer session first, older session last, both dated",
+ "b, their 61 current-value questions, their verdict": {
+  "value": 0.1803,
+  "ci": [
+   0.0984,
+   0.2787
+  ],
+  "n": 61
+ },
+ "b, our changed questions, their verdict": {
+  "value": 0.2,
+  "ci": [
+   0.1091,
+   0.3091
+  ],
+  "n": 55
+ },
+ "b, our changed questions, value match": {
+  "value": 0.2182,
+  "ci": [
+   0.1091,
+   0.3273
+  ],
+  "n": 55
+ },
+ "right with the newer session alone": {
+  "value": 0.9818,
+  "ci": [
+   0.9455,
+   1.0
+  ],
+  "n": 55
+ },
+ "both shown: answer gives the outdated value only": {
+  "value": 0.2,
+  "ci": [
+   0.1091,
+   0.3091
+  ],
+  "n": 55
+ },
+ "c, their look-back questions with an answer, their verdict": {
+  "value": 0.5714,
+  "ci": [
+   0.2143,
+   0.8571
+  ],
+  "n": 14
+ },
+ "c, questions that ask for the earlier value, their verdict": {
+  "value": 0.875,
+  "ci": [
+   0.625,
+   1.0
+  ],
+  "n": 8
+ },
+ "value match equals their verdict": [
+  132,
+  134
+ ],
+ "disagreements": [
+  [
+   "10e09553",
+   "invalidated",
+   "You mentioned catching 9 largemouth bass with Alex during the fishing trip to Lake Michigan on 7/22. There was no mentio",
+   false
+  ],
+  [
+   "a2f3aa27",
+   "invalidated",
+   "Based on your conversation from May 28, you mentioned that you were close to 1300 followers on Instagram. However, you d",
+   false
+  ]
+ ]
+}

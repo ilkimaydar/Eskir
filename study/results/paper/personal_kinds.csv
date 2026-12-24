@@ -1,0 +1,13 @@
+letter,kind,several,lme,beam,rumba,membench,pairs,both_first,both_second,past,both_needed,back
+A,home or place,no,4,0,8,0,12,0,0,1,0,1
+B,fixed personal data,no,0,0,8,82,90,0,0,0,0,0
+C,price or budget,no,1,38,1,0,40,0,1,0,0,0
+D,"plan, date or goal",no,3,40,50,143,236,1,1,1,1,2
+E,routine,no,9,15,4,0,28,0,0,1,2,3
+F,running total or progress,no,28,30,8,0,66,0,1,1,0,1
+G,count or level at present,no,11,38,3,0,52,0,0,2,2,4
+H,setting or property,no,2,17,15,0,34,2,2,0,1,1
+I,work or study,yes,0,0,24,59,83,2,2,0,0,0
+J,person or relation,yes,0,0,6,0,6,0,0,0,0,0
+K,preference or thing used,yes,4,0,68,16,88,5,3,0,0,0
+L,result or event,yes,8,22,6,0,36,18,23,3,0,3

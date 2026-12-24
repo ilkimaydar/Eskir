@@ -1,0 +1,275 @@
+{
+ "person": "Daniel Kahneman",
+ "subject": "Q233950",
+ "relation": "P108",
+ "file": "val",
+ "facts": [
+  {
+   "employer": "Hebrew University of Jerusalem",
+   "from": "1961-01",
+   "to": "1977-01"
+  },
+  {
+   "employer": "University of Michigan",
+   "from": "1965-01",
+   "to": "1966-01"
+  },
+  {
+   "employer": "Center for Advanced Study in the Behavioral Sciences",
+   "from": "1972-01",
+   "to": "1973-01"
+  },
+  {
+   "employer": "University of British Columbia",
+   "from": "1978-01",
+   "to": "1986-01"
+  },
+  {
+   "employer": "University of California, Berkeley",
+   "from": "1986-01",
+   "to": "1993-01"
+  },
+  {
+   "employer": "Princeton University",
+   "from": "1993-01",
+   "to": "1993-01"
+  }
+ ],
+ "belief": [
+  {
+   "employer": "Hebrew University of Jerusalem",
+   "from": "1961-01",
+   "to": "1965-01"
+  },
+  {
+   "employer": "University of Michigan",
+   "from": "1965-01",
+   "to": "1972-01"
+  },
+  {
+   "employer": "Center for Advanced Study in the Behavioral Sciences",
+   "from": "1972-01",
+   "to": "1978-01"
+  },
+  {
+   "employer": "University of British Columbia",
+   "from": "1978-01",
+   "to": "1986-01"
+  },
+  {
+   "employer": "University of California, Berkeley",
+   "from": "1986-01",
+   "to": "1993-01"
+  },
+  {
+   "employer": "Princeton University",
+   "from": "1993-01",
+   "to": null
+  }
+ ],
+ "pairs": [
+  {
+   "older": "Hebrew University of Jerusalem",
+   "newer": "University of Michigan",
+   "closed": "1965-01",
+   "true end": "1977-01",
+   "outcome": "still true",
+   "months off": -144
+  },
+  {
+   "older": "University of Michigan",
+   "newer": "Center for Advanced Study in the Behavioral Sciences",
+   "closed": "1972-01",
+   "true end": "1966-01",
+   "outcome": "ended before",
+   "months off": 72
+  },
+  {
+   "older": "Center for Advanced Study in the Behavioral Sciences",
+   "newer": "University of British Columbia",
+   "closed": "1978-01",
+   "true end": "1973-01",
+   "outcome": "ended before",
+   "months off": 60
+  },
+  {
+   "older": "University of British Columbia",
+   "newer": "University of California, Berkeley",
+   "closed": "1986-01",
+   "true end": "1986-01",
+   "outcome": "exact",
+   "months off": 0
+  },
+  {
+   "older": "University of California, Berkeley",
+   "newer": "Princeton University",
+   "closed": "1993-01",
+   "true end": "1993-01",
+   "outcome": "exact",
+   "months off": 0
+  }
+ ],
+ "questions": {
+  "0": {
+   "text": "Which employer did Daniel Kahneman work for in Nov, 1968?",
+   "month": "1968-11",
+   "right": [
+    "Hebrew University of Jerusalem"
+   ],
+   "store that closes": [
+    "University of Michigan"
+   ],
+   "valid": [
+    "Hebrew University of Jerusalem"
+   ],
+   "store that keeps all": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan"
+   ]
+  },
+  "1": {
+   "text": "Which employer did Daniel Kahneman work for in Nov, 1965?",
+   "month": "1965-11",
+   "right": [
+    "University of Michigan",
+    "Hebrew University of Jerusalem"
+   ],
+   "store that closes": [
+    "University of Michigan"
+   ],
+   "valid": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan"
+   ],
+   "store that keeps all": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan"
+   ]
+  },
+  "2": {
+   "text": "Which employer did Daniel Kahneman work for in Dec, 1972?",
+   "month": "1972-12",
+   "right": [
+    "Center for Advanced Study in the Behavioral Sciences",
+    "Hebrew University of Jerusalem"
+   ],
+   "store that closes": [
+    "Center for Advanced Study in the Behavioral Sciences"
+   ],
+   "valid": [
+    "Hebrew University of Jerusalem",
+    "Center for Advanced Study in the Behavioral Sciences"
+   ],
+   "store that keeps all": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan",
+    "Center for Advanced Study in the Behavioral Sciences"
+   ]
+  },
+  "3": {
+   "text": "Which employer did Daniel Kahneman work for in Mar, 1985?",
+   "month": "1985-03",
+   "right": [
+    "University of British Columbia"
+   ],
+   "store that closes": [
+    "University of British Columbia"
+   ],
+   "valid": [
+    "University of British Columbia"
+   ],
+   "store that keeps all": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan",
+    "Center for Advanced Study in the Behavioral Sciences",
+    "University of British Columbia"
+   ]
+  },
+  "4": {
+   "text": "Which employer did Daniel Kahneman work for in May, 1987?",
+   "month": "1987-05",
+   "right": [
+    "University of California, Berkeley"
+   ],
+   "store that closes": [
+    "University of California, Berkeley"
+   ],
+   "valid": [
+    "University of California, Berkeley"
+   ],
+   "store that keeps all": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan",
+    "Center for Advanced Study in the Behavioral Sciences",
+    "University of British Columbia",
+    "University of California, Berkeley"
+   ]
+  },
+  "5": {
+   "text": "Which employer did Daniel Kahneman work for in Jan, 1993?",
+   "month": "1993-01",
+   "right": [
+    "University of California, Berkeley",
+    "Princeton University"
+   ],
+   "store that closes": [
+    "University of California, Berkeley",
+    "Princeton University"
+   ],
+   "valid": [
+    "University of California, Berkeley",
+    "Princeton University"
+   ],
+   "store that keeps all": [
+    "Hebrew University of Jerusalem",
+    "University of Michigan",
+    "Center for Advanced Study in the Behavioral Sciences",
+    "University of British Columbia",
+    "University of California, Berkeley",
+    "Princeton University"
+   ]
+  }
+ },
+ "now question": {
+  "text": "Which employer did Daniel Kahneman work for in Nov, 1968?",
+  "month": "1968-11",
+  "right": [
+   "Hebrew University of Jerusalem"
+  ],
+  "store that closes": [
+   "University of Michigan"
+  ],
+  "valid": [
+   "Hebrew University of Jerusalem"
+  ],
+  "store that keeps all": [
+   "Hebrew University of Jerusalem",
+   "University of Michigan"
+  ]
+ },
+ "past question": {
+  "text": "Which employer did Daniel Kahneman work for in Mar, 1985?",
+  "month": "1985-03",
+  "right": [
+   "University of British Columbia"
+  ],
+  "store that closes": [
+   "University of British Columbia"
+  ],
+  "valid": [
+   "University of British Columbia"
+  ],
+  "store that keeps all": [
+   "Hebrew University of Jerusalem",
+   "University of Michigan",
+   "Center for Advanced Study in the Behavioral Sciences",
+   "University of British Columbia"
+  ],
+  "asked in": "1987-05"
+ },
+ "source": {
+  "facts_A.tsv": "7d1f4634bad7ffdffdf3755ab059d335db02b80aa7acf7e814e82434df503088",
+  "questions_A.tsv": "09223af382da891fe36f2d8c0e80c8036cb76643e40c10492856c48e58bc0f82"
+ },
+ "data": "TempReason L2 (Wikidata, CC BY-SA 3.0), months; a bare year stands as January"
+}

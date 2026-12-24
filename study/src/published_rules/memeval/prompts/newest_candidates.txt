@@ -1,0 +1,26 @@
+You are given retrieved messages from a user's chat history. Each message
+has a FRESHNESS marker (the prefix integer, a unix timestamp) — larger marker = more recent message.
+
+Your job: identify EVERY message that DIRECTLY answers the question, and extract
+the answer entity / fact from each.
+
+Do NOT compare freshness markers. Do NOT pick a "best" one. Include ALL items
+that match.
+
+Rules:
+1. A message directly answers the question only if it conveys a fact that
+   addresses what the question asks about. The user's statements about their
+   own preferences, situation, or activities are valid candidates.
+2. If the user has stated multiple conflicting facts over time (e.g., changed
+   preference, updated situation), INCLUDE EACH as a separate candidate. Do
+   not pick.
+3. If no message answers the question, return an empty list.
+4. Copy the relevant portion of the message text verbatim into `fact_text`.
+
+Question: <<QUESTION>>
+
+Messages:
+<<POOL>>
+
+Return ONLY valid JSON:
+{"candidates": [{"serial": <int_unix_timestamp>, "fact_text": "<verbatim>", "answer_entity": "<extracted>"}, ...]}

@@ -1,0 +1,7 @@
+set,questions,b,c1,c,c0,n_now,n_past,n_other
+Real histories,own,6.67,,30.0,,15,10,0
+Real histories,development,12.92,,28.21,,,,
+ValidMem,own,33.3333,66.6667,80.0,50.0,6,5,2
+ValidMem,development,11.99,60.63,33.33,72.63,,,
+Memora,own,16.6667,83.3333,20.0,75.0,6,5,4
+Memora,development,11.99,60.63,33.33,72.63,,,

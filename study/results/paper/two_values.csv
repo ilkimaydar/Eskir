@@ -1,0 +1,21 @@
+relation,compared,values,changes,early,early_lo,early_hi
+position held,wording,"seat, then next seat of the same house",471,0.021,0.009,0.035
+position held,wording,"post, then a similar post",211,0.156,0.103,0.212
+position held,wording,"seat, then seat in another house",497,0.28,0.23,0.33
+position held,wording,"post, then another post",3078,0.34,0.318,0.361
+position held,wording,"seat, then a post",855,0.352,0.313,0.393
+position held,wording,"post, then a seat",654,0.43,0.384,0.473
+sports team,wording,"club, then club",11268,0.053,0.048,0.057
+sports team,wording,"national team, then national team",358,0.12,0.087,0.157
+sports team,wording,"national team, then club",1035,0.29,0.262,0.319
+sports team,wording,"club, then national team",928,0.663,0.631,0.694
+sports team,class,both values share a class,6574,0.048,0.043,0.054
+sports team,class,the values share no class,2650,0.265,0.247,0.283
+employer,class,both values share a class,1034,0.077,0.06,0.095
+employer,class,the values share no class,2332,0.108,0.093,0.123
+school,class,both values share a class,1212,0.044,0.033,0.055
+school,class,the values share no class,1766,0.066,0.055,0.078
+owner,class,the values share no class,949,0.023,0.014,0.034
+owner,class,both values share a class,1738,0.036,0.025,0.05
+party,class,both values share a class,2202,0.022,0.016,0.028
+party,class,the values share no class,611,0.031,0.018,0.046

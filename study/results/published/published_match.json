@@ -1,0 +1,89 @@
+{
+ "source": "github.com/crajah/post-graph-rag 27cc51ebff",
+ "sha256": {
+  "nolimit": "5c142af4484db10d092150b8a8d2c3433b1f14d25de0164b7b9ce52b691e2a77",
+  "validity": "119cd531c25c5284ba8cf534fd65ab10da301d4b637ef5300add6f8fa47524cf"
+ },
+ "rows": {
+  "all answers": {
+   "answers": 1640,
+   "agree": 0.9012,
+   "match yes, panel yes": 1374,
+   "match yes, panel no": 89,
+   "match no, panel yes": 73,
+   "match no, panel no": 104
+  },
+  "kind now": {
+   "answers": 440,
+   "agree": 0.9136,
+   "match yes, panel yes": 369,
+   "match yes, panel no": 31,
+   "match no, panel yes": 7,
+   "match no, panel no": 33
+  },
+  "kind other": {
+   "answers": 1120,
+   "agree": 0.8982,
+   "match yes, panel yes": 942,
+   "match yes, panel no": 50,
+   "match no, panel yes": 64,
+   "match no, panel no": 64
+  },
+  "kind past": {
+   "answers": 80,
+   "agree": 0.875,
+   "match yes, panel yes": 63,
+   "match yes, panel no": 8,
+   "match no, panel yes": 2,
+   "match no, panel no": 7
+  },
+  "names one value or none": {
+   "answers": 1369,
+   "agree": 0.9094,
+   "match yes, panel yes": 1141,
+   "match yes, panel no": 51,
+   "match no, panel yes": 73,
+   "match no, panel no": 104
+  },
+  "names the other value too": {
+   "answers": 271,
+   "agree": 0.8598,
+   "match yes, panel yes": 233,
+   "match yes, panel no": 38,
+   "match no, panel yes": 0,
+   "match no, panel no": 0
+  },
+  "reader gemini-3.6-flash": {
+   "answers": 410,
+   "agree": 0.9195,
+   "match yes, panel yes": 361,
+   "match yes, panel no": 15,
+   "match no, panel yes": 18,
+   "match no, panel no": 16
+  },
+  "reader gemini-3.7-flash": {
+   "answers": 410,
+   "agree": 0.9244,
+   "match yes, panel yes": 361,
+   "match yes, panel no": 15,
+   "match no, panel yes": 16,
+   "match no, panel no": 18
+  },
+  "reader gemma-4-26b-a4b-it-maas": {
+   "answers": 410,
+   "agree": 0.861,
+   "match yes, panel yes": 322,
+   "match yes, panel no": 42,
+   "match no, panel yes": 15,
+   "match no, panel no": 31
+  },
+  "reader gpt-oss-120b": {
+   "answers": 410,
+   "agree": 0.9,
+   "match yes, panel yes": 330,
+   "match yes, panel no": 17,
+   "match no, panel yes": 24,
+   "match no, panel no": 39
+  }
+ }
+}

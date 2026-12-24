@@ -1,0 +1,1477 @@
+{
+ "runs": {
+  "real histories, qwen3-1.7b": {
+   "now": 50,
+   "past": 25
+  },
+  "ValidMem, qwen3-1.7b": {
+   "now": 17,
+   "past": 16,
+   "other": 7
+  },
+  "Memora, qwen3-1.7b": {
+   "now": 17,
+   "past": 17,
+   "other": 10
+  }
+ },
+ "H2, losses: own": {
+  "mean absolute error, points": 17.83594411,
+  "of 'nothing changes'": 31.34511784,
+  "ratio": 0.56901825,
+  "holds (at most one half)": false,
+  "cells": 36,
+  "by run": {
+   "real histories, qwen3-1.7b": {
+    "prediction": 15.97626667,
+    "nothing changes": 33.0
+   },
+   "ValidMem, qwen3-1.7b": {
+    "prediction": 31.61616162,
+    "nothing changes": 36.66666667
+   },
+   "Memora, qwen3-1.7b": {
+    "prediction": 5.91540404,
+    "nothing changes": 24.36868687
+   }
+  },
+  "mean absolute part": {
+   "losses": 13.53749854,
+   "covariance": 6.5801005,
+   "other changes": 0.0
+  },
+  "mean covariance, now cells": 2.6587013,
+  "detail": {
+   "real histories, qwen3-1.7b, A, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 6.5366,
+    "error": 27.4634,
+    "losses": 26.7834,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, A, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -30.0,
+    "error": -2.0,
+    "losses": -2.0,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "real histories, qwen3-1.7b, E, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 5.0692,
+    "error": 28.9308,
+    "losses": 20.7708,
+    "covariance": 8.16,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.76,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, E, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -24.0,
+    "error": -8.0,
+    "losses": -1.6,
+    "covariance": -6.4,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.8
+    ]
+   },
+   "real histories, qwen3-1.7b, B, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 6.5366,
+    "error": 27.4634,
+    "losses": 26.7834,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, B, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -30.0,
+    "error": -2.0,
+    "losses": -2.0,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "real histories, qwen3-1.7b, F, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 5.0692,
+    "error": 28.9308,
+    "losses": 20.7708,
+    "covariance": 8.16,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.76,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, F, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -24.0,
+    "error": -8.0,
+    "losses": -1.6,
+    "covariance": -6.4,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.8
+    ]
+   },
+   "real histories, qwen3-1.7b, C, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 6.5366,
+    "error": 27.4634,
+    "losses": 26.7834,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, C, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -30.0,
+    "error": -2.0,
+    "losses": -2.0,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "real histories, qwen3-1.7b, D, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 6.5366,
+    "error": 27.4634,
+    "losses": 26.7834,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, D, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -30.0,
+    "error": -2.0,
+    "losses": -2.0,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, A, now": {
+    "n": 11,
+    "measured": -18.18181818,
+    "predicted": 6.06060606,
+    "error": -24.24242424,
+    "losses": -21.7630854,
+    "covariance": -2.47933884,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.72727273,
+     0.27272727
+    ]
+   },
+   "ValidMem, qwen3-1.7b, A, past": {
+    "n": 11,
+    "measured": -36.36363636,
+    "predicted": -80.0,
+    "error": 43.63636364,
+    "losses": 43.63636364,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, A, other": {
+    "n": 5,
+    "measured": -60.0,
+    "predicted": -30.0,
+    "error": -30.0,
+    "losses": 0.0,
+    "covariance": -30.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.6
+    ]
+   },
+   "ValidMem, qwen3-1.7b, B, now": {
+    "n": 11,
+    "measured": -9.09090909,
+    "predicted": 9.09090909,
+    "error": -18.18181818,
+    "losses": -18.18181818,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.63636364,
+     0.18181818
+    ]
+   },
+   "ValidMem, qwen3-1.7b, B, past": {
+    "n": 11,
+    "measured": -36.36363636,
+    "predicted": -80.0,
+    "error": 43.63636364,
+    "losses": 43.63636364,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, B, other": {
+    "n": 5,
+    "measured": -60.0,
+    "predicted": -30.0,
+    "error": -30.0,
+    "losses": 0.0,
+    "covariance": -30.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.6
+    ]
+   },
+   "ValidMem, qwen3-1.7b, C, now": {
+    "n": 11,
+    "measured": -18.18181818,
+    "predicted": 6.06060606,
+    "error": -24.24242424,
+    "losses": -21.7630854,
+    "covariance": -2.47933884,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.72727273,
+     0.27272727
+    ]
+   },
+   "ValidMem, qwen3-1.7b, C, past": {
+    "n": 11,
+    "measured": -36.36363636,
+    "predicted": -80.0,
+    "error": 43.63636364,
+    "losses": 43.63636364,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, C, other": {
+    "n": 5,
+    "measured": -60.0,
+    "predicted": -30.0,
+    "error": -30.0,
+    "losses": 0.0,
+    "covariance": -30.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.6
+    ]
+   },
+   "ValidMem, qwen3-1.7b, D, now": {
+    "n": 11,
+    "measured": -9.09090909,
+    "predicted": 9.09090909,
+    "error": -18.18181818,
+    "losses": -18.18181818,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.63636364,
+     0.18181818
+    ]
+   },
+   "ValidMem, qwen3-1.7b, D, past": {
+    "n": 11,
+    "measured": -36.36363636,
+    "predicted": -80.0,
+    "error": 43.63636364,
+    "losses": 43.63636364,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, D, other": {
+    "n": 5,
+    "measured": -60.0,
+    "predicted": -30.0,
+    "error": -30.0,
+    "losses": 0.0,
+    "covariance": -30.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.6
+    ]
+   },
+   "Memora, qwen3-1.7b, A, now": {
+    "n": 11,
+    "measured": 0.0,
+    "predicted": 6.06060606,
+    "error": -6.06060606,
+    "losses": -14.32506887,
+    "covariance": 8.26446281,
+    "other changes": 0.0,
+    "list changed, state not, percent": 9.09090909,
+    "p found or hidden": [
+     0.81818182,
+     0.09090909
+    ]
+   },
+   "Memora, qwen3-1.7b, A, past": {
+    "n": 12,
+    "measured": -33.33333333,
+    "predicted": -20.0,
+    "error": -13.33333333,
+    "losses": -13.33333333,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "Memora, qwen3-1.7b, A, other": {
+    "n": 6,
+    "measured": -33.33333333,
+    "predicted": -50.0,
+    "error": 16.66666667,
+    "losses": 0.0,
+    "covariance": 16.66666667,
+    "other changes": 0.0,
+    "list changed, state not, percent": 16.66666667,
+    "p found or hidden": [
+     0.0,
+     0.66666667
+    ]
+   },
+   "Memora, qwen3-1.7b, B, now": {
+    "n": 11,
+    "measured": 0.0,
+    "predicted": 7.57575758,
+    "error": -7.57575758,
+    "losses": -7.57575758,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 9.09090909,
+    "p found or hidden": [
+     0.45454545,
+     0.0
+    ]
+   },
+   "Memora, qwen3-1.7b, B, past": {
+    "n": 12,
+    "measured": -8.33333333,
+    "predicted": -8.33333333,
+    "error": 0.0,
+    "losses": -5.55555556,
+    "covariance": 5.55555556,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.41666667
+    ]
+   },
+   "Memora, qwen3-1.7b, B, other": {
+    "n": 6,
+    "measured": 0.0,
+    "predicted": 0.0,
+    "error": 0.0,
+    "losses": 0.0,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 16.66666667,
+    "p found or hidden": [
+     0.0,
+     0.0
+    ]
+   },
+   "Memora, qwen3-1.7b, C, now": {
+    "n": 11,
+    "measured": -72.72727273,
+    "predicted": -74.24242424,
+    "error": 1.51515152,
+    "losses": -8.40220386,
+    "covariance": 9.91735537,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.09090909,
+     0.90909091
+    ]
+   },
+   "Memora, qwen3-1.7b, C, past": {
+    "n": 12,
+    "measured": -25.0,
+    "predicted": -20.0,
+    "error": -5.0,
+    "losses": -13.33333333,
+    "covariance": 8.33333333,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "Memora, qwen3-1.7b, C, other": {
+    "n": 6,
+    "measured": -66.66666667,
+    "predicted": -75.0,
+    "error": 8.33333333,
+    "losses": 0.0,
+    "covariance": 8.33333333,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "Memora, qwen3-1.7b, D, now": {
+    "n": 11,
+    "measured": -36.36363636,
+    "predicted": -36.36363636,
+    "error": 0.0,
+    "losses": -4.95867769,
+    "covariance": 4.95867769,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.09090909,
+     0.45454545
+    ]
+   },
+   "Memora, qwen3-1.7b, D, past": {
+    "n": 12,
+    "measured": 0.0,
+    "predicted": -8.33333333,
+    "error": 8.33333333,
+    "losses": -5.55555556,
+    "covariance": 13.88888889,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.41666667
+    ]
+   },
+   "Memora, qwen3-1.7b, D, other": {
+    "n": 6,
+    "measured": -16.66666667,
+    "predicted": -12.5,
+    "error": -4.16666667,
+    "losses": 0.0,
+    "covariance": -4.16666667,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.16666667
+    ]
+   }
+  }
+ },
+ "H2, losses: other sets": {
+  "mean absolute error, points": 10.33388342,
+  "of 'nothing changes'": 31.22875817,
+  "ratio": 0.3309092,
+  "holds (at most one half)": true,
+  "cells": 36,
+  "by run": {
+   "real histories, qwen3-1.7b": {
+    "prediction": 13.97826667,
+    "nothing changes": 33.0
+   },
+   "ValidMem, qwen3-1.7b": {
+    "prediction": 10.96905025,
+    "nothing changes": 35.29411765
+   },
+   "Memora, qwen3-1.7b": {
+    "prediction": 6.05433333,
+    "nothing changes": 25.39215686
+   }
+  },
+  "mean absolute part": {
+   "losses": 7.18035708,
+   "covariance": 4.42079662,
+   "other changes": 0.0
+  },
+  "mean covariance, now cells": 2.59578843,
+  "detail": {
+   "real histories, qwen3-1.7b, A, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 12.6616,
+    "error": 21.3384,
+    "losses": 20.6584,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, A, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -28.21,
+    "error": -3.79,
+    "losses": -3.79,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "real histories, qwen3-1.7b, E, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 9.8192,
+    "error": 24.1808,
+    "losses": 16.0208,
+    "covariance": 8.16,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.76,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, E, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -22.568,
+    "error": -9.432,
+    "losses": -3.032,
+    "covariance": -6.4,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.8
+    ]
+   },
+   "real histories, qwen3-1.7b, B, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 12.6616,
+    "error": 21.3384,
+    "losses": 20.6584,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, B, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -28.21,
+    "error": -3.79,
+    "losses": -3.79,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "real histories, qwen3-1.7b, F, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 9.8192,
+    "error": 24.1808,
+    "losses": 16.0208,
+    "covariance": 8.16,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.76,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, F, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -22.568,
+    "error": -9.432,
+    "losses": -3.032,
+    "covariance": -6.4,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.8
+    ]
+   },
+   "real histories, qwen3-1.7b, C, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 12.6616,
+    "error": 21.3384,
+    "losses": 20.6584,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, C, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -28.21,
+    "error": -3.79,
+    "losses": -3.79,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "real histories, qwen3-1.7b, D, now": {
+    "n": 50,
+    "measured": 34.0,
+    "predicted": 12.6616,
+    "error": 21.3384,
+    "losses": 20.6584,
+    "covariance": 0.68,
+    "other changes": 0.0,
+    "list changed, state not, percent": 2.0,
+    "p found or hidden": [
+     0.98,
+     0.0
+    ]
+   },
+   "real histories, qwen3-1.7b, D, past": {
+    "n": 25,
+    "measured": -32.0,
+    "predicted": -28.21,
+    "error": -3.79,
+    "losses": -3.79,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, A, now": {
+    "n": 17,
+    "measured": -5.88235294,
+    "predicted": -5.09705882,
+    "error": -0.78529412,
+    "losses": 0.59878893,
+    "covariance": -1.38408304,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.76470588,
+     0.23529412
+    ]
+   },
+   "ValidMem, qwen3-1.7b, A, past": {
+    "n": 16,
+    "measured": -50.0,
+    "predicted": -33.33,
+    "error": -16.67,
+    "losses": -16.67,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, A, other": {
+    "n": 7,
+    "measured": -57.14285714,
+    "predicted": -41.50285714,
+    "error": -15.64,
+    "losses": 0.0,
+    "covariance": -15.64,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.57142857
+    ]
+   },
+   "ValidMem, qwen3-1.7b, B, now": {
+    "n": 17,
+    "measured": 0.0,
+    "predicted": -2.23588235,
+    "error": 2.23588235,
+    "losses": 1.19782007,
+    "covariance": 1.03806228,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.70588235,
+     0.17647059
+    ]
+   },
+   "ValidMem, qwen3-1.7b, B, past": {
+    "n": 16,
+    "measured": -50.0,
+    "predicted": -31.246875,
+    "error": -18.753125,
+    "losses": -15.628125,
+    "covariance": -3.125,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.9375
+    ]
+   },
+   "ValidMem, qwen3-1.7b, B, other": {
+    "n": 7,
+    "measured": -42.85714286,
+    "predicted": -31.12714286,
+    "error": -11.73,
+    "losses": 0.0,
+    "covariance": -11.73,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.42857143
+    ]
+   },
+   "ValidMem, qwen3-1.7b, C, now": {
+    "n": 17,
+    "measured": -11.76470588,
+    "predicted": -9.36882353,
+    "error": -2.39588235,
+    "losses": -0.66577855,
+    "covariance": -1.73010381,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.70588235,
+     0.29411765
+    ]
+   },
+   "ValidMem, qwen3-1.7b, C, past": {
+    "n": 16,
+    "measured": -50.0,
+    "predicted": -33.33,
+    "error": -16.67,
+    "losses": -16.67,
+    "covariance": 0.0,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "ValidMem, qwen3-1.7b, C, other": {
+    "n": 7,
+    "measured": -57.14285714,
+    "predicted": -41.50285714,
+    "error": -15.64,
+    "losses": 0.0,
+    "covariance": -15.64,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.57142857
+    ]
+   },
+   "ValidMem, qwen3-1.7b, D, now": {
+    "n": 17,
+    "measured": -5.88235294,
+    "predicted": -6.50764706,
+    "error": 0.62529412,
+    "losses": -0.0667474,
+    "covariance": 0.69204152,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.64705882,
+     0.23529412
+    ]
+   },
+   "ValidMem, qwen3-1.7b, D, past": {
+    "n": 16,
+    "measured": -50.0,
+    "predicted": -31.246875,
+    "error": -18.753125,
+    "losses": -15.628125,
+    "covariance": -3.125,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.9375
+    ]
+   },
+   "ValidMem, qwen3-1.7b, D, other": {
+    "n": 7,
+    "measured": -42.85714286,
+    "predicted": -31.12714286,
+    "error": -11.73,
+    "losses": 0.0,
+    "covariance": -11.73,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.42857143
+    ]
+   },
+   "Memora, qwen3-1.7b, A, now": {
+    "n": 17,
+    "measured": 0.0,
+    "predicted": 4.89705882,
+    "error": -4.89705882,
+    "losses": -5.93512111,
+    "covariance": 1.03806228,
+    "other changes": 0.0,
+    "list changed, state not, percent": 23.52941176,
+    "p found or hidden": [
+     0.70588235,
+     0.05882353
+    ]
+   },
+   "Memora, qwen3-1.7b, A, past": {
+    "n": 17,
+    "measured": -29.41176471,
+    "predicted": -31.36941176,
+    "error": 1.95764706,
+    "losses": 3.68775087,
+    "covariance": -1.73010381,
+    "other changes": 0.0,
+    "list changed, state not, percent": 5.88235294,
+    "p found or hidden": [
+     0.0,
+     0.94117647
+    ]
+   },
+   "Memora, qwen3-1.7b, A, other": {
+    "n": 10,
+    "measured": -40.0,
+    "predicted": -50.841,
+    "error": 10.841,
+    "losses": 0.0,
+    "covariance": 10.841,
+    "other changes": 0.0,
+    "list changed, state not, percent": 10.0,
+    "p found or hidden": [
+     0.0,
+     0.7
+    ]
+   },
+   "Memora, qwen3-1.7b, B, now": {
+    "n": 17,
+    "measured": 0.0,
+    "predicted": 3.52647059,
+    "error": -3.52647059,
+    "losses": -1.79636678,
+    "covariance": -1.73010381,
+    "other changes": 0.0,
+    "list changed, state not, percent": 11.76470588,
+    "p found or hidden": [
+     0.29411765,
+     0.0
+    ]
+   },
+   "Memora, qwen3-1.7b, B, past": {
+    "n": 17,
+    "measured": -11.76470588,
+    "predicted": -15.68470588,
+    "error": 3.92,
+    "losses": 1.84387543,
+    "covariance": 2.07612457,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.47058824
+    ]
+   },
+   "Memora, qwen3-1.7b, B, other": {
+    "n": 10,
+    "measured": -10.0,
+    "predicted": -7.263,
+    "error": -2.737,
+    "losses": 0.0,
+    "covariance": -2.737,
+    "other changes": 0.0,
+    "list changed, state not, percent": 10.0,
+    "p found or hidden": [
+     0.0,
+     0.1
+    ]
+   },
+   "Memora, qwen3-1.7b, C, now": {
+    "n": 17,
+    "measured": -70.58823529,
+    "predicted": -56.35823529,
+    "error": -14.23,
+    "losses": -26.34072664,
+    "covariance": 12.11072664,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.05882353,
+     0.94117647
+    ]
+   },
+   "Memora, qwen3-1.7b, C, past": {
+    "n": 17,
+    "measured": -23.52941176,
+    "predicted": -33.33,
+    "error": 9.80058824,
+    "losses": 3.91823529,
+    "covariance": 5.88235294,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "Memora, qwen3-1.7b, C, other": {
+    "n": 10,
+    "measured": -70.0,
+    "predicted": -72.63,
+    "error": 2.63,
+    "losses": 0.0,
+    "covariance": 2.63,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     1.0
+    ]
+   },
+   "Memora, qwen3-1.7b, D, now": {
+    "n": 17,
+    "measured": -23.52941176,
+    "predicted": -20.69352941,
+    "error": -2.83588235,
+    "losses": -10.10231834,
+    "covariance": 7.26643599,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.05882353,
+     0.35294118
+    ]
+   },
+   "Memora, qwen3-1.7b, D, past": {
+    "n": 17,
+    "measured": -5.88235294,
+    "predicted": -15.68470588,
+    "error": 9.80235294,
+    "losses": 1.84387543,
+    "covariance": 7.95847751,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.47058824
+    ]
+   },
+   "Memora, qwen3-1.7b, D, other": {
+    "n": 10,
+    "measured": -20.0,
+    "predicted": -14.526,
+    "error": -5.474,
+    "losses": 0.0,
+    "covariance": -5.474,
+    "other changes": 0.0,
+    "list changed, state not, percent": 0.0,
+    "p found or hidden": [
+     0.0,
+     0.2
+    ]
+   }
+  }
+ },
+ "H3, mean regret in points over runs": {
+  "chosen, own losses": 1.86948052,
+  "chosen, losses from other sets": 0.47698413,
+  "P": 3.05555556,
+  "A": 24.81269214,
+  "E": 8.16666667,
+  "B": 16.23232323,
+  "F": 8.16666667,
+  "C": 38.4435661,
+  "D": 22.35331577
+ },
+ "H3, by run": {
+  "real histories, qwen3-1.7b": {
+   "chosen, own losses": [
+    3.63333333,
+    0.94124934,
+    7.84312799
+   ],
+   "chosen, losses from other sets": [
+    1.13333333,
+    0.00950617,
+    3.94745793
+   ],
+   "P": [
+    9.16666667,
+    4.23933916,
+    15.34254535
+   ],
+   "A": [
+    8.16666667,
+    2.28357848,
+    15.91602183
+   ],
+   "E": [
+    8.16666667,
+    2.28357848,
+    15.91602183
+   ],
+   "B": [
+    8.16666667,
+    2.28357848,
+    15.91602183
+   ],
+   "F": [
+    8.16666667,
+    2.28357848,
+    15.91602183
+   ],
+   "C": [
+    8.16666667,
+    2.28357848,
+    15.91602183
+   ],
+   "D": [
+    8.16666667,
+    2.28357848,
+    15.91602183
+   ],
+   "mixes up to 30 percent past questions": {
+    "chosen, own losses": [
+     7.5,
+     2.78685513,
+     12.04800356
+    ],
+    "chosen, losses from other sets": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "P": [
+     24.1,
+     12.45610119,
+     35.6253658
+    ],
+    "A": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "E": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "B": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "F": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "C": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "D": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "design chosen by share of past questions, own losses": "AAAAPPPPPPPPPPPPPPPPP"
+  },
+  "ValidMem, qwen3-1.7b": {
+   "chosen, own losses": [
+    1.08225108,
+    0.0,
+    2.76340789
+   ],
+   "chosen, losses from other sets": [
+    0.0,
+    0.0,
+    1.02279942
+   ],
+   "P": [
+    0.0,
+    0.0,
+    1.02279942
+   ],
+   "A": [
+    40.90909091,
+    15.93344156,
+    66.36363636
+   ],
+   "B": [
+    36.36363636,
+    13.1191713,
+    61.0966811
+   ],
+   "C": [
+    40.90909091,
+    15.93344156,
+    66.36363636
+   ],
+   "D": [
+    36.36363636,
+    13.1191713,
+    61.0966811
+   ],
+   "mixes up to 30 percent past questions": {
+    "chosen, own losses": [
+     3.24675325,
+     0.0,
+     8.28702845
+    ],
+    "chosen, losses from other sets": [
+     0.0,
+     0.0,
+     3.06839827
+    ],
+    "P": [
+     0.0,
+     0.0,
+     3.06839827
+    ],
+    "A": [
+     34.54545455,
+     4.05758478,
+     67.19324426
+    ],
+    "B": [
+     26.81818182,
+     1.27874729,
+     56.7092803
+    ],
+    "C": [
+     34.54545455,
+     4.05758478,
+     67.19324426
+    ],
+    "D": [
+     26.81818182,
+     1.27874729,
+     56.7092803
+    ]
+   },
+   "design chosen by share of past questions, own losses": "BPPPPPPPPPPPPPPPPPPPP"
+  },
+  "Memora, qwen3-1.7b": {
+   "chosen, own losses": [
+    0.89285714,
+    0.0,
+    12.21891534
+   ],
+   "chosen, losses from other sets": [
+    0.29761905,
+    0.0,
+    10.41904992
+   ],
+   "P": [
+    0.0,
+    0.0,
+    15.86154538
+   ],
+   "A": [
+    25.36231884,
+    13.58353037,
+    45.00577985
+   ],
+   "B": [
+    4.16666667,
+    0.0,
+    22.5
+   ],
+   "C": [
+    66.25494071,
+    52.74578415,
+    83.11904762
+   ],
+   "D": [
+    22.52964427,
+    10.7375,
+    46.61958015
+   ],
+   "mixes up to 30 percent past questions": {
+    "chosen, own losses": [
+     1.25,
+     0.0,
+     25.34488636
+    ],
+    "chosen, losses from other sets": [
+     0.89285714,
+     0.0,
+     21.80255682
+    ],
+    "P": [
+     0.0,
+     0.0,
+     23.18181818
+    ],
+    "A": [
+     13.69565217,
+     4.12037962,
+     38.04721909
+    ],
+    "B": [
+     1.25,
+     0.0,
+     25.34488636
+    ],
+    "C": [
+     82.95948617,
+     62.39351355,
+     107.38240489
+    ],
+    "D": [
+     35.256917,
+     17.59199134,
+     63.38619895
+    ]
+   },
+   "design chosen by share of past questions, own losses": "BBBBBBBBBBPPPPPPPPPPP"
+  }
+ },
+ "H3 holds": false,
+ "H4, at 22 percent of past questions, points": {
+  "real histories, qwen3-1.7b": {
+   "waiting: B minus the better of A and showing all": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seeing: D minus B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "waiting, told whether the question looks back: M minus the better of A and showing all": [
+    6.97435897,
+    3.00618921,
+    10.8974359
+   ],
+   "seeing, told: N minus M": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "ValidMem, qwen3-1.7b": {
+   "waiting: B minus the better of A and showing all": [
+    -28.67132867,
+    -57.27377324,
+    -1.31331169
+   ],
+   "seeing: D minus B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "waiting, told whether the question looks back: M minus the better of A and showing all": [
+    -27.85547786,
+    -57.67898768,
+    1.37092075
+   ],
+   "seeing, told: N minus M": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Memora, qwen3-1.7b": {
+   "waiting: B minus the better of A and showing all": [
+    -1.81623932,
+    -24.64692715,
+    13.93906275
+   ],
+   "seeing: D minus B": [
+    -30.96981521,
+    -47.72849172,
+    -14.12346711
+   ],
+   "waiting, told whether the question looks back: M minus the better of A and showing all": [
+    -8.69565217,
+    -31.11554931,
+    7.78470563
+   ],
+   "seeing, told: N minus M": [
+    -65.57210905,
+    -85.65854435,
+    -41.71683389
+   ]
+  }
+ },
+ "H5": {
+  "B, qwen3-1.7b: cut of ValidMem used on Memora": {
+   "calibration questions": 35,
+   "cut": "19.379",
+   "questions": 17,
+   "lose a needed note": 0.0,
+   "allowed": 0.13695374,
+   "holds": true
+  },
+  "D, qwen3-1.7b: cut of ValidMem used on Memora": {
+   "calibration questions": 35,
+   "cut": "18.446",
+   "questions": 17,
+   "lose a needed note": 0.11764706,
+   "allowed": 0.13695374,
+   "holds": true
+  },
+  "M, qwen3-1.7b: cut of ValidMem used on Memora": {
+   "calibration questions": 24,
+   "cut": "17.493",
+   "questions": 27,
+   "lose a needed note": 0.0,
+   "allowed": 0.1189971,
+   "holds": true
+  },
+  "N, qwen3-1.7b: cut of ValidMem used on Memora": {
+   "calibration questions": 24,
+   "cut": "17.189",
+   "questions": 27,
+   "lose a needed note": 0.25925926,
+   "allowed": 0.1189971,
+   "holds": false
+  },
+  "B, qwen3-1.7b: cut of Memora used on ValidMem": {
+   "calibration questions": 17,
+   "cut": "inf",
+   "questions": 35,
+   "lose a needed note": 0.0,
+   "allowed": 0.11060085,
+   "holds": true
+  },
+  "D, qwen3-1.7b: cut of Memora used on ValidMem": {
+   "calibration questions": 17,
+   "cut": "inf",
+   "questions": 35,
+   "lose a needed note": 0.0,
+   "allowed": 0.11060085,
+   "holds": true
+  },
+  "M, qwen3-1.7b: cut of Memora used on ValidMem": {
+   "calibration questions": 27,
+   "cut": "13.201",
+   "questions": 24,
+   "lose a needed note": 0.125,
+   "allowed": 0.12318247,
+   "holds": false
+  },
+  "N, qwen3-1.7b: cut of Memora used on ValidMem": {
+   "calibration questions": 27,
+   "cut": "18.665",
+   "questions": 24,
+   "lose a needed note": 0.0,
+   "allowed": 0.12318247,
+   "holds": true
+  }
+ }
+}

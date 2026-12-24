@@ -1,0 +1,21 @@
+property,relation,how the values are compared,"old value, then new value",changes,"still true, percent",low,high,source
+P39,position held,wording,"seat, then next seat of the same house",471,2.1,0.9,3.5,MEM-38b
+P54,sports team,wording,"club, then club",11268,5.3,4.8,5.7,MEM-38b
+P54,sports team,wording,"national team, then national team",358,12.0,8.7,15.7,MEM-38b
+P39,position held,wording,"post, then a similar post",211,15.6,10.3,21.2,MEM-38b
+P39,position held,wording,"post, then another post",3078,34.0,31.8,36.1,MEM-38b
+P39,position held,wording,"post, then a seat",654,43.0,38.4,47.3,MEM-38b
+P39,position held,wording,"seat, then seat in another house",497,28.0,23.0,33.0,MEM-38b
+P54,sports team,wording,"national team, then club",1035,29.0,26.2,31.9,MEM-38b
+P39,position held,wording,"seat, then a post",855,35.2,31.3,39.3,MEM-38b
+P54,sports team,wording,"club, then national team",928,66.3,63.1,69.4,MEM-38b
+P54,sports team,class (P31),both values share a class,6574,4.8,4.3,5.4,MEM-35
+P54,sports team,class (P31),the values share no class,2650,26.5,24.7,28.3,MEM-35
+P108,employer,class (P31),both values share a class,1034,7.7,6.0,9.5,MEM-35
+P108,employer,class (P31),the values share no class,2332,10.8,9.3,12.3,MEM-35
+P69,school,class (P31),both values share a class,1212,4.4,3.3,5.5,MEM-35
+P69,school,class (P31),the values share no class,1766,6.6,5.5,7.8,MEM-35
+P127,owner,class (P31),both values share a class,1738,3.6,2.5,5.0,MEM-35
+P127,owner,class (P31),the values share no class,949,2.3,1.4,3.4,MEM-35
+P102,party,class (P31),both values share a class,2202,2.2,1.6,2.8,MEM-35
+P102,party,class (P31),the values share no class,611,3.1,1.8,4.6,MEM-35

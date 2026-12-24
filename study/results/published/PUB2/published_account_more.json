@@ -1,0 +1,89 @@
+{
+ "note": "computed after the first look at the results of PLAN_PUB2.md; not part of its hypotheses",
+ "full names": {
+  "designs in the pool, also those that only change the order": 61,
+  "regret, points": {
+   "by the account": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "best current value at rank 1": [
+    71.25,
+    [
+     63.89,
+     78.38
+    ]
+   ],
+   "fewest mixed lists": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "store everything": [
+    42.55,
+    [
+     34.72,
+     50.68
+    ]
+   ]
+  },
+  "own losses, all facts": {
+   "b": 0.425,
+   "right with the base (c1)": 0.575
+  },
+  "taken most often by rank 1": "cosine-rag / read_keyed",
+  "(B) with losses of this naming only, first list": {
+   "error": 5.96,
+   "of 'nothing changes'": 25.2,
+   "ratio": 0.237
+  }
+ },
+ "short forms": {
+  "designs in the pool, also those that only change the order": 61,
+  "regret, points": {
+   "by the account": [
+    0.62,
+    [
+     0.0,
+     2.94
+    ]
+   ],
+   "best current value at rank 1": [
+    44.83,
+    [
+     7.69,
+     80.3
+    ]
+   ],
+   "fewest mixed lists": [
+    32.6,
+    [
+     0.0,
+     94.44
+    ]
+   ],
+   "store everything": [
+    48.21,
+    [
+     39.13,
+     57.14
+    ]
+   ]
+  },
+  "own losses, all facts": {
+   "b": 0.511,
+   "right with the base (c1)": 0.46
+  },
+  "taken most often by rank 1": "erase(glm-4.6) | erase_glm / read_keyed",
+  "(B) with losses of this naming only, first list": {
+   "error": 6.75,
+   "of 'nothing changes'": 22.39,
+   "ratio": 0.301
+  }
+ }
+}

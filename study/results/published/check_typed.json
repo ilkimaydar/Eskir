@@ -1,0 +1,20 @@
+{
+ "longmemeval_banks": {
+  "facts": 2560,
+  "switched off by the original": 923,
+  "switched off by ours": 923,
+  "equal": 2560,
+  "stores": 78,
+  "stores with every fact equal": 78,
+  "differences": []
+ },
+ "longmemeval_s_banks": {
+  "facts": 31466,
+  "switched off by the original": 8899,
+  "switched off by ours": 8899,
+  "equal": 31466,
+  "stores": 78,
+  "stores with every fact equal": 78,
+  "differences": []
+ }
+}

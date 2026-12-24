@@ -1,0 +1,15 @@
+Read one session of a conversation and list the facts in it that may matter later: who people are, where they live and work, what they own, use, like, plan, did or will do, how many, how often, how long, when, names and titles, and every change of such a fact. Take facts that any speaker states about themselves or about people and things in their life. Also take concrete recommendations and results that were given to the person. Leave out greetings, questions and general knowledge.
+
+Session date: <<DATE>>
+Session (every line starts with its turn number):
+<<SESSION>>
+
+Write a JSON list. Every entry has these fields:
+"subject": whom or what the fact is about ("user" if the user speaks about themselves, otherwise the name)
+"attribute": the property in two to five words; use the same general words whenever the same property comes up again, without its value, for example "home city", "number of bikes owned", "5K personal best time"
+"value": the value of the property, as short as possible
+"fact": one full sentence with all names, numbers and details, without pronouns
+"valid_from": the date since when it holds or on which it happened, YYYY-MM-DD, worked out from the session date; null if nothing is said
+"valid_to": the date on which it stopped to hold, or null
+"turn": the number of the turn that states it
+Write at most <<MAX>> entries, the most specific ones first. Write only the JSON list.

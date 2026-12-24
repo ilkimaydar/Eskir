@@ -1,0 +1,32 @@
+{
+ "reader": "qwen3-1.7b",
+ "questions": {
+  "LongMemEval": 54,
+  "BEAM": 128,
+  "LongMemEval, past": 45
+ },
+ "b": 0.11993634259259259,
+ "b interval": [
+  0.02879050925925926,
+  0.2120949074074074
+ ],
+ "c": 0.3333333333333333,
+ "c interval": [
+  0.2,
+  0.4666666666666667
+ ],
+ "threshold": 0.26460261729971274,
+ "threshold interval": [
+  0.0748144632559896,
+  0.43747502996404314
+ ],
+ "share of past questions": 0.21794871794871795,
+ "limit": 0.05965580572750153,
+ "limit interval": [
+  -0.18302412895135756,
+  0.2807057760195961
+ ],
+ "answers": 1076,
+ "answers read a second time with more tokens": 100,
+ "of these with another mark": 27
+}

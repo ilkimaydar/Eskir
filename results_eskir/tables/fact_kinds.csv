@@ -1,0 +1,13 @@
+letter,name,definition,several
+A,home or place,"where a person lives or stays, or where a thing is kept",no
+B,fixed personal data,"name, birthday, age, height, origin, phone number, address of a person",no
+C,price or budget,"a price, cost, budget, income or other sum of money",no
+D,"plan, date or goal","when, where or how something planned will take place; a decision, deadline, goal or limit",no
+E,routine,"how often, at what time or how long something is done regularly",no
+F,running total or progress,"how much, how many or how long so far, or whether something is done; it only grows",no
+G,count or level at present,how many there are or how high something is right now; it can go up and down,no
+H,setting or property,"how a device, program, recipe, room or rule is set up; version, size, colour",no
+I,work or study,"employer, position, school, course or membership of a person",yes
+J,person or relation,"who is somebody's partner, friend, doctor, teacher or teammate; marital status",yes
+K,preference or thing used,"what a person likes, chooses, owns or uses: hobby, brand, diet, app, car, current project",yes
+L,result or event,"one of a series, true for its own date: a score, record, measurement, purchase or trip",yes

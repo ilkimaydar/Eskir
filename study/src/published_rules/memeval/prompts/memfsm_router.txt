@@ -1,0 +1,6 @@
+Classify this question:
+- CURRENT_STATE: Asks about what is TRUE NOW. DEFAULT if unsure.
+- HISTORICAL: EXPLICITLY asks about a PAST STATE, what USED TO BE true.
+Output ONLY: CURRENT_STATE or HISTORICAL
+Question: "<<QUESTION>>"
+Category:

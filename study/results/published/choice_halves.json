@@ -1,0 +1,590 @@
+{
+ "gpt-4o, published": {
+  "questions": {
+   "present": 61,
+   "past": 14
+  },
+  "b": 0.1803,
+  "c": 0.5714,
+  "threshold": 0.2399,
+  "mean regret over all shares of past questions, points": {
+   "chosen by the model": [
+    0.97,
+    [
+     0.0,
+     4.71
+    ]
+   ],
+   "always show": [
+    2.72,
+    [
+     2.49,
+     3.6
+    ]
+   ],
+   "always close": [
+    22.28,
+    [
+     22.03,
+     23.22
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -6.29,
+    [
+     -6.54,
+     -5.35
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -2.54,
+    [
+     -2.77,
+     -1.6
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    1.22,
+    [
+     0.99,
+     2.16
+    ]
+   ]
+  },
+  "shares up to 0.3 only": {
+   "chosen by the model": [
+    2.01,
+    [
+     0.0,
+     7.44
+    ]
+   ],
+   "always show": [
+    8.08,
+    [
+     7.46,
+     9.94
+    ]
+   ],
+   "always close": [
+    1.32,
+    [
+     0.74,
+     3.3
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -7.25,
+    [
+     -7.83,
+     -5.28
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -4.86,
+    [
+     -5.44,
+     -2.9
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    -2.47,
+    [
+     -3.04,
+     -0.52
+    ]
+   ]
+  },
+  "largest regret of the choice at one share": 4.56
+ },
+ "gpt-4o, published, value match": {
+  "questions": {
+   "present": 55,
+   "past": 8
+  },
+  "b": 0.2182,
+  "c": 0.75,
+  "threshold": 0.2254,
+  "mean regret over all shares of past questions, points": {
+   "chosen by the model": [
+    0.68,
+    [
+     0.0,
+     2.86
+    ]
+   ],
+   "always show": [
+    3.05,
+    [
+     2.88,
+     3.61
+    ]
+   ],
+   "always close": [
+    29.64,
+    [
+     29.46,
+     30.16
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -7.86,
+    [
+     -8.04,
+     -7.34
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -3.02,
+    [
+     -3.19,
+     -2.51
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    1.82,
+    [
+     1.66,
+     2.32
+    ]
+   ]
+  },
+  "shares up to 0.3 only": {
+   "chosen by the model": [
+    1.88,
+    [
+     0.0,
+     8.54
+    ]
+   ],
+   "always show": [
+    9.13,
+    [
+     8.63,
+     10.84
+    ]
+   ],
+   "always close": [
+    1.83,
+    [
+     1.37,
+     3.32
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -9.42,
+    [
+     -9.88,
+     -7.93
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -6.44,
+    [
+     -6.9,
+     -4.93
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    -3.46,
+    [
+     -3.92,
+     -1.93
+    ]
+   ]
+  },
+  "largest regret of the choice at one share": 4.34
+ },
+ "qwen3-1.7b, present questions of LongMemEval": {
+  "questions": {
+   "present": 39,
+   "past": 39
+  },
+  "b": 0.1795,
+  "c": 0.2821,
+  "threshold": 0.3889,
+  "mean regret over all shares of past questions, points": {
+   "chosen by the model": [
+    1.79,
+    [
+     0.0,
+     9.15
+    ]
+   ],
+   "always show": [
+    4.17,
+    [
+     3.75,
+     5.9
+    ]
+   ],
+   "always close": [
+    9.3,
+    [
+     8.85,
+     11.11
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -4.8,
+    [
+     -5.23,
+     -3.04
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -2.49,
+    [
+     -2.92,
+     -0.73
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    -0.19,
+    [
+     -0.6,
+     1.57
+    ]
+   ]
+  },
+  "shares up to 0.3 only": {
+   "chosen by the model": [
+    2.53,
+    [
+     0.0,
+     16.7
+    ]
+   ],
+   "always show": [
+    11.4,
+    [
+     10.89,
+     13.75
+    ]
+   ],
+   "always close": [
+    0.37,
+    [
+     0.0,
+     2.76
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -3.86,
+    [
+     -4.26,
+     -1.5
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -1.91,
+    [
+     -2.32,
+     0.41
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    0.04,
+    [
+     -0.37,
+     2.39
+    ]
+   ]
+  },
+  "largest regret of the choice at one share": 4.85
+ },
+ "qwen3-1.7b, present questions of LongMemEval and BEAM": {
+  "questions": {
+   "present": 77,
+   "past": 39
+  },
+  "b": 0.1299,
+  "c": 0.2821,
+  "threshold": 0.3153,
+  "mean regret over all shares of past questions, points": {
+   "chosen by the model": [
+    1.28,
+    [
+     0.0,
+     6.43
+    ]
+   ],
+   "always show": [
+    2.57,
+    [
+     2.27,
+     3.78
+    ]
+   ],
+   "always close": [
+    10.18,
+    [
+     9.8,
+     11.44
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -3.93,
+    [
+     -4.24,
+     -2.75
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -1.87,
+    [
+     -2.17,
+     -0.68
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    0.19,
+    [
+     -0.11,
+     1.39
+    ]
+   ]
+  },
+  "shares up to 0.3 only": {
+   "chosen by the model": [
+    2.29,
+    [
+     0.0,
+     12.23
+    ]
+   ],
+   "always show": [
+    7.35,
+    [
+     6.81,
+     9.61
+    ]
+   ],
+   "always close": [
+    0.54,
+    [
+     0.0,
+     2.76
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -3.69,
+    [
+     -4.26,
+     -1.5
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -2.16,
+    [
+     -2.73,
+     0.02
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    -0.63,
+    [
+     -1.2,
+     1.53
+    ]
+   ]
+  },
+  "largest regret of the choice at one share": 3.98
+ },
+ "qwen3-4b, present questions of LongMemEval": {
+  "questions": {
+   "present": 23,
+   "past": 23
+  },
+  "b": 0.2609,
+  "c": 0.3478,
+  "threshold": 0.4286,
+  "mean regret over all shares of past questions, points": {
+   "chosen by the model": [
+    2.23,
+    [
+     0.0,
+     10.6
+    ]
+   ],
+   "always show": [
+    6.46,
+    [
+     5.88,
+     8.54
+    ]
+   ],
+   "always close": [
+    10.81,
+    [
+     10.12,
+     12.92
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -6.59,
+    [
+     -7.19,
+     -4.76
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -3.54,
+    [
+     -4.1,
+     -1.73
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    -0.5,
+    [
+     -1.01,
+     1.32
+    ]
+   ]
+  },
+  "shares up to 0.3 only": {
+   "chosen by the model": [
+    2.29,
+    [
+     0.0,
+     21.48
+    ]
+   ],
+   "always show": [
+    17.22,
+    [
+     16.53,
+     19.12
+    ]
+   ],
+   "always close": [
+    0.25,
+    [
+     0.0,
+     2.5
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -4.97,
+    [
+     -5.34,
+     -2.73
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -2.23,
+    [
+     -2.55,
+     0.11
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    0.51,
+    [
+     0.2,
+     2.8
+    ]
+   ]
+  },
+  "largest regret of the choice at one share": 6.28
+ },
+ "qwen3-4b, present questions of LongMemEval and BEAM": {
+  "questions": {
+   "present": 45,
+   "past": 23
+  },
+  "b": 0.1556,
+  "c": 0.3478,
+  "threshold": 0.309,
+  "mean regret over all shares of past questions, points": {
+   "chosen by the model": [
+    1.72,
+    [
+     0.04,
+     7.32
+    ]
+   ],
+   "always show": [
+    3.07,
+    [
+     2.68,
+     4.46
+    ]
+   ],
+   "always close": [
+    12.68,
+    [
+     12.1,
+     14.35
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -4.71,
+    [
+     -5.13,
+     -3.27
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -2.19,
+    [
+     -2.58,
+     -0.75
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    0.32,
+    [
+     -0.08,
+     1.78
+    ]
+   ]
+  },
+  "shares up to 0.3 only": {
+   "chosen by the model": [
+    3.05,
+    [
+     0.11,
+     14.6
+    ]
+   ],
+   "always show": [
+    8.75,
+    [
+     8.04,
+     11.48
+    ]
+   ],
+   "always close": [
+    0.74,
+    [
+     0.02,
+     3.41
+    ]
+   ],
+   "routing, errors 0 and 0": [
+    -4.47,
+    [
+     -5.22,
+     -1.87
+    ]
+   ],
+   "routing, errors 0.1 and 0.1": [
+    -2.63,
+    [
+     -3.36,
+     -0.05
+    ]
+   ],
+   "routing, errors 0.2 and 0.2": [
+    -0.79,
+    [
+     -1.51,
+     1.77
+    ]
+   ]
+  },
+  "largest regret of the choice at one share": 5.08
+ }
+}

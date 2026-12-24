@@ -1,0 +1,33 @@
+{
+ "source": "https://codeload.github.com/endoflife-date/endoflife.date/tar.gz/refs/heads/master",
+ "licence": "MIT",
+ "read on": "2026-12-24",
+ "sha256": "67593e3350ead370a377ae719d29d6f492f170a593543476a57a7418da5ab349",
+ "products read": 490,
+ "outcomes": {
+  "ended that day": 1386,
+  "still true": 6996,
+  "ended before": 179,
+  "end unknown": 551
+ },
+ "pairs": 8561,
+ "products with a pair": 481,
+ "still supported at the next release": [
+  0.8172,
+  0.7664,
+  0.8618
+ ],
+ "still supported a year after the next release": [
+  0.4768,
+  0.4124,
+  0.5434
+ ],
+ "pairs with a known state a year later": 8374,
+ "mean over products": 0.8289,
+ "products where closing is always wrong": 0.6632,
+ "days of support left, median and quartiles": [
+  471.0,
+  184.0,
+  994.0
+ ]
+}

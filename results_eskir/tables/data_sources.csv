@@ -1,0 +1,15 @@
+set,use,address,licence,sha
+"TempReason, L2","real histories, list",huggingface.co/datasets/tonytan48/TempReason,CC BY-SA 3.0,9292d14519e3
+endoflife.date,software,github.com/endoflife-date/endoflife.date,MIT,67593e3350ea
+"LongMemEval-S, cleaned","development, kinds, published rules",huggingface.co/datasets/xiaowu0162/longmemeval-cleaned,MIT,d6f21ea9d60a
+"BEAM, 100K","development, kinds",huggingface.co/datasets/Mohammadta/BEAM,CC BY-SA 4.0,c0519be25907
+ValidMem,test,huggingface.co/datasets/Zhou11Alex/ValidMem,CC BY 4.0,abb03ef86735
+Memora,test,github.com/geniesinc/Memora,Apache-2.0,192502af5d8f
+"MemBench, knowledge update",kinds,github.com/import-myself/Membench,MIT,ab4851ff4689
+"RUMBA, English","kinds, similarity",huggingface.co/datasets/ai-forever/RUMBA,MIT,909651a69ba4
+LoCoMo,similarity,github.com/snap-research/locomo,CC BY-NC 4.0,79fa87e90f04
+"StaleBench, release",published answers,github.com/thenexuslab/stalebench-release,CC0 (data),commit 724fccc1ec4c
+"Fortunate Recall, archive","published lists, stores",zenodo.org/records/20067778,CC BY 4.0,record 20067778
+Answers of Izgorodin et al.,published answers,github.com/mnemoverse/merge-accountability,see there,commit 7f575c1799
+Verdicts of MemFSM,published answers,github.com/zhoushuo119-creator/MemFSM,CC BY 4.0,commit 4bf1957218
+Answers of post-graph-rag,check of the value match,github.com/crajah/post-graph-rag,Apache-2.0,commit 27cc51ebff

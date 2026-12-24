@@ -1,0 +1,741 @@
+[
+ {
+  "name": "check table",
+  "source": "check_table.csv",
+  "columns": [
+   {
+    "field": "design",
+    "head": "Set and designs"
+   },
+   {
+    "field": "other",
+    "head": "dev. sets",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "own",
+    "head": "own",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "meas",
+    "head": "Measured",
+    "format": ".1f",
+    "interval": [
+     "lo",
+     "hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   4,
+   9
+  ],
+  "groups": [
+   {
+    "head": "Predicted, losses",
+    "columns": [
+     "other",
+     "own"
+    ]
+   }
+  ],
+  "rename": {
+   "real": "**Real histories**, all notes shown",
+   "vm": "**ValidMem**, all notes shown",
+   "me": "**Memora**, all notes shown"
+  }
+ },
+ {
+  "name": "question adds",
+  "source": "question_adds.csv",
+  "columns": [
+   {
+    "field": "s",
+    "head": "Still holds ($s$)",
+    "format": ".2f"
+   },
+   {
+    "field": "q",
+    "head": "Needed ($q$)",
+    "format": ".2f"
+   },
+   {
+    "field": "question",
+    "head": "Question adds",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "both",
+    "head": "Both add",
+    "format": ".1f",
+    "scale": 100
+   }
+  ]
+ },
+ {
+  "name": "data sources",
+  "source": "data_sources.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set"
+   },
+   {
+    "field": "use",
+    "head": "Used for"
+   },
+   {
+    "field": "address",
+    "head": "Address"
+   },
+   {
+    "field": "licence",
+    "head": "Licence"
+   },
+   {
+    "field": "sha",
+    "head": "SHA-256 or commit"
+   }
+  ]
+ },
+ {
+  "name": "models",
+  "source": "models.csv",
+  "columns": [
+   {
+    "field": "model",
+    "head": "Model"
+   },
+   {
+    "field": "revision",
+    "head": "Revision"
+   },
+   {
+    "field": "use",
+    "head": "Used for"
+   },
+   {
+    "field": "licence",
+    "head": "Licence"
+   }
+  ]
+ },
+ {
+  "name": "losses used",
+  "source": "losses_used.csv",
+  "columns": [
+   {
+    "field": "losses",
+    "head": "Losses"
+   },
+   {
+    "field": "b",
+    "head": "$b$",
+    "format": "text"
+   },
+   {
+    "field": "c1",
+    "head": "$c_1$",
+    "format": "text"
+   },
+   {
+    "field": "c",
+    "head": "$c$",
+    "format": "text",
+    "na": "none"
+   },
+   {
+    "field": "c0",
+    "head": "$c_0$",
+    "format": "text",
+    "na": "none"
+   }
+  ]
+ },
+ {
+  "name": "rates used",
+  "source": "rates_used.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "design",
+    "head": "Design"
+   },
+   {
+    "field": "p1",
+    "head": "$p_1$",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "p2",
+    "head": "$p_2$",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "p3",
+    "head": "$p_3$",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "p4",
+    "head": "$p_4$",
+    "format": ".0f",
+    "scale": 100,
+    "na": "none"
+   }
+  ],
+  "rules_after": [
+   2,
+   6
+  ]
+ },
+ {
+  "name": "systems records",
+  "source": "systems_records.csv",
+  "columns": [
+   {
+    "field": "memory",
+    "head": "Memory"
+   },
+   {
+    "field": "r1",
+    "head": "$p_1$",
+    "format": ".2f"
+   },
+   {
+    "field": "r2",
+    "head": "$p_2$",
+    "format": ".2f"
+   },
+   {
+    "field": "rpred",
+    "head": "Pred.",
+    "format": ".1f"
+   },
+   {
+    "field": "rmeas",
+    "head": "Measured",
+    "format": ".1f"
+   },
+   {
+    "field": "s1",
+    "head": "$p_1$",
+    "format": ".2f"
+   },
+   {
+    "field": "s2",
+    "head": "$p_2$",
+    "format": ".2f"
+   },
+   {
+    "field": "spred",
+    "head": "Pred.",
+    "format": ".1f"
+   },
+   {
+    "field": "smeas",
+    "head": "Measured",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": [
+   4
+  ],
+  "groups": [
+   {
+    "head": "Full names",
+    "columns": [
+     "r1",
+     "r2",
+     "rpred",
+     "rmeas"
+    ]
+   },
+   {
+    "head": "Short names",
+    "columns": [
+     "s1",
+     "s2",
+     "spred",
+     "smeas"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fact kinds",
+  "source": "fact_kinds.csv",
+  "columns": [
+   {
+    "field": "letter",
+    "head": "Letter"
+   },
+   {
+    "field": "name",
+    "head": "Kind"
+   },
+   {
+    "field": "definition",
+    "head": "Definition"
+   },
+   {
+    "field": "several",
+    "head": "Two at once"
+   }
+  ]
+ },
+ {
+  "name": "personal table",
+  "source": "personal_table.csv",
+  "columns": [
+   {
+    "field": "kind",
+    "head": "Kind of fact"
+   },
+   {
+    "field": "several",
+    "head": "Two at once"
+   },
+   {
+    "field": "pairs",
+    "head": "Pairs",
+    "format": "d"
+   },
+   {
+    "field": "both_first",
+    "head": "Holds",
+    "format": "d"
+   },
+   {
+    "field": "back",
+    "head": "Needed",
+    "format": "d"
+   }
+  ],
+  "rules_after": [
+   12
+  ]
+ },
+ {
+  "name": "closing wikidata",
+  "source": "closing_wikidata.csv",
+  "columns": [
+   {
+    "field": "kind",
+    "head": "Relation"
+   },
+   {
+    "field": "changes",
+    "head": "Changes",
+    "format": ",d"
+   },
+   {
+    "field": "early",
+    "head": "Still holds",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "early_lo",
+     "early_hi"
+    ]
+   },
+   {
+    "field": "ontime",
+    "head": "Ends then",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "late",
+    "head": "Had ended",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "questions",
+    "head": "Questions",
+    "format": ",d"
+   },
+   {
+    "field": "need",
+    "head": "Need, this fact",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "need_lo",
+     "need_hi"
+    ]
+   },
+   {
+    "field": "any",
+    "head": "Need, any value",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "any_lo",
+     "any_hi"
+    ]
+   },
+   {
+    "field": "worst",
+    "head": "At most",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "tr",
+    "head": "TempReason",
+    "format": ".1f",
+    "scale": 100
+   }
+  ]
+ },
+ {
+  "name": "two values",
+  "source": "two_values.csv",
+  "columns": [
+   {
+    "field": "relation",
+    "head": "Relation",
+    "merge": true
+   },
+   {
+    "field": "compared",
+    "head": "Compared by"
+   },
+   {
+    "field": "values",
+    "head": "Old value, then new value"
+   },
+   {
+    "field": "changes",
+    "head": "Changes",
+    "format": ",d"
+   },
+   {
+    "field": "early",
+    "head": "Still holds",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "early_lo",
+     "early_hi"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "closing questions",
+  "source": "closing_questions.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Memory"
+   },
+   {
+    "field": "right",
+    "head": "A right fact in view",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "right_lo",
+     "right_hi"
+    ]
+   },
+   {
+    "field": "outdated",
+    "head": "An outdated fact in view",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "outdated_lo",
+     "outdated_hi"
+    ]
+   },
+   {
+    "field": "lost",
+    "head": "Fact asked for hidden",
+    "format": ".1f",
+    "scale": 100,
+    "interval": [
+     "lost_lo",
+     "lost_hi"
+    ]
+   }
+  ],
+  "rename": {
+   "nothing": "close nothing",
+   "safe": "close the seven listed relations",
+   "all": "close every relation"
+  }
+ },
+ {
+  "name": "systems short",
+  "source": "systems_short.csv",
+  "columns": [
+   {
+    "field": "memory",
+    "head": "Memory"
+   },
+   {
+    "field": "p1",
+    "head": "$p_1$",
+    "format": ".2f"
+   },
+   {
+    "field": "p2",
+    "head": "$p_2$",
+    "format": ".2f"
+   },
+   {
+    "field": "pred",
+    "head": "Pred.",
+    "format": ".1f"
+   },
+   {
+    "field": "meas",
+    "head": "Measured",
+    "format": ".1f",
+    "interval": [
+     "lo",
+     "hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   4
+  ]
+ },
+ {
+  "name": "systems full",
+  "source": "systems_full.csv",
+  "columns": [
+   {
+    "field": "memory",
+    "head": "Memory"
+   },
+   {
+    "field": "p1",
+    "head": "$p_1$",
+    "format": ".2f"
+   },
+   {
+    "field": "p2",
+    "head": "$p_2$",
+    "format": ".2f"
+   },
+   {
+    "field": "pred",
+    "head": "Pred.",
+    "format": ".1f"
+   },
+   {
+    "field": "meas",
+    "head": "Measured",
+    "format": ".1f",
+    "interval": [
+     "lo",
+     "hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   4
+  ]
+ },
+ {
+  "name": "personal kinds",
+  "source": "personal_kinds.csv",
+  "columns": [
+   {
+    "field": "kind",
+    "head": "Kind"
+   },
+   {
+    "field": "lme",
+    "head": "LongMemEval",
+    "format": "d"
+   },
+   {
+    "field": "beam",
+    "head": "BEAM",
+    "format": "d"
+   },
+   {
+    "field": "rumba",
+    "head": "RUMBA",
+    "format": "d"
+   },
+   {
+    "field": "membench",
+    "head": "MemBench",
+    "format": "d"
+   },
+   {
+    "field": "both_first",
+    "head": "Can still hold, first pass",
+    "format": "d"
+   },
+   {
+    "field": "both_second",
+    "head": "Can still hold, second pass",
+    "format": "d"
+   },
+   {
+    "field": "past",
+    "head": "Asks for the past",
+    "format": "d"
+   },
+   {
+    "field": "both_needed",
+    "head": "Needs both",
+    "format": "d"
+   }
+  ]
+ },
+ {
+  "name": "published rules",
+  "source": "published_rules.csv",
+  "columns": [
+   {
+    "field": "reads",
+    "head": "Works on",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Rule"
+   },
+   {
+    "field": "note",
+    "head": "Old note is"
+   },
+   {
+    "field": "p1",
+    "head": "$p_1$",
+    "format": ".0f",
+    "scale": 100,
+    "interval": [
+     "p1_lo",
+     "p1_hi"
+    ]
+   },
+   {
+    "field": "p2",
+    "head": "$p_2$",
+    "format": ".0f",
+    "scale": 100,
+    "interval": [
+     "p2_lo",
+     "p2_hi"
+    ]
+   },
+   {
+    "field": "p3",
+    "head": "$p_3$",
+    "format": ".0f",
+    "scale": 100,
+    "interval": [
+     "p3_lo",
+     "p3_hi"
+    ]
+   },
+   {
+    "field": "p4",
+    "head": "$p_4$",
+    "format": ".0f",
+    "scale": 100,
+    "interval": [
+     "p4_lo",
+     "p4_hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   7
+  ]
+ },
+ {
+  "name": "alarms all",
+  "source": "alarms_all.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set"
+   },
+   {
+    "field": "mixed",
+    "head": "Sessions"
+   },
+   {
+    "field": "turns",
+    "head": "Turns",
+    "format": ",d"
+   },
+   {
+    "field": "histories",
+    "head": "Histories",
+    "format": ",d"
+   },
+   {
+    "field": "t50",
+    "head": "0.50",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t55",
+    "head": "0.55",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t60",
+    "head": "0.60",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t65",
+    "head": "0.65",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t70",
+    "head": "0.70",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t75",
+    "head": "0.75",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t80",
+    "head": "0.80",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "t85",
+    "head": "0.85",
+    "format": ".1f",
+    "scale": 100
+   }
+  ]
+ }
+]

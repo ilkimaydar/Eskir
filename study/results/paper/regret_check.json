@@ -1,0 +1,21 @@
+{
+ "present": 58,
+ "past": 14,
+ "means as printed": {
+  "chosen by the model": 0.9688141503913394,
+  "always show": 2.7216505358057197,
+  "always close": 22.276864053470852,
+  "routing, errors 0 and 0": -6.2945645179577205,
+  "routing, errors 0.1 and 0.1": -2.535800155438519,
+  "routing, errors 0.2 and 0.2": 1.2229642070806745
+ },
+ "means without them": {
+  "chosen by the model": 0.9863471733520992,
+  "always show": 2.9399193056532957,
+  "always close": 22.028589256392213,
+  "routing, errors 0 and 0": -6.542839315036361,
+  "routing, errors 0.1 and 0.1": -2.7374205958245397,
+  "routing, errors 0.2 and 0.2": 1.06799812338728
+ },
+ "largest change of a mean, points": 0.24827479707864075
+}

@@ -1,0 +1,24 @@
+{
+ "hours": 14.0,
+ "minutes": 842.3,
+ "processor": "AMD EPYC 7B12",
+ "threads": 8,
+ "memory_GB": 51,
+ "graphics_processor": "none",
+ "runs": [
+  "MEM-33_kinds_test",
+  "MEM-35_wikidata_properties",
+  "MEM-41_official_service",
+  "MEM-38b_kinds_unfiltered",
+  "MEM-31_closing_alarms",
+  "MEM-17f_stale_lists",
+  "MEM-18_published_rules",
+  "MEM-01r1_reader_small",
+  "MEM-01s_constants_1.7b",
+  "MEM-01t_cut_1.7b",
+  "MEM-S1_histories_17b",
+  "MEM-S2_validmem_17b",
+  "MEM-S3a_memora_17b",
+  "MEM-S3b_memora_17b"
+ ]
+}

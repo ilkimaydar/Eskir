@@ -1,0 +1,4 @@
+Question: <<QUESTION>>
+Note A (<<DAY_A>>): <<A>>
+Note B (<<DAY_B>>): <<B>>
+Do the two notes state different values of the attribute that the question asks about? Answer yes or no.

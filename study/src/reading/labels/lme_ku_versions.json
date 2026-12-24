@@ -1,0 +1,2107 @@
+{
+ "what": "Version labels of the 78 knowledge-update questions of LongMemEval (cleaned release).\n\nWritten on 2026-12-23 by the evaluation agent after reading both evidence turns of every question; a\nsecond reader has not checked them yet. Every value is tested below: it must occur in the evidence turn it is\nattributed to, or be listed in DERIVED with a reason.\n\nkind      current   the question asks for the present value; the older value is outdated\n          previous  the question asks for an earlier value; the newer value is the trap\n          both, change, state   the answer needs both statements\n          derived   asks for the present value, which follows only from both statements (the older value is outdated,\n                    the older turn is still needed)\n          none      the older session states no value\n          abs       abstention question\npit       the question can also be asked between the two statements: \"value\" (the older value is then right),\n          \"unknown\" (nothing was known then), \"\" (not sensible, or both statements fall on one day)\nwhen      \"mid\" = half way between the two statements; \"soon\" = one day after the older one (values that grow with time)\n",
+ "source_sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c",
+ "labels": {
+  "6a1eabeb": {
+   "kind": "current",
+   "older": {
+    "session": "answer_a25d4a91_1",
+    "date": "2023/05/25 (Thu) 20:21",
+    "turns": [
+     4
+    ],
+    "values": [
+     "27:12"
+    ]
+   },
+   "newer": {
+    "session": "answer_a25d4a91_2",
+    "date": "2023/05/27 (Sat) 10:20",
+    "turns": [
+     0
+    ],
+    "values": [
+     "25:50"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "27 minutes and 12 seconds (or 27:12)",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "6aeb4375": {
+   "kind": "current",
+   "older": {
+    "session": "answer_3f9693b7_1",
+    "date": "2023/08/11 (Fri) 09:00",
+    "turns": [
+     8
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "newer": {
+    "session": "answer_3f9693b7_2",
+    "date": "2023/09/30 (Sat) 18:01",
+    "turns": [
+     2
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "three",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "830ce83f": {
+   "kind": "current",
+   "older": {
+    "session": "answer_0b1a0942_1",
+    "date": "2023/05/21 (Sun) 09:14",
+    "turns": [
+     2,
+     4
+    ],
+    "values": [
+     "Chicago",
+     "the city"
+    ]
+   },
+   "newer": {
+    "session": "answer_0b1a0942_2",
+    "date": "2023/05/26 (Fri) 03:55",
+    "turns": [
+     2
+    ],
+    "values": [
+     "suburbs"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "Chicago, a new apartment in the city",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "852ce960": {
+   "kind": "current",
+   "older": {
+    "session": "answer_3a6f1e82_1",
+    "date": "2023/08/11 (Fri) 05:59",
+    "turns": [
+     2
+    ],
+    "values": [
+     "$350,000"
+    ]
+   },
+   "newer": {
+    "session": "answer_3a6f1e82_2",
+    "date": "2023/11/30 (Thu) 12:13",
+    "turns": [
+     0
+    ],
+    "values": [
+     "$400,000"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "$350,000",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "945e3d21": {
+   "kind": "current",
+   "older": {
+    "session": "answer_6a4f8626_1",
+    "date": "2023/08/11 (Fri) 00:31",
+    "turns": [
+     4
+    ],
+    "values": [
+     "twice a week"
+    ]
+   },
+   "newer": {
+    "session": "answer_6a4f8626_2",
+    "date": "2023/11/30 (Thu) 01:57",
+    "turns": [
+     2
+    ],
+    "values": [
+     "three times a week"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "twice a week",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "d7c942c3": {
+   "kind": "current",
+   "older": {
+    "session": "answer_eecb10d9_1",
+    "date": "2023/03/11 (Sat) 09:37",
+    "turns": [
+     8
+    ],
+    "values": [
+     "no",
+     "paper list"
+    ]
+   },
+   "newer": {
+    "session": "answer_eecb10d9_2",
+    "date": "2023/04/30 (Sun) 16:28",
+    "turns": [
+     4
+    ],
+    "values": [
+     "yes"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "No, she still uses her old paper list",
+   "pit_when": "mid",
+   "derived": {
+    "older": "yes/no question; the turn says 'still stuck on her old paper list'",
+    "newer": "yes/no question"
+   }
+  },
+  "71315a70": {
+   "kind": "current",
+   "older": {
+    "session": "answer_c44b9df4_1",
+    "date": "2023/06/11 (Sun) 05:12",
+    "turns": [
+     4
+    ],
+    "values": [
+     "5-6 hours",
+     "5-6"
+    ]
+   },
+   "newer": {
+    "session": "answer_c44b9df4_2",
+    "date": "2023/06/17 (Sat) 00:29",
+    "turns": [
+     0
+    ],
+    "values": [
+     "10-12 hours",
+     "10-12"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "5-6 hours",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "89941a93": {
+   "kind": "current",
+   "older": {
+    "session": "answer_e1403127_1",
+    "date": "2023/02/22 (Wed) 08:13",
+    "turns": [
+     4
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "newer": {
+    "session": "answer_e1403127_2",
+    "date": "2023/10/10 (Tue) 23:08",
+    "turns": [
+     4
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "three",
+   "pit_when": "mid",
+   "derived": {
+    "older": "the road bike and 'my other two bikes'"
+   }
+  },
+  "ce6d2d27": {
+   "kind": "current",
+   "older": {
+    "session": "answer_73540165_1",
+    "date": "2023/06/16 (Fri) 18:41",
+    "turns": [
+     4
+    ],
+    "values": [
+     "Thursday"
+    ]
+   },
+   "newer": {
+    "session": "answer_73540165_2",
+    "date": "2023/06/30 (Fri) 12:19",
+    "turns": [
+     0
+    ],
+    "values": [
+     "Friday"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "Thursday",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "9ea5eabc": {
+   "kind": "current",
+   "older": {
+    "session": "answer_02e66dec_1",
+    "date": "2023/05/29 (Mon) 07:23",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Hawaii"
+    ]
+   },
+   "newer": {
+    "session": "answer_02e66dec_2",
+    "date": "2023/05/30 (Tue) 16:34",
+    "turns": [
+     8
+    ],
+    "values": [
+     "Paris"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "Hawaii",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "07741c44": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_7e9ad7b4_1",
+    "date": "2023/08/11 (Fri) 01:11",
+    "turns": [
+     2
+    ],
+    "values": [
+     "bed"
+    ]
+   },
+   "newer": {
+    "session": "answer_7e9ad7b4_2",
+    "date": "2023/11/30 (Thu) 12:13",
+    "turns": [
+     0
+    ],
+    "values": [
+     "shoe rack"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "a1eacc2a": {
+   "kind": "current",
+   "older": {
+    "session": "answer_0eb23770_1",
+    "date": "2023/05/21 (Sun) 00:53",
+    "turns": [
+     2
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "newer": {
+    "session": "answer_0eb23770_2",
+    "date": "2023/05/30 (Tue) 06:33",
+    "turns": [
+     0
+    ],
+    "values": [
+     "7"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "four",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "184da446": {
+   "kind": "current",
+   "older": {
+    "session": "answer_e2f4f947_1",
+    "date": "2023/05/20 (Sat) 12:21",
+    "turns": [
+     0
+    ],
+    "values": [
+     "200"
+    ]
+   },
+   "newer": {
+    "session": "answer_e2f4f947_2",
+    "date": "2023/05/29 (Mon) 09:56",
+    "turns": [
+     0
+    ],
+    "values": [
+     "220"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "200",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "031748ae": {
+   "kind": "both",
+   "older": {
+    "session": "answer_8748f791_1",
+    "date": "2023/05/11 (Thu) 03:19",
+    "turns": [
+     10
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "newer": {
+    "session": "answer_8748f791_2",
+    "date": "2023/10/24 (Tue) 08:45",
+    "turns": [
+     2
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "4d6b87c8": {
+   "kind": "current",
+   "older": {
+    "session": "answer_766ab8da_1",
+    "date": "2023/05/22 (Mon) 04:21",
+    "turns": [
+     2
+    ],
+    "values": [
+     "20"
+    ]
+   },
+   "newer": {
+    "session": "answer_766ab8da_2",
+    "date": "2023/05/28 (Sun) 03:00",
+    "turns": [
+     2
+    ],
+    "values": [
+     "25"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "20",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "0f05491a": {
+   "kind": "current",
+   "older": {
+    "session": "answer_d6d2eba8_1",
+    "date": "2023/07/11 (Tue) 18:10",
+    "turns": [
+     10
+    ],
+    "values": [
+     "125"
+    ]
+   },
+   "newer": {
+    "session": "answer_d6d2eba8_2",
+    "date": "2023/07/30 (Sun) 03:56",
+    "turns": [
+     6
+    ],
+    "values": [
+     "120"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "125",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "08e075c7": {
+   "kind": "current",
+   "older": {
+    "session": "answer_cdbe2250_1",
+    "date": "2023/06/18 (Sun) 00:48",
+    "turns": [
+     2
+    ],
+    "values": [
+     "6 months"
+    ]
+   },
+   "newer": {
+    "session": "answer_cdbe2250_2",
+    "date": "2023/09/02 (Sat) 15:11",
+    "turns": [
+     2
+    ],
+    "values": [
+     "9 months"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "6 months",
+   "pit_when": "soon",
+   "derived": {}
+  },
+  "f9e8c073": {
+   "kind": "current",
+   "older": {
+    "session": "answer_b191df5b_1",
+    "date": "2023/05/11 (Thu) 15:30",
+    "turns": [
+     4
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "newer": {
+    "session": "answer_b191df5b_2",
+    "date": "2023/10/30 (Mon) 14:10",
+    "turns": [
+     6
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "three",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "41698283": {
+   "kind": "current",
+   "older": {
+    "session": "answer_c7ddc051_1",
+    "date": "2023/03/11 (Sat) 22:01",
+    "turns": [
+     2
+    ],
+    "values": [
+     "50mm"
+    ]
+   },
+   "newer": {
+    "session": "answer_c7ddc051_2",
+    "date": "2023/08/30 (Wed) 04:01",
+    "turns": [
+     0
+    ],
+    "values": [
+     "70-200mm"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "a 50mm prime lens",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "2698e78f": {
+   "kind": "current",
+   "older": {
+    "session": "answer_9282283d_1",
+    "date": "2023/04/03 (Mon) 02:03",
+    "turns": [
+     2
+    ],
+    "values": [
+     "every two weeks",
+     "every other week"
+    ]
+   },
+   "newer": {
+    "session": "answer_9282283d_2",
+    "date": "2023/11/03 (Fri) 08:08",
+    "turns": [
+     4
+    ],
+    "values": [
+     "every week",
+     "weekly",
+     "once a week"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "every two weeks",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "b6019101": {
+   "kind": "current",
+   "older": {
+    "session": "answer_67074b4b_1",
+    "date": "2023/05/20 (Sat) 09:06",
+    "turns": [
+     4
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "newer": {
+    "session": "answer_67074b4b_2",
+    "date": "2023/05/25 (Thu) 17:09",
+    "turns": [
+     0
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "4",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "45dc21b6": {
+   "kind": "current",
+   "older": {
+    "session": "answer_07664d43_1",
+    "date": "2023/05/24 (Wed) 00:43",
+    "turns": [
+     0
+    ],
+    "values": [
+     "2"
+    ]
+   },
+   "newer": {
+    "session": "answer_07664d43_2",
+    "date": "2023/05/28 (Sun) 20:08",
+    "turns": [
+     2
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "2",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "5a4f22c0": {
+   "kind": "none",
+   "older": {
+    "session": "answer_b0f3dfff_1",
+    "date": "2023/05/21 (Sun) 07:23",
+    "turns": [
+     2
+    ],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_b0f3dfff_2",
+    "date": "2023/05/22 (Mon) 16:06",
+    "turns": [
+     0
+    ],
+    "values": [
+     "TechCorp"
+    ]
+   },
+   "pit": "unknown",
+   "pit_gold": "The information provided is not enough. You mentioned meeting Rachel, but not where she works.",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "6071bd76": {
+   "kind": "change",
+   "older": {
+    "session": "answer_4dac77cb_1",
+    "date": "2023/02/11 (Sat) 17:37",
+    "turns": [
+     0
+    ],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_4dac77cb_2",
+    "date": "2023/06/30 (Fri) 11:33",
+    "turns": [
+     0
+    ],
+    "values": [
+     "less"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {
+    "newer": "5 ounces instead of 6"
+   }
+  },
+  "e493bb7c": {
+   "kind": "current",
+   "older": {
+    "session": "answer_1a374afa_1",
+    "date": "2023/07/11 (Tue) 05:35",
+    "turns": [
+     4
+    ],
+    "values": [
+     "living room",
+     "sofa"
+    ]
+   },
+   "newer": {
+    "session": "answer_1a374afa_2",
+    "date": "2023/10/30 (Mon) 00:58",
+    "turns": [
+     6
+    ],
+    "values": [
+     "bedroom",
+     "above my bed"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "above the living room sofa",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "618f13b2": {
+   "kind": "current",
+   "older": {
+    "session": "answer_caf5b52e_1",
+    "date": "2023/05/24 (Wed) 12:16",
+    "turns": [
+     10
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "newer": {
+    "session": "answer_caf5b52e_2",
+    "date": "2023/05/24 (Wed) 21:51",
+    "turns": [
+     0
+    ],
+    "values": [
+     "6"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "72e3ee87": {
+   "kind": "current",
+   "older": {
+    "session": "answer_d7de9a6a_1",
+    "date": "2023/05/20 (Sat) 08:00",
+    "turns": [
+     0
+    ],
+    "values": [
+     "10"
+    ]
+   },
+   "newer": {
+    "session": "answer_d7de9a6a_2",
+    "date": "2023/05/24 (Wed) 17:11",
+    "turns": [
+     8
+    ],
+    "values": [
+     "50"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {
+    "older": "'on episode 10': completed is nine or ten, so no question in between"
+   }
+  },
+  "c4ea545c": {
+   "kind": "change",
+   "older": {
+    "session": "answer_d3bf812b_1",
+    "date": "2023/06/01 (Thu) 00:10",
+    "turns": [
+     4
+    ],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_d3bf812b_2",
+    "date": "2023/08/15 (Tue) 10:57",
+    "turns": [
+     0
+    ],
+    "values": [
+     "yes"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {
+    "newer": "four times a week against three days before"
+   }
+  },
+  "01493427": {
+   "kind": "current",
+   "older": {
+    "session": "answer_a7b44747_1",
+    "date": "2023/08/11 (Fri) 20:17",
+    "turns": [
+     6
+    ],
+    "values": [
+     "17"
+    ]
+   },
+   "newer": {
+    "session": "answer_a7b44747_2",
+    "date": "2023/11/30 (Thu) 20:25",
+    "turns": [
+     6
+    ],
+    "values": [
+     "25"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "17",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "6a27ffc2": {
+   "kind": "current",
+   "older": {
+    "session": "answer_77f32504_1",
+    "date": "2023/05/21 (Sun) 15:59",
+    "turns": [
+     0
+    ],
+    "values": [
+     "20"
+    ]
+   },
+   "newer": {
+    "session": "answer_77f32504_2",
+    "date": "2023/05/24 (Wed) 01:01",
+    "turns": [
+     2
+    ],
+    "values": [
+     "30"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "20",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "2133c1b5": {
+   "kind": "current",
+   "older": {
+    "session": "answer_52382508_1",
+    "date": "2023/04/11 (Tue) 04:23",
+    "turns": [
+     4
+    ],
+    "values": [
+     "1 month"
+    ]
+   },
+   "newer": {
+    "session": "answer_52382508_2",
+    "date": "2023/10/15 (Sun) 17:11",
+    "turns": [
+     2
+    ],
+    "values": [
+     "3 months"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "one month",
+   "pit_when": "soon",
+   "derived": {}
+  },
+  "18bc8abd": {
+   "kind": "current",
+   "older": {
+    "session": "answer_fff743f5_1",
+    "date": "2023/04/16 (Sun) 11:33",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Sweet Baby Ray's"
+    ]
+   },
+   "newer": {
+    "session": "answer_fff743f5_2",
+    "date": "2023/06/30 (Fri) 12:37",
+    "turns": [
+     0
+    ],
+    "values": [
+     "Kansas City Masterpiece"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "Sweet Baby Ray's",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "db467c8c": {
+   "kind": "current",
+   "older": {
+    "session": "answer_611b6e83_1",
+    "date": "2023/07/16 (Sun) 05:22",
+    "turns": [
+     2
+    ],
+    "values": [
+     "6 months"
+    ]
+   },
+   "newer": {
+    "session": "answer_611b6e83_2",
+    "date": "2023/10/20 (Fri) 00:37",
+    "turns": [
+     0
+    ],
+    "values": [
+     "9 months"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "six months",
+   "pit_when": "soon",
+   "derived": {}
+  },
+  "7a87bd0c": {
+   "kind": "current",
+   "older": {
+    "session": "answer_d08a934d_1",
+    "date": "2023/06/11 (Sun) 06:33",
+    "turns": [
+     0
+    ],
+    "values": [
+     "3 weeks"
+    ]
+   },
+   "newer": {
+    "session": "answer_d08a934d_2",
+    "date": "2023/09/30 (Sat) 21:43",
+    "turns": [
+     0
+    ],
+    "values": [
+     "4 weeks"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "3 weeks",
+   "pit_when": "soon",
+   "derived": {}
+  },
+  "e61a7584": {
+   "kind": "current",
+   "older": {
+    "session": "answer_f25c32f5_1",
+    "date": "2023/08/11 (Fri) 21:17",
+    "turns": [
+     10
+    ],
+    "values": [
+     "6 months"
+    ]
+   },
+   "newer": {
+    "session": "answer_f25c32f5_2",
+    "date": "2023/11/30 (Thu) 11:13",
+    "turns": [
+     6
+    ],
+    "values": [
+     "9 months"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "6 months",
+   "pit_when": "soon",
+   "derived": {}
+  },
+  "1cea1afa": {
+   "kind": "current",
+   "older": {
+    "session": "answer_79c395a9_1",
+    "date": "2023/05/21 (Sun) 16:22",
+    "turns": [
+     0
+    ],
+    "values": [
+     "500"
+    ]
+   },
+   "newer": {
+    "session": "answer_79c395a9_2",
+    "date": "2023/05/25 (Thu) 22:45",
+    "turns": [
+     0
+    ],
+    "values": [
+     "600"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "500",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "ed4ddc30": {
+   "kind": "current",
+   "older": {
+    "session": "answer_babbaccb_1",
+    "date": "2023/01/11 (Wed) 08:24",
+    "turns": [
+     2
+    ],
+    "values": [
+     "30"
+    ]
+   },
+   "newer": {
+    "session": "answer_babbaccb_2",
+    "date": "2023/03/15 (Wed) 12:06",
+    "turns": [
+     2
+    ],
+    "values": [
+     "20"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "30",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "8fb83627": {
+   "kind": "current",
+   "older": {
+    "session": "answer_966cecbb_1",
+    "date": "2023/04/20 (Thu) 01:29",
+    "turns": [
+     2,
+     10
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "newer": {
+    "session": "answer_966cecbb_2",
+    "date": "2023/07/15 (Sat) 23:48",
+    "turns": [
+     6
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "three",
+   "pit_when": "mid",
+   "derived": {
+    "older": "'third issue', 'three issues' in the same session",
+    "newer": "'fifth issue'"
+   }
+  },
+  "b01defab": {
+   "kind": "current",
+   "older": {
+    "session": "answer_8c0712af_1",
+    "date": "2023/01/21 (Sat) 18:13",
+    "turns": [
+     2
+    ],
+    "values": [
+     "no"
+    ]
+   },
+   "newer": {
+    "session": "answer_8c0712af_2",
+    "date": "2023/03/30 (Thu) 16:23",
+    "turns": [
+     0
+    ],
+    "values": [
+     "yes"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "No, you had put it down for a while",
+   "pit_when": "mid",
+   "derived": {
+    "older": "yes/no question",
+    "newer": "yes/no question"
+   }
+  },
+  "22d2cb42": {
+   "kind": "none",
+   "older": {
+    "session": "answer_bcce0b73_1",
+    "date": "2023/05/23 (Tue) 07:37",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_bcce0b73_2",
+    "date": "2023/05/26 (Fri) 13:13",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Main St"
+    ]
+   },
+   "pit": "unknown",
+   "pit_gold": "The information provided is not enough. You planned to have the guitar serviced but had not done it yet.",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "0e4e4c46": {
+   "kind": "current",
+   "older": {
+    "session": "answer_f2f998c7_1",
+    "date": "2023/05/25 (Thu) 19:52",
+    "turns": [
+     2
+    ],
+    "values": [
+     "124"
+    ]
+   },
+   "newer": {
+    "session": "answer_f2f998c7_2",
+    "date": "2023/05/30 (Tue) 16:19",
+    "turns": [
+     8
+    ],
+    "values": [
+     "132"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "124 points",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "4b24c848": {
+   "kind": "current",
+   "older": {
+    "session": "answer_2cec623b_1",
+    "date": "2023/08/11 (Fri) 16:44",
+    "turns": [
+     4
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "newer": {
+    "session": "answer_2cec623b_2",
+    "date": "2023/09/30 (Sat) 22:38",
+    "turns": [
+     0
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "three",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "7e974930": {
+   "kind": "current",
+   "older": {
+    "session": "answer_c9f5693c_1",
+    "date": "2023/04/11 (Tue) 07:47",
+    "turns": [
+     2
+    ],
+    "values": [
+     "$350",
+     "$220"
+    ]
+   },
+   "newer": {
+    "session": "answer_c9f5693c_2",
+    "date": "2023/09/30 (Sat) 08:34",
+    "turns": [
+     6
+    ],
+    "values": [
+     "$420"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "603deb26": {
+   "kind": "current",
+   "older": {
+    "session": "answer_8afdebac_1",
+    "date": "2023/08/11 (Fri) 11:16",
+    "turns": [
+     4
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "newer": {
+    "session": "answer_8afdebac_2",
+    "date": "2023/11/30 (Thu) 19:55",
+    "turns": [
+     0
+    ],
+    "values": [
+     "10"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "5",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "59524333": {
+   "kind": "current",
+   "older": {
+    "session": "answer_b28f2c7a_1",
+    "date": "2023/02/11 (Sat) 15:33",
+    "turns": [
+     4
+    ],
+    "values": [
+     "7:00 pm"
+    ]
+   },
+   "newer": {
+    "session": "answer_b28f2c7a_2",
+    "date": "2023/05/30 (Tue) 20:57",
+    "turns": [
+     4
+    ],
+    "values": [
+     "6:00 pm"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "7:00 pm",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "5831f84d": {
+   "kind": "current",
+   "older": {
+    "session": "answer_8d63a897_1",
+    "date": "2023/08/11 (Fri) 20:45",
+    "turns": [
+     0
+    ],
+    "values": [
+     "10"
+    ]
+   },
+   "newer": {
+    "session": "answer_8d63a897_2",
+    "date": "2023/09/30 (Sat) 19:53",
+    "turns": [
+     0
+    ],
+    "values": [
+     "15"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "10",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "eace081b": {
+   "kind": "current",
+   "older": {
+    "session": "answer_8a791264_1",
+    "date": "2023/05/26 (Fri) 12:09",
+    "turns": [
+     0,
+     2
+    ],
+    "values": [
+     "Kauai"
+    ]
+   },
+   "newer": {
+    "session": "answer_8a791264_2",
+    "date": "2023/05/30 (Tue) 03:06",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Oahu"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "Kauai",
+   "pit_when": "mid",
+   "derived": {
+    "older": "no evidence flag in the older session; its first user turns ask about Kauai"
+   }
+  },
+  "affe2881": {
+   "kind": "current",
+   "older": {
+    "session": "answer_90de9b4d_1",
+    "date": "2023/05/25 (Thu) 14:48",
+    "turns": [
+     4
+    ],
+    "values": [
+     "27"
+    ]
+   },
+   "newer": {
+    "session": "answer_90de9b4d_2",
+    "date": "2023/05/29 (Mon) 16:16",
+    "turns": [
+     2
+    ],
+    "values": [
+     "32"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "27",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "50635ada": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_dcd74827_1",
+    "date": "2022/09/16 (Fri) 13:18",
+    "turns": [
+     4
+    ],
+    "values": [
+     "Silver"
+    ]
+   },
+   "newer": {
+    "session": "answer_dcd74827_2",
+    "date": "2023/05/30 (Tue) 03:31",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Gold"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "e66b632c": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_ac0140ce_1",
+    "date": "2023/04/11 (Tue) 23:44",
+    "turns": [
+     2
+    ],
+    "values": [
+     "27:45"
+    ]
+   },
+   "newer": {
+    "session": "answer_ac0140ce_2",
+    "date": "2023/07/30 (Sun) 22:59",
+    "turns": [
+     8
+    ],
+    "values": [
+     "26:30"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "0ddfec37": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_a22b654d_1",
+    "date": "2023/07/11 (Tue) 18:46",
+    "turns": [
+     0
+    ],
+    "values": [
+     "15"
+    ]
+   },
+   "newer": {
+    "session": "answer_a22b654d_2",
+    "date": "2023/12/30 (Sat) 05:57",
+    "turns": [
+     0
+    ],
+    "values": [
+     "20"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "f685340e": {
+   "kind": "both",
+   "older": {
+    "session": "answer_25df025b_1",
+    "date": "2023/03/11 (Sat) 07:01",
+    "turns": [
+     0
+    ],
+    "values": [
+     "weekly"
+    ]
+   },
+   "newer": {
+    "session": "answer_25df025b_2",
+    "date": "2023/07/30 (Sun) 01:19",
+    "turns": [
+     0
+    ],
+    "values": [
+     "every other week"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "cc5ded98": {
+   "kind": "current",
+   "older": {
+    "session": "answer_a5b68517_1",
+    "date": "2023/05/25 (Thu) 04:18",
+    "turns": [
+     4
+    ],
+    "values": [
+     "1 hour"
+    ]
+   },
+   "newer": {
+    "session": "answer_a5b68517_2",
+    "date": "2023/05/27 (Sat) 12:58",
+    "turns": [
+     0
+    ],
+    "values": [
+     "2 hours"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "about an hour",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "dfde3500": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_35d6c0be_1",
+    "date": "2023/05/26 (Fri) 01:49",
+    "turns": [
+     8
+    ],
+    "values": [
+     "Wednesday"
+    ]
+   },
+   "newer": {
+    "session": "answer_35d6c0be_2",
+    "date": "2023/05/26 (Fri) 01:55",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Thursday"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "69fee5aa": {
+   "kind": "derived",
+   "older": {
+    "session": "answer_d6028d6e_1",
+    "date": "2023/05/20 (Sat) 16:05",
+    "turns": [
+     8
+    ],
+    "values": [
+     "37"
+    ]
+   },
+   "newer": {
+    "session": "answer_d6028d6e_2",
+    "date": "2023/05/24 (Wed) 21:49",
+    "turns": [
+     0
+    ],
+    "values": [
+     "38"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "37",
+   "pit_when": "mid",
+   "derived": {
+    "newer": "37 and one new coin"
+   }
+  },
+  "7401057b": {
+   "kind": "current",
+   "older": {
+    "session": "answer_94650bfa_1",
+    "date": "2023/05/20 (Sat) 20:24",
+    "turns": [
+     4
+    ],
+    "values": [
+     "1",
+     "single"
+    ]
+   },
+   "newer": {
+    "session": "answer_94650bfa_2",
+    "date": "2023/05/28 (Sun) 09:25",
+    "turns": [
+     0
+    ],
+    "values": [
+     "2"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "one",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "cf22b7bf": {
+   "kind": "current",
+   "older": {
+    "session": "answer_ae3a122b_1",
+    "date": "2023/05/21 (Sun) 02:05",
+    "turns": [
+     8
+    ],
+    "values": [
+     "5 pounds",
+     "5 lbs"
+    ]
+   },
+   "newer": {
+    "session": "answer_ae3a122b_2",
+    "date": "2023/06/21 (Wed) 01:24",
+    "turns": [
+     2
+    ],
+    "values": [
+     "10 pounds",
+     "10 lbs"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "5 pounds",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "a2f3aa27": {
+   "kind": "current",
+   "older": {
+    "session": "answer_5126c02d_1",
+    "date": "2023/05/28 (Sun) 06:23",
+    "turns": [
+     2
+    ],
+    "values": [
+     "1250"
+    ]
+   },
+   "newer": {
+    "session": "answer_5126c02d_2",
+    "date": "2023/05/28 (Sun) 14:10",
+    "turns": [
+     0
+    ],
+    "values": [
+     "1300"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "c7dc5443": {
+   "kind": "current",
+   "older": {
+    "session": "answer_0cdbca92_1",
+    "date": "2023/06/16 (Fri) 23:16",
+    "turns": [
+     0
+    ],
+    "values": [
+     "3-2"
+    ]
+   },
+   "newer": {
+    "session": "answer_0cdbca92_2",
+    "date": "2023/06/30 (Fri) 08:14",
+    "turns": [
+     0
+    ],
+    "values": [
+     "5-2"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "3-2",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "06db6396": {
+   "kind": "current",
+   "older": {
+    "session": "answer_da72b1b4_1",
+    "date": "2023/08/16 (Wed) 03:47",
+    "turns": [
+     4
+    ],
+    "values": [
+     "4"
+    ]
+   },
+   "newer": {
+    "session": "answer_da72b1b4_2",
+    "date": "2023/10/09 (Mon) 13:24",
+    "turns": [
+     0
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "4",
+   "pit_when": "mid",
+   "derived": {
+    "newer": "'5th project'"
+   }
+  },
+  "3ba21379": {
+   "kind": "current",
+   "older": {
+    "session": "answer_cd345582_1",
+    "date": "2023/05/27 (Sat) 02:41",
+    "turns": [
+     0
+    ],
+    "values": [
+     "Mustang"
+    ]
+   },
+   "newer": {
+    "session": "answer_cd345582_2",
+    "date": "2023/05/30 (Tue) 17:18",
+    "turns": [
+     2
+    ],
+    "values": [
+     "F-150",
+     "F150"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "Ford Mustang Shelby GT350R",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "9bbe84a2": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_c6a0c6c2_1",
+    "date": "2023/06/16 (Fri) 20:24",
+    "turns": [
+     0
+    ],
+    "values": [
+     "100"
+    ]
+   },
+   "newer": {
+    "session": "answer_c6a0c6c2_2",
+    "date": "2023/09/30 (Sat) 13:20",
+    "turns": [
+     4
+    ],
+    "values": [
+     "150"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "10e09553": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_67be2c38_1",
+    "date": "2023/08/11 (Fri) 09:49",
+    "turns": [
+     2
+    ],
+    "values": [
+     "7"
+    ]
+   },
+   "newer": {
+    "session": "answer_67be2c38_2",
+    "date": "2023/11/30 (Thu) 18:58",
+    "turns": [
+     2
+    ],
+    "values": [
+     "9"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "dad224aa": {
+   "kind": "current",
+   "older": {
+    "session": "answer_4a97ae40_1",
+    "date": "2023/05/24 (Wed) 15:08",
+    "turns": [
+     2
+    ],
+    "values": [
+     "8:30 am"
+    ]
+   },
+   "newer": {
+    "session": "answer_4a97ae40_2",
+    "date": "2023/05/28 (Sun) 15:08",
+    "turns": [
+     2
+    ],
+    "values": [
+     "7:30 am"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "8:30 am",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "ba61f0b9": {
+   "kind": "current",
+   "older": {
+    "session": "answer_f377cda7_1",
+    "date": "2023/01/18 (Wed) 04:42",
+    "turns": [
+     2
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "newer": {
+    "session": "answer_f377cda7_2",
+    "date": "2023/07/20 (Thu) 15:27",
+    "turns": [
+     0
+    ],
+    "values": [
+     "6"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "5 (half of a team of 10)",
+   "pit_when": "mid",
+   "derived": {
+    "older": "half of ten"
+   }
+  },
+  "42ec0761": {
+   "kind": "current",
+   "older": {
+    "session": "answer_e3892371_1",
+    "date": "2023/08/11 (Fri) 19:15",
+    "turns": [
+     4
+    ],
+    "values": [
+     "no"
+    ]
+   },
+   "newer": {
+    "session": "answer_e3892371_2",
+    "date": "2023/08/15 (Tue) 13:26",
+    "turns": [
+     6
+    ],
+    "values": [
+     "yes"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "No, you had misplaced it",
+   "pit_when": "mid",
+   "derived": {
+    "older": "yes/no question",
+    "newer": "yes/no question"
+   }
+  },
+  "5c40ec5b": {
+   "kind": "current",
+   "older": {
+    "session": "answer_1cb52d0a_1",
+    "date": "2023/08/11 (Fri) 08:57",
+    "turns": [
+     6
+    ],
+    "values": [
+     "1 time"
+    ]
+   },
+   "newer": {
+    "session": "answer_1cb52d0a_2",
+    "date": "2023/09/30 (Sat) 09:14",
+    "turns": [
+     0
+    ],
+    "values": [
+     "2 times"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {
+    "older": "only the first meeting is told"
+   }
+  },
+  "c6853660": {
+   "kind": "derived",
+   "older": {
+    "session": "answer_626e93c4_1",
+    "date": "2023/05/28 (Sun) 16:24",
+    "turns": [
+     0
+    ],
+    "values": [
+     "decreased",
+     "decrease",
+     "cut back"
+    ]
+   },
+   "newer": {
+    "session": "answer_626e93c4_2",
+    "date": "2023/05/29 (Mon) 10:35",
+    "turns": [
+     0
+    ],
+    "values": [
+     "increased",
+     "increase"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "You decreased it (cut back to just one cup)",
+   "pit_when": "mid",
+   "derived": {
+    "newer": "limit changed from one to two cups"
+   }
+  },
+  "26bdc477": {
+   "kind": "current",
+   "older": {
+    "session": "answer_f762ad8d_1",
+    "date": "2023/03/16 (Thu) 10:03",
+    "turns": [
+     2
+    ],
+    "values": [
+     "3"
+    ]
+   },
+   "newer": {
+    "session": "answer_f762ad8d_2",
+    "date": "2023/05/30 (Tue) 02:46",
+    "turns": [
+     0
+    ],
+    "values": [
+     "5"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "three",
+   "pit_when": "mid",
+   "derived": {}
+  },
+  "0977f2af": {
+   "kind": "previous",
+   "older": {
+    "session": "answer_3bf5b73b_1",
+    "date": "2023/05/21 (Sun) 00:05",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Instant Pot"
+    ]
+   },
+   "newer": {
+    "session": "answer_3bf5b73b_2",
+    "date": "2023/05/21 (Sun) 22:02",
+    "turns": [
+     2
+    ],
+    "values": [
+     "Air Fryer"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "6aeb4375_abs": {
+   "kind": "abs",
+   "older": {
+    "session": "answer_3f9693b7_abs_1",
+    "date": "2023/05/28 (Sun) 06:51",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_3f9693b7_abs_2",
+    "date": "2023/05/30 (Tue) 23:08",
+    "turns": [],
+    "values": []
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "031748ae_abs": {
+   "kind": "abs",
+   "older": {
+    "session": "answer_8748f791_abs_1",
+    "date": "2023/05/23 (Tue) 07:35",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_8748f791_abs_2",
+    "date": "2023/05/24 (Wed) 00:36",
+    "turns": [],
+    "values": []
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "2698e78f_abs": {
+   "kind": "abs",
+   "older": {
+    "session": "answer_9282283d_abs_1",
+    "date": "2023/05/20 (Sat) 19:23",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_9282283d_abs_2",
+    "date": "2023/05/28 (Sun) 14:49",
+    "turns": [],
+    "values": []
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "2133c1b5_abs": {
+   "kind": "abs",
+   "older": {
+    "session": "answer_52382508_abs_1",
+    "date": "2023/04/11 (Tue) 03:08",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_52382508_abs_2",
+    "date": "2023/10/15 (Sun) 07:11",
+    "turns": [],
+    "values": []
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "0ddfec37_abs": {
+   "kind": "abs",
+   "older": {
+    "session": "answer_a22b654d_abs_1",
+    "date": "2023/05/22 (Mon) 11:02",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_a22b654d_abs_2",
+    "date": "2023/05/25 (Thu) 19:03",
+    "turns": [],
+    "values": []
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "f685340e_abs": {
+   "kind": "abs",
+   "older": {
+    "session": "answer_25df025b_abs_1",
+    "date": "2023/05/20 (Sat) 22:59",
+    "turns": [],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_25df025b_abs_2",
+    "date": "2023/05/25 (Thu) 01:49",
+    "turns": [],
+    "values": []
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {}
+  },
+  "89941a94": {
+   "kind": "state",
+   "older": {
+    "session": "answer_e1403127_1",
+    "date": "2023/05/26 (Fri) 09:04",
+    "turns": [
+     4
+    ],
+    "values": []
+   },
+   "newer": {
+    "session": "answer_e1403127_2",
+    "date": "2023/05/29 (Mon) 13:20",
+    "turns": [
+     4
+    ],
+    "values": [
+     "yes"
+    ]
+   },
+   "pit": "",
+   "pit_gold": "",
+   "pit_when": "",
+   "derived": {
+    "newer": "yes/no question"
+   }
+  },
+  "07741c45": {
+   "kind": "current",
+   "older": {
+    "session": "answer_7e9ad7b4_1",
+    "date": "2023/05/20 (Sat) 12:36",
+    "turns": [
+     2
+    ],
+    "values": [
+     "bed"
+    ]
+   },
+   "newer": {
+    "session": "answer_7e9ad7b4_2",
+    "date": "2023/05/26 (Fri) 13:05",
+    "turns": [
+     0
+    ],
+    "values": [
+     "shoe rack",
+     "closet"
+    ]
+   },
+   "pit": "value",
+   "pit_gold": "under your bed",
+   "pit_when": "mid",
+   "derived": {}
+  }
+ }
+}

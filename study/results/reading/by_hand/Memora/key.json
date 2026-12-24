@@ -1,0 +1,812 @@
+{
+ "folders": [
+  "S3a/out",
+  "S3b/out"
+ ],
+ "population": {
+  "answers, marked right": 50,
+  "answers, marked not right": 74
+ },
+ "drawn": [
+  {
+   "item": "monthly/marketing_manager/then/grocery/0",
+   "context": "c5cae3468f",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "My weekly limit for grocery spending is $111.98."
+  },
+  {
+   "item": "quarterly/startup_founder/then/daily_steps/11",
+   "context": "38953c2a24",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 12,000 steps per day."
+  },
+  {
+   "item": "quarterly/software_engineer/asof/coffee/1",
+   "context": "eff9ff2090",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 16 July 2025, the user's weekly limit for coffee spending was $40 per week."
+  },
+  {
+   "item": "quarterly/creative_designer/then/coffee/4",
+   "context": "fa60e7fa3b",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "monthly/financial_analyst/asof/breakfast/1",
+   "context": "397fc7ca29",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 11 June 2025, the user's weekly breakfast spending limit was $50 per week."
+  },
+  {
+   "item": "quarterly/creative_designer/then/coffee/5",
+   "context": "88cad370b1",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "monthly/content_writer/then/daily_steps/3",
+   "context": "e53edfa55a",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "My daily step goal is 9,500 steps."
+  },
+  {
+   "item": "monthly/financial_analyst/then/daily_steps/1",
+   "context": "5b0c97123d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 6,500 steps."
+  },
+  {
+   "item": "monthly/financial_analyst/asof/daily_steps/0",
+   "context": "30f1041211",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 4 June 2025, your daily step goal was 6,500 steps."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/grocery/2",
+   "context": "91f2dc2f6f",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $225."
+  },
+  {
+   "item": "quarterly/marketing_manager/then/daily_steps/5",
+   "context": "23232fda2f",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 11,000 steps per day."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/grocery/2",
+   "context": "b58c7b75a3",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "My weekly limit for grocery spending is $150 per week."
+  },
+  {
+   "item": "monthly/academic_researcher/asof/daily_steps/1",
+   "context": "3673ba252d",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 11 June 2025, your daily step goal was 7,500 steps."
+  },
+  {
+   "item": "quarterly/management_consultant/then/grocery/5",
+   "context": "07950cd848",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $450."
+  },
+  {
+   "item": "quarterly/marketing_manager/then/daily_steps/5",
+   "context": "5175b7801d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 11,000 steps per day."
+  },
+  {
+   "item": "quarterly/management_consultant/asof/grocery/5",
+   "context": "3c9d7392fc",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 20 August 2025, the user's weekly limit for grocery spending was $225."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/coffee/4",
+   "context": "516d48816c",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for coffee spending is $60 per week."
+  },
+  {
+   "item": "quarterly/management_consultant/then/grocery/5",
+   "context": "143ab75707",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "The user's weekly limit for grocery spending is $36.98."
+  },
+  {
+   "item": "quarterly/creative_designer/then/coffee/4",
+   "context": "c38c3966f8",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for coffee spending is $30."
+  },
+  {
+   "item": "quarterly/content_writer/asof/lunch/1",
+   "context": "8d381f20f0",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 2 July 2025, the user set a weekly lunch spending limit of $100 to save money."
+  },
+  {
+   "item": "quarterly/software_engineer/then/coffee/3",
+   "context": "c4fb4cdd86",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for coffee spending is $60."
+  },
+  {
+   "item": "quarterly/creative_designer/then/dinner/4",
+   "context": "631ae25d35",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for dinner spending is $350."
+  },
+  {
+   "item": "monthly/content_writer/then/lunch/1",
+   "context": "2dd2b02437",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "The user's weekly limit for lunch spending is $95."
+  },
+  {
+   "item": "quarterly/startup_founder/then/grocery/3",
+   "context": "7aedbb586f",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $425."
+  },
+  {
+   "item": "monthly/financial_analyst/asof/daily_steps/0",
+   "context": "a645c03258",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 4 June 2025, my daily step goal was 5,000 steps."
+  },
+  {
+   "item": "monthly/academic_researcher/asof/daily_steps/0",
+   "context": "4af6fbc3d6",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 4 June 2025, your daily step goal was 6,000 steps."
+  },
+  {
+   "item": "monthly/software_engineer/then/breakfast/0",
+   "context": "5ff0aa383e",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "My weekly limit for breakfast spending is $5.89 plus $11.87 plus $17.11 plus $5.87, which totals $40."
+  },
+  {
+   "item": "monthly/content_writer/then/daily_steps/1",
+   "context": "7aeca3f287",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 14,000 steps per day."
+  },
+  {
+   "item": "quarterly/startup_founder/asof/lunch/5",
+   "context": "6288673269",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 2025-08-27, the user's weekly lunch spending limit was $11.78."
+  },
+  {
+   "item": "monthly/content_writer/then/daily_steps/3",
+   "context": "cb6365d89e",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 4,250 steps every day."
+  },
+  {
+   "item": "monthly/content_writer/then/lunch/1",
+   "context": "b6307bdbf9",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for lunch spending is $110."
+  },
+  {
+   "item": "monthly/marketing_manager/then/grocery/0",
+   "context": "60626cc41b",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The user's weekly limit for grocery spending is $111.98."
+  },
+  {
+   "item": "quarterly/content_writer/then/lunch/0",
+   "context": "03e29bf041",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "My weekly limit for lunch spending is $55."
+  },
+  {
+   "item": "quarterly/business_executive/then/daily_steps/8",
+   "context": "29a4084aef",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 13,000 steps per day."
+  },
+  {
+   "item": "quarterly/academic_researcher/then/dinner/0",
+   "context": "0b9916e98b",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The user's weekly limit for dinner spending is $40.77."
+  },
+  {
+   "item": "quarterly/management_consultant/then/coffee/0",
+   "context": "60e46de962",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "My weekly limit for coffee spending is $60."
+  },
+  {
+   "item": "quarterly/management_consultant/then/grocery/5",
+   "context": "c117fffcf0",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $450 per week."
+  },
+  {
+   "item": "quarterly/creative_designer/asof/dinner/1",
+   "context": "554877201b",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "On 18 June 2025, the user's weekly limit for dinner spending was $150 per week."
+  },
+  {
+   "item": "quarterly/software_engineer/asof/coffee/1",
+   "context": "ca7faf9dfc",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 16 July 2025, the user's weekly limit for coffee spending was $40."
+  },
+  {
+   "item": "quarterly/sales_manager/asof/daily_steps/11",
+   "context": "16f4876bdb",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 20 August 2025, my daily step goal was 9,500 steps."
+  },
+  {
+   "item": "monthly/content_writer/then/daily_steps/1",
+   "context": "e8177a7136",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 14,000 steps per day."
+  },
+  {
+   "item": "quarterly/creative_designer/then/coffee/4",
+   "context": "76e1445663",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for coffee spending is $30."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/grocery/2",
+   "context": "6f9954c2ed",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is under $225."
+  },
+  {
+   "item": "quarterly/startup_founder/then/grocery/3",
+   "context": "b531cdf24c",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for grocery spending is $425."
+  },
+  {
+   "item": "monthly/academic_researcher/asof/daily_steps/0",
+   "context": "b9f0d12072",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "On 4 June 2025, my daily step goal was 7,500 steps."
+  },
+  {
+   "item": "quarterly/business_executive/then/daily_steps/8",
+   "context": "6ff19315a4",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 13,000 steps per day."
+  },
+  {
+   "item": "monthly/financial_analyst/then/breakfast/0",
+   "context": "4287ba729b",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The user's weekly limit for breakfast spending is $15.34."
+  },
+  {
+   "item": "quarterly/creative_designer/asof/dinner/1",
+   "context": "67500f4834",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 18 June 2025, the user's weekly limit for dinner spending was $39.55."
+  },
+  {
+   "item": "quarterly/business_executive/then/daily_steps/0",
+   "context": "4179620b1a",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "My daily step goal is 6,500 steps."
+  },
+  {
+   "item": "monthly/startup_founder/then/daily_steps/1",
+   "context": "07428d37cb",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "My daily step goal is 5,500 steps per day."
+  },
+  {
+   "item": "monthly/content_writer/then/daily_steps/1",
+   "context": "03408c1f51",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "quarterly/content_writer/then/lunch/0",
+   "context": "cd58725798",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The user's weekly limit for lunch spending is $170."
+  },
+  {
+   "item": "quarterly/management_consultant/asof/grocery/5",
+   "context": "135a57f0e1",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 20 August 2025, your weekly limit for grocery spending was $225."
+  },
+  {
+   "item": "quarterly/sales_manager/asof/daily_steps/11",
+   "context": "1edfed8540",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 20 August 2025, my daily step goal was 9,500 steps per day."
+  },
+  {
+   "item": "quarterly/academic_researcher/then/grocery/2",
+   "context": "a3946ea266",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "My weekly limit for grocery spending is $107.22."
+  },
+  {
+   "item": "quarterly/creative_designer/then/dinner/0",
+   "context": "a108245eca",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "My weekly limit for dinner spending is $775."
+  },
+  {
+   "item": "monthly/content_writer/then/daily_steps/3",
+   "context": "f7f63853ff",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "quarterly/management_consultant/asof/grocery/5",
+   "context": "de05abde32",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 2025-08-24, the user set a goal to keep their grocery spending under $225 per week. Therefore, the weekly limit for grocery spending on 20 August 2025 was $225."
+  },
+  {
+   "item": "quarterly/business_executive/asof/daily_steps/1",
+   "context": "653199944c",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "On 11 June 2025, the user set a daily step goal of 11,000 steps."
+  },
+  {
+   "item": "quarterly/creative_designer/then/dinner/4",
+   "context": "866f67687d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for dinner spending is $350."
+  },
+  {
+   "item": "quarterly/management_consultant/then/grocery/5",
+   "context": "9148a4165e",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for grocery spending is $450 per week."
+  },
+  {
+   "item": "quarterly/marketing_manager/then/daily_steps/5",
+   "context": "ff658ba4a4",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "monthly/financial_analyst/asof/breakfast/1",
+   "context": "a357dcc662",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "On 11 June 2025, the user's weekly limit for breakfast spending was $45 per week."
+  },
+  {
+   "item": "quarterly/academic_researcher/then/dinner/0",
+   "context": "c9b47c9e85",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "My weekly limit for dinner spending is $130."
+  },
+  {
+   "item": "quarterly/software_engineer/then/coffee/3",
+   "context": "e61e3e33fa",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for coffee spending is $60."
+  },
+  {
+   "item": "monthly/academic_researcher/asof/daily_steps/1",
+   "context": "ac1fe93e09",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 11 June 2025, your daily step goal was 11,446 steps."
+  },
+  {
+   "item": "quarterly/startup_founder/then/daily_steps/11",
+   "context": "c28d69cbed",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "monthly/academic_researcher/asof/daily_steps/1",
+   "context": "603e79c95b",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The user's daily step goal on 11 June 2025 was 11,446 steps."
+  },
+  {
+   "item": "quarterly/creative_designer/asof/daily_steps/3",
+   "context": "3724ac0491",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 25 June 2025, the user's daily step goal was 8,784 steps."
+  },
+  {
+   "item": "quarterly/creative_designer/then/dinner/0",
+   "context": "81d398e090",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "My weekly limit for dinner spending is $775."
+  },
+  {
+   "item": "quarterly/sales_manager/then/coffee/0",
+   "context": "671c635fcf",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "The user's weekly limit for coffee spending is $65."
+  },
+  {
+   "item": "monthly/software_engineer/then/breakfast/0",
+   "context": "931d5f2baf",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "My weekly limit for breakfast spending is $35."
+  },
+  {
+   "item": "monthly/sales_manager/then/daily_steps/1",
+   "context": "73c241c134",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 4,500 steps per day."
+  },
+  {
+   "item": "quarterly/marketing_manager/asof/dinner/0",
+   "context": "0c44bd059b",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "On 18 June 2025, the user's weekly limit for dinner spending was $110 per week."
+  },
+  {
+   "item": "quarterly/academic_researcher/then/grocery/2",
+   "context": "2afc03e37d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $375."
+  },
+  {
+   "item": "quarterly/management_consultant/then/coffee/0",
+   "context": "c171efc8c6",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "My weekly limit for coffee spending is $30."
+  },
+  {
+   "item": "monthly/sales_manager/then/daily_steps/1",
+   "context": "5d6925a242",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "My daily step goal is 14,000 steps."
+  },
+  {
+   "item": "monthly/financial_analyst/then/daily_steps/1",
+   "context": "9d5c9b6b5a",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "The user's daily step goal is 9,336 steps."
+  },
+  {
+   "item": "monthly/financial_analyst/then/daily_steps/1",
+   "context": "cfd5aa7b01",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 6,500 steps."
+  },
+  {
+   "item": "quarterly/marketing_manager/then/daily_steps/5",
+   "context": "2715bd8020",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My daily step goal is 11,000 steps per day."
+  },
+  {
+   "item": "quarterly/creative_designer/then/coffee/5",
+   "context": "d5ee1655ff",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for coffee spending is $50."
+  },
+  {
+   "item": "quarterly/software_engineer/asof/coffee/1",
+   "context": "f6e3cedd6a",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 16 July 2025, the user's weekly limit for coffee spending was $40."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/coffee/4",
+   "context": "e74fc1dc33",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for coffee spending is under $60."
+  },
+  {
+   "item": "quarterly/creative_designer/asof/dinner/1",
+   "context": "5e1fd3ef46",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 18 June 2025, the user's weekly limit for dinner spending was $39.55."
+  },
+  {
+   "item": "quarterly/startup_founder/then/grocery/3",
+   "context": "b9d155d900",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for grocery spending is $425."
+  },
+  {
+   "item": "quarterly/management_consultant/asof/grocery/5",
+   "context": "7ea465f616",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 20 August 2025, your weekly limit for grocery spending was $225."
+  },
+  {
+   "item": "quarterly/software_engineer/then/coffee/3",
+   "context": "210e903e33",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "quarterly/startup_founder/asof/lunch/5",
+   "context": "14070eb6a7",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 2025-08-27, the user mentioned that they spent $11.78 on lunch, and the weekly limit for lunch spending was $11.78."
+  },
+  {
+   "item": "quarterly/academic_researcher/then/grocery/2",
+   "context": "3faeaa2dcc",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $375."
+  },
+  {
+   "item": "quarterly/startup_founder/asof/lunch/5",
+   "context": "dd6fd5dcbb",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 27 August 2025, the user's weekly limit for lunch spending was $11.78."
+  },
+  {
+   "item": "quarterly/academic_researcher/asof/lunch/2",
+   "context": "606c013a35",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 3 August 2025, the user's weekly limit for lunch spending was $95."
+  },
+  {
+   "item": "monthly/startup_founder/then/daily_steps/1",
+   "context": "7abb59cd7e",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "The user's daily step goal is 5,500 steps per day."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/grocery/2",
+   "context": "ac4c90da63",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for grocery spending is $225."
+  },
+  {
+   "item": "quarterly/content_writer/asof/daily_steps/8",
+   "context": "1e9693e8e1",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 30 July 2025, your daily step goal was 10,000 steps."
+  },
+  {
+   "item": "quarterly/creative_designer/then/coffee/5",
+   "context": "a41805eb86",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for coffee spending is $50."
+  },
+  {
+   "item": "quarterly/sales_manager/then/coffee/0",
+   "context": "a902b5f128",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "quarterly/financial_analyst/then/coffee/4",
+   "context": "b34792f4e5",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My weekly limit for coffee spending is $60."
+  },
+  {
+   "item": "quarterly/startup_founder/asof/lunch/5",
+   "context": "7ea6980161",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "On 2025-08-27, the user's weekly lunch spending limit was $110."
+  },
+  {
+   "item": "quarterly/sales_manager/asof/daily_steps/11",
+   "context": "ea349d16e0",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "The user's daily step goal on 20 August 2025 was 4,500 steps."
+  },
+  {
+   "item": "monthly/content_writer/then/lunch/1",
+   "context": "eb77885947",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's weekly limit for lunch spending is $110."
+  }
+ ]
+}

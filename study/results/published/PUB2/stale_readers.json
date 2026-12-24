@@ -1,0 +1,671 @@
+{
+ "source": "MEM-17f_stale_lists",
+ "slots": {
+  "cosine-rag": 995,
+  "time-rerank": 995,
+  "reconsolidation": 513,
+  "lexical-key": 467,
+  "fuzzy-read-key": 995,
+  "fuzzy-rw-key": 464,
+  "keep-latest-oracle": 468
+ },
+ "facts": 468,
+ "check": {
+  "qwen2.5:14b, no dates": {
+   "prompts not in the cache": {
+    "cosine-rag": 0,
+    "time-rerank": 0,
+    "reconsolidation": 0,
+    "lexical-key": 0,
+    "fuzzy-read-key": 0,
+    "fuzzy-rw-key": 0,
+    "keep-latest-oracle": 0
+   },
+   "right": {
+    "cosine-rag": 0.5577,
+    "time-rerank": 0.3291,
+    "reconsolidation": 0.8739,
+    "lexical-key": 0.9786,
+    "fuzzy-read-key": 0.3269,
+    "fuzzy-rw-key": 0.9829,
+    "keep-latest-oracle": 0.985
+   },
+   "same as in their README": {
+    "cosine-rag": true,
+    "time-rerank": true,
+    "reconsolidation": true,
+    "lexical-key": true,
+    "fuzzy-read-key": true,
+    "fuzzy-rw-key": true,
+    "keep-latest-oracle": true
+   }
+  },
+  "glm-4.6, no dates": {
+   "prompts not in the cache": {
+    "cosine-rag": 0,
+    "time-rerank": 0,
+    "reconsolidation": 0,
+    "lexical-key": 0,
+    "fuzzy-read-key": 0,
+    "fuzzy-rw-key": 0,
+    "keep-latest-oracle": 0
+   },
+   "right": {
+    "cosine-rag": 0.6111,
+    "time-rerank": 0.6774,
+    "reconsolidation": 0.8718,
+    "lexical-key": 0.9744,
+    "fuzzy-read-key": 0.6838,
+    "fuzzy-rw-key": 0.9786,
+    "keep-latest-oracle": 0.9808
+   },
+   "same as in their README": {
+    "cosine-rag": true,
+    "time-rerank": true,
+    "reconsolidation": true,
+    "lexical-key": true,
+    "fuzzy-read-key": true,
+    "fuzzy-rw-key": true,
+    "keep-latest-oracle": true
+   }
+  },
+  "qwen2.5:14b, year printed": {
+   "prompts not in the cache": {
+    "cosine-rag": 0,
+    "time-rerank": 0,
+    "reconsolidation": 0,
+    "lexical-key": 0,
+    "fuzzy-read-key": 0,
+    "fuzzy-rw-key": 0,
+    "keep-latest-oracle": 0
+   },
+   "right": {
+    "cosine-rag": 0.9594,
+    "time-rerank": 0.9573,
+    "reconsolidation": 0.9295,
+    "lexical-key": 0.9786,
+    "fuzzy-read-key": 0.9829,
+    "fuzzy-rw-key": 0.9829,
+    "keep-latest-oracle": 0.985
+   }
+  },
+  "glm-4.6, year printed": {
+   "prompts not in the cache": {
+    "cosine-rag": 0,
+    "time-rerank": 0,
+    "reconsolidation": 0,
+    "lexical-key": 0,
+    "fuzzy-read-key": 0,
+    "fuzzy-rw-key": 0,
+    "keep-latest-oracle": 0
+   },
+   "right": {
+    "cosine-rag": 0.9573,
+    "time-rerank": 0.9444,
+    "reconsolidation": 0.9145,
+    "lexical-key": 0.9701,
+    "fuzzy-read-key": 0.9573,
+    "fuzzy-rw-key": 0.9722,
+    "keep-latest-oracle": 0.9744
+   }
+  }
+ },
+ "rows": {
+  "qwen2.5:14b, no dates": {
+   "b": {
+    "value": 0.4092,
+    "ci": [
+     0.3803,
+     0.437
+    ],
+    "n": 468
+   },
+   "c1": {
+    "value": 0.5823,
+    "ci": [
+     0.5534,
+     0.6111
+    ],
+    "n": 468
+   },
+   "right with the base": 56.1,
+   "designs": {
+    "time-rerank": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0,
+     "p2": 0.0,
+     "predicted": 0.0,
+     "measured": -23.5,
+     "low": -27.7,
+     "high": -19.3,
+     "p1 by sentence": 0.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 23.43,
+     "of 'nothing changes' there": 23.43,
+     "losses": 0.0,
+     "covariance": 0.0,
+     "other changes": -23.5
+    },
+    "reconsolidation": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.7873,
+     "p2": 0.0329,
+     "predicted": 30.3,
+     "measured": 32.0,
+     "low": 27.0,
+     "high": 37.2,
+     "p1 by sentence": 0.8048,
+     "p2 by sentence": 0.0614,
+     "predicted by sentence": 29.4,
+     "current sentence gone, its value named elsewhere": 13,
+     "error, losses from one half, score on the other": 2.83,
+     "of 'nothing changes' there": 32.03,
+     "losses": 1.9,
+     "covariance": 0.5,
+     "other changes": -0.7
+    },
+    "lexical-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9671,
+     "p2": 0.0066,
+     "predicted": 39.2,
+     "measured": 42.5,
+     "low": 37.9,
+     "high": 47.2,
+     "p1 by sentence": 0.9934,
+     "p2 by sentence": 0.0066,
+     "predicted by sentence": 40.3,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 3.89,
+     "of 'nothing changes' there": 42.57,
+     "losses": 2.2,
+     "covariance": 0.7,
+     "other changes": 0.4
+    },
+    "fuzzy-read-key": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0022,
+     "p2": 0.0,
+     "predicted": 0.1,
+     "measured": -23.9,
+     "low": -28.3,
+     "high": -19.5,
+     "p1 by sentence": 0.0022,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.1,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 23.96,
+     "of 'nothing changes' there": 23.87,
+     "losses": 0.0,
+     "covariance": 0.1,
+     "other changes": -24.1
+    },
+    "fuzzy-rw-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9627,
+     "p2": 0.011,
+     "predicted": 38.8,
+     "measured": 42.1,
+     "low": 37.4,
+     "high": 46.8,
+     "p1 by sentence": 0.989,
+     "p2 by sentence": 0.011,
+     "predicted by sentence": 39.8,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 3.89,
+     "of 'nothing changes' there": 42.13,
+     "losses": 2.2,
+     "covariance": 0.7,
+     "other changes": 0.4
+    },
+    "keep-latest-oracle": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9737,
+     "p2": 0.0,
+     "predicted": 39.8,
+     "measured": 43.2,
+     "low": 38.6,
+     "high": 47.8,
+     "p1 by sentence": 1.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 40.9,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 3.9,
+     "of 'nothing changes' there": 43.23,
+     "losses": 2.2,
+     "covariance": 0.7,
+     "other changes": 0.4
+    }
+   },
+   "three overwriting rules, mean error": {
+    "account": 3.54,
+    "nothing changes": 38.91
+   }
+  },
+  "glm-4.6, no dates": {
+   "b": {
+    "value": 0.3729,
+    "ci": [
+     0.3355,
+     0.4103
+    ],
+    "n": 468
+   },
+   "c1": {
+    "value": 0.6143,
+    "ci": [
+     0.5769,
+     0.6506
+    ],
+    "n": 468
+   },
+   "right with the base": 61.6,
+   "designs": {
+    "time-rerank": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0,
+     "p2": 0.0,
+     "predicted": 0.0,
+     "measured": 6.8,
+     "low": 3.3,
+     "high": 10.5,
+     "p1 by sentence": 0.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 6.81,
+     "of 'nothing changes' there": 6.81,
+     "losses": 0.0,
+     "covariance": 0.0,
+     "other changes": 6.8
+    },
+    "reconsolidation": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.7873,
+     "p2": 0.0329,
+     "predicted": 27.3,
+     "measured": 26.8,
+     "low": 21.6,
+     "high": 31.9,
+     "p1 by sentence": 0.8048,
+     "p2 by sentence": 0.0614,
+     "predicted by sentence": 26.2,
+     "current sentence gone, its value named elsewhere": 13,
+     "error, losses from one half, score on the other": 2.75,
+     "of 'nothing changes' there": 26.78,
+     "losses": 0.2,
+     "covariance": 1.0,
+     "other changes": -1.8
+    },
+    "lexical-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9671,
+     "p2": 0.0066,
+     "predicted": 35.7,
+     "measured": 36.8,
+     "low": 32.3,
+     "high": 41.4,
+     "p1 by sentence": 0.9934,
+     "p2 by sentence": 0.0066,
+     "predicted by sentence": 36.6,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 3.09,
+     "of 'nothing changes' there": 36.86,
+     "losses": 0.2,
+     "covariance": 0.5,
+     "other changes": 0.4
+    },
+    "fuzzy-read-key": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0022,
+     "p2": 0.0,
+     "predicted": 0.1,
+     "measured": 7.7,
+     "low": 4.0,
+     "high": 11.5,
+     "p1 by sentence": 0.0022,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.1,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 7.6,
+     "of 'nothing changes' there": 7.68,
+     "losses": 0.0,
+     "covariance": -0.1,
+     "other changes": 7.7
+    },
+    "fuzzy-rw-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9627,
+     "p2": 0.011,
+     "predicted": 35.2,
+     "measured": 36.4,
+     "low": 31.8,
+     "high": 41.0,
+     "p1 by sentence": 0.989,
+     "p2 by sentence": 0.011,
+     "predicted by sentence": 36.2,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 3.09,
+     "of 'nothing changes' there": 36.42,
+     "losses": 0.2,
+     "covariance": 0.5,
+     "other changes": 0.4
+    },
+    "keep-latest-oracle": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9737,
+     "p2": 0.0,
+     "predicted": 36.3,
+     "measured": 37.5,
+     "low": 33.1,
+     "high": 42.0,
+     "p1 by sentence": 1.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 37.3,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 3.1,
+     "of 'nothing changes' there": 37.51,
+     "losses": 0.2,
+     "covariance": 0.5,
+     "other changes": 0.4
+    }
+   },
+   "three overwriting rules, mean error": {
+    "account": 2.98,
+    "nothing changes": 33.35
+   }
+  },
+  "qwen2.5:14b, year printed": {
+   "b": {
+    "value": 0.0053,
+    "ci": [
+     -0.0118,
+     0.0224
+    ],
+    "n": 468
+   },
+   "c1": {
+    "value": 0.9455,
+    "ci": [
+     0.9284,
+     0.9615
+    ],
+    "n": 468
+   },
+   "right with the base": 97.4,
+   "designs": {
+    "time-rerank": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0,
+     "p2": 0.0,
+     "predicted": 0.0,
+     "measured": -0.2,
+     "low": -1.1,
+     "high": 0.4,
+     "p1 by sentence": 0.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 0.33,
+     "of 'nothing changes' there": 0.33,
+     "losses": 0.0,
+     "covariance": 0.0,
+     "other changes": -0.2
+    },
+    "reconsolidation": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.7873,
+     "p2": 0.0329,
+     "predicted": -2.7,
+     "measured": -3.5,
+     "low": -5.9,
+     "high": -1.3,
+     "p1 by sentence": 0.8048,
+     "p2 by sentence": 0.0614,
+     "predicted by sentence": -5.4,
+     "current sentence gone, its value named elsewhere": 13,
+     "error, losses from one half, score on the other": 1.16,
+     "of 'nothing changes' there": 3.5,
+     "losses": 1.0,
+     "covariance": -0.8,
+     "other changes": -1.1
+    },
+    "lexical-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9671,
+     "p2": 0.0066,
+     "predicted": -0.1,
+     "measured": 1.3,
+     "low": 0.0,
+     "high": 2.7,
+     "p1 by sentence": 0.9934,
+     "p2 by sentence": 0.0066,
+     "predicted by sentence": -0.1,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.37,
+     "of 'nothing changes' there": 1.33,
+     "losses": 1.4,
+     "covariance": 0.0,
+     "other changes": 0.0
+    },
+    "fuzzy-read-key": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0022,
+     "p2": 0.0,
+     "predicted": 0.0,
+     "measured": 1.1,
+     "low": 0.0,
+     "high": 2.4,
+     "p1 by sentence": 0.0022,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.1,
+     "of 'nothing changes' there": 1.1,
+     "losses": 0.0,
+     "covariance": -0.0,
+     "other changes": 1.1
+    },
+    "fuzzy-rw-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9627,
+     "p2": 0.011,
+     "predicted": -0.5,
+     "measured": 0.9,
+     "low": -0.7,
+     "high": 2.4,
+     "p1 by sentence": 0.989,
+     "p2 by sentence": 0.011,
+     "predicted by sentence": -0.5,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.35,
+     "of 'nothing changes' there": 0.96,
+     "losses": 1.4,
+     "covariance": 0.0,
+     "other changes": 0.0
+    },
+    "keep-latest-oracle": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9737,
+     "p2": 0.0,
+     "predicted": 0.5,
+     "measured": 2.0,
+     "low": 0.9,
+     "high": 3.3,
+     "p1 by sentence": 1.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.5,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.39,
+     "of 'nothing changes' there": 1.97,
+     "losses": 1.4,
+     "covariance": 0.1,
+     "other changes": 0.0
+    }
+   },
+   "three overwriting rules, mean error": {
+    "account": 1.29,
+    "nothing changes": 1.93
+   }
+  },
+  "glm-4.6, year printed": {
+   "b": {
+    "value": 0.0299,
+    "ci": [
+     0.0171,
+     0.0438
+    ],
+    "n": 468
+   },
+   "c1": {
+    "value": 0.9551,
+    "ci": [
+     0.9402,
+     0.969
+    ],
+    "n": 468
+   },
+   "right with the base": 97.1,
+   "designs": {
+    "time-rerank": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0,
+     "p2": 0.0,
+     "predicted": 0.0,
+     "measured": -1.3,
+     "low": -2.9,
+     "high": 0.0,
+     "p1 by sentence": 0.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.33,
+     "of 'nothing changes' there": 1.33,
+     "losses": 0.0,
+     "covariance": 0.0,
+     "other changes": -1.3
+    },
+    "reconsolidation": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.7873,
+     "p2": 0.0329,
+     "predicted": -0.8,
+     "measured": -4.8,
+     "low": -7.5,
+     "high": -2.2,
+     "p1 by sentence": 0.8048,
+     "p2 by sentence": 0.0614,
+     "predicted by sentence": -3.5,
+     "current sentence gone, its value named elsewhere": 13,
+     "error, losses from one half, score on the other": 4.03,
+     "of 'nothing changes' there": 4.81,
+     "losses": -1.5,
+     "covariance": -0.5,
+     "other changes": -2.0
+    },
+    "lexical-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9671,
+     "p2": 0.0066,
+     "predicted": 2.3,
+     "measured": 0.7,
+     "low": -0.9,
+     "high": 2.4,
+     "p1 by sentence": 0.9934,
+     "p2 by sentence": 0.0066,
+     "predicted by sentence": 2.3,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.69,
+     "of 'nothing changes' there": 0.86,
+     "losses": -1.8,
+     "covariance": 0.2,
+     "other changes": 0.0
+    },
+    "fuzzy-read-key": {
+     "tested": false,
+     "n": 456,
+     "p1": 0.0022,
+     "p2": 0.0,
+     "predicted": 0.0,
+     "measured": -1.5,
+     "low": -3.1,
+     "high": -0.2,
+     "p1 by sentence": 0.0022,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 0.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.55,
+     "of 'nothing changes' there": 1.54,
+     "losses": -0.0,
+     "covariance": -0.0,
+     "other changes": -1.5
+    },
+    "fuzzy-rw-key": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9627,
+     "p2": 0.011,
+     "predicted": 1.8,
+     "measured": 0.0,
+     "low": -1.5,
+     "high": 1.5,
+     "p1 by sentence": 0.989,
+     "p2 by sentence": 0.011,
+     "predicted by sentence": 1.9,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.88,
+     "of 'nothing changes' there": 0.64,
+     "losses": -1.8,
+     "covariance": 0.0,
+     "other changes": 0.0
+    },
+    "keep-latest-oracle": {
+     "tested": true,
+     "n": 456,
+     "p1": 0.9737,
+     "p2": 0.0,
+     "predicted": 2.9,
+     "measured": 1.1,
+     "low": -0.2,
+     "high": 2.6,
+     "p1 by sentence": 1.0,
+     "p2 by sentence": 0.0,
+     "predicted by sentence": 3.0,
+     "current sentence gone, its value named elsewhere": 0,
+     "error, losses from one half, score on the other": 1.87,
+     "of 'nothing changes' there": 1.13,
+     "losses": -1.8,
+     "covariance": 0.0,
+     "other changes": 0.0
+    }
+   },
+   "three overwriting rules, mean error": {
+    "account": 2.53,
+    "nothing changes": 2.1
+   }
+  }
+ }
+}

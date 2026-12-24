@@ -1,0 +1,18 @@
+# The versions that our runs on Google Colab wrote down (Python 3.13.18, December 2026); pytest and hypothesis as in our tests. They need Python 3.11 or newer.
+# Every program of this archive:   pip install -r requirements_full.txt
+convmemory==0.6.0
+huggingface_hub==1.33.0
+hypothesis==6.170.17
+llama-cpp-python==0.3.38
+numpy==2.4.6
+onnxruntime==1.32.0
+pandas==2.2.3
+pyarrow==23.0.1
+pytest==9.1.1
+# PyYAML: used by a side program, its version was not written down
+requests==2.34.2
+scipy==1.16.3
+sentence-transformers==5.7.0
+tokenizers==0.23.3
+torch==2.14.1
+transformers==5.24.1

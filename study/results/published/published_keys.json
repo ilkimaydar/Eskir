@@ -1,0 +1,92 @@
+{
+ "every key has one value": {
+  "facts closed": 0.2796,
+  "older closed, newer open": {
+   "share": 0.1522,
+   "ci": [
+    0.0652,
+    0.2609
+   ],
+   "k": 7,
+   "n": 46
+  },
+  "older still open": {
+   "share": 0.8478,
+   "ci": [
+    0.7391,
+    0.9348
+   ],
+   "k": 39,
+   "n": 46
+  },
+  "newer closed": {
+   "share": 0.0217,
+   "ci": [
+    0.0,
+    0.0652
+   ],
+   "k": 1,
+   "n": 46
+  }
+ },
+ "published list of nine relations": {
+  "facts closed": 0.0051,
+  "older closed, newer open": {
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "k": 0,
+   "n": 46
+  },
+  "older still open": {
+   "share": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "k": 46,
+   "n": 46
+  },
+  "newer closed": {
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "k": 0,
+   "n": 46
+  }
+ },
+ "rule by category": {
+  "facts closed": 0.2801,
+  "older closed, newer open": {
+   "share": 0.1087,
+   "ci": [
+    0.0217,
+    0.2174
+   ],
+   "k": 5,
+   "n": 46
+  },
+  "older still open": {
+   "share": 0.8913,
+   "ci": [
+    0.7826,
+    0.9783
+   ],
+   "k": 41,
+   "n": 46
+  },
+  "newer closed": {
+   "share": 0.0217,
+   "ci": [
+    0.0,
+    0.0652
+   ],
+   "k": 1,
+   "n": 46
+  }
+ }
+}

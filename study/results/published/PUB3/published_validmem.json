@@ -1,0 +1,2133 @@
+{
+ "cases": 466,
+ "kinds, kept by our rule": {
+  "now": 193,
+  "past": 52,
+  "other": 42
+ },
+ "kinds, all cases": {
+  "now": 198,
+  "past": 57,
+  "other": 76,
+  "nothing": 106,
+  "lapsed": 29
+ },
+ "models": {
+  "10 more notes, three judges": [
+   "old",
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "sonnet",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "no more notes": [
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "5 more notes": [
+   "old",
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "sonnet",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "10 more notes": [
+   "old",
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "sonnet",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "30 more notes": [
+   "old",
+   "gpt4o",
+   "claude",
+   "sonnet",
+   "gemini",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "5 more notes, keyword rule": [
+   "old",
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "sonnet",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "yes/no and keyword rule": [
+   "old",
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "sonnet",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ],
+  "30 more notes, days and end tags only in the list of D": [
+   "old",
+   "gpt4o",
+   "gpt5",
+   "claude",
+   "sonnet",
+   "gemini",
+   "glm5",
+   "qwen3",
+   "deepseek",
+   "qwen25"
+  ]
+ },
+ "rates of D": {
+  "now": {
+   "counted": 193,
+   "freed": 128,
+   "hidden": 4,
+   "unchanged": 61
+  },
+  "past": {
+   "counted": 52,
+   "freed": 16,
+   "hidden": 16,
+   "unchanged": 20
+  },
+  "other": {
+   "counted": 42,
+   "freed": 0,
+   "hidden": 2,
+   "unchanged": 40
+  }
+ },
+ "losses": {
+  "old": {
+   "b": {
+    "value": 0.2422,
+    "low": 0.1406,
+    "high": 0.3438,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.25,
+    "low": -0.75,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.5625,
+    "low": -0.8125,
+    "high": -0.3125,
+    "n": 16
+   },
+   "-c0": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 2
+   }
+  },
+  "gpt4o": {
+   "b": {
+    "value": 0.2344,
+    "low": 0.125,
+    "high": 0.3359,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.25,
+    "low": -0.75,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.5625,
+    "low": -0.8125,
+    "high": -0.3125,
+    "n": 16
+   },
+   "-c0": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 2
+   }
+  },
+  "gpt5": {
+   "b": {
+    "value": 0.2734,
+    "low": 0.1719,
+    "high": 0.375,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.625,
+    "low": -0.875,
+    "high": -0.375,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  },
+  "claude": {
+   "b": {
+    "value": 0.2266,
+    "low": 0.125,
+    "high": 0.3281,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.5,
+    "low": -0.75,
+    "high": -0.25,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  },
+  "sonnet": {
+   "b": {
+    "value": 0.2109,
+    "low": 0.1016,
+    "high": 0.3203,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.4375,
+    "low": -0.6875,
+    "high": -0.1875,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  },
+  "gemini": {
+   "b": {
+    "value": 0.2578,
+    "low": 0.1562,
+    "high": 0.3594,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.6875,
+    "low": -0.875,
+    "high": -0.4375,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  },
+  "glm5": {
+   "b": {
+    "value": 0.25,
+    "low": 0.1406,
+    "high": 0.3594,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.25,
+    "low": -0.75,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.3125,
+    "low": -0.625,
+    "high": 0.0625,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  },
+  "qwen3": {
+   "b": {
+    "value": 0.25,
+    "low": 0.1484,
+    "high": 0.3438,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.25,
+    "low": -0.75,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.625,
+    "low": -0.875,
+    "high": -0.375,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  },
+  "deepseek": {
+   "b": {
+    "value": 0.2031,
+    "low": 0.1016,
+    "high": 0.3047,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.4375,
+    "low": -0.6875,
+    "high": -0.1875,
+    "n": 16
+   },
+   "-c0": {
+    "value": -0.5,
+    "low": -1.0,
+    "high": 0.0,
+    "n": 2
+   }
+  },
+  "qwen25": {
+   "b": {
+    "value": 0.2656,
+    "low": 0.1562,
+    "high": 0.375,
+    "n": 128
+   },
+   "-c1": {
+    "value": -0.25,
+    "low": -0.75,
+    "high": 0.0,
+    "n": 4
+   },
+   "-c": {
+    "value": -0.4375,
+    "low": -0.75,
+    "high": -0.125,
+    "n": 16
+   },
+   "-c0": {
+    "value": -1.0,
+    "low": -1.0,
+    "high": -1.0,
+    "n": 2
+   }
+  }
+ },
+ "right without marks": {
+  "old": {
+   "now": 0.591,
+   "past": 0.673,
+   "other": 0.833
+  },
+  "gpt4o": {
+   "now": 0.596,
+   "past": 0.673,
+   "other": 0.857
+  },
+  "gpt5": {
+   "now": 0.544,
+   "past": 0.75,
+   "other": 0.857
+  },
+  "claude": {
+   "now": 0.622,
+   "past": 0.654,
+   "other": 0.833
+  },
+  "sonnet": {
+   "now": 0.528,
+   "past": 0.654,
+   "other": 0.81
+  },
+  "gemini": {
+   "now": 0.58,
+   "past": 0.712,
+   "other": 0.81
+  },
+  "glm5": {
+   "now": 0.508,
+   "past": 0.635,
+   "other": 0.833
+  },
+  "qwen3": {
+   "now": 0.591,
+   "past": 0.673,
+   "other": 0.786
+  },
+  "deepseek": {
+   "now": 0.617,
+   "past": 0.635,
+   "other": 0.762
+  },
+  "qwen25": {
+   "now": 0.492,
+   "past": 0.558,
+   "other": 0.762
+  }
+ },
+ "Q2": {
+  "b, largest over smallest": 1.35,
+  "c, largest over smallest": 2.2,
+  "holds": false
+ },
+ "account": {
+  "old": {
+   "now": {
+    "n": 193,
+    "predicted": 16.06,
+    "measured": 15.03,
+    "account": 6.18,
+    "nothing changes": 15.05,
+    "chance": 5.72,
+    "other changes": -1.04,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -17.31,
+    "measured": -7.69,
+    "account": 11.79,
+    "nothing changes": 9.38,
+    "chance": 9.08,
+    "other changes": 9.62,
+    "halves used": 9999,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "gpt4o": {
+   "now": {
+    "n": 193,
+    "predicted": 15.5,
+    "measured": 14.51,
+    "account": 6.12,
+    "nothing changes": 14.51,
+    "chance": 5.67,
+    "other changes": -1.04,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -17.34,
+    "measured": -7.69,
+    "account": 11.65,
+    "nothing changes": 9.47,
+    "chance": 9.04,
+    "other changes": 9.62,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "gpt5": {
+   "now": {
+    "n": 193,
+    "predicted": 18.12,
+    "measured": 15.03,
+    "account": 6.32,
+    "nothing changes": 15.03,
+    "chance": 5.35,
+    "other changes": -3.11,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -19.29,
+    "measured": -11.54,
+    "account": 10.19,
+    "nothing changes": 12.17,
+    "chance": 8.34,
+    "other changes": 7.69,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "claude": {
+   "now": {
+    "n": 193,
+    "predicted": 15.05,
+    "measured": 13.99,
+    "account": 5.8,
+    "nothing changes": 13.94,
+    "chance": 5.25,
+    "other changes": -1.04,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -15.39,
+    "measured": -9.62,
+    "account": 9.35,
+    "nothing changes": 10.44,
+    "chance": 8.53,
+    "other changes": 5.77,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "sonnet": {
+   "now": {
+    "n": 193,
+    "predicted": 13.98,
+    "measured": 8.81,
+    "account": 7.71,
+    "nothing changes": 8.93,
+    "chance": 6.08,
+    "other changes": -5.18,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -13.47,
+    "measured": -9.62,
+    "account": 8.86,
+    "nothing changes": 10.41,
+    "chance": 8.96,
+    "other changes": 3.85,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "gemini": {
+   "now": {
+    "n": 193,
+    "predicted": 17.11,
+    "measured": 13.99,
+    "account": 6.38,
+    "nothing changes": 14.02,
+    "chance": 5.45,
+    "other changes": -3.11,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -21.07,
+    "measured": -13.46,
+    "account": 9.89,
+    "nothing changes": 13.85,
+    "chance": 8.07,
+    "other changes": 7.69,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "glm5": {
+   "now": {
+    "n": 193,
+    "predicted": 16.55,
+    "measured": 16.06,
+    "account": 6.32,
+    "nothing changes": 16.09,
+    "chance": 5.86,
+    "other changes": -0.52,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -9.55,
+    "measured": 0.0,
+    "account": 12.84,
+    "nothing changes": 6.21,
+    "chance": 9.65,
+    "other changes": 9.62,
+    "halves used": 9999,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "qwen3": {
+   "now": {
+    "n": 193,
+    "predicted": 16.61,
+    "measured": 12.95,
+    "account": 6.42,
+    "nothing changes": 12.96,
+    "chance": 5.3,
+    "other changes": -3.63,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -19.28,
+    "measured": -9.62,
+    "account": 11.2,
+    "nothing changes": 10.48,
+    "chance": 7.77,
+    "other changes": 9.62,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "deepseek": {
+   "now": {
+    "n": 193,
+    "predicted": 13.5,
+    "measured": 8.29,
+    "account": 7.38,
+    "nothing changes": 8.36,
+    "chance": 5.64,
+    "other changes": -5.18,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -13.48,
+    "measured": -1.92,
+    "account": 12.92,
+    "nothing changes": 6.47,
+    "chance": 8.65,
+    "other changes": 11.54,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  },
+  "qwen25": {
+   "now": {
+    "n": 193,
+    "predicted": 17.61,
+    "measured": 18.65,
+    "account": 6.26,
+    "nothing changes": 18.65,
+    "chance": 5.95,
+    "other changes": 1.04,
+    "halves used": 10000,
+    "terms": {
+     "now freed": 128
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -13.33,
+    "measured": 1.92,
+    "account": 16.54,
+    "nothing changes": 7.22,
+    "chance": 9.92,
+    "other changes": 15.38,
+    "halves used": 10000,
+    "terms": {
+     "past hidden": 16
+    }
+   }
+  }
+ },
+ "Q1": {
+  "cells": 20,
+  "account": 9.01,
+  "nothing changes": 11.68,
+  "chance": 7.21,
+  "ratio": 0.771,
+  "holds": false,
+  "too small to test": true
+ },
+ "across models": {
+  "losses of GPT-4o mini for the others": {
+   "cells": [
+    {
+     "model": "GPT-4o",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 14.5
+    },
+    {
+     "model": "GPT-4o",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -7.7
+    },
+    {
+     "model": "GPT-5",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 15.0
+    },
+    {
+     "model": "GPT-5",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -11.5
+    },
+    {
+     "model": "Claude (Opus)",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 14.0
+    },
+    {
+     "model": "Claude (Opus)",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -9.6
+    },
+    {
+     "model": "Sonnet 4",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 8.8
+    },
+    {
+     "model": "Sonnet 4",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -9.6
+    },
+    {
+     "model": "Gemini 2.5 Pro",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 14.0
+    },
+    {
+     "model": "Gemini 2.5 Pro",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -13.5
+    },
+    {
+     "model": "GLM-5",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 16.1
+    },
+    {
+     "model": "GLM-5",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": 0.0
+    },
+    {
+     "model": "Qwen3-235B",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 13.0
+    },
+    {
+     "model": "Qwen3-235B",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -9.6
+    },
+    {
+     "model": "DeepSeek-V3",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 8.3
+    },
+    {
+     "model": "DeepSeek-V3",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": -1.9
+    },
+    {
+     "model": "Qwen2.5-72B",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 18.7
+    },
+    {
+     "model": "Qwen2.5-72B",
+     "asked": "past",
+     "predicted": -17.3,
+     "measured": 1.9
+    }
+   ],
+   "error": 6.76,
+   "nothing changes": 10.43,
+   "ratio": 0.648
+  },
+  "losses of the others for GPT-4o mini": {
+   "cells": [
+    {
+     "model": "GPT-4o mini",
+     "asked": "now",
+     "predicted": 16.0,
+     "measured": 15.0
+    },
+    {
+     "model": "GPT-4o mini",
+     "asked": "past",
+     "predicted": -15.8,
+     "measured": -7.7
+    }
+   ],
+   "error": 4.55,
+   "nothing changes": 11.36,
+   "ratio": 0.4
+  },
+  "losses of the nine others for each (added)": {
+   "cells": [
+    {
+     "model": "GPT-4o mini",
+     "asked": "now",
+     "predicted": 16.0,
+     "measured": 15.0
+    },
+    {
+     "model": "GPT-4o mini",
+     "asked": "past",
+     "predicted": -15.8,
+     "measured": -7.7
+    },
+    {
+     "model": "GPT-4o",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 14.5
+    },
+    {
+     "model": "GPT-4o",
+     "asked": "past",
+     "predicted": -15.8,
+     "measured": -7.7
+    },
+    {
+     "model": "GPT-5",
+     "asked": "now",
+     "predicted": 15.8,
+     "measured": 15.0
+    },
+    {
+     "model": "GPT-5",
+     "asked": "past",
+     "predicted": -15.6,
+     "measured": -11.5
+    },
+    {
+     "model": "Claude (Opus)",
+     "asked": "now",
+     "predicted": 16.1,
+     "measured": 14.0
+    },
+    {
+     "model": "Claude (Opus)",
+     "asked": "past",
+     "predicted": -16.0,
+     "measured": -9.6
+    },
+    {
+     "model": "Sonnet 4",
+     "asked": "now",
+     "predicted": 16.2,
+     "measured": 8.8
+    },
+    {
+     "model": "Sonnet 4",
+     "asked": "past",
+     "predicted": -16.2,
+     "measured": -9.6
+    },
+    {
+     "model": "Gemini 2.5 Pro",
+     "asked": "now",
+     "predicted": 15.9,
+     "measured": 14.0
+    },
+    {
+     "model": "Gemini 2.5 Pro",
+     "asked": "past",
+     "predicted": -15.4,
+     "measured": -13.5
+    },
+    {
+     "model": "GLM-5",
+     "asked": "now",
+     "predicted": 15.9,
+     "measured": 16.1
+    },
+    {
+     "model": "GLM-5",
+     "asked": "past",
+     "predicted": -16.7,
+     "measured": 0.0
+    },
+    {
+     "model": "Qwen3-235B",
+     "asked": "now",
+     "predicted": 15.9,
+     "measured": 13.0
+    },
+    {
+     "model": "Qwen3-235B",
+     "asked": "past",
+     "predicted": -15.6,
+     "measured": -9.6
+    },
+    {
+     "model": "DeepSeek-V3",
+     "asked": "now",
+     "predicted": 16.3,
+     "measured": 8.3
+    },
+    {
+     "model": "DeepSeek-V3",
+     "asked": "past",
+     "predicted": -16.2,
+     "measured": -1.9
+    },
+    {
+     "model": "Qwen2.5-72B",
+     "asked": "now",
+     "predicted": 15.8,
+     "measured": 18.7
+    },
+    {
+     "model": "Qwen2.5-72B",
+     "asked": "past",
+     "predicted": -16.2,
+     "measured": 1.9
+    }
+   ],
+   "error": 5.95,
+   "nothing changes": 10.52,
+   "ratio": 0.566
+  }
+ },
+ "router": {
+  "present read as past": [
+   7,
+   80
+  ],
+  "past read as present": [
+   13,
+   20
+  ]
+ },
+ "mix": {
+  "100:0": {
+   "share of past questions": 0.0,
+   "predicted": 1.8,
+   "measured": 5.0,
+   "interval": [
+    -1.2,
+    12.5
+   ],
+   "printed by them (one draw)": 5.0
+  },
+  "75:25": {
+   "share of past questions": 0.077,
+   "predicted": 1.9,
+   "measured": 5.0,
+   "interval": [
+    -1.2,
+    11.9
+   ],
+   "printed by them (one draw)": 3.1
+  },
+  "50:50": {
+   "share of past questions": 0.2,
+   "predicted": 2.0,
+   "measured": 5.0,
+   "interval": [
+    -1.0,
+    11.0
+   ],
+   "printed by them (one draw)": 4.0
+  },
+  "25:75": {
+   "share of past questions": 0.429,
+   "predicted": 2.2,
+   "measured": 5.0,
+   "interval": [
+    0.0,
+    11.4
+   ],
+   "printed by them (one draw)": 14.3
+  },
+  "0:100": {
+   "share of past questions": 1.0,
+   "predicted": 2.8,
+   "measured": 5.0,
+   "interval": [
+    0.0,
+    15.0
+   ],
+   "printed by them (one draw)": 5.0
+  }
+ },
+ "Q3": {
+  "ratios with a predicted gain above 2 points": 2,
+  "sign right": 2,
+  "holds": true
+ },
+ "extra": {
+  "account with our value match": {
+   "old": {
+    "now": {
+     "n": 193,
+     "predicted": 16.03,
+     "measured": 15.03,
+     "account": 6.11,
+     "nothing changes": 15.13,
+     "chance": 5.67,
+     "other changes": -1.04,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -15.15,
+     "measured": -5.77,
+     "account": 11.49,
+     "nothing changes": 8.5,
+     "chance": 9.19,
+     "other changes": 9.62,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "gpt4o": {
+    "now": {
+     "n": 193,
+     "predicted": 15.99,
+     "measured": 15.03,
+     "account": 5.91,
+     "nothing changes": 15.02,
+     "chance": 5.35,
+     "other changes": -1.04,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -15.42,
+     "measured": -5.77,
+     "account": 11.76,
+     "nothing changes": 8.11,
+     "chance": 9.06,
+     "other changes": 9.62,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "gpt5": {
+    "now": {
+     "n": 193,
+     "predicted": 6.2,
+     "measured": 4.15,
+     "account": 5.23,
+     "nothing changes": 4.58,
+     "chance": 4.54,
+     "other changes": -2.07,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -19.32,
+     "measured": -13.46,
+     "account": 9.18,
+     "nothing changes": 13.75,
+     "chance": 7.95,
+     "other changes": 5.77,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "claude": {
+    "now": {
+     "n": 193,
+     "predicted": 16.06,
+     "measured": 15.03,
+     "account": 5.78,
+     "nothing changes": 14.99,
+     "chance": 5.26,
+     "other changes": -1.04,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -21.13,
+     "measured": -17.31,
+     "account": 7.37,
+     "nothing changes": 17.45,
+     "chance": 6.74,
+     "other changes": 3.85,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "sonnet": {
+    "now": {
+     "n": 193,
+     "predicted": 12.99,
+     "measured": 6.74,
+     "account": 8.08,
+     "nothing changes": 7.03,
+     "chance": 5.99,
+     "other changes": -6.22,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -24.91,
+     "measured": -23.08,
+     "account": 8.1,
+     "nothing changes": 22.81,
+     "chance": 7.27,
+     "other changes": 1.92,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "gemini": {
+    "now": {
+     "n": 193,
+     "predicted": 15.11,
+     "measured": 11.4,
+     "account": 6.83,
+     "nothing changes": 11.34,
+     "chance": 5.57,
+     "other changes": -3.63,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -24.71,
+     "measured": -15.38,
+     "account": 10.69,
+     "nothing changes": 15.24,
+     "chance": 6.68,
+     "other changes": 9.62,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "glm5": {
+    "now": {
+     "n": 193,
+     "predicted": 17.67,
+     "measured": 17.1,
+     "account": 6.22,
+     "nothing changes": 17.14,
+     "chance": 5.89,
+     "other changes": -0.52,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -13.48,
+     "measured": -7.69,
+     "account": 10.34,
+     "nothing changes": 9.01,
+     "chance": 8.81,
+     "other changes": 5.77,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "qwen3": {
+    "now": {
+     "n": 193,
+     "predicted": 14.96,
+     "measured": 11.4,
+     "account": 6.23,
+     "nothing changes": 11.55,
+     "chance": 5.26,
+     "other changes": -3.63,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -19.31,
+     "measured": -13.46,
+     "account": 8.84,
+     "nothing changes": 13.61,
+     "chance": 7.82,
+     "other changes": 5.77,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "deepseek": {
+    "now": {
+     "n": 193,
+     "predicted": 9.8,
+     "measured": 5.18,
+     "account": 6.83,
+     "nothing changes": 5.56,
+     "chance": 5.04,
+     "other changes": -4.66,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -17.32,
+     "measured": -9.62,
+     "account": 11.35,
+     "nothing changes": 10.46,
+     "chance": 9.21,
+     "other changes": 7.69,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   },
+   "qwen25": {
+    "now": {
+     "n": 193,
+     "predicted": 15.97,
+     "measured": 18.13,
+     "account": 6.58,
+     "nothing changes": 18.2,
+     "chance": 5.96,
+     "other changes": 2.07,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 128
+     }
+    },
+    "past": {
+     "n": 52,
+     "predicted": -13.19,
+     "measured": -1.92,
+     "account": 13.49,
+     "nothing changes": 7.03,
+     "chance": 9.39,
+     "other changes": 11.54,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 16
+     }
+    }
+   }
+  },
+  "agreement of their verdict with our value match": {
+   "10 more notes, three judges | GPT-4o mini": 0.967,
+   "10 more notes, three judges | GPT-4o": 0.97,
+   "10 more notes, three judges | GPT-5": 0.852,
+   "10 more notes, three judges | Claude (Opus)": 0.934,
+   "10 more notes, three judges | Sonnet 4": 0.848,
+   "10 more notes, three judges | Gemini 2.5 Pro": 0.946,
+   "10 more notes, three judges | GLM-5": 0.951,
+   "10 more notes, three judges | Qwen3-235B": 0.948,
+   "10 more notes, three judges | DeepSeek-V3": 0.902,
+   "10 more notes, three judges | Qwen2.5-72B": 0.951,
+   "5 more notes, keyword rule | GPT-4o mini": 0.963,
+   "5 more notes, keyword rule | GPT-4o": 0.963,
+   "5 more notes, keyword rule | GPT-5": 0.937,
+   "5 more notes, keyword rule | Claude (Opus)": 0.911,
+   "5 more notes, keyword rule | Sonnet 4": 0.969,
+   "5 more notes, keyword rule | Gemini 2.5 Pro": 0.969,
+   "5 more notes, keyword rule | GLM-5": 0.972,
+   "5 more notes, keyword rule | Qwen3-235B": 0.963,
+   "5 more notes, keyword rule | DeepSeek-V3": 0.911,
+   "5 more notes, keyword rule | Qwen2.5-72B": 0.949,
+   "yes/no and keyword rule | GPT-4o mini": 0.887,
+   "yes/no and keyword rule | GPT-4o": 0.895,
+   "yes/no and keyword rule | GPT-5": 0.754,
+   "yes/no and keyword rule | Claude (Opus)": 0.807,
+   "yes/no and keyword rule | Sonnet 4": 0.751,
+   "yes/no and keyword rule | Gemini 2.5 Pro": 0.794,
+   "yes/no and keyword rule | GLM-5": 0.794,
+   "yes/no and keyword rule | Qwen3-235B": 0.796,
+   "yes/no and keyword rule | DeepSeek-V3": 0.808,
+   "yes/no and keyword rule | Qwen2.5-72B": 0.836
+  },
+  "Q1 with our value match": {
+   "cells": 20,
+   "account": 8.32,
+   "nothing changes": 12.33,
+   "chance": 6.83,
+   "ratio": 0.675,
+   "holds": false,
+   "too small to test": true
+  },
+  "Q1 in every protocol": {
+   "10 more notes, three judges": {
+    "cells": 20,
+    "account": 9.0,
+    "nothing changes": 11.67,
+    "chance": 7.16,
+    "ratio": 0.771,
+    "holds": false,
+    "too small to test": true
+   },
+   "no more notes": {
+    "cells": 16,
+    "account": 7.73,
+    "nothing changes": 11.93,
+    "chance": 5.91,
+    "ratio": 0.648,
+    "holds": false,
+    "too small to test": false
+   },
+   "5 more notes": {
+    "cells": 20,
+    "account": 7.54,
+    "nothing changes": 15.38,
+    "chance": 6.41,
+    "ratio": 0.49,
+    "holds": true,
+    "too small to test": false
+   },
+   "10 more notes": {
+    "cells": 20,
+    "account": 8.91,
+    "nothing changes": 11.99,
+    "chance": 7.15,
+    "ratio": 0.743,
+    "holds": false,
+    "too small to test": true
+   },
+   "30 more notes": {
+    "cells": 16,
+    "account": 7.84,
+    "nothing changes": 10.91,
+    "chance": 6.53,
+    "ratio": 0.719,
+    "holds": false,
+    "too small to test": true
+   },
+   "5 more notes, keyword rule": {
+    "cells": 20,
+    "account": 7.84,
+    "nothing changes": 15.08,
+    "chance": 6.56,
+    "ratio": 0.52,
+    "holds": false,
+    "too small to test": false
+   },
+   "yes/no and keyword rule": {
+    "cells": 20,
+    "account": 8.0,
+    "nothing changes": 9.6,
+    "chance": 7.25,
+    "ratio": 0.833,
+    "holds": false,
+    "too small to test": true
+   },
+   "30 more notes, days and end tags only in the list of D": {
+    "cells": 20,
+    "account": 8.75,
+    "nothing changes": 15.35,
+    "chance": 6.84,
+    "ratio": 0.57,
+    "holds": false,
+    "too small to test": false
+   }
+  },
+  "account with five kinds": {
+   "old": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 16.97,
+     "measured": 20.69,
+     "account": 14.82,
+     "nothing changes": 20.84,
+     "chance": 12.36,
+     "other changes": 3.45,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 18.62,
+     "measured": 21.7,
+     "account": 9.3,
+     "nothing changes": 21.9,
+     "chance": 7.95,
+     "other changes": 2.83,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 15.5,
+     "measured": 14.65,
+     "account": 5.83,
+     "nothing changes": 14.76,
+     "chance": 5.36,
+     "other changes": -1.01,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -10.8,
+     "measured": -10.53,
+     "account": 10.5,
+     "nothing changes": 11.06,
+     "chance": 9.27,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "gpt4o": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 9.91,
+     "measured": 13.79,
+     "account": 15.42,
+     "nothing changes": 14.8,
+     "chance": 13.15,
+     "other changes": 3.45,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 20.6,
+     "measured": 23.58,
+     "account": 9.17,
+     "nothing changes": 23.81,
+     "chance": 8.02,
+     "other changes": 2.83,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 15.17,
+     "measured": 14.14,
+     "account": 6.01,
+     "nothing changes": 14.15,
+     "chance": 5.3,
+     "other changes": -1.01,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -10.62,
+     "measured": -10.53,
+     "account": 10.88,
+     "nothing changes": 11.15,
+     "chance": 9.3,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "gpt5": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 27.55,
+     "measured": 27.59,
+     "account": 15.96,
+     "nothing changes": 27.65,
+     "chance": 14.57,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 20.73,
+     "measured": 23.58,
+     "account": 8.51,
+     "nothing changes": 23.65,
+     "chance": 7.29,
+     "other changes": 2.83,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 17.74,
+     "measured": 14.65,
+     "account": 6.32,
+     "nothing changes": 14.51,
+     "chance": 5.16,
+     "other changes": -3.03,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -10.05,
+     "measured": -10.53,
+     "account": 9.75,
+     "nothing changes": 10.98,
+     "chance": 8.78,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "claude": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 13.65,
+     "measured": 13.79,
+     "account": 12.95,
+     "nothing changes": 14.21,
+     "chance": 11.14,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 21.81,
+     "measured": 25.47,
+     "account": 9.89,
+     "nothing changes": 25.43,
+     "chance": 8.58,
+     "other changes": 3.77,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 14.54,
+     "measured": 13.64,
+     "account": 5.61,
+     "nothing changes": 13.87,
+     "chance": 5.26,
+     "other changes": -1.01,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -6.96,
+     "measured": -7.02,
+     "account": 11.03,
+     "nothing changes": 8.26,
+     "chance": 9.72,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "sonnet": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 10.6,
+     "measured": 17.24,
+     "account": 18.37,
+     "nothing changes": 17.59,
+     "chance": 14.68,
+     "other changes": 6.9,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 25.67,
+     "measured": 27.36,
+     "account": 9.59,
+     "nothing changes": 27.17,
+     "chance": 8.14,
+     "other changes": 1.89,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 14.55,
+     "measured": 9.09,
+     "account": 7.63,
+     "nothing changes": 9.21,
+     "chance": 6.02,
+     "other changes": -5.56,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -12.3,
+     "measured": -12.28,
+     "account": 10.59,
+     "nothing changes": 12.74,
+     "chance": 9.84,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "gemini": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 34.51,
+     "measured": 37.93,
+     "account": 15.22,
+     "nothing changes": 38.07,
+     "chance": 12.57,
+     "other changes": 3.45,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 11.3,
+     "measured": 15.09,
+     "account": 10.12,
+     "nothing changes": 15.14,
+     "chance": 8.47,
+     "other changes": 3.77,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 16.62,
+     "measured": 13.64,
+     "account": 6.32,
+     "nothing changes": 13.74,
+     "chance": 5.52,
+     "other changes": -3.03,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -13.95,
+     "measured": -12.28,
+     "account": 9.62,
+     "nothing changes": 12.52,
+     "chance": 8.2,
+     "other changes": 1.75,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "glm5": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 17.25,
+     "measured": 17.24,
+     "account": 12.48,
+     "nothing changes": 17.35,
+     "chance": 11.66,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 25.33,
+     "measured": 30.19,
+     "account": 9.24,
+     "nothing changes": 30.31,
+     "chance": 7.4,
+     "other changes": 4.72,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 16.12,
+     "measured": 15.66,
+     "account": 6.06,
+     "nothing changes": 15.69,
+     "chance": 5.67,
+     "other changes": -0.51,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -6.88,
+     "measured": -3.51,
+     "account": 11.76,
+     "nothing changes": 6.64,
+     "chance": 10.1,
+     "other changes": 3.51,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "qwen3": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 10.46,
+     "measured": 10.34,
+     "account": 12.62,
+     "nothing changes": 11.46,
+     "chance": 11.91,
+     "other changes": 0.0,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 29.23,
+     "measured": 33.02,
+     "account": 10.39,
+     "nothing changes": 33.15,
+     "chance": 8.79,
+     "other changes": 3.77,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 16.12,
+     "measured": 12.63,
+     "account": 6.24,
+     "nothing changes": 12.64,
+     "chance": 5.15,
+     "other changes": -3.54,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -12.36,
+     "measured": -10.53,
+     "account": 9.88,
+     "nothing changes": 10.91,
+     "chance": 8.4,
+     "other changes": 1.75,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "deepseek": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 20.77,
+     "measured": 24.14,
+     "account": 17.61,
+     "nothing changes": 24.18,
+     "chance": 14.46,
+     "other changes": 3.45,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 27.25,
+     "measured": 30.19,
+     "account": 9.99,
+     "nothing changes": 30.19,
+     "chance": 8.95,
+     "other changes": 2.83,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 13.02,
+     "measured": 8.08,
+     "account": 7.2,
+     "nothing changes": 8.24,
+     "chance": 5.68,
+     "other changes": -5.05,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -7.46,
+     "measured": -5.26,
+     "account": 10.64,
+     "nothing changes": 7.34,
+     "chance": 9.33,
+     "other changes": 1.75,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   },
+   "qwen25": {
+    "lapsed": {
+     "n": 29,
+     "predicted": 21.28,
+     "measured": 24.14,
+     "account": 14.85,
+     "nothing changes": 23.68,
+     "chance": 13.02,
+     "other changes": 3.45,
+     "halves used": 2000,
+     "terms": {
+      "lapsed freed": 26
+     }
+    },
+    "nothing": {
+     "n": 106,
+     "predicted": 23.72,
+     "measured": 27.36,
+     "account": 8.3,
+     "nothing changes": 27.27,
+     "chance": 6.73,
+     "other changes": 3.77,
+     "halves used": 2000,
+     "terms": {
+      "nothing freed": 90
+     }
+    },
+    "now": {
+     "n": 198,
+     "predicted": 18.29,
+     "measured": 19.19,
+     "account": 5.91,
+     "nothing changes": 19.11,
+     "chance": 5.79,
+     "other changes": 1.01,
+     "halves used": 2000,
+     "terms": {
+      "now freed": 132
+     }
+    },
+    "past": {
+     "n": 57,
+     "predicted": -5.39,
+     "measured": 0.0,
+     "account": 12.62,
+     "nothing changes": 6.61,
+     "chance": 10.35,
+     "other changes": 5.26,
+     "halves used": 2000,
+     "terms": {
+      "past hidden": 19,
+      "past freed": 17
+     }
+    }
+   }
+  },
+  "Q1 with five kinds and the later note": {
+   "cells": 40,
+   "account": 10.38,
+   "nothing changes": 17.55,
+   "chance": 8.95,
+   "ratio": 0.591,
+   "holds": false,
+   "too small to test": true
+  },
+  "design B from the losses of D": {
+   "now": {
+    "n": 193,
+    "predicted": 13.07,
+    "measured": 12.95,
+    "account": 3.59,
+    "nothing changes": 13.06,
+    "chance": 3.43,
+    "other changes": 2.07,
+    "halves used": 2000,
+    "terms": {
+     "now freed": 116
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -14.42,
+    "measured": -11.54,
+    "account": 5.58,
+    "nothing changes": 11.6,
+    "chance": 4.57,
+    "other changes": 0.0,
+    "halves used": 2000,
+    "terms": {
+     "past hidden": 12
+    }
+   }
+  },
+  "design C from the losses of D": {
+   "now": {
+    "n": 193,
+    "predicted": 2.94,
+    "measured": -3.11,
+    "account": 6.01,
+    "nothing changes": 3.35,
+    "chance": 2.54,
+    "other changes": -7.25,
+    "halves used": 2000,
+    "terms": {
+     "now freed": 26
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -5.89,
+    "measured": 7.69,
+    "account": 13.65,
+    "nothing changes": 8.72,
+    "chance": 7.68,
+    "other changes": 15.38,
+    "halves used": 2000,
+    "terms": {
+     "past hidden": 5
+    }
+   }
+  },
+  "design E from the losses of D": {
+   "now": {
+    "n": 193,
+    "predicted": 10.88,
+    "measured": 10.88,
+    "account": 3.38,
+    "nothing changes": 10.83,
+    "chance": 3.37,
+    "other changes": -1.04,
+    "halves used": 2000,
+    "terms": {
+     "now freed": 96
+    }
+   },
+   "past": {
+    "n": 52,
+    "predicted": -14.4,
+    "measured": -5.77,
+    "account": 10.24,
+    "nothing changes": 7.87,
+    "chance": 7.94,
+    "other changes": 9.62,
+    "halves used": 2000,
+    "terms": {
+     "past hidden": 12
+    }
+   }
+  },
+  "asked for the replaced value (their 50 questions, GPT-4o mini)": {
+   "c, all": {
+    "value": 0.3,
+    "low": 0.18,
+    "high": 0.42,
+    "n": 50
+   },
+   "c, older note hidden by D": {
+    "value": 0.4516,
+    "low": 0.2903,
+    "high": 0.6452,
+    "n": 31
+   },
+   "router against D": {
+    "value": 0.18,
+    "low": 0.06,
+    "high": 0.3,
+    "n": 50
+   }
+  }
+ }
+}

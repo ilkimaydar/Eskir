@@ -1,0 +1,221 @@
+{
+ "b, mean over the ten models": {
+  "all": {
+   "value": 0.241,
+   "interval": [
+    0.154,
+    0.328
+   ],
+   "n": 128,
+   "smallest and largest model": [
+    0.203,
+    0.273
+   ]
+  },
+  "a word of change or a date in one of the two notes": {
+   "value": 0.156,
+   "interval": [
+    0.02,
+    0.293
+   ],
+   "n": 54,
+   "smallest and largest model": [
+    0.111,
+    0.222
+   ]
+  },
+  "neither": {
+   "value": 0.304,
+   "interval": [
+    0.191,
+    0.415
+   ],
+   "n": 74,
+   "smallest and largest model": [
+    0.257,
+    0.365
+   ]
+  }
+ },
+ "both notes shown: questions that all ten models miss, that none misses, all": [
+  29,
+  35,
+  128
+ ],
+ "what each design does to the lists": {
+  "B": {
+   "now": {
+    "unchanged": 76,
+    "hidden": 1,
+    "freed": 116
+   },
+   "other": {
+    "unchanged": 42
+   },
+   "past, asks for the first value": {
+    "unchanged": 19,
+    "freed": 1
+   },
+   "past, the old value holds again": {
+    "unchanged": 20,
+    "hidden": 12
+   }
+  },
+  "C": {
+   "now": {
+    "unchanged": 164,
+    "hidden": 3,
+    "freed": 26
+   },
+   "other": {
+    "unchanged": 40,
+    "hidden": 2
+   },
+   "past, asks for the first value": {
+    "hidden": 2,
+    "unchanged": 18
+   },
+   "past, the old value holds again": {
+    "hidden": 3,
+    "freed": 18,
+    "unchanged": 11
+   }
+  },
+  "D": {
+   "now": {
+    "unchanged": 61,
+    "hidden": 4,
+    "freed": 128
+   },
+   "other": {
+    "unchanged": 40,
+    "hidden": 2
+   },
+   "past, asks for the first value": {
+    "hidden": 2,
+    "unchanged": 16,
+    "freed": 2
+   },
+   "past, the old value holds again": {
+    "hidden": 14,
+    "freed": 14,
+    "unchanged": 4
+   }
+  },
+  "E": {
+   "now": {
+    "unchanged": 94,
+    "hidden": 3,
+    "freed": 96
+   },
+   "other": {
+    "unchanged": 40,
+    "hidden": 2
+   },
+   "past, asks for the first value": {
+    "hidden": 1,
+    "unchanged": 18,
+    "freed": 1
+   },
+   "past, the old value holds again": {
+    "hidden": 11,
+    "freed": 12,
+    "unchanged": 9
+   }
+  }
+ },
+ "classes of their router": {
+  "now": {
+   "CURRENT_STATE": 162,
+   "TEMPORAL_REASONING": 31
+  },
+  "other": {
+   "CURRENT_STATE": 36,
+   "TEMPORAL_REASONING": 6
+  },
+  "past, asks for the first value": {
+   "CURRENT_STATE": 13,
+   "HISTORICAL": 7
+  },
+  "past, the old value holds again": {
+   "CURRENT_STATE": 28,
+   "HISTORICAL": 4
+  }
+ },
+ "c', the old value holds again and its note is hidden": {
+  "GPT-4o mini": {
+   "value": 0.5714,
+   "low": 0.2857,
+   "high": 0.7857,
+   "n": 14
+  },
+  "GPT-4o": {
+   "value": 0.5714,
+   "low": 0.2857,
+   "high": 0.8571,
+   "n": 14
+  },
+  "GPT-5": {
+   "value": 0.5714,
+   "low": 0.2857,
+   "high": 0.7857,
+   "n": 14
+  },
+  "Claude (Opus)": {
+   "value": 0.5,
+   "low": 0.2143,
+   "high": 0.7857,
+   "n": 14
+  },
+  "Sonnet 4": {
+   "value": 0.3571,
+   "low": 0.1429,
+   "high": 0.6429,
+   "n": 14
+  },
+  "Gemini 2.5 Pro": {
+   "value": 0.6429,
+   "low": 0.3571,
+   "high": 0.8571,
+   "n": 14
+  },
+  "GLM-5": {
+   "value": 0.2143,
+   "low": -0.1429,
+   "high": 0.5714,
+   "n": 14
+  },
+  "Qwen3-235B": {
+   "value": 0.5714,
+   "low": 0.2857,
+   "high": 0.7857,
+   "n": 14
+  },
+  "DeepSeek-V3": {
+   "value": 0.4286,
+   "low": 0.2143,
+   "high": 0.7143,
+   "n": 14
+  },
+  "Qwen2.5-72B": {
+   "value": 0.4286,
+   "low": 0.0714,
+   "high": 0.7143,
+   "n": 14
+  }
+ },
+ "c, their 50 questions about the replaced value, GPT-4o mini": {
+  "older note hidden by D": {
+   "value": 0.4516,
+   "low": 0.2903,
+   "high": 0.6452,
+   "n": 31
+  },
+  "not hidden": {
+   "value": 0.0526,
+   "low": 0.0,
+   "high": 0.1579,
+   "n": 19
+  }
+ }
+}

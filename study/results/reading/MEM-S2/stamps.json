@@ -1,0 +1,278 @@
+[
+{
+"made": "2026-12-24T09:06:33Z",
+"what": "losses from other sets",
+"set": "ValidMem",
+"model": "qwen3-1.7b",
+"bits": 8,
+"part": [
+1,
+6
+],
+"plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+"losses": {
+"b": 0.1199,
+"c1": 0.6063,
+"c": 0.3333,
+"c0": 0.7263
+},
+"questions": [
+"TC-A-0001@past",
+"TC-A-0002",
+"TC-A-0019",
+"TC-A-0027",
+"TC-A-0030",
+"TC-A-0030@past",
+"TC-A-0031",
+"TC-A-0053",
+"TC-A-0056",
+"TC-A-0056@past",
+"TC-A-0061@past",
+"TC-A-0063",
+"TC-A-0098",
+"TC-A-0108",
+"TC-A-0109",
+"TC-A-0110",
+"TC-A-0111@past",
+"TC-A-0114",
+"TC-A-0119",
+"TC-A-0136",
+"TC-A-0159",
+"TC-B-0067",
+"TC-B-0080",
+"TC-B-0111",
+"TC-B-0117",
+"TC-B-0186",
+"TC-B-0194",
+"TC-B-0196",
+"TC-C-0009",
+"TC-C-0012@past",
+"TC-C-0027@past",
+"TC-C-0037",
+"TC-C-0058",
+"TC-C-0059",
+"TC-C-0071",
+"TC-C-0074",
+"TC-C-0086",
+"TC-C-0092",
+"TC-C-0093",
+"TC-C-0099"
+],
+"rates": {
+"P show all": {
+"p1": 0.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+},
+"A close on arrival": {
+"p1": 0.7647,
+"p2": 0.2353,
+"p3": 1.0,
+"p4": 0.5714
+},
+"B mark on arrival, router": {
+"p1": 0.7059,
+"p2": 0.1765,
+"p3": 0.9375,
+"p4": 0.4286
+},
+"C test when asked": {
+"p1": 0.7059,
+"p2": 0.2941,
+"p3": 1.0,
+"p4": 0.5714
+},
+"D test when asked, router": {
+"p1": 0.6471,
+"p2": 0.2353,
+"p3": 0.9375,
+"p4": 0.4286
+},
+"L close, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.0
+},
+"L wait, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+}
+},
+"prediction, points": {
+"P show all": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"A close on arrival": {
+"now": -5.1,
+"past": -33.33,
+"other": -41.5
+},
+"B mark on arrival, router": {
+"now": -2.24,
+"past": -31.25,
+"other": -31.13
+},
+"C test when asked": {
+"now": -9.37,
+"past": -33.33,
+"other": -41.5
+},
+"D test when asked, router": {
+"now": -6.51,
+"past": -31.25,
+"other": -31.13
+},
+"L close, by labels": {
+"now": 11.99,
+"past": -33.33,
+"other": -0.0
+},
+"L wait, by labels": {
+"now": 11.99,
+"past": -0.0,
+"other": -0.0
+}
+},
+"sha256": "d0ae99031667b3ab1cfc4fd1021382b6ee7c8d0cacc3d6f3d3c7834ecc06d376"
+},
+{
+"made": "2026-12-24T09:09:34Z",
+"what": "losses from a third of this set",
+"set": "ValidMem",
+"model": "qwen3-1.7b",
+"bits": 8,
+"part": [
+1,
+6
+],
+"plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+"losses": {
+"b": 0.3333333333333333,
+"c": 0.8,
+"c1": 0.6666666666666666,
+"c0": 0.5,
+"from": {
+"now": 6,
+"past": 5,
+"other": 2
+}
+},
+"questions": [
+"TC-A-0001@past",
+"TC-A-0002",
+"TC-A-0019",
+"TC-A-0027",
+"TC-A-0030@past",
+"TC-A-0053",
+"TC-A-0056",
+"TC-A-0056@past",
+"TC-A-0061@past",
+"TC-A-0063",
+"TC-A-0098",
+"TC-A-0108",
+"TC-A-0111@past",
+"TC-A-0114",
+"TC-A-0136",
+"TC-B-0067",
+"TC-B-0080",
+"TC-B-0111",
+"TC-B-0194",
+"TC-B-0196",
+"TC-C-0009",
+"TC-C-0012@past",
+"TC-C-0027@past",
+"TC-C-0058",
+"TC-C-0074",
+"TC-C-0092",
+"TC-C-0093"
+],
+"rates": {
+"P show all": {
+"p1": 0.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+},
+"A close on arrival": {
+"p1": 0.7273,
+"p2": 0.2727,
+"p3": 1.0,
+"p4": 0.6
+},
+"B mark on arrival, router": {
+"p1": 0.6364,
+"p2": 0.1818,
+"p3": 1.0,
+"p4": 0.6
+},
+"C test when asked": {
+"p1": 0.7273,
+"p2": 0.2727,
+"p3": 1.0,
+"p4": 0.6
+},
+"D test when asked, router": {
+"p1": 0.6364,
+"p2": 0.1818,
+"p3": 1.0,
+"p4": 0.6
+},
+"L close, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.0
+},
+"L wait, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+}
+},
+"prediction, points": {
+"P show all": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"A close on arrival": {
+"now": 6.06,
+"past": -80.0,
+"other": -30.0
+},
+"B mark on arrival, router": {
+"now": 9.09,
+"past": -80.0,
+"other": -30.0
+},
+"C test when asked": {
+"now": 6.06,
+"past": -80.0,
+"other": -30.0
+},
+"D test when asked, router": {
+"now": 9.09,
+"past": -80.0,
+"other": -30.0
+},
+"L close, by labels": {
+"now": 33.33,
+"past": -80.0,
+"other": -0.0
+},
+"L wait, by labels": {
+"now": 33.33,
+"past": -0.0,
+"other": -0.0
+}
+},
+"sha256": "c9615c8baeaab6c7702f3672064e03627eaeb5319999a470f1fa6d0807dd61d0"
+}
+]

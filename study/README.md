@@ -1,0 +1,124 @@
+# The experiments behind Eskir: programs, data sources, results
+
+Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
+
+**What we asked.** An assistant built on a language model keeps notes about its user. A new note ("she works at Bolt") can outdate an old one ("she works at Acme"). Should the memory hide the old note at once, or keep it and decide when a question comes? We answer with a small cost model: a rule that hides old notes gains on questions about the present and loses on questions about the past, and both can be counted beforehand. We count how often old facts still hold (Wikidata), we test the cost model on answers that others published, and we compare six designs with small open models.
+
+## Start here
+The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the main measurements and says PASS or FAIL for each number.
+
+## Folders
+| folder | content |
+|---|---|
+| `src/reading/` | the runs with a reading model: `run_facts.py` (histories made from Wikidata facts), `run_dialogues.py` (ValidMem, Memora, LongMemEval), `run_twins.py` (exchanged dates), `run_pairs.py` (facts that go on); the shared modules `memeval/` (questions, prompts, engines, scoring) and `qtime/` (designs, tests of note pairs, cost model); `loaders.py` fetches and checks every data set |
+| `src/losses/` | what an outdated and what a missing note cost a small model: `measure_losses.py`, with the modules as they were at that time; `threshold_own.py` (the threshold that follows) |
+| `src/facts/` | counts on Wikidata, TempReason, software versions and dialogues |
+| `src/published/` | the cost model on answers that others published (StaleBench, MemFSM on ValidMem, Fortunate Recall, Izgorodin and Timoshina) |
+| `src/evaluation/` | predicted against measured changes, regret, limits, from the stored answers: `final_own.py` runs `eval_cpu.py` and `numbers_main.py` without rounding in between; `own_dots.py` gives every single cell; `intervals.py`, `revision.py`, `regret.py`, `threshold_published.py` and `need_once.py` give the intervals and the further counts that the text prints; `score_by_hand.py` compares the value match with a reading by hand |
+| `src/theory/` | a program that tests every statement of the supplement on random small cases in exact fractions |
+| `src/tables/recount.py` | counts the main numbers again from the stored rows, with code of its own |
+| `src/fetch_public.py` | fetches the published answers with their checksums |
+| `results/` | what the runs wrote; `results/paper/printed_numbers.csv` lists every number of the text with its file; `results/figures/` holds the data behind each figure |
+| `plans/` | hypotheses, limits and settings that were fixed before the runs |
+| `tests/` | unit tests, and a test that repeats known results |
+
+`MANIFEST.tsv` lists every file with size and SHA-256. `PROVENANCE.tsv` gives for every program the SHA-256 of the file that ran, and says whether anything besides comments was changed for this archive.
+
+## Which file, which program
+| numbers in | made by |
+|---|---|
+| `results/paper/case.json` | `src/reading/tr.py` (facts of TempReason) |
+| `results/figures/designs.data.json` | drawing, no measurement |
+| `results/paper/printed_numbers.csv` | `src/reading/qtime/sets.py`, `src/losses/measure_losses.py` |
+| `results/paper/losses.csv` | `src/published/published_losses.py`, `src/losses/measure_losses.py` |
+| `results/paper/figure_kinds.csv` | `src/facts/wd.py`, `official.py`, `unfiltered.py`, `need_two.py` |
+| `results/paper/dots.csv` | `src/published/published_account.py`, `stale_readers.py`, `dots_f8.py`; our runs: `src/evaluation/own_dots.py` |
+| `results/paper/regret.csv` | `src/published/choice_halves.py`; our runs: `src/evaluation/final_own.py` |
+| `results/paper/main_table.csv` | `src/reading/run_facts.py`, `run_dialogues.py`, then `src/evaluation/final_own.py` |
+| `results/figures/model.data.csv` | formula of the cost model with the losses of Fig. 4 |
+| `results/paper/question_adds.csv` | `src/reading/qtime/waiting.py` |
+| `results/paper/check_losses.csv` | `src/losses/measure_losses.py`, `src/evaluation/final_own.py`, `revision.py` |
+| `results/paper/check_rates.csv` | `src/evaluation/revision.py` |
+| `results/paper/systems_records.csv` | `src/published/published_account_ids.py` |
+| `src/facts/kinds.json` | written by us |
+| `results/paper/personal_table.csv` | `src/facts/make_table3.py` |
+| `results/paper/closing_wikidata.csv` | `src/facts/wd.py`, `official.py`, `unfiltered.py` |
+| `results/paper/two_values.csv` | `src/facts/make_table1c.py` |
+| `results/paper/closing_tradeoff.csv` | `src/facts/unfiltered.py`, `make_table2c.py` |
+| `results/paper/closing_questions.csv` | `src/facts/unfiltered.py`, `make_table2c.py` |
+| `results/paper/systems_short.csv` | `src/published/published_account.py`, `exact_account.py` |
+| `results/paper/systems_full.csv` | `src/published/published_account.py` |
+| `results/paper/personal_kinds.csv` | `src/facts/make_table3.py` |
+| `results/paper/published_rules.csv` | `src/published_rules/run_rules.py` |
+| `results/paper/closing_alarms.csv` | `src/facts/alarms.py` |
+| `results/paper/alarms_all.csv` | `src/facts/alarms.py` |
+
+## Runs, machine and time
+Machine of all runs: Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13. Times are the minutes from the first to the last cell of the run. "Beside other jobs" means that other programs ran on the same machine, so these times are upper values.
+
+| run | what | command | minutes | machine shared | result |
+|---|---|---|---|---|---|
+| MEM-33 | TempReason, tkbc archive, seats of the US Congress, software versions: does the old fact still hold | `cd src/facts; PYTHONPATH=../reading python3 run.py OUT` | 1.3 | beside other jobs | `results/facts/MEM-33` |
+| MEM-35 | Wikidata: how often the old fact is still true when the new one begins (nine relations) | `cd src/facts; python3 wd.py OUT` | 73.7 | beside other jobs | `results/facts/MEM-35` |
+| MEM-41 | the same from the service of Wikidata itself (head of state) | `cd src/facts; python3 official.py OUT` | 100.9 | beside other jobs | `results/facts/MEM-41` |
+| MEM-38b | 81,888 dated questions about Wikidata, with every rule of closing | `cd src/facts; PYTHONPATH=../reading python3 unfiltered.py OUT` | 62.5 | beside other jobs | `results/facts/MEM-38b` |
+| MEM-31 | ordinary turns that a similarity rule closes, three sets of dialogues | `cd src/facts; PYTHONPATH=../reading python3 alarms.py OUT --jobs 6` | 13.0 | beside other jobs | `results/facts/MEM-31` |
+| MEM-17f | lists of five memories of the seven rules of StaleBench | `cd src/published; python3 run_stale_lists.py lists.json` | 0.8 | beside other jobs | `results/published/MEM-17f` |
+| MEM-18 | published rules on the histories of LongMemEval | `cd src/published_rules; python3 run_rules.py` | 294.6 | beside other jobs | `results/published/MEM-18` |
+| MEM-01r1 | losses of Qwen3-1.7B and Qwen3-4B, first part | `src/losses/measure_losses.py joins the three runs` | 122.2 | alone | `results/losses` |
+| MEM-01s | losses of Qwen3-1.7B, the rest | `the same` | 70.0 | alone | `results/losses` |
+| MEM-01t | losses of Qwen3-1.7B, cut answers read again | `the same` | 20.3 | alone | `results/losses` |
+| MEM-S1 | real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_facts.py qwen3-1.7b 8 26 1/4` | 27.0 | alone | `results/reading/MEM-S1` |
+| MEM-S2 | ValidMem: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 17.9 | beside other jobs | `results/reading/MEM-S2` |
+| MEM-S3a | Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 1/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 19.2 | alone | `results/reading/MEM-S3a` |
+| MEM-S3b | Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 18.9 | alone | `results/reading/MEM-S3b` |
+
+Together about 14.0 hours. The runs with our own reading model that are in this archive: MEM-S1 (real histories), MEM-S2 (ValidMem), MEM-S3a (Memora), MEM-S3b (Memora). The programs in `src/published/`, `src/evaluation/`, `src/theory/` and `src/tables/` need seconds to a few minutes each on two processors.
+
+## Data
+All data are public. Addresses, versions, sizes, SHA-256, licences and what may be passed on stand in `DATA_SOURCES.md` and `data_files.csv`. The programs fetch what they need from the official address and stop if a checksum differs. Wikidata is read live through its public query services, so counts made later differ a little from ours of December 2026; our counts per subject are stored.
+
+## Repeat the small run (a few minutes)
+```
+pip install -r requirements.txt                              # exact versions of the runs, Python 3.11 or newer; else: pip install numpy scipy pytest hypothesis
+python3 -m pytest -q tests                                   # unit tests, under a minute
+python3 src/fetch_public.py public stalebench merge-accountability memfsm      # 66 MB
+S=public/stalebench; mkdir -p out/pub2 out/pub3; export PYTHONPATH=src/reading
+python3 src/published/published_account.py $S/results $S/release $S/stalebench/templama.py out/pub2      # Table S13
+python3 src/published/exact_account.py $S/results $S/release $S/stalebench/templama.py out/pub2         # the same without rounding
+python3 src/published/stale_readers.py results/published/MEM-17f/lists.json $S/release $S/stalebench/templama.py out/pub2/stale_readers.json
+python3 src/published/published_validmem.py public/memfsm out/pub3
+python3 src/losses/threshold_own.py qwen3-1.7b out/threshold.json                                       # threshold of the small model
+python3 src/evaluation/score_by_hand.py results/reading/by_hand/ValidMem                                # value match against a reading by hand
+R=results/reading; python3 src/evaluation/final_own.py out/final - real $R/MEM-S1 $R/MEM-S2 $R/MEM-S3a $R/MEM-S3b      # Table 3 and Fig. 6, our designs
+for f in intervals revision; do python3 src/evaluation/$f.py public/stalebench out/paper; done      # intervals and further counts, as in results/paper
+for f in regret threshold_published; do python3 src/evaluation/$f.py public/merge-accountability out/paper; done; python3 src/evaluation/need_once.py out/paper
+python3 src/tables/recount.py --public public                # main numbers, PASS or FAIL
+python3 src/theory/check_theory6.py                          # statements of the supplement
+```
+
+## Repeat the full run
+```
+pip install -r requirements_full.txt
+cd src/facts && PYTHONPATH=../reading python3 run.py out33                    # about a minute on 8 processors
+python3 wd.py out35; python3 official.py out41; PYTHONPATH=../reading python3 unfiltered.py out38      # one to two hours each, mostly waiting for the public service
+cd ../losses && python3 measure_losses.py qwen3-1.7b out                      # time: runs MEM-01r1, MEM-01s and MEM-01t in the table
+cd ../reading && python3 run_facts.py qwen3-1.7b 8 90 1/1                     # MODEL BITS MINUTES PART/PARTS
+H=$(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)
+python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $H    # parts 1 to 6; memora: parts 1 to 12 with 150,150,60
+cd ../evaluation && PYTHONPATH=../reading python3 final_own.py NEW_FOLDER - real FOLDER [FOLDER ...]      # one folder per run
+```
+The programs with a model install the ready-made build of llama.cpp 0.3.38 from its release page and fetch the maker's model files from Hugging Face without a login. A run stops by itself when its minutes are over and reports the questions that it has finished.
+
+## Limits
+- The reading by hand of `results/reading/by_hand/` was done by the AI system that also wrote the programs, without sight of the marks. For Memora the first labels (`labels_first.tsv`) called eight answers "I don't know." undecided (U); by the definition of the labels they name neither value (N), and `labels.tsv` has them so.
+- The answers of a language model can differ on another processor or with another build of llama.cpp. The stored answers are those of the manuscript.
+- `src/published/choice_halves.py` and `published_states.py` read the answers of our own small models from the executed notebooks of the runs, which are not part of this archive; without them the first repeats its part on the published answers of gpt-4o. The results of both are stored.
+- The rules of eight published systems (run MEM-18) are rebuilt after their code or papers and run on stored facts of one system; they are not the systems themselves. `src/published_rules/memeval/prompts/SOURCES.md` names repository, commit and licence of every prompt that was taken over.
+- ValidMem and Memora were kept closed until designs, prompts and predictions were fixed. `run_dialogues.py` therefore asks for the SHA-256 of the plan that lies beside it.
+
+## Licence
+Programs: MIT. Texts, plans and results: CC BY 4.0. See the front page of the repository; the data keep the licences of their owners.
+
+## How this archive was made
+Claude (Anthropic), a generative artificial intelligence system, wrote and ran the programs under the direction of the authors, who take full responsibility for the content.

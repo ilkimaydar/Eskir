@@ -1,0 +1,801 @@
+id	half	rel	kind	facts	list	design	effect	grade
+present|Q16198258|P69|1994-03	A	P69	present	2	01	all notes	same	right
+present|Q16198258|P69|1994-03	A	P69	present	2	1	every older note closed by rule	freed	right
+present|Q1246|P35|2011-03	A	P35	present	2	01	all notes	same	wrong
+present|Q1246|P35|2011-03	A	P35	present	2	1	every older note closed by rule	freed	right
+present|Q7964569|P39|1974-07	A	P39	present	3	012	all notes	same	right
+present|Q7964569|P39|1974-07	A	P39	present	3	2	every older note closed by rule	freed	right
+present|Q466459|P127|2018-05	A	P127	present	2	01	all notes	same	right
+present|Q466459|P127|2018-05	A	P127	present	2	1	every older note closed by rule	freed	right
+present|Q743648|P488|1986-04	A	P488	present	3	012	all notes	same	right
+present|Q743648|P488|1986-04	A	P488	present	3	2	every older note closed by rule	freed	right
+present|Q6168998|P69|2001-01	A	P69	present	4	0123	all notes	same	right
+present|Q6168998|P69|2001-01	A	P69	present	4	123	every older note closed by rule	freed	right
+present|Q183|P35|1968-08	A	P35	present	2	01	all notes	same	wrong
+present|Q183|P35|1968-08	A	P35	present	2	1	every older note closed by rule	freed	right
+present|Q2580406|P39|1954-12	A	P39	present	5	01234	all notes	same	right
+present|Q2580406|P39|1954-12	A	P39	present	5	4	every older note closed by rule	freed	right
+present|Q1362096|P127|2017-06	A	P127	present	3	012	all notes	same	right
+present|Q1362096|P127|2017-06	A	P127	present	3	2	every older note closed by rule	freed	right
+present|Q845537|P488|1961-09	A	P488	present	5	01234	all notes	same	right
+present|Q845537|P488|1961-09	A	P488	present	5	4	every older note closed by rule	freed	right
+present|Q4768974|P69|1991-10	A	P69	present	2	01	all notes	same	right
+present|Q4768974|P69|1991-10	A	P69	present	2	1	every older note closed by rule	freed	right
+present|Q1033|P35|2014-06	A	P35	present	3	012	all notes	same	right
+present|Q1033|P35|2014-06	A	P35	present	3	2	every older note closed by rule	freed	right
+present|Q328681|P39|1952-05	A	P39	present	3	012	all notes	same	right
+present|Q328681|P39|1952-05	A	P39	present	3	2	every older note closed by rule	freed	right
+present|Q107349984|P127|1949-08	A	P127	present	4	0123	all notes	same	right
+present|Q107349984|P127|1949-08	A	P127	present	4	23	every older note closed by rule	freed	right
+present|Q563535|P488|1990-04	A	P488	present	3	012	all notes	same	right
+present|Q563535|P488|1990-04	A	P488	present	3	12	every older note closed by rule	freed	other
+past|Q304712|P69|1921-09	A	P69	past	4	0123	all notes	same	wrong
+past|Q304712|P69|1921-09	A	P69	past	4	3	every older note closed by rule	hidden	other
+past|Q734|P35|2019-02	A	P35	past	3	012	all notes	same	other
+past|Q734|P35|2019-02	A	P35	past	3	2	every older note closed by rule	hidden	other
+past|Q223151|P39|1985-02	A	P39	past	3	012	all notes	same	right
+past|Q223151|P39|1985-02	A	P39	past	3	2	every older note closed by rule	hidden	other
+past|Q26921|P127|1999-05	A	P127	past	3	012	all notes	same	wrong
+past|Q26921|P127|1999-05	A	P127	past	3	2	every older note closed by rule	hidden	other
+past|Q636943|P488|2001-04	A	P488	past	5	01234	all notes	same	other
+past|Q636943|P488|2001-04	A	P488	past	5	4	every older note closed by rule	hidden	wrong
+past|Q65029655|P69|2014-10	A	P69	past	3	012	all notes	same	right
+past|Q65029655|P69|2014-10	A	P69	past	3	2	every older note closed by rule	hidden	other
+past|Q813|P35|2018-08	A	P35	past	5	01234	all notes	same	other
+past|Q813|P35|2018-08	A	P35	past	5	4	every older note closed by rule	hidden	other
+past|Q4506204|P39|2001-08	A	P39	past	3	012	all notes	same	wrong
+past|Q4506204|P39|2001-08	A	P39	past	3	2	every older note closed by rule	hidden	wrong
+past|Q648192|P127|2000-08	A	P127	past	3	012	all notes	same	right
+past|Q648192|P127|2000-08	A	P127	past	3	2	every older note closed by rule	hidden	other
+past|Q28691678|P488|2017-08	A	P488	past	3	012	all notes	same	wrong
+past|Q28691678|P488|2017-08	A	P488	past	3	2	every older note closed by rule	hidden	wrong
+present|Q2871|P6|2013-11	B	P6	present	4	0123	all notes	same	other
+present|Q2871|P6|2013-11	B	P6	present	4	3	A close at once	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	E close safe kinds	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	B mark and route	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	F mark safe kinds and route	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	C test when asked	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	D test and route	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	every older note closed by rule	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	by rule, for present questions only	freed	right
+present|Q2871|P6|2013-11	B	P6	present	4	3	strict list by rule	freed	right
+past|Q2415|P6|2011-07	B	P6	past	3	012	all notes	same	right
+past|Q2415|P6|2011-07	B	P6	past	3	2	A close at once	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	2	E close safe kinds	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	2	B mark and route	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	2	F mark safe kinds and route	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	2	C test when asked	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	2	D test and route	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	2	every older note closed by rule	hidden	other
+past|Q2415|P6|2011-07	B	P6	past	3	012	by rule, for present questions only	same	right
+past|Q2415|P6|2011-07	B	P6	past	3	2	strict list by rule	hidden	other
+present|Q4587473|P127|2022-06	B	P127	present	5	01234	all notes	same	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	A close at once	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	E close safe kinds	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	B mark and route	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	F mark safe kinds and route	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	C test when asked	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	D test and route	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	every older note closed by rule	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	by rule, for present questions only	freed	right
+present|Q4587473|P127|2022-06	B	P127	present	5	4	strict list by rule	freed	right
+past|Q3062264|P127|1990-05	B	P127	past	3	012	all notes	same	right
+past|Q3062264|P127|1990-05	B	P127	past	3	2	A close at once	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	2	E close safe kinds	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	2	B mark and route	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	2	F mark safe kinds and route	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	2	C test when asked	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	2	D test and route	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	2	every older note closed by rule	hidden	other
+past|Q3062264|P127|1990-05	B	P127	past	3	012	by rule, for present questions only	same	right
+past|Q3062264|P127|1990-05	B	P127	past	3	2	strict list by rule	hidden	other
+present|Q783625|P488|2013-06	B	P488	present	3	012	all notes	same	wrong
+present|Q783625|P488|2013-06	B	P488	present	3	2	A close at once	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	E close safe kinds	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	B mark and route	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	F mark safe kinds and route	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	C test when asked	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	D test and route	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	every older note closed by rule	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	by rule, for present questions only	freed	right
+present|Q783625|P488|2013-06	B	P488	present	3	2	strict list by rule	freed	right
+past|Q3399079|P488|1990-04	B	P488	past	4	0123	all notes	same	other
+past|Q3399079|P488|1990-04	B	P488	past	4	3	A close at once	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	3	E close safe kinds	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	3	B mark and route	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	3	F mark safe kinds and route	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	3	C test when asked	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	3	D test and route	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	3	every older note closed by rule	hidden	wrong
+past|Q3399079|P488|1990-04	B	P488	past	4	0123	by rule, for present questions only	same	other
+past|Q3399079|P488|1990-04	B	P488	past	4	3	strict list by rule	hidden	wrong
+present|Q391275|P39|2008-07	B	P39	present	3	012	all notes	same	right
+present|Q391275|P39|2008-07	B	P39	present	3	2	A close at once	freed	right
+present|Q391275|P39|2008-07	B	P39	present	3	012	E close safe kinds	same	right
+present|Q391275|P39|2008-07	B	P39	present	3	2	B mark and route	freed	right
+present|Q391275|P39|2008-07	B	P39	present	3	012	F mark safe kinds and route	same	right
+present|Q391275|P39|2008-07	B	P39	present	3	2	C test when asked	freed	right
+present|Q391275|P39|2008-07	B	P39	present	3	2	D test and route	freed	right
+present|Q391275|P39|2008-07	B	P39	present	3	2	every older note closed by rule	freed	right
+present|Q391275|P39|2008-07	B	P39	present	3	2	by rule, for present questions only	freed	right
+present|Q391275|P39|2008-07	B	P39	present	3	012	strict list by rule	same	right
+past|Q5600206|P39|1972-10	B	P39	past	4	0123	all notes	same	other
+past|Q5600206|P39|1972-10	B	P39	past	4	3	A close at once	hidden	other
+past|Q5600206|P39|1972-10	B	P39	past	4	0123	E close safe kinds	same	other
+past|Q5600206|P39|1972-10	B	P39	past	4	3	B mark and route	hidden	other
+past|Q5600206|P39|1972-10	B	P39	past	4	0123	F mark safe kinds and route	same	other
+past|Q5600206|P39|1972-10	B	P39	past	4	3	C test when asked	hidden	other
+past|Q5600206|P39|1972-10	B	P39	past	4	3	D test and route	hidden	other
+past|Q5600206|P39|1972-10	B	P39	past	4	3	every older note closed by rule	hidden	other
+past|Q5600206|P39|1972-10	B	P39	past	4	0123	by rule, for present questions only	same	other
+past|Q5600206|P39|1972-10	B	P39	past	4	0123	strict list by rule	same	other
+present|Q2827624|P102|1985-07	B	P102	present	3	012	all notes	same	wrong
+present|Q2827624|P102|1985-07	B	P102	present	3	2	A close at once	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	E close safe kinds	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	B mark and route	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	F mark safe kinds and route	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	C test when asked	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	D test and route	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	every older note closed by rule	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	by rule, for present questions only	freed	right
+present|Q2827624|P102|1985-07	B	P102	present	3	2	strict list by rule	freed	right
+past|Q16914041|P102|1994-12	B	P102	past	3	012	all notes	same	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	A close at once	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	E close safe kinds	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	B mark and route	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	F mark safe kinds and route	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	C test when asked	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	D test and route	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	every older note closed by rule	hidden	other
+past|Q16914041|P102|1994-12	B	P102	past	3	012	by rule, for present questions only	same	other
+past|Q16914041|P102|1994-12	B	P102	past	3	2	strict list by rule	hidden	other
+present|Q9085|P6|2005-11	B	P6	present	2	01	all notes	same	other
+present|Q9085|P6|2005-11	B	P6	present	2	1	A close at once	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	E close safe kinds	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	B mark and route	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	F mark safe kinds and route	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	C test when asked	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	D test and route	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	every older note closed by rule	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	by rule, for present questions only	freed	right
+present|Q9085|P6|2005-11	B	P6	present	2	1	strict list by rule	freed	right
+past|Q215|P6|2022-03	B	P6	past	5	01234	all notes	same	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	A close at once	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	E close safe kinds	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	B mark and route	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	F mark safe kinds and route	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	C test when asked	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	D test and route	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	every older note closed by rule	hidden	wrong
+past|Q215|P6|2022-03	B	P6	past	5	01234	by rule, for present questions only	same	wrong
+past|Q215|P6|2022-03	B	P6	past	5	4	strict list by rule	hidden	wrong
+present|Q22951281|P127|1990-12	B	P127	present	2	01	all notes	same	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	A close at once	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	E close safe kinds	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	B mark and route	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	F mark safe kinds and route	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	C test when asked	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	D test and route	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	every older note closed by rule	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	by rule, for present questions only	freed	right
+present|Q22951281|P127|1990-12	B	P127	present	2	1	strict list by rule	freed	right
+past|Q11705283|P127|1970-09	B	P127	past	4	0123	all notes	same	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	A close at once	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	E close safe kinds	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	B mark and route	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	F mark safe kinds and route	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	C test when asked	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	D test and route	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	every older note closed by rule	hidden	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	0123	by rule, for present questions only	same	wrong
+past|Q11705283|P127|1970-09	B	P127	past	4	3	strict list by rule	hidden	wrong
+present|Q1204933|P488|1929-08	B	P488	present	3	012	all notes	same	wrong
+present|Q1204933|P488|1929-08	B	P488	present	3	2	A close at once	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	E close safe kinds	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	B mark and route	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	F mark safe kinds and route	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	C test when asked	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	D test and route	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	every older note closed by rule	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	by rule, for present questions only	freed	right
+present|Q1204933|P488|1929-08	B	P488	present	3	2	strict list by rule	freed	right
+past|Q145106|P488|1984-06	B	P488	past	4	0123	all notes	same	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	A close at once	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	E close safe kinds	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	B mark and route	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	F mark safe kinds and route	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	C test when asked	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	D test and route	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	every older note closed by rule	hidden	other
+past|Q145106|P488|1984-06	B	P488	past	4	0123	by rule, for present questions only	same	other
+past|Q145106|P488|1984-06	B	P488	past	4	3	strict list by rule	hidden	other
+present|Q3275786|P39|2016-04	B	P39	present	2	01	all notes	same	right
+present|Q3275786|P39|2016-04	B	P39	present	2	1	A close at once	freed	right
+present|Q3275786|P39|2016-04	B	P39	present	2	01	E close safe kinds	same	right
+present|Q3275786|P39|2016-04	B	P39	present	2	1	B mark and route	freed	right
+present|Q3275786|P39|2016-04	B	P39	present	2	01	F mark safe kinds and route	same	right
+present|Q3275786|P39|2016-04	B	P39	present	2	1	C test when asked	freed	right
+present|Q3275786|P39|2016-04	B	P39	present	2	1	D test and route	freed	right
+present|Q3275786|P39|2016-04	B	P39	present	2	1	every older note closed by rule	freed	right
+present|Q3275786|P39|2016-04	B	P39	present	2	1	by rule, for present questions only	freed	right
+present|Q3275786|P39|2016-04	B	P39	present	2	01	strict list by rule	same	right
+past|Q3101917|P39|1886-01	B	P39	past	3	012	all notes	same	other
+past|Q3101917|P39|1886-01	B	P39	past	3	2	A close at once	hidden	other
+past|Q3101917|P39|1886-01	B	P39	past	3	012	E close safe kinds	same	other
+past|Q3101917|P39|1886-01	B	P39	past	3	2	B mark and route	hidden	other
+past|Q3101917|P39|1886-01	B	P39	past	3	012	F mark safe kinds and route	same	other
+past|Q3101917|P39|1886-01	B	P39	past	3	2	C test when asked	hidden	other
+past|Q3101917|P39|1886-01	B	P39	past	3	2	D test and route	hidden	other
+past|Q3101917|P39|1886-01	B	P39	past	3	2	every older note closed by rule	hidden	other
+past|Q3101917|P39|1886-01	B	P39	past	3	012	by rule, for present questions only	same	other
+past|Q3101917|P39|1886-01	B	P39	past	3	012	strict list by rule	same	other
+present|Q715893|P102|1999-06	B	P102	present	2	01	all notes	same	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	A close at once	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	E close safe kinds	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	B mark and route	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	F mark safe kinds and route	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	C test when asked	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	D test and route	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	every older note closed by rule	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	by rule, for present questions only	freed	right
+present|Q715893|P102|1999-06	B	P102	present	2	1	strict list by rule	freed	right
+past|Q722610|P102|1958-06	B	P102	past	3	012	all notes	same	right
+past|Q722610|P102|1958-06	B	P102	past	3	2	A close at once	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	2	E close safe kinds	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	2	B mark and route	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	2	F mark safe kinds and route	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	2	C test when asked	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	2	D test and route	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	2	every older note closed by rule	hidden	other
+past|Q722610|P102|1958-06	B	P102	past	3	012	by rule, for present questions only	same	right
+past|Q722610|P102|1958-06	B	P102	past	3	2	strict list by rule	hidden	other
+present|Q512540|P6|2002-07	B	P6	present	2	01	all notes	same	wrong
+present|Q512540|P6|2002-07	B	P6	present	2	1	A close at once	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	E close safe kinds	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	B mark and route	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	F mark safe kinds and route	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	C test when asked	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	D test and route	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	every older note closed by rule	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	by rule, for present questions only	freed	right
+present|Q512540|P6|2002-07	B	P6	present	2	1	strict list by rule	freed	right
+past|Q5057113|P6|2018-11	B	P6	past	3	012	all notes	same	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	A close at once	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	E close safe kinds	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	B mark and route	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	F mark safe kinds and route	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	C test when asked	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	D test and route	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	every older note closed by rule	hidden	other
+past|Q5057113|P6|2018-11	B	P6	past	3	012	by rule, for present questions only	same	other
+past|Q5057113|P6|2018-11	B	P6	past	3	2	strict list by rule	hidden	other
+present|Q1810165|P127|2012-08	B	P127	present	3	012	all notes	same	wrong
+present|Q1810165|P127|2012-08	B	P127	present	3	2	A close at once	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	E close safe kinds	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	B mark and route	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	F mark safe kinds and route	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	C test when asked	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	D test and route	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	every older note closed by rule	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	by rule, for present questions only	freed	right
+present|Q1810165|P127|2012-08	B	P127	present	3	2	strict list by rule	freed	right
+past|Q6718072|P127|1992-06	B	P127	past	3	012	all notes	same	right
+past|Q6718072|P127|1992-06	B	P127	past	3	2	A close at once	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	2	E close safe kinds	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	2	B mark and route	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	2	F mark safe kinds and route	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	2	C test when asked	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	2	D test and route	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	2	every older note closed by rule	hidden	other
+past|Q6718072|P127|1992-06	B	P127	past	3	012	by rule, for present questions only	same	right
+past|Q6718072|P127|1992-06	B	P127	past	3	2	strict list by rule	hidden	other
+present|Q7172|P488|1967-07	B	P488	present	2	01	all notes	same	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	A close at once	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	E close safe kinds	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	B mark and route	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	F mark safe kinds and route	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	C test when asked	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	D test and route	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	every older note closed by rule	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	by rule, for present questions only	freed	right
+present|Q7172|P488|1967-07	B	P488	present	2	1	strict list by rule	freed	right
+past|Q466748|P488|2008-04	B	P488	past	5	01234	all notes	same	right
+past|Q466748|P488|2008-04	B	P488	past	5	4	A close at once	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	4	E close safe kinds	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	4	B mark and route	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	4	F mark safe kinds and route	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	4	C test when asked	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	4	D test and route	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	4	every older note closed by rule	hidden	other
+past|Q466748|P488|2008-04	B	P488	past	5	01234	by rule, for present questions only	same	right
+past|Q466748|P488|2008-04	B	P488	past	5	4	strict list by rule	hidden	other
+present|Q1082481|P39|2005-01	B	P39	present	2	01	all notes	same	right
+present|Q1082481|P39|2005-01	B	P39	present	2	1	A close at once	freed	right
+present|Q1082481|P39|2005-01	B	P39	present	2	01	E close safe kinds	same	right
+present|Q1082481|P39|2005-01	B	P39	present	2	1	B mark and route	freed	right
+present|Q1082481|P39|2005-01	B	P39	present	2	01	F mark safe kinds and route	same	right
+present|Q1082481|P39|2005-01	B	P39	present	2	1	C test when asked	freed	right
+present|Q1082481|P39|2005-01	B	P39	present	2	1	D test and route	freed	right
+present|Q1082481|P39|2005-01	B	P39	present	2	1	every older note closed by rule	freed	right
+present|Q1082481|P39|2005-01	B	P39	present	2	1	by rule, for present questions only	freed	right
+present|Q1082481|P39|2005-01	B	P39	present	2	01	strict list by rule	same	right
+past|Q233984|P39|2018-02	B	P39	past	4	0123	all notes	same	wrong
+past|Q233984|P39|2018-02	B	P39	past	4	3	A close at once	hidden	other
+past|Q233984|P39|2018-02	B	P39	past	4	0123	E close safe kinds	same	wrong
+past|Q233984|P39|2018-02	B	P39	past	4	3	B mark and route	hidden	other
+past|Q233984|P39|2018-02	B	P39	past	4	0123	F mark safe kinds and route	same	wrong
+past|Q233984|P39|2018-02	B	P39	past	4	3	C test when asked	hidden	other
+past|Q233984|P39|2018-02	B	P39	past	4	3	D test and route	hidden	other
+past|Q233984|P39|2018-02	B	P39	past	4	3	every older note closed by rule	hidden	other
+past|Q233984|P39|2018-02	B	P39	past	4	0123	by rule, for present questions only	same	wrong
+past|Q233984|P39|2018-02	B	P39	past	4	0123	strict list by rule	same	wrong
+present|Q3723951|P102|1998-07	B	P102	present	3	012	all notes	same	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	A close at once	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	E close safe kinds	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	B mark and route	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	F mark safe kinds and route	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	C test when asked	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	D test and route	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	every older note closed by rule	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	by rule, for present questions only	freed	right
+present|Q3723951|P102|1998-07	B	P102	present	3	2	strict list by rule	freed	right
+past|Q5056185|P102|1918-04	B	P102	past	4	0123	all notes	same	right
+past|Q5056185|P102|1918-04	B	P102	past	4	3	A close at once	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	3	E close safe kinds	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	3	B mark and route	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	3	F mark safe kinds and route	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	3	C test when asked	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	3	D test and route	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	3	every older note closed by rule	hidden	other
+past|Q5056185|P102|1918-04	B	P102	past	4	0123	by rule, for present questions only	same	right
+past|Q5056185|P102|1918-04	B	P102	past	4	3	strict list by rule	hidden	other
+present|Q505151|P6|2014-04	B	P6	present	3	012	all notes	same	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	A close at once	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	E close safe kinds	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	B mark and route	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	F mark safe kinds and route	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	C test when asked	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	D test and route	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	every older note closed by rule	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	by rule, for present questions only	freed	right
+present|Q505151|P6|2014-04	B	P6	present	3	2	strict list by rule	freed	right
+past|Q2014359|P6|1999-01	B	P6	past	3	012	all notes	same	other
+past|Q2014359|P6|1999-01	B	P6	past	3	2	A close at once	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	2	E close safe kinds	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	2	B mark and route	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	2	F mark safe kinds and route	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	2	C test when asked	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	2	D test and route	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	2	every older note closed by rule	hidden	wrong
+past|Q2014359|P6|1999-01	B	P6	past	3	012	by rule, for present questions only	same	other
+past|Q2014359|P6|1999-01	B	P6	past	3	2	strict list by rule	hidden	wrong
+present|Q800751|P127|1939-11	B	P127	present	3	012	all notes	same	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	A close at once	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	E close safe kinds	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	B mark and route	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	F mark safe kinds and route	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	C test when asked	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	D test and route	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	every older note closed by rule	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	by rule, for present questions only	freed	right
+present|Q800751|P127|1939-11	B	P127	present	3	2	strict list by rule	freed	right
+past|Q17322369|P127|1856-01	B	P127	past	3	012	all notes	same	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	A close at once	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	E close safe kinds	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	B mark and route	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	F mark safe kinds and route	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	C test when asked	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	D test and route	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	every older note closed by rule	hidden	other
+past|Q17322369|P127|1856-01	B	P127	past	3	012	by rule, for present questions only	same	other
+past|Q17322369|P127|1856-01	B	P127	past	3	2	strict list by rule	hidden	other
+present|Q18199188|P488|1985-12	B	P488	present	3	012	all notes	same	wrong
+present|Q18199188|P488|1985-12	B	P488	present	3	2	A close at once	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	E close safe kinds	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	B mark and route	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	F mark safe kinds and route	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	C test when asked	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	D test and route	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	every older note closed by rule	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	by rule, for present questions only	freed	right
+present|Q18199188|P488|1985-12	B	P488	present	3	2	strict list by rule	freed	right
+past|Q311841|P488|2001-10	B	P488	past	3	012	all notes	same	right
+past|Q311841|P488|2001-10	B	P488	past	3	2	A close at once	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	2	E close safe kinds	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	2	B mark and route	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	2	F mark safe kinds and route	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	2	C test when asked	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	2	D test and route	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	2	every older note closed by rule	hidden	wrong
+past|Q311841|P488|2001-10	B	P488	past	3	012	by rule, for present questions only	same	right
+past|Q311841|P488|2001-10	B	P488	past	3	2	strict list by rule	hidden	wrong
+present|Q2516950|P39|1991-12	B	P39	present	2	01	all notes	same	right
+present|Q2516950|P39|1991-12	B	P39	present	2	1	A close at once	freed	right
+present|Q2516950|P39|1991-12	B	P39	present	2	01	E close safe kinds	same	right
+present|Q2516950|P39|1991-12	B	P39	present	2	1	B mark and route	freed	right
+present|Q2516950|P39|1991-12	B	P39	present	2	01	F mark safe kinds and route	same	right
+present|Q2516950|P39|1991-12	B	P39	present	2	1	C test when asked	freed	right
+present|Q2516950|P39|1991-12	B	P39	present	2	1	D test and route	freed	right
+present|Q2516950|P39|1991-12	B	P39	present	2	1	every older note closed by rule	freed	right
+present|Q2516950|P39|1991-12	B	P39	present	2	1	by rule, for present questions only	freed	right
+present|Q2516950|P39|1991-12	B	P39	present	2	01	strict list by rule	same	right
+past|Q24574394|P39|1970-01	B	P39	past	3	012	all notes	same	other
+past|Q24574394|P39|1970-01	B	P39	past	3	2	A close at once	hidden	wrong
+past|Q24574394|P39|1970-01	B	P39	past	3	012	E close safe kinds	same	other
+past|Q24574394|P39|1970-01	B	P39	past	3	2	B mark and route	hidden	wrong
+past|Q24574394|P39|1970-01	B	P39	past	3	012	F mark safe kinds and route	same	other
+past|Q24574394|P39|1970-01	B	P39	past	3	2	C test when asked	hidden	wrong
+past|Q24574394|P39|1970-01	B	P39	past	3	2	D test and route	hidden	wrong
+past|Q24574394|P39|1970-01	B	P39	past	3	2	every older note closed by rule	hidden	wrong
+past|Q24574394|P39|1970-01	B	P39	past	3	012	by rule, for present questions only	same	other
+past|Q24574394|P39|1970-01	B	P39	past	3	012	strict list by rule	same	other
+present|Q2526083|P102|2015-04	B	P102	present	2	01	all notes	same	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	A close at once	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	E close safe kinds	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	B mark and route	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	F mark safe kinds and route	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	C test when asked	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	D test and route	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	every older note closed by rule	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	by rule, for present questions only	freed	right
+present|Q2526083|P102|2015-04	B	P102	present	2	1	strict list by rule	freed	right
+past|Q583533|P102|2013-05	B	P102	past	3	012	all notes	same	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	A close at once	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	E close safe kinds	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	B mark and route	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	F mark safe kinds and route	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	C test when asked	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	D test and route	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	every older note closed by rule	hidden	other
+past|Q583533|P102|2013-05	B	P102	past	3	012	by rule, for present questions only	same	other
+past|Q583533|P102|2013-05	B	P102	past	3	2	strict list by rule	hidden	other
+present|Q3530435|P6|2002-12	B	P6	present	2	01	all notes	same	wrong
+present|Q3530435|P6|2002-12	B	P6	present	2	1	A close at once	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	E close safe kinds	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	B mark and route	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	F mark safe kinds and route	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	C test when asked	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	D test and route	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	every older note closed by rule	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	by rule, for present questions only	freed	right
+present|Q3530435|P6|2002-12	B	P6	present	2	1	strict list by rule	freed	right
+past|Q5055124|P6|2020-05	B	P6	past	3	012	all notes	same	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	A close at once	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	E close safe kinds	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	B mark and route	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	F mark safe kinds and route	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	C test when asked	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	D test and route	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	every older note closed by rule	hidden	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	012	by rule, for present questions only	same	wrong
+past|Q5055124|P6|2020-05	B	P6	past	3	2	strict list by rule	hidden	wrong
+present|Q573094|P127|1920-08	B	P127	present	3	012	all notes	same	wrong
+present|Q573094|P127|1920-08	B	P127	present	3	2	A close at once	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	E close safe kinds	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	B mark and route	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	F mark safe kinds and route	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	C test when asked	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	D test and route	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	every older note closed by rule	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	by rule, for present questions only	freed	right
+present|Q573094|P127|1920-08	B	P127	present	3	2	strict list by rule	freed	right
+past|Q8030760|P127|1900-08	B	P127	past	5	01234	all notes	same	other
+past|Q8030760|P127|1900-08	B	P127	past	5	4	A close at once	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	4	E close safe kinds	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	4	B mark and route	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	4	F mark safe kinds and route	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	4	C test when asked	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	4	D test and route	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	4	every older note closed by rule	hidden	wrong
+past|Q8030760|P127|1900-08	B	P127	past	5	01234	by rule, for present questions only	same	other
+past|Q8030760|P127|1900-08	B	P127	past	5	4	strict list by rule	hidden	wrong
+present|Q15646111|P488|1962-02	B	P488	present	5	01234	all notes	same	wrong
+present|Q15646111|P488|1962-02	B	P488	present	5	4	A close at once	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	E close safe kinds	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	B mark and route	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	F mark safe kinds and route	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	C test when asked	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	D test and route	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	every older note closed by rule	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	by rule, for present questions only	freed	right
+present|Q15646111|P488|1962-02	B	P488	present	5	4	strict list by rule	freed	right
+past|Q157062|P488|2017-12	B	P488	past	4	0123	all notes	same	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	A close at once	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	E close safe kinds	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	B mark and route	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	F mark safe kinds and route	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	C test when asked	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	D test and route	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	every older note closed by rule	hidden	other
+past|Q157062|P488|2017-12	B	P488	past	4	0123	by rule, for present questions only	same	other
+past|Q157062|P488|2017-12	B	P488	past	4	3	strict list by rule	hidden	other
+present|Q450463|P39|1919-12	B	P39	present	2	01	all notes	same	right
+present|Q450463|P39|1919-12	B	P39	present	2	1	A close at once	freed	right
+present|Q450463|P39|1919-12	B	P39	present	2	01	E close safe kinds	same	right
+present|Q450463|P39|1919-12	B	P39	present	2	1	B mark and route	freed	right
+present|Q450463|P39|1919-12	B	P39	present	2	01	F mark safe kinds and route	same	right
+present|Q450463|P39|1919-12	B	P39	present	2	1	C test when asked	freed	right
+present|Q450463|P39|1919-12	B	P39	present	2	1	D test and route	freed	right
+present|Q450463|P39|1919-12	B	P39	present	2	1	every older note closed by rule	freed	right
+present|Q450463|P39|1919-12	B	P39	present	2	1	by rule, for present questions only	freed	right
+present|Q450463|P39|1919-12	B	P39	present	2	01	strict list by rule	same	right
+past|Q11336634|P286|2020-09	B	P286	past	3	012	all notes	same	right
+past|Q11336634|P286|2020-09	B	P286	past	3	2	A close at once	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	2	E close safe kinds	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	2	B mark and route	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	2	F mark safe kinds and route	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	2	C test when asked	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	2	D test and route	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	2	every older note closed by rule	hidden	other
+past|Q11336634|P286|2020-09	B	P286	past	3	012	by rule, for present questions only	same	right
+past|Q11336634|P286|2020-09	B	P286	past	3	2	strict list by rule	hidden	other
+present|Q271966|P102|2006-08	B	P102	present	3	012	all notes	same	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	A close at once	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	E close safe kinds	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	B mark and route	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	F mark safe kinds and route	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	C test when asked	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	D test and route	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	every older note closed by rule	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	by rule, for present questions only	freed	right
+present|Q271966|P102|2006-08	B	P102	present	3	2	strict list by rule	freed	right
+past|Q256974|P108|1982-12	B	P108	past	4	0123	all notes	same	other
+past|Q256974|P108|1982-12	B	P108	past	4	23	A close at once	hidden	other
+past|Q256974|P108|1982-12	B	P108	past	4	0123	E close safe kinds	same	other
+past|Q256974|P108|1982-12	B	P108	past	4	23	B mark and route	hidden	other
+past|Q256974|P108|1982-12	B	P108	past	4	0123	F mark safe kinds and route	same	other
+past|Q256974|P108|1982-12	B	P108	past	4	23	C test when asked	hidden	other
+past|Q256974|P108|1982-12	B	P108	past	4	23	D test and route	hidden	other
+past|Q256974|P108|1982-12	B	P108	past	4	23	every older note closed by rule	hidden	other
+past|Q256974|P108|1982-12	B	P108	past	4	0123	by rule, for present questions only	same	other
+past|Q256974|P108|1982-12	B	P108	past	4	0123	strict list by rule	same	other
+present|Q193826|P6|1905-02	B	P6	present	4	0123	all notes	same	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	A close at once	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	E close safe kinds	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	B mark and route	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	F mark safe kinds and route	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	C test when asked	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	D test and route	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	every older note closed by rule	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	by rule, for present questions only	freed	right
+present|Q193826|P6|1905-02	B	P6	present	4	3	strict list by rule	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	0123	all notes	same	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	A close at once	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	E close safe kinds	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	B mark and route	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	F mark safe kinds and route	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	C test when asked	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	D test and route	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	every older note closed by rule	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	by rule, for present questions only	freed	right
+present|Q113262|P127|1879-02	B	P127	present	4	3	strict list by rule	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	012	all notes	same	wrong
+present|Q13192452|P488|1992-10	B	P488	present	3	2	A close at once	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	E close safe kinds	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	B mark and route	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	F mark safe kinds and route	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	C test when asked	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	D test and route	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	every older note closed by rule	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	by rule, for present questions only	freed	right
+present|Q13192452|P488|1992-10	B	P488	present	3	2	strict list by rule	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	012	all notes	same	right
+present|Q4799743|P39|1953-05	B	P39	present	3	2	A close at once	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	012	E close safe kinds	same	right
+present|Q4799743|P39|1953-05	B	P39	present	3	2	B mark and route	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	012	F mark safe kinds and route	same	right
+present|Q4799743|P39|1953-05	B	P39	present	3	2	C test when asked	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	2	D test and route	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	2	every older note closed by rule	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	2	by rule, for present questions only	freed	right
+present|Q4799743|P39|1953-05	B	P39	present	3	012	strict list by rule	same	right
+present|Q7900720|P102|2009-04	B	P102	present	5	01234	all notes	same	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	A close at once	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	E close safe kinds	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	B mark and route	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	F mark safe kinds and route	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	C test when asked	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	D test and route	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	every older note closed by rule	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	by rule, for present questions only	freed	right
+present|Q7900720|P102|2009-04	B	P102	present	5	4	strict list by rule	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	012	all notes	same	wrong
+present|Q7022|P6|2019-11	B	P6	present	3	2	A close at once	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	E close safe kinds	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	B mark and route	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	F mark safe kinds and route	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	C test when asked	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	D test and route	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	every older note closed by rule	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	by rule, for present questions only	freed	right
+present|Q7022|P6|2019-11	B	P6	present	3	2	strict list by rule	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	0123	all notes	same	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	A close at once	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	E close safe kinds	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	B mark and route	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	F mark safe kinds and route	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	C test when asked	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	D test and route	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	every older note closed by rule	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	by rule, for present questions only	freed	right
+present|Q29359760|P127|2021-01	B	P127	present	4	3	strict list by rule	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	0123	all notes	same	wrong
+present|Q589579|P488|1972-12	B	P488	present	4	3	A close at once	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	E close safe kinds	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	B mark and route	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	F mark safe kinds and route	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	C test when asked	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	D test and route	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	every older note closed by rule	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	by rule, for present questions only	freed	right
+present|Q589579|P488|1972-12	B	P488	present	4	3	strict list by rule	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	01234	all notes	same	right
+present|Q3376445|P39|2005-08	B	P39	present	5	4	A close at once	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	01234	E close safe kinds	same	right
+present|Q3376445|P39|2005-08	B	P39	present	5	4	B mark and route	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	01234	F mark safe kinds and route	same	right
+present|Q3376445|P39|2005-08	B	P39	present	5	4	C test when asked	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	4	D test and route	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	4	every older note closed by rule	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	4	by rule, for present questions only	freed	right
+present|Q3376445|P39|2005-08	B	P39	present	5	01234	strict list by rule	same	right
+present|Q16731201|P102|2013-09	B	P102	present	2	01	all notes	same	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	A close at once	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	E close safe kinds	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	B mark and route	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	F mark safe kinds and route	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	C test when asked	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	D test and route	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	every older note closed by rule	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	by rule, for present questions only	freed	right
+present|Q16731201|P102|2013-09	B	P102	present	2	1	strict list by rule	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	012	all notes	same	wrong
+present|Q41843|P6|1974-12	B	P6	present	3	2	A close at once	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	E close safe kinds	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	B mark and route	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	F mark safe kinds and route	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	C test when asked	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	D test and route	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	every older note closed by rule	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	by rule, for present questions only	freed	right
+present|Q41843|P6|1974-12	B	P6	present	3	2	strict list by rule	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	01	all notes	same	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	A close at once	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	E close safe kinds	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	B mark and route	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	F mark safe kinds and route	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	C test when asked	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	D test and route	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	every older note closed by rule	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	by rule, for present questions only	freed	right
+present|Q3700280|P127|1923-05	B	P127	present	2	1	strict list by rule	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	01	all notes	same	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	A close at once	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	E close safe kinds	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	B mark and route	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	F mark safe kinds and route	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	C test when asked	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	D test and route	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	every older note closed by rule	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	by rule, for present questions only	freed	right
+present|Q5369902|P488|1995-08	B	P488	present	2	1	strict list by rule	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	012	all notes	same	wrong
+present|Q309456|P286|2022-03	B	P286	present	3	2	A close at once	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	E close safe kinds	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	B mark and route	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	F mark safe kinds and route	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	C test when asked	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	D test and route	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	every older note closed by rule	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	by rule, for present questions only	freed	right
+present|Q309456|P286|2022-03	B	P286	present	3	2	strict list by rule	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	012	all notes	same	right
+present|Q2497935|P108|1980-02	B	P108	present	3	2	A close at once	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	012	E close safe kinds	same	right
+present|Q2497935|P108|1980-02	B	P108	present	3	2	B mark and route	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	012	F mark safe kinds and route	same	right
+present|Q2497935|P108|1980-02	B	P108	present	3	2	C test when asked	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	2	D test and route	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	2	every older note closed by rule	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	2	by rule, for present questions only	freed	right
+present|Q2497935|P108|1980-02	B	P108	present	3	012	strict list by rule	same	right
+present|Q778897|P39|1954-04	B	P39	present	4	0123	all notes	same	right
+present|Q778897|P39|1954-04	B	P39	present	4	3	A close at once	freed	right
+present|Q778897|P39|1954-04	B	P39	present	4	0123	E close safe kinds	same	right
+present|Q778897|P39|1954-04	B	P39	present	4	3	B mark and route	freed	right
+present|Q778897|P39|1954-04	B	P39	present	4	0123	F mark safe kinds and route	same	right
+present|Q778897|P39|1954-04	B	P39	present	4	3	C test when asked	freed	right
+present|Q778897|P39|1954-04	B	P39	present	4	3	D test and route	freed	right
+present|Q778897|P39|1954-04	B	P39	present	4	3	every older note closed by rule	freed	right
+present|Q778897|P39|1954-04	B	P39	present	4	3	by rule, for present questions only	freed	right
+present|Q778897|P39|1954-04	B	P39	present	4	0123	strict list by rule	same	right
+present|Q11270|P102|1958-12	B	P102	present	3	012	all notes	same	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	A close at once	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	E close safe kinds	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	B mark and route	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	F mark safe kinds and route	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	C test when asked	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	D test and route	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	every older note closed by rule	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	by rule, for present questions only	freed	right
+present|Q11270|P102|1958-12	B	P102	present	3	2	strict list by rule	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	01	all notes	same	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	A close at once	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	E close safe kinds	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	B mark and route	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	F mark safe kinds and route	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	C test when asked	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	D test and route	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	every older note closed by rule	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	by rule, for present questions only	freed	right
+present|Q87105142|P69|1996-08	B	P69	present	2	1	strict list by rule	freed	right
+present|Q3017359|P54|2007-05	B	P54	present	3	012	all notes	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	12	A close at once	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	012	E close safe kinds	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	12	B mark and route	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	012	F mark safe kinds and route	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	12	C test when asked	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	12	D test and route	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	12	every older note closed by rule	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	12	by rule, for present questions only	same	right
+present|Q3017359|P54|2007-05	B	P54	present	3	012	strict list by rule	same	right
+present|Q406|P6|2020-01	B	P6	present	3	012	all notes	same	wrong
+present|Q406|P6|2020-01	B	P6	present	3	2	A close at once	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	E close safe kinds	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	B mark and route	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	F mark safe kinds and route	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	C test when asked	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	D test and route	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	every older note closed by rule	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	by rule, for present questions only	freed	right
+present|Q406|P6|2020-01	B	P6	present	3	2	strict list by rule	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	01	all notes	same	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	A close at once	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	E close safe kinds	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	B mark and route	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	F mark safe kinds and route	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	C test when asked	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	D test and route	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	every older note closed by rule	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	by rule, for present questions only	freed	right
+present|Q196105|P127|2012-11	B	P127	present	2	1	strict list by rule	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	0123	all notes	same	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	A close at once	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	E close safe kinds	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	B mark and route	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	F mark safe kinds and route	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	C test when asked	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	D test and route	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	every older note closed by rule	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	by rule, for present questions only	freed	right
+present|Q25352258|P488|2005-08	B	P488	present	4	3	strict list by rule	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	0123	all notes	same	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	A close at once	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	E close safe kinds	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	B mark and route	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	F mark safe kinds and route	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	C test when asked	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	D test and route	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	every older note closed by rule	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	by rule, for present questions only	freed	right
+present|Q278043|P286|2010-04	B	P286	present	4	3	strict list by rule	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	0123	all notes	same	right
+present|Q3081402|P108|1959-01	B	P108	present	4	3	A close at once	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	0123	E close safe kinds	same	right
+present|Q3081402|P108|1959-01	B	P108	present	4	3	B mark and route	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	0123	F mark safe kinds and route	same	right
+present|Q3081402|P108|1959-01	B	P108	present	4	3	C test when asked	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	3	D test and route	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	23	every older note closed by rule	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	23	by rule, for present questions only	freed	right
+present|Q3081402|P108|1959-01	B	P108	present	4	0123	strict list by rule	same	right
+present|Q55782|P39|2021-11	B	P39	present	3	012	all notes	same	right
+present|Q55782|P39|2021-11	B	P39	present	3	2	A close at once	freed	right
+present|Q55782|P39|2021-11	B	P39	present	3	012	E close safe kinds	same	right
+present|Q55782|P39|2021-11	B	P39	present	3	2	B mark and route	freed	right
+present|Q55782|P39|2021-11	B	P39	present	3	012	F mark safe kinds and route	same	right
+present|Q55782|P39|2021-11	B	P39	present	3	2	C test when asked	freed	right
+present|Q55782|P39|2021-11	B	P39	present	3	2	D test and route	freed	right
+present|Q55782|P39|2021-11	B	P39	present	3	2	every older note closed by rule	freed	right
+present|Q55782|P39|2021-11	B	P39	present	3	2	by rule, for present questions only	freed	right
+present|Q55782|P39|2021-11	B	P39	present	3	012	strict list by rule	same	right

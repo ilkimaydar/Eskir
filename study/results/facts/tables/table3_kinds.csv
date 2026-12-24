@@ -1,0 +1,49 @@
+set,kind,name,"pairs, first pass","pairs, second pass","older value can still hold, first pass","older value can still hold, second pass",asks for the present,asks for the past,needs both values,no answer or no old value,"pairs, open model","older value can still hold, open model","asks for the past, second pass","needs both values, second pass","no answer or no old value, second pass"
+LongMemEval,A,home or place,4,4,0,0,3,1,0,0,,,1,0,0
+LongMemEval,B,fixed personal data,0,0,0,0,0,0,0,0,,,0,0,0
+LongMemEval,C,price or budget,1,2,0,1,1,0,0,0,,,0,0,0
+LongMemEval,D,"plan, date or goal",3,3,0,0,1,1,1,0,,,1,1,1
+LongMemEval,E,routine,11,11,0,0,6,1,2,2,,,1,2,2
+LongMemEval,F,running total or progress,31,31,0,0,27,1,0,3,,,0,0,3
+LongMemEval,G,count or level at present,12,11,0,0,7,2,2,1,,,1,1,1
+LongMemEval,H,setting or property,2,2,0,0,1,0,1,0,,,0,1,0
+LongMemEval,I,work or study,1,2,0,0,0,0,0,1,,,1,0,0
+LongMemEval,J,person or relation,0,0,0,0,0,0,0,0,,,0,0,0
+LongMemEval,K,preference or thing used,4,4,1,0,4,0,0,0,,,0,0,0
+LongMemEval,L,result or event,9,8,5,7,5,3,0,1,,,3,0,1
+BEAM,A,home or place,0,0,0,0,0,0,0,0,,,0,0,0
+BEAM,B,fixed personal data,0,0,0,0,0,0,0,0,,,0,0,0
+BEAM,C,price or budget,38,38,0,0,38,0,0,0,,,0,0,0
+BEAM,D,"plan, date or goal",40,40,0,0,40,0,0,0,,,0,0,0
+BEAM,E,routine,15,17,0,0,15,0,0,0,,,0,0,0
+BEAM,F,running total or progress,30,28,0,0,30,0,0,0,,,0,0,0
+BEAM,G,count or level at present,38,36,0,0,38,0,0,0,,,0,0,0
+BEAM,H,setting or property,17,17,2,2,17,0,0,0,,,0,0,0
+BEAM,I,work or study,0,0,0,0,0,0,0,0,,,0,0,0
+BEAM,J,person or relation,0,0,0,0,0,0,0,0,,,0,0,0
+BEAM,K,preference or thing used,0,0,0,0,0,0,0,0,,,0,0,0
+BEAM,L,result or event,22,24,13,15,22,0,0,0,,,0,0,0
+RUMBA,A,home or place,8,8,0,0,8,0,0,0,,,0,0,0
+RUMBA,B,fixed personal data,8,8,0,0,8,0,0,0,,,0,0,0
+RUMBA,C,price or budget,1,1,0,0,1,0,0,0,,,0,0,0
+RUMBA,D,"plan, date or goal",50,51,1,1,50,0,0,0,,,0,0,0
+RUMBA,E,routine,4,4,0,0,4,0,0,0,,,0,0,0
+RUMBA,F,running total or progress,8,9,0,1,8,0,0,0,,,0,0,0
+RUMBA,G,count or level at present,3,4,0,0,3,0,0,0,,,0,0,0
+RUMBA,H,setting or property,15,14,0,0,15,0,0,0,,,0,0,0
+RUMBA,I,work or study,24,24,2,2,24,0,0,0,,,0,0,0
+RUMBA,J,person or relation,6,6,0,0,6,0,0,0,,,0,0,0
+RUMBA,K,preference or thing used,68,66,4,3,68,0,0,0,,,0,0,0
+RUMBA,L,result or event,6,6,0,1,6,0,0,0,,,0,0,0
+MemBench,A,home or place,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,B,fixed personal data,82,82,0,0,82,0,0,0,,,0,0,0
+MemBench,C,price or budget,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,D,"plan, date or goal",143,143,0,0,143,0,0,0,,,0,0,0
+MemBench,E,routine,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,F,running total or progress,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,G,count or level at present,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,H,setting or property,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,I,work or study,59,59,0,0,59,0,0,0,,,0,0,0
+MemBench,J,person or relation,0,0,0,0,0,0,0,0,,,0,0,0
+MemBench,K,preference or thing used,16,16,0,0,16,0,0,0,,,0,0,0
+MemBench,L,result or event,0,0,0,0,0,0,0,0,,,0,0,0

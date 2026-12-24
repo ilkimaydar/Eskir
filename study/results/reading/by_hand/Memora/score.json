@@ -1,0 +1,27 @@
+{
+ "marked right": {
+  "agree": 50,
+  "differ": 0,
+  "undecided": 0,
+  "error rate": 0.0,
+  "interval": [
+   0.0,
+   0.071
+  ]
+ },
+ "marked not right": {
+  "agree": 50,
+  "differ": 0,
+  "undecided": 0,
+  "error rate": 0.0,
+  "interval": [
+   0.0,
+   0.071
+  ]
+ },
+ "all answers, weighted to the population": {
+  "answers": 124,
+  "agreement": 1.0
+ },
+ "the answers that differ": []
+}

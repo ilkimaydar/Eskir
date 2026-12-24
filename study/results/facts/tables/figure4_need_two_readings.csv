@@ -1,0 +1,12 @@
+property,relation,questions,subjects,"still true on the day of the change, percent",day low,day high,"still true a year later, percent","still true on the day, same facts and way of counting as the need, percent","need if exactly this fact is asked for, percent",need 1 low,need 1 high,"need if any value that holds will do, percent",need 2 low,need 2 high,"of the questions that lose their fact, percent that still see another value that holds",questions freed,questions that lose their fact,questions without a value that holds
+all ten,all ten,81888,23735,,,,,,5.62,5.35,5.9,2.47,2.31,2.64,57.49,45172,2691,1144
+P39,position held,8355,2569,29.63,27.81,31.5,25.41,31.39,22.94,21.69,24.19,12.07,10.9,13.29,53.87,3598,1071,494
+P54,sports team,15659,2944,11.06,10.37,11.75,10.93,11.42,9.91,9.29,10.55,4.52,4.07,4.99,56.93,7935,873,376
+P108,employer,6209,2679,9.88,8.65,11.13,7.18,11.26,8.1,6.98,9.26,3.41,2.7,4.14,59.92,2689,237,95
+P69,school,7408,2956,5.72,4.87,6.59,3.88,6.55,3.51,2.91,4.1,1.63,1.21,2.05,54.55,3328,121,55
+P127,owner,4890,2527,3.12,2.26,4.1,3.05,3.95,3.24,2.32,4.26,1.26,0.81,1.75,61.97,2119,71,27
+P102,party,5317,2745,2.42,1.83,3.02,2.1,3.42,1.87,1.34,2.44,0.83,0.48,1.22,55.81,2257,43,19
+P286,coach,11313,2288,2.23,1.8,2.7,1.54,2.61,1.75,1.37,2.16,0.43,0.28,0.59,75.91,7681,137,33
+P35,head of state,1406,282,1.97,1.07,2.97,0.99,2.61,0.84,0.1,1.97,0.19,0.0,0.49,77.78,1060,9,2
+P6,head of government,8414,2929,1.24,0.33,2.91,0.91,2.38,0.96,0.36,1.93,0.38,0.2,0.6,60.0,5179,50,20
+P488,chair,12917,2831,1.28,0.93,1.68,0.9,2.09,0.84,0.63,1.07,0.25,0.14,0.37,70.89,9326,79,23

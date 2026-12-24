@@ -1,0 +1,177 @@
+{
+ "read": {
+  "real": {
+   "now": 50,
+   "past": 25,
+   "other": 0
+  },
+  "validmem": {
+   "now": 17,
+   "past": 16,
+   "other": 7
+  },
+  "memora": {
+   "now": 17,
+   "past": 17,
+   "other": 10
+  }
+ },
+ "drawn": {
+  "real": {
+   "now": 200,
+   "past": 100,
+   "other": 0
+  },
+  "validmem": {
+   "now": 193,
+   "past": 150,
+   "other": 42
+  },
+  "memora": {
+   "now": 150,
+   "past": 150,
+   "other": 60
+  }
+ },
+ "pairs": {
+  "real": {
+   "arrive": [
+    282,
+    282
+   ],
+   "ask": [
+    282,
+    282
+   ]
+  },
+  "validmem": {
+   "arrive": [
+    83,
+    83
+   ],
+   "ask": [
+    78,
+    78
+   ]
+  },
+  "memora": {
+   "arrive": [
+    323,
+    330
+   ],
+   "ask": [
+    350,
+    350
+   ]
+  },
+  "all": [
+   1398,
+   1405
+  ]
+ },
+ "router": {
+  "real": {
+   "now": [
+    50,
+    50
+   ],
+   "past": [
+    25,
+    25
+   ],
+   "other": [
+    0,
+    0
+   ]
+  },
+  "validmem": {
+   "now": [
+    15,
+    17
+   ],
+   "past": [
+    15,
+    16
+   ],
+   "other": [
+    5,
+    7
+   ]
+  },
+  "memora": {
+   "now": [
+    7,
+    17
+   ],
+   "past": [
+    8,
+    17
+   ],
+   "other": [
+    2,
+    10
+   ]
+  }
+ },
+ "seconds": {
+  "validmem": {
+   "arrive": [
+    83,
+    174.0
+   ],
+   "ask": [
+    78,
+    216.2
+   ],
+   "arrive, seconds per test": 2.0963855421686746,
+   "ask, seconds per test": 2.7717948717948717
+  },
+  "memora": {
+   "arrive": [
+    330,
+    335.5
+   ],
+   "ask": [
+    350,
+    515.0
+   ],
+   "arrive, seconds per test": 1.0166666666666666,
+   "ask, seconds per test": 1.4714285714285715
+  }
+ },
+ "at the token limit": 0,
+ "answers": 407,
+ "minutes": {
+  "S1": 25.0,
+  "S2": 17.4,
+  "S3a": 15.7,
+  "S3b": 15.7
+ },
+ "read in all": 159,
+ "drawn in all": 1045,
+ "questions behind the own losses of the histories": {
+  "now": 15,
+  "past": 10
+ },
+ "losses used for the histories": {
+  "b": 0.1292,
+  "c": 0.2821
+ },
+ "final losses": {
+  "b": 0.1199,
+  "c": 0.3333
+ },
+ "largest shift of a cell with the final losses": 5.1199999999999966,
+ "exchanged dates": {
+  "n": 10,
+  "right on the original": 0.8,
+  "right on the twin": 0.7,
+  "right on both": 0.7,
+  "same answer on both": 0.1,
+  "pair test marks the note with the older date, original": 1.0,
+  "twin": 1.0
+ },
+ "loss c on the other past questions of ValidMem": 0.36363636363636365,
+ "their number": 11,
+ "rule of the counts": "pairs and router: [called replaced, or read as a question about the present; asked]; seconds: [tests, seconds]"
+}

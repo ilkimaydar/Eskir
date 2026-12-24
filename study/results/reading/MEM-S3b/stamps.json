@@ -1,0 +1,244 @@
+[
+{
+"made": "2026-12-24T09:24:41Z",
+"what": "losses from other sets",
+"set": "Memora",
+"model": "qwen3-1.7b",
+"bits": 8,
+"part": [
+2,
+12
+],
+"plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+"losses": {
+"b": 0.1199,
+"c1": 0.6063,
+"c": 0.3333,
+"c0": 0.7263
+},
+"questions": [
+"monthly/sales_manager/then/daily_steps/1",
+"monthly/startup_founder/then/daily_steps/1",
+"quarterly/business_executive/asof/daily_steps/1",
+"quarterly/business_executive/then/daily_steps/0",
+"quarterly/business_executive/then/daily_steps/8",
+"quarterly/creative_designer/asof/daily_steps/3",
+"quarterly/creative_designer/asof/dinner/1",
+"quarterly/creative_designer/then/coffee/4",
+"quarterly/creative_designer/then/coffee/5",
+"quarterly/creative_designer/then/dinner/0",
+"quarterly/creative_designer/then/dinner/4",
+"quarterly/management_consultant/asof/grocery/3",
+"quarterly/management_consultant/asof/grocery/5",
+"quarterly/management_consultant/then/coffee/0",
+"quarterly/management_consultant/then/grocery/5",
+"quarterly/sales_manager/asof/daily_steps/11",
+"quarterly/sales_manager/then/coffee/0",
+"quarterly/startup_founder/asof/lunch/5",
+"quarterly/startup_founder/then/daily_steps/11",
+"quarterly/startup_founder/then/grocery/3"
+],
+"rates": {
+"P show all": {
+"p1": 0.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+},
+"A close on arrival": {
+"p1": 0.875,
+"p2": 0.0,
+"p3": 0.8571,
+"p4": 0.6
+},
+"B mark on arrival, router": {
+"p1": 0.375,
+"p2": 0.0,
+"p3": 0.4286,
+"p4": 0.2
+},
+"C test when asked": {
+"p1": 0.125,
+"p2": 0.875,
+"p3": 1.0,
+"p4": 1.0
+},
+"D test when asked, router": {
+"p1": 0.125,
+"p2": 0.25,
+"p3": 0.4286,
+"p4": 0.4
+},
+"L close, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.0
+},
+"L wait, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+}
+},
+"prediction, points": {
+"P show all": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"A close on arrival": {
+"now": 10.49,
+"past": -28.57,
+"other": -43.58
+},
+"B mark on arrival, router": {
+"now": 4.5,
+"past": -14.29,
+"other": -14.53
+},
+"C test when asked": {
+"now": -51.55,
+"past": -33.33,
+"other": -72.63
+},
+"D test when asked, router": {
+"now": -13.66,
+"past": -14.29,
+"other": -29.05
+},
+"L close, by labels": {
+"now": 11.99,
+"past": -33.33,
+"other": -0.0
+},
+"L wait, by labels": {
+"now": 11.99,
+"past": -0.0,
+"other": -0.0
+}
+},
+"sha256": "21a374c1f39f97dc977badfee0c317ca0051e148a968864261460764995967c0"
+},
+{
+"made": "2026-12-24T09:27:34Z",
+"what": "losses from a third of this set",
+"set": "Memora",
+"model": "qwen3-1.7b",
+"bits": 8,
+"part": [
+2,
+12
+],
+"plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+"losses": {
+"b": 0.0,
+"c": 0.0,
+"c1": 1.0,
+"c0": 0.5,
+"from": {
+"now": 3,
+"past": 2,
+"other": 2
+}
+},
+"questions": [
+"monthly/sales_manager/then/daily_steps/1",
+"monthly/startup_founder/then/daily_steps/1",
+"quarterly/business_executive/asof/daily_steps/1",
+"quarterly/business_executive/then/daily_steps/8",
+"quarterly/creative_designer/asof/daily_steps/3",
+"quarterly/creative_designer/asof/dinner/1",
+"quarterly/creative_designer/then/coffee/4",
+"quarterly/creative_designer/then/coffee/5",
+"quarterly/management_consultant/asof/grocery/3",
+"quarterly/management_consultant/then/coffee/0",
+"quarterly/sales_manager/asof/daily_steps/11",
+"quarterly/sales_manager/then/coffee/0",
+"quarterly/startup_founder/then/daily_steps/11"
+],
+"rates": {
+"P show all": {
+"p1": 0.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+},
+"A close on arrival": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.3333
+},
+"B mark on arrival, router": {
+"p1": 0.6,
+"p2": 0.0,
+"p3": 0.6,
+"p4": 0.0
+},
+"C test when asked": {
+"p1": 0.2,
+"p2": 0.8,
+"p3": 1.0,
+"p4": 1.0
+},
+"D test when asked, router": {
+"p1": 0.2,
+"p2": 0.4,
+"p3": 0.6,
+"p4": 0.3333
+},
+"L close, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.0
+},
+"L wait, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+}
+},
+"prediction, points": {
+"P show all": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"A close on arrival": {
+"now": 0.0,
+"past": -0.0,
+"other": -16.66
+},
+"B mark on arrival, router": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"C test when asked": {
+"now": -80.0,
+"past": -0.0,
+"other": -50.0
+},
+"D test when asked, router": {
+"now": -40.0,
+"past": -0.0,
+"other": -16.66
+},
+"L close, by labels": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"L wait, by labels": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+}
+},
+"sha256": "2550f2dca36219f13d6fe87881d12862014743f48bcd92b9ec0a3ce7462dddc0"
+}
+]

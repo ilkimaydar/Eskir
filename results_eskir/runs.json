@@ -1,0 +1,92 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13",
+ "made-up data if set": [
+  "MEMEVAL_STUB"
+ ],
+ "runs": [
+  {
+   "name": "MEM-33",
+   "what": "TempReason, tkbc archive, seats of the US Congress, software versions: does the old fact still hold",
+   "command": "cd src/facts; PYTHONPATH=../reading python3 run.py OUT",
+   "minutes": 1.3
+  },
+  {
+   "name": "MEM-35",
+   "what": "Wikidata: how often the old fact is still true when the new one begins (nine relations)",
+   "command": "cd src/facts; python3 wd.py OUT",
+   "minutes": 73.7
+  },
+  {
+   "name": "MEM-41",
+   "what": "the same from the service of Wikidata itself (head of state)",
+   "command": "cd src/facts; python3 official.py OUT",
+   "minutes": 100.9
+  },
+  {
+   "name": "MEM-38b",
+   "what": "81,888 dated questions about Wikidata, with every rule of closing",
+   "command": "cd src/facts; PYTHONPATH=../reading python3 unfiltered.py OUT",
+   "minutes": 62.5
+  },
+  {
+   "name": "MEM-31",
+   "what": "ordinary turns that a similarity rule closes, three sets of dialogues",
+   "command": "cd src/facts; PYTHONPATH=../reading python3 alarms.py OUT --jobs 6",
+   "minutes": 13.0
+  },
+  {
+   "name": "MEM-17f",
+   "what": "lists of five memories of the seven rules of StaleBench",
+   "command": "cd src/published; python3 run_stale_lists.py lists.json",
+   "minutes": 0.8
+  },
+  {
+   "name": "MEM-18",
+   "what": "published rules on the histories of LongMemEval",
+   "command": "cd src/published_rules; python3 run_rules.py",
+   "minutes": 294.6
+  },
+  {
+   "name": "MEM-01r1",
+   "what": "losses of Qwen3-1.7B and Qwen3-4B, first part",
+   "command": "src/losses/measure_losses.py joins the three runs",
+   "minutes": 122.2
+  },
+  {
+   "name": "MEM-01s",
+   "what": "losses of Qwen3-1.7B, the rest",
+   "command": "the same",
+   "minutes": 70.0
+  },
+  {
+   "name": "MEM-01t",
+   "what": "losses of Qwen3-1.7B, cut answers read again",
+   "command": "the same",
+   "minutes": 20.3
+  },
+  {
+   "name": "MEM-S1",
+   "what": "real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 run_facts.py qwen3-1.7b 8 26 1/4",
+   "minutes": 27.0
+  },
+  {
+   "name": "MEM-S2",
+   "what": "ValidMem: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
+   "minutes": 17.9
+  },
+  {
+   "name": "MEM-S3a",
+   "what": "Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 1/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
+   "minutes": 19.2
+  },
+  {
+   "name": "MEM-S3b",
+   "what": "Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
+   "minutes": 18.9
+  }
+ ]
+}

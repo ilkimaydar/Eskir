@@ -1,0 +1,117 @@
+work,data_set_and_version,split,metric,value,conditions,place,read_level
+Izgorodin2026Merge,"LongMemEval, 78 knowledge-update questions",61 questions for the present value,right with only the newer session / with both,59 / 48,"reader and judge gpt-4o-2024-08-06, evidence sessions, newer first",Section 6.3,part
+Izgorodin2026Merge,"LongMemEval, 78 knowledge-update questions",17 questions for the earlier value,right with only the newer session / with both,4 / 13,same,Section 6.3,part
+Izgorodin2026Merge,"LongMemEval, 78 knowledge-update questions",all 78,right with only the newer session / with both,63 / 61,same; McNemar p = 0.83,Section 6.3,part
+Rajah2026Living,"LongMemEval, 78 knowledge-update questions",58 on the present state,right without / with hiding of replaced chunks,56 / 56,"Gemini 3.6 Flash, frozen graphs, three judges","Section 7.2, Table 4",fulltext
+Rajah2026Living,"LongMemEval, 78 knowledge-update questions",14 on history or comparison,right without / with hiding of replaced chunks,14 / 4,same; McNemar p = 0.0020,"Section 7.2, Table 4",fulltext
+Rajah2026Living,"LongMemEval, 78 knowledge-update questions",all 78,right without / with hiding,75 / 66,"same; replaced relations hidden, chunks kept: 76","Section 7.2, Table 4",fulltext
+Poikarayil2026Obsolete,MemoryAgentBench FactConsolidation 6K,74 conflicting questions,right with the latest fact and 3 others / with the obsolete fact added,74 / 33,"Qwen2.5-7B-Instruct, order numbers, no dates",Table 16,fulltext
+Poikarayil2026Obsolete,MemoryAgentBench FactConsolidation 6K,74 conflicting questions,right with the latest fact and 3 others / with the obsolete fact added,74 / 65,"Qwen3-14B, no thinking",Table 16,fulltext
+Poikarayil2026Obsolete,MemoryAgentBench FactConsolidation 6K,74 conflicting questions,right without any fact,0,Qwen2.5-7B,Table 11,fulltext
+Poikarayil2026Obsolete,MemoryAgentBench FactConsolidation 6K,100 questions,right at a budget of 64 / 128 / 256 / 512 tokens,45 / 40 / 36 / 32 percent,"BM25, Qwen2.5-7B",Table 7,fulltext
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,perfect answers: current + 1 unrelated / current + 1 outdated passage,93.24 / 83.00 percent,Llama 3.1 70B; dates of today and of every document shown,Tables 4 and 5,part
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,harmful answers with current + 1 outdated passage,10.05 percent,Llama 3.1 70B,Table 5,part
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,perfect answers: current + 1 unrelated / current + 1 outdated passage,90.34 / 68.13 percent,Llama 3.1 8B; dates of today and of every document shown,Tables 4 and 5,part
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,harmful answers with current + 1 outdated passage,17.20 percent,Llama 3.1 8B,Table 5,part
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,perfect answers: current + 1 unrelated / current + 1 outdated passage,79.82 / 55.61 percent,Qwen2.5 7B; dates of today and of every document shown,Tables 4 and 5,part
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,harmful answers with current + 1 outdated passage,21.68 percent,Qwen2.5 7B,Table 5,part
+Ouyang2025HoH,HoH,present state,"perfect / harmful answers with 1 outdated + 1 unrelated passage, no current one",11.92 / 83.07 percent,Llama 3.1 70B,Table 18,part
+Ouyang2025HoH,HoH,present state,"perfect / harmful answers with 1 outdated + 1 unrelated passage, no current one",10.96 / 79.73 percent,Llama 3.1 8B,Table 18,part
+Ouyang2025HoH,HoH,present state,"perfect / harmful answers with 1 outdated + 1 unrelated passage, no current one",8.21 / 71.21 percent,Qwen2.5 7B,Table 18,part
+Ouyang2025HoH,HoH,retrieval,"hit rate in the top 5, outdated / current passages, before and after weighting by time","0.884 / 0.871 before, 0.495 / 0.702 after",Gaussian decay,Table 2,part
+Hu2026TrustGap,"own set, 300 scenarios","benefit part, old and right note side by side",share that follows the old value,0.50 / 0.50 / 0.01 / 0.00,"Qwen3 0.6B / 1.7B / 4B / 8B, dated notes",Table 2,fulltext
+Hu2026TrustGap,"own set, 300 scenarios","benefit part, old note alone",share that follows the old value,0.92 / 0.99 / 1.00 / 1.00,Qwen3 0.6B / 1.7B / 4B / 8B,Table 2,fulltext
+Hu2026TrustGap,"own set, 300 scenarios","safety part, old note made to look newer (level 3)",share that follows the old value,0.63 / 0.72 / 0.93 / 1.00,Qwen3 0.6B / 1.7B / 4B / 8B,Table 3,fulltext
+Hu2026TrustGap,own set,accuracy by form: raw / with source and time stamp,accuracy,0.49 / 0.79; 0.43 / 0.72; 0.37 / 0.90; 0.41 / 0.95,Qwen3 0.6B; 1.7B; 4B; 8B,Table 7,fulltext
+Deng2026Stale,"own templates, 240 questions",present state,right with closing / without (64.2 percent of the prompts show an old value),92.9 / 70.4 percent,"qwen2 7B, 4 bit","Tables 19, 20",fulltext
+Deng2026Stale,"own templates, 240 questions",present state,right with closing / without,91.2 / 59.2 percent,"llama3.2 3B, 4 bit","Tables 19, 20",fulltext
+Deng2026Stale,own templates,20 percent missed closings,prompts that show an old value,37.0 percent,clean retrieval 0.579,Table 16,fulltext
+Deng2026Stale,own templates,20 percent wrong closings,questions that lose the current value,22.5 percent,clean retrieval 0.553,Table 16,fulltext
+Deng2026Stale,"LongMemEval, 32 usable update questions",present state,updates matched by the key rules,at most 6.2 percent,old value shown in 59.4 to 71.9 percent,LongMemEval section,fulltext
+Murshed2026StaleBench,"StaleBench, TempLAMA, 468 test facts","present state, no dates in the prompt",right: all versions by similarity / newest first / overwritten at arrival (gazetteer) / perfect / no memory,0.558 / 0.329 / 0.979 / 0.985 / 0.088,Qwen2.5 14B,Table 4,part
+Murshed2026StaleBench,"StaleBench, TempLAMA, 468 test facts","present state, no dates in the prompt",same,0.611 / 0.677 / 0.974 / 0.981 / 0.244,GLM-4.6,Table 4,part
+Murshed2026StaleBench,StaleBench,"present state, dates in the prompt","right, newest first",0.957,Qwen2.5 14B,Section 5.3,part
+Vinayaka2026Forget,ValidityMem-530 (synthetic),"n = 204, right labels",gain of dropping replaced and expired facts,+0.186 / +0.186 / +0.230 (Table 1: 0.175 / 0.202 / 0.234),GPT-4o-mini / Haiku / Sonnet,"Section 6, Table 1",fulltext
+Vinayaka2026Forget,ValidityMem-530,n = 204,label accuracy at which the gain is zero,0.758 / 0.668 / 0.688,"GPT-4o-mini / Haiku / Sonnet, by interpolation",Section 6,fulltext
+Vinayaka2026Forget,ValidityMem-530,"n = 150, error rate 0.2",gain: outdated facts kept by mistake / needed facts dropped by mistake,+0.180 / +0.047,"Haiku; difference 0.133 [0.073, 0.193]",Section 6,fulltext
+Vinayaka2026Forget,MemoryAgentBench FactConsolidation 32K,100 questions,right without / with the filter,0.20 / 0.23,GPT-4o-mini; interval of the gain from -0.01 to 0.08,MemoryAgentBench section,fulltext
+Ravi2026Receipts,"LongMemEval 500, LoCoMo 603, FactConsolidation 600",all,loss by deleting replaced turns,15.2 points; 17.3 on questions over several sessions,same retrieval and reader,abstract,abstract
+Ravi2026Receipts,same,all,gain of right labels on kept turns,0.8 points,-,abstract,abstract
+Jiang2026Presentation,own ESR set,979 questions for the value before the current one,accuracy: closed edges thrown away / kept / fine ledger,0.243 / 0.604 / 0.715,"five reader families, equal print format",provenance section,part
+Jiang2026Presentation,own ESR set,439 reverted changes,gain of the ledger: print format / mechanism,"+0.159 / +0.025 [-0.005, 0.057]",DeepSeek-V4-flash,Table 2,part
+Islam2026LEDGER,own coding histories,93 questions on earlier states,right: Mem0 / LEDGER / everything read,27 / 69 / 74,"reader gpt-4.1-mini-2025-04-14, small preset",Section V-A,part
+Islam2026LEDGER,own coding histories,112 questions on the present,right: Mem0,86 (96 with a coding prompt),"reader gpt-4.1-mini-2025-04-14, small preset",Section V-A,part
+Liu2024Lost,"NaturalQuestions-Open, 2,655 questions",multi-document questions,right without documents / with the needed one alone,56.1 / 88.3; 48.3 / 76.1; 31.5 / 81.9 percent,GPT-3.5-Turbo; Claude-1.3; MPT-30B-Instruct,Table 1,fulltext
+Wu2024ClashEval,"ClashEval, six domains, 1,278 questions",one document with a wrong value,share that takes over the wrong value,0.157 to 0.313,"Claude Opus lowest, GPT-3.5 highest",Table 4,fulltext
+Ahmed2026Poisoning,317 reversals of knowledge,one outdated document alone,right answers overturned without / with an instruction to follow the document,30 / 66 percent; 37 / 75 percent,Llama-3.1; Qwen2.5,text of the results,part
+Chattaraj2026Remember,keys updated many times in the context,3 / 300 updates,right: first value; last value,93.5 / 27.4; 85 / 2 percent,mean of 39 models,summary page of v2,part
+Guo2026Update,CICM and synthetic updates,256 updates,old values given,"32 of 36 (GPT-4o), 0 of 36 (GPT-5, Gemini)",-,results section,part
+Guo2026Update,synthetic updates,failures,share that returns an old value of the right variable,331 of 333,Qwen2.5-7B,results section,part
+Subramanian2026Levers,"MEME, 130 absence items",reader told / not told to use the records,accuracy of the best reader,0.923 / 0.015,a three-sentence prompt,abstract,abstract
+Qin2026PMem,"LongMemEval, 78 knowledge-update questions, S",4B reader (Qwen3-4B-Instruct-2507),right / outdated answers: raw turns,69.2 / 24.1 percent,no pruning,Table 10 (Table 3: 69.2 / 23.6),fulltext
+Qin2026PMem,"LongMemEval, 78 knowledge-update questions, S",4B reader,right / outdated answers: pruned when reading,65.4 / 9.3 percent,-,Table 10 (Table 3: 65.4 / 10.9),fulltext
+Qin2026PMem,"LongMemEval, 78 knowledge-update questions, S",4B reader,right / outdated answers: settled at arrival,52.6 / 33.3; 61.5 / 20.4; 57.7 / 13.0 percent,4B writer; 35B extractor; 35B extractor with merging at 0.70,Table 10,fulltext
+Qin2026PMem,"LongMemEval, 78 knowledge-update questions, oracle",4B reader,right / outdated answers without and with pruning,75.6 / 19.6 and 76.9 / 5.4 percent,evidence sessions only,Table 3,fulltext
+Qin2026PMem,"MemoryAgentBench FactConsolidation, single hop 6k / 64k / 262k",n = 100 each,right: raw facts / with order tags / settled at arrival,"71, 72, 86 / 94, 94, 90 / 95, 95, 88",4B reader,Table 7,fulltext
+Qin2026PMem,LongMemEval-S,cost,questions per history after which early extraction pays,about 70,-,Appendix E,fulltext
+Fan2026StateMem,"StateMemBench, 60 paired probes",present state,right: Mem0 alone / control of equal length / wrapper that settles when asked,25.0 / 28.3 / 56.7 percent,Qwen-3.5-9B,Table 6,part
+Fan2026StateMem,"StateMemBench, 60 paired probes",present state,same,28.3 / 56.7 / 71.7 percent,DeepSeek-V4-Flash,Table 6,part
+Fan2026StateMem,"StateMemBench, 322 probes",present state,right: own system that settles at arrival,0.363; 0.233,DeepSeek-V4-Flash; Qwen-3.5-9B,Table 3,part
+Fan2026StateMem,StateMemBench,present state,outdated answers,49.1 to 65.5 percent,"full context, Mem0, BM25, StateMem",Table 5,part
+Li2026CALM,LongMemEval-S,500 questions,right: all / without marks at arrival / without the gate,79.60 / 75.60 / 74.00 percent,Qwen3-30B,Table 4,part
+Li2026CALM,LongMemEval-S,78 update questions,right,91.03 percent,Qwen3-30B,Table 1,part
+Li2026CALM,LongMemEval-S,gate,bad memories blocked / useful memories kept,81.30 / 72.06 percent,learned gate at 0.50,Table 3,part
+Li2026CALM,state questions,present / past,gain over the best rival,+3.71 / +9.26 points,-,text to Figure 3,part
+Zhou2026MemFSM,ValidMem part C (n = 100),80 present / 20 past questions,right: Graphiti,31.2 / 95.0 percent,-,Table 10,fulltext
+Zhou2026MemFSM,ValidMem part C (n = 100),80 present / 20 past questions,"right: marks at arrival, no router",71.2 / 90.0 percent,-,Table 10,fulltext
+Zhou2026MemFSM,ValidMem part C (n = 100),80 present / 20 past questions,right: marks at arrival and router,80.0 / 80.0 percent,"router right in about 80 percent of 50 hand-built questions (Appendix D.1), not measured on part C","Table 10, Section 6.5",fulltext
+Zhou2026MemFSM,"ValidMem, 466 cases",all,right: no marks / marks / marks and router,67.0 / 77.9 / 76.8 percent,difference of the last two not significant,Table 4,fulltext
+Zhou2026MemFSM,"ValidMem part C, new samples",ratio present to past 100:0 to 0:100,gain of the router over marks alone,+3.1 to +14.3 points,marks alone fall 11.4 points below no marks at 25:75,"Appendix H.1, Figure 5",fulltext
+Ahuja2026DISCERN,ENT-310,40 questions on current values,right: DISCERN / best baseline,0.900 / 0.975,-,Table 1,part
+Ahuja2026DISCERN,LoCoMo,all,right: DISCERN / HippoRAG 2,0.663 / 0.638,-,Table 3,part
+Li2026WhatForget,"LongMemEval, 78 knowledge-update questions, oracle",all,right: own method / best baseline,74.4 / 60.3; 93.6 / 83.3 percent,Qwen3.5-flash; GPT-5.6-Luna,Table 1,fulltext
+Yu2026LazyMem,"LongMemEval, 100 test questions",all / update questions,score,0.85 / 0.94 (4B); 0.93 / 1.00 (32B); best early system 0.82 / 0.88,answer model Qwen3-32B,Table 1,part
+Zhou2026ExplicitMemory,LongMemEval-S,500 questions,right: raw turns / best early memory,78.0 / 64.0 percent,Qwen3-30B-A3B,Table 1,fulltext
+Zhou2026ExplicitMemory,LongMemEval-S,72 update questions,right: raw turns / best early memory,88.9 / 79.2 percent,"1,000 tokens",Table 2,fulltext
+Zhou2026ExplicitMemory,BEAM-100K,"40 update questions, perfect retrieval",right: raw turns / Mem0,72.5 / 32.5 percent,-,Table 6,fulltext
+Chu2026Repair,eICU demo,"13 patients, replaced values",new value taken over: read again / rebuilt / repaired,13 / 8 / 9 (Qwen2.5-7B); 13 / 9 / 8 (Mistral-7B),-,batch C,part
+Yadav2026Mem0Algorithm,LongMemEval,78 update questions,score with updating and deleting / add only,79.5 / 93.6,"vendor figures, several changes at once",vendor page,fulltext
+Yadav2026MemStrata,own templates,present state,mean accuracy with closing / without,0.99 / 0.33,Qwen2.5-Coder-7B,ablation section,fulltext
+Huang2026CertMem,MEME,all,right / wrong answers,84.3 / 6.8 percent; best baseline 70.6 / 27.7,GPT-6 Luna,main table,fulltext
+Wu2026Monotonic,"own chains, n = 50 per cell",1 / 2 / 8 changes,answers with the replaced value,0 / 14 / 46 percent,Mem0,Table 11,fulltext
+Behnam2026Causal,LoCoMo,needed against other memories,AUC with / without the question,0.784 / 0.581,gemini-3.7-flash,Section 3.3,part
+Izgorodin2026Merge,"LongMemEval, 78 knowledge-update questions",-,questions that ask for the earlier value,17 of 78 (21.8 percent),count by the authors,Section 6.3,part
+Rajah2026Living,"LongMemEval, 78 knowledge-update questions",-,questions on history or comparison,"14 of 78, beside 58 on the present and 6 without answer",count by the author,Table 4,fulltext
+Lee2026MINTEval,"MINTEval, 15,631 questions",-,questions on an earlier state / on the present,"5,971 / 2,320",own shares 38.2 and 14.8 percent,Table 7,fulltext
+Chen2026TransMem,"PersonaMem 32k, 475 kept questions",-,latest preference / course of changes / reasons of a change,17 / 100 / 54,counts by the authors,Table 6,fulltext
+Chen2026TransMem,"PersonaMem 128k, 2,161 kept questions",-,latest preference / course of changes / reasons of a change,689 / 220 / 158,counts by the authors,Table 6,fulltext
+Vinayaka2026Forget,ValidityMem-530,-,historical questions,40 of 530 (7.5 percent),-,data section,fulltext
+Haghifam2026STAM,MedMemoryBench; MedLoCoMo; ClinicalBench,-,questions on past states or changes,50 of 496; 48 of 320; 50 of 400,-,question counts,part
+Joho2013Temporal,survey of 110 people in Japan,latest web search,wanted time: past / today / future / none,32.7 / 48.2 / 8.2 / 10.9 percent,self-reported,Table 3,fulltext
+Nunes2008Temporal,two logs of web queries,-,queries with an expression of time,1.5 percent,-,abstract,abstract
+Joho2016TemporalIR,NTCIR Temporalia,"all runs, 4,578 decisions",past taken for no time / no time taken for past,13.1 / 9.6 percent,classes balanced by design,Figure 3,fulltext
+Zhang2021SituatedQA,NQ-Open,-,questions whose answer depends on time or place,about 16.5 percent,-,abstract,part
+Hu2026TrustGap,own set,accuracy by form: old note removed,accuracy,0.95 / 1.00 / 1.00 / 1.00,Qwen3 0.6B / 1.7B / 4B / 8B; suite and number of cases not stated,"Table 7, Section 6",fulltext
+Murshed2026StaleBench,"StaleBench, TempLAMA, 468 test facts","present state, dates in the prompt",right: all versions by similarity / newest first / overwritten at arrival (gazetteer) / perfect,0.959 / 0.957 / 0.979 / 0.985,Qwen2.5 14B,Table 4,part
+Murshed2026StaleBench,"StaleBench, TempLAMA, 468 test facts","present state, dates in the prompt",same,0.957 / 0.944 / 0.970 / 0.974,GLM-4.6,Table 4,part
+Ouyang2025HoH,"HoH, Wikipedia versions, 10,000 test questions",present state,perfect answers with current + 1 outdated passage: newest first / newest last,90.05 / 75.07; 71.32 / 63.74; 42.06 / 70.04 percent,Llama 3.1 70B; Llama 3.1 8B; Qwen2.5 7B; dates shown,Table 5,part
+Fan2026StateMem,"StateMemBench, n = 60 paired",six backends,gain of the late wrapper over a control of equal length and cost,21.7 to 31.7 points; 15.0 to 26.7 points (own differences),Qwen-3.5-9B; DeepSeek-V4-Flash,Table 6,part
+Wu2026Monotonic,"own dialogues, n = 50 per cell",present state after 1 / 2 / 8 changes,right: Mem0 (settles at arrival); two-channel rule (late),100 / 80 / 36; 54 / 46 / 32 percent,-,Table 1,fulltext
+Cattan2025Dragged,"CONFLICTS, 458 search questions (161 of them without conflict)",-,questions whose pages differ because some are outdated,62 (13.5 percent of all questions),-,Table 2,part
+Bae2022KeepUpdated,own Korean dialogues,300 test pairs,pairs decided right,84.10 percent,fine-tuned T5,classifier table,fulltext
+Chen2026HaluMem,HaluMem-Medium,labelled updates,done right: Mem0 / Zep / MemOS,25.5 / 47.3 / 62.1 percent,read by the search for prior art,update table,read by the search for prior art
+Pan2026ConvMemory,Memora,pairs,outdated found / valid kept,92.9 / 99.4 percent,read by the search for prior art,results,read by the search for prior art
+Yadav2026MemStrata,own sets,-,clean closings,97 percent; 44 percent on a harder set,-,results section,fulltext
+Chakraborty2025Conformal,NeuCLIR,740 test snippets,snippets removed at 5 / 10 / 20 percent allowed loss,"22.2 / 35.0 / 52.8 percent; answer score 0.720 / 0.700 / 0.680, 0.69 without filter",embedding score,Table 1,fulltext
+Wang2026Admissibility,RHELM and MemOps,72 cases,violations found when at most 1 percent of the needed memories may be refused,none; no usable threshold for the second model,ROC area 0.626; 0.522,"Table 9, Figure 3b",fulltext
+Haghifam2026STAM,own calibration set,"1,119 kinds, 7,887 memories",deleted at a limit of 1 percent,445; 4 of 423 protected; 11.1 percent of the harmless,threshold 0.988,Appendix F.3,part
+Ding2023ClassConditional,ImageNet,one common threshold for 90 percent,coverage of single classes,50.8 to 99.2 percent,-,introduction,fulltext
+Schroeder2026vCache,four benchmarks,-,hits / errors against fixed thresholds,up to 12.5 times more / 26 times fewer,limit set by the user,abstract,part
+Mansoor2026FreshCache,"FreshCache-Bench, after 24 h",-,outdated hits: rule / learned / vCache / fixed lifetime,3.3 / 0.1 / 7.2 / 14.9 percent,-,Table 2,fulltext
+Hanson1987Views,model study,-,share of updates P above which not storing the view wins,"about 0.3 (one table), 0.7 (join, f = 0.5)",thesis version,"Section 4.3, Figures 4.5, 4.8 to 4.10",part
+Zhou2007Lazy,"TPC-H SF 1, SQL Server 2005 prototype",100 changed rows,update response eager / lazy,125 to 1,-,"Section 5.1, Figure 5",fulltext
+Li2026SemMV,"five tables, ten traces",-,model calls: views / all anew,199K / 466K,Llama-3.3-70B,Table 4,fulltext
+Luo2019LSM,synthetic tweets,index-only queries,time under validation / eager,3 to 5 times,-,Figure 15,fulltext
+Jain2023Lakehouse,"TPC-DS 100 GB, ten merges of 3 percent",Hudi,merge on read against copy on write: update / later query,1.3 times faster / 3.2 times slower,-,Section 3.3.1,fulltext
+Wu2026MemoryEra,"LongMemEval, evidence placed in the first / last third",facts told by the user,F1: Mem0 with graph; MemTree; MemOS,53.95 / 63.48; 52.85 / 63.59; 60.65 / 69.88,7B or 72B backbone (to be checked),Table 5,part
+Wu2026MemoryEra,LongMemEval,knowledge-update questions,F1 of eight memories,17.8 to 30.0 (Qwen2.5-7B); 22.9 to 34.7 (72B),"lowest MemoryBank and A-Mem, highest MemTree",main table,part

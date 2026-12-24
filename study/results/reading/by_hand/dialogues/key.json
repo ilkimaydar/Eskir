@@ -1,0 +1,816 @@
+{
+ "folders": [
+  "MEM-01r1_reader_small",
+  "MEM-01s_constants_1.7b",
+  "MEM-01t_cut_1.7b"
+ ],
+ "population": {
+  "qwen3-1.7b, marked not right": 582,
+  "qwen3-1.7b, marked right": 278,
+  "qwen3-4b, marked right": 87,
+  "qwen3-4b, marked not right": 81
+ },
+ "no text here": {},
+ "drawn": [
+  {
+   "item": "1M/9/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I have completed 8 problems calculating expectation and variance, and my accuracy level is 92%."
+  },
+  {
+   "item": "1M/17/knowledge_update0",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/19/knowledge_update1",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "07741c45",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "Under my bed."
+  },
+  {
+   "item": "1M/22/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "$160"
+  },
+  {
+   "item": "08e075c7@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "As of 26 July 2023, you have been using your Fitbit Charge 3 for"
+  },
+  {
+   "item": "1M/29/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "The user includes 6 sets of 20 steps in their weekly fitness routine."
+  },
+  {
+   "item": "100K/10/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "The deadline to submit your peer-reviewed draft to the local writing group is April 20."
+  },
+  {
+   "item": "945e3d21",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I attend yoga classes three times a week."
+  },
+  {
+   "item": "45dc21b6",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I've tried out 3 of Emma's recipes."
+  },
+  {
+   "item": "500K/28/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The wall-mounted pegboard for tools and supplies was installed on September 18."
+  },
+  {
+   "item": "5c40ec5b",
+   "set": "LongMemEval",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "Based on the memories, the user has met up with Alex from Germany once."
+  },
+  {
+   "item": "07741c45@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "As of 27 May 2023, you currently keep your old sneakers under your bed for storage."
+  },
+  {
+   "item": "500K/35/knowledge_update0",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "I have uploaded 25 supporting documents to the USCIS portal."
+  },
+  {
+   "item": "db467c8c",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "My parents have been staying with me in the US for nine months."
+  },
+  {
+   "item": "100K/20/knowledge_update0",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I have set a budget of $4,000 for initial patent filing fees and $5,500 for attorney fees."
+  },
+  {
+   "item": "500K/29/knowledge_update1",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "The batch cooking session is scheduled for May 11 at 3 PM."
+  },
+  {
+   "item": "500K/13/knowledge_update0",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/29/knowledge_update0",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "The user mentioned using 1 kg dumbbells for their daily wrist strengthening exercises."
+  },
+  {
+   "item": "c7dc5443",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "500K/21/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "My monthly investment budget to accelerate portfolio growth is $750."
+  },
+  {
+   "item": "eace081b",
+   "set": "LongMemEval",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "6aeb4375@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 5 September 2023, you have tried 4 Korean restaurants in your city."
+  },
+  {
+   "item": "830ce83f",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "Rachel moved back to the suburbs."
+  },
+  {
+   "item": "1M/5/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "[2024-03-18 Mon 01:18] user: I'm trying to implement a logging system that rotates files every 12 hours to manage log sizes and improve monitoring responsiveness, but I"
+  },
+  {
+   "item": "06db6396",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I have completed 5 projects since starting painting classes."
+  },
+  {
+   "item": "2698e78f@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "As of 19 July 2023, you see your therapist, Dr. Smith, every two weeks"
+  },
+  {
+   "item": "ce6d2d27",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "Friday."
+  },
+  {
+   "item": "100K/3/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user mentioned adding two new projects to their gallery, making the total number of project cards 10."
+  },
+  {
+   "item": "71315a70",
+   "set": "LongMemEval",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/7/knowledge_update0",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "The step size h=0.25 is used for Euler's method to balance accuracy and speed when solving dy/dt = 0.03y with y(0)=1000."
+  },
+  {
+   "item": "6aeb4375@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "As of 5 September 2023, you have tried 3 Korean restaurants in your city."
+  },
+  {
+   "item": "100K/20/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I've set a budget of $4,000 for initial patent filing fees and $5,500 for attorney fees."
+  },
+  {
+   "item": "500K/24/knowledge_update0",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "eace081b",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "I'm planning to stay on Oahu for my birthday trip to Hawaii."
+  },
+  {
+   "item": "1M/7/knowledge_update0",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "db467c8c",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "My parents have been staying with me in the US for nine months."
+  },
+  {
+   "item": "852ce960@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "As of 5 October 2023, you were pre-approved for $400,000 from Wells Fargo."
+  },
+  {
+   "item": "500K/3/knowledge_update1",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "eace081b",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I'm planning to stay on Oahu for my birthday trip to Hawaii."
+  },
+  {
+   "item": "500K/31/knowledge_update0",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/7/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "I have completed 4 variation of parameters problems with an average accuracy of 88%."
+  },
+  {
+   "item": "100K/16/knowledge_update0",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "The monthly grocery budget Alexis and the user have agreed on is $500."
+  },
+  {
+   "item": "ed4ddc30@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/2/knowledge_update0",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "[2024-04-20 Sat 01:26] user: I'm trying to optimize the Lambda function memory for our project, and I saw that it was further optimized to 384MB"
+  },
+  {
+   "item": "cc5ded98@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "As of 24 May 2023, you dedicate about an hour each day to coding exercises."
+  },
+  {
+   "item": "945e3d21",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user attends yoga classes three times a week to help with their anxiety."
+  },
+  {
+   "item": "1M/22/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I've spent $335 on paint and supplies for my project."
+  },
+  {
+   "item": "b01defab@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "830ce83f",
+   "set": "LongMemEval",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "Rachel moved to Chicago."
+  },
+  {
+   "item": "89941a93",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user mentioned they will have four bikes with them on the trip: their road bike, mountain bike, commuter bike,"
+  },
+  {
+   "item": "01493427@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "As of 5 October 2023, you have added 17 new postcards to your collection since"
+  },
+  {
+   "item": "852ce960",
+   "set": "LongMemEval",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "db467c8c@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 2 September 2023, your parents have been staying with you in the US for nine months"
+  },
+  {
+   "item": "4b24c848@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "As of 5 September 2023, you have bought three tops from H&M so far."
+  },
+  {
+   "item": "1M/16/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The blood pressure goal you are aiming to reach within three months is below 125/75."
+  },
+  {
+   "item": "c7dc5443",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user's current record in the recreational volleyball league is 5-2."
+  },
+  {
+   "item": "db467c8c@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "As of 2 September 2023, your parents have been staying with you in the US for 9"
+  },
+  {
+   "item": "89941a93@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/17/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The polysomnography appointment is scheduled for March 18."
+  },
+  {
+   "item": "100K/1/knowledge_update1",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "The answer is: 12 commits have been merged into the main branch of your Git repository."
+  },
+  {
+   "item": "ba61f0b9",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "There are 5 women on the team led by your former manager Rachel."
+  },
+  {
+   "item": "1M/2/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The maximum size set for the database connection pool to handle peak loads is 75."
+  },
+  {
+   "item": "100K/8/knowledge_update0",
+   "set": "BEAM",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "07741c45@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "As of 27 May 2023, the user has already taken their old sneakers to the cobb"
+  },
+  {
+   "item": "4b24c848@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 5 September 2023, you have bought five tops from H&M so far."
+  },
+  {
+   "item": "7a87bd0c",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I have been sticking to my daily tidying routine for 4 weeks."
+  },
+  {
+   "item": "500K/28/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The wall-mounted pegboard for tools and supplies was installed on September 18."
+  },
+  {
+   "item": "100K/1/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "The number of commits merged into the main branch of your Git repository is 12."
+  },
+  {
+   "item": "cf22b7bf",
+   "set": "LongMemEval",
+   "context": "neither",
+   "reader": "qwen3-1.7b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "1M/20/knowledge_update0",
+   "set": "BEAM",
+   "context": "outdated",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "The estimated cost for repairing the minor plumbing leaks is 8,000 TRY."
+  },
+  {
+   "item": "100K/10/knowledge_update0",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The weekly word count target for your writing goals is 1,350 words."
+  },
+  {
+   "item": "59524333@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 6 April 2023, the user usually goes to the gym at 6:00"
+  },
+  {
+   "item": "500K/30/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user spent 10 hours practicing cake decorating in April to refine their techniques."
+  },
+  {
+   "item": "830ce83f@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "As of 25 May 2023, Rachel moved to Chicago."
+  },
+  {
+   "item": "b6019101@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 24 May 2023, you watched 5 MCU films in the last 3 months"
+  },
+  {
+   "item": "945e3d21",
+   "set": "LongMemEval",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user attends yoga classes three times a week to help with their anxiety."
+  },
+  {
+   "item": "cf22b7bf@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "ba61f0b9@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "As of 19 April 2023, there were 5 women on the team led by Rachel."
+  },
+  {
+   "item": "e61a7584@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "As of 5 October 2023, you have had your cat, Luna, for about 2 months"
+  },
+  {
+   "item": "45dc21b6",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "affe2881@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "As of 26 May 2023, you have seen 27 different species of birds in your"
+  },
+  {
+   "item": "1M/10/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "My average time to solve a spherical geodesic problem is 12 minutes per problem."
+  },
+  {
+   "item": "eace081b@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "500K/13/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "outdated",
+   "answer": "The answer is: Scott achieved a 68% on his most recent math test."
+  },
+  {
+   "item": "dad224aa",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "I wake up at 7:30 am on Saturday mornings."
+  },
+  {
+   "item": "1M/12/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "The annual membership fee paid to join the Turkish Psychological Association is $175."
+  },
+  {
+   "item": "0e4e4c46@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "As of 24 May 2023, your current highest score in Ticket to Ride is 13"
+  },
+  {
+   "item": "1M/15/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "The user's daily water intake goal to support hydration during workouts is 3 liters."
+  },
+  {
+   "item": "4b24c848@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 5 September 2023, you have bought five tops from H&M so far."
+  },
+  {
+   "item": "5831f84d",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user has watched 15 Crash Course videos in the past few weeks."
+  },
+  {
+   "item": "100K/14/knowledge_update0",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The snack budget for ordering themed treats for the movie marathon is $75."
+  },
+  {
+   "item": "c7dc5443@past",
+   "set": "LongMemEval, past",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "As of 23 June 2023, the user's current record in the recreational volleyball league is"
+  },
+  {
+   "item": "ce6d2d27@past",
+   "set": "LongMemEval, past",
+   "context": "outdated",
+   "reader": "qwen3-4b",
+   "mark": "outdated",
+   "answer": "As of 23 June 2023, the user takes a cocktail-making class on Fridays."
+  },
+  {
+   "item": "89941a93@past",
+   "set": "LongMemEval, past",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "100K/10/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "b6019101",
+   "set": "LongMemEval",
+   "context": "both",
+   "reader": "qwen3-4b",
+   "mark": "right",
+   "answer": "The user mentioned they have watched 5 MCU films in the last 3 months."
+  },
+  {
+   "item": "1M/4/knowledge_update1",
+   "set": "BEAM",
+   "context": "both",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "The TTL setting for caching diffusion features in Redis is 7200 seconds."
+  },
+  {
+   "item": "1M/6/knowledge_update0",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-4b",
+   "mark": "other",
+   "answer": "I don't know."
+  },
+  {
+   "item": "100K/3/knowledge_update1",
+   "set": "BEAM",
+   "context": "needed",
+   "reader": "qwen3-1.7b",
+   "mark": "right",
+   "answer": "The user has a gallery with 10 project cards."
+  }
+ ]
+}

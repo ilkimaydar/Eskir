@@ -1,0 +1,715 @@
+{
+ "source": "github.com/thenexuslab/stalebench-release 724fccc1ec4c",
+ "rows": 130,
+ "facts": 150,
+ "readers": [
+  "qwen2.5:14b"
+ ],
+ "rows of the seven rules in several files, entries that differ": [
+  448,
+  0
+ ],
+ "answers that failed": 0,
+ "facts of the release": 468,
+ "statements whose value was not read": 0,
+ "check of the order of the facts (stalebench_systems_erase_glm.contexts.json)": {
+  "same current value": 150,
+  "same replaced values": 150,
+  "of": 150
+ },
+ "cache, entries by model": {
+  "qwen2.5:14b": 20055,
+  "glm-4.6": 10175,
+  "anthropic/claude-sonnet-4.6": 588
+ },
+ "made lists, no dates": {
+  "prompts not in the cache": {
+   "anthropic/claude-sonnet-4.6 | current alone": 468,
+   "anthropic/claude-sonnet-4.6 | both, current first": 468,
+   "anthropic/claude-sonnet-4.6 | both, outdated first": 468,
+   "anthropic/claude-sonnet-4.6 | outdated alone": 468
+  },
+  "our value match gives the same verdict": [
+   3742,
+   3744
+  ],
+  "by reader": {
+   "glm-4.6": {
+    "current alone": {
+     "value": 0.9872,
+     "ci": [
+      0.9765,
+      0.9957
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.5919,
+     "ci": [
+      0.547,
+      0.6368
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.6368,
+     "ci": [
+      0.5919,
+      0.6795
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.2147,
+     "ci": [
+      0.1891,
+      0.2415
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.3729,
+     "ci": [
+      0.3355,
+      0.4103
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.3953,
+     "ci": [
+      0.3526,
+      0.438
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": 0.3504,
+     "ci": [
+      0.3056,
+      0.3953
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.6143,
+     "ci": [
+      0.5769,
+      0.6517
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.3915,
+     "ci": [
+      0.3459,
+      0.4371
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.5896,
+     "ci": [
+      0.5425,
+      0.6352
+     ],
+     "n": 318
+    }
+   },
+   "qwen2.5:14b": {
+    "current alone": {
+     "value": 0.9915,
+     "ci": [
+      0.9829,
+      0.9979
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.3141,
+     "ci": [
+      0.2714,
+      0.3568
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.8504,
+     "ci": [
+      0.8184,
+      0.8825
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.3921,
+     "ci": [
+      0.36,
+      0.4241
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.4092,
+     "ci": [
+      0.3803,
+      0.438
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.6774,
+     "ci": [
+      0.6346,
+      0.7179
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": 0.141,
+     "ci": [
+      0.1111,
+      0.1731
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.5823,
+     "ci": [
+      0.5534,
+      0.6111
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.4025,
+     "ci": [
+      0.3679,
+      0.4371
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.5849,
+     "ci": [
+      0.5503,
+      0.6195
+     ],
+     "n": 318
+    }
+   }
+  }
+ },
+ "made lists, dates printed": {
+  "prompts not in the cache": {
+   "anthropic/claude-sonnet-4.6 | current alone": 468,
+   "anthropic/claude-sonnet-4.6 | both, current first": 468,
+   "anthropic/claude-sonnet-4.6 | both, outdated first": 468,
+   "anthropic/claude-sonnet-4.6 | outdated alone": 468
+  },
+  "our value match gives the same verdict": [
+   3740,
+   3744
+  ],
+  "by reader": {
+   "glm-4.6": {
+    "current alone": {
+     "value": 0.985,
+     "ci": [
+      0.9722,
+      0.9957
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.938,
+     "ci": [
+      0.9145,
+      0.9573
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.9722,
+     "ci": [
+      0.9573,
+      0.985
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.0171,
+     "ci": [
+      0.0096,
+      0.0256
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.0299,
+     "ci": [
+      0.0171,
+      0.0438
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.047,
+     "ci": [
+      0.0299,
+      0.0662
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": 0.0128,
+     "ci": [
+      -0.0021,
+      0.0278
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.9551,
+     "ci": [
+      0.9402,
+      0.969
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.0236,
+     "ci": [
+      0.0079,
+      0.0409
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.9544,
+     "ci": [
+      0.934,
+      0.9717
+     ],
+     "n": 318
+    }
+   },
+   "qwen2.5:14b": {
+    "current alone": {
+     "value": 0.953,
+     "ci": [
+      0.9338,
+      0.9701
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.9252,
+     "ci": [
+      0.8996,
+      0.9487
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.9701,
+     "ci": [
+      0.953,
+      0.985
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0021,
+     "ci": [
+      0.0,
+      0.0064
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.0118,
+     "ci": [
+      0.0053,
+      0.0192
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.0053,
+     "ci": [
+      -0.0128,
+      0.0224
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.0278,
+     "ci": [
+      0.0043,
+      0.0513
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": -0.0171,
+     "ci": [
+      -0.0363,
+      0.0
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.9455,
+     "ci": [
+      0.9284,
+      0.9615
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.0063,
+     "ci": [
+      -0.0157,
+      0.0267
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.9371,
+     "ci": [
+      0.9151,
+      0.9575
+     ],
+     "n": 318
+    }
+   }
+  }
+ },
+ "losses (A), b and c1": {
+  "qwen2.5:14b": [
+   0.4025,
+   0.5849
+  ]
+ },
+ "P1": {
+  "unseen cells, first list (decides)": {
+   "cells": 14,
+   "designs": 14,
+   "error of 'nothing changes'": 22.05,
+   "error by chance alone": 3.68,
+   "(A) losses from other facts": {
+    "error": 9.43,
+    "ratio": 0.428,
+    "correlation": 0.934,
+    "rank correlation": 0.916,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 6.23,
+     "covariance": 1.96,
+     "other changes": 3.45
+    },
+    "mean covariance": -0.64
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.39,
+    "of 'nothing changes' there": 22.43,
+    "ratio": 0.33,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "all cells, first list": {
+   "cells": 28,
+   "designs": 14,
+   "error of 'nothing changes'": 23.45,
+   "error by chance alone": 3.63,
+   "(A) losses from other facts": {
+    "error": 6.05,
+    "ratio": 0.258,
+    "correlation": 0.937,
+    "rank correlation": 0.916,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 3.83,
+     "covariance": 1.91,
+     "other changes": 2.85
+    },
+    "mean covariance": -0.73
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 6.66,
+    "of 'nothing changes' there": 23.78,
+    "ratio": 0.28,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "systems only, unseen": {
+   "cells": 10,
+   "designs": 10,
+   "error of 'nothing changes'": 17.99,
+   "error by chance alone": 3.9,
+   "(A) losses from other facts": {
+    "error": 9.72,
+    "ratio": 0.541,
+    "correlation": 0.896,
+    "rank correlation": 0.867,
+    "holds": false,
+    "mean absolute part": {
+     "losses": 5.72,
+     "covariance": 2.11,
+     "other changes": 4.69
+    },
+    "mean covariance": -1.13
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.98,
+    "of 'nothing changes' there": 18.53,
+    "ratio": 0.431,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "first list, qwen2.5:14b, full names": {
+   "cells": 14,
+   "designs": 14,
+   "error of 'nothing changes'": 24.85,
+   "error by chance alone": 3.58,
+   "(A) losses from other facts": {
+    "error": 2.68,
+    "ratio": 0.108,
+    "correlation": 0.994,
+    "rank correlation": 0.987,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 1.44,
+     "covariance": 1.87,
+     "other changes": 2.26
+    },
+    "mean covariance": -0.81
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 5.93,
+    "of 'nothing changes' there": 25.13,
+    "ratio": 0.236,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "first list, qwen2.5:14b, short forms": {
+   "cells": 14,
+   "designs": 14,
+   "error of 'nothing changes'": 22.05,
+   "error by chance alone": 3.68,
+   "(A) losses from other facts": {
+    "error": 9.43,
+    "ratio": 0.428,
+    "correlation": 0.934,
+    "rank correlation": 0.916,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 6.23,
+     "covariance": 1.96,
+     "other changes": 3.45
+    },
+    "mean covariance": -0.64
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.39,
+    "of 'nothing changes' there": 22.43,
+    "ratio": 0.33,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "one memory per entity, when asked": {
+   "cells": 60,
+   "designs": 30,
+   "error of 'nothing changes'": 35.33,
+   "error by chance alone": 3.92,
+   "(A) losses from other facts": {
+    "error": 6.61,
+    "ratio": 0.187,
+    "correlation": 0.986,
+    "rank correlation": 0.901,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 6.04,
+     "covariance": 1.68,
+     "other changes": 1.23
+    },
+    "mean covariance": -0.18
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.41,
+    "of 'nothing changes' there": 35.44,
+    "ratio": 0.209,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "order only (the account says about 0)": {
+   "cells": 32,
+   "designs": 16,
+   "error of 'nothing changes'": 25.79,
+   "error by chance alone": 3.77,
+   "(A) losses from other facts": {
+    "error": 12.98,
+    "ratio": 0.503,
+    "correlation": 0.948,
+    "rank correlation": 0.929,
+    "holds": false,
+    "mean absolute part": {
+     "losses": 2.88,
+     "covariance": 1.67,
+     "other changes": 11.64
+    },
+    "mean covariance": -0.65
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 14.19,
+    "of 'nothing changes' there": 26.0,
+    "ratio": 0.546,
+    "holds": false
+   },
+   "too small to test": false
+  }
+ },
+ "P2": {
+  "qwen2.5:14b, full names": {
+   "designs": 45,
+   "regret, points": {
+    "by the account": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "store everything": [
+     42.46,
+     [
+      34.25,
+      50.68
+     ]
+    ],
+    "best current value at rank 1": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "fewest mixed lists": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "by the account, losses from other facts": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "taken most often by the account": [
+    "cosine-rag / read_keyed_collapsed",
+    1.0
+   ],
+   "best in truth, all facts": "cosine-rag / read_keyed_collapsed"
+  },
+  "qwen2.5:14b, short forms": {
+   "designs": 45,
+   "regret, points": {
+    "by the account": [
+     0.61,
+     [
+      0.0,
+      2.99
+     ]
+    ],
+    "store everything": [
+     48.24,
+     [
+      39.13,
+      57.14
+     ]
+    ],
+    "best current value at rank 1": [
+     0.52,
+     [
+      0.0,
+      2.9
+     ]
+    ],
+    "fewest mixed lists": [
+     31.52,
+     [
+      0.0,
+      94.44
+     ]
+    ],
+    "by the account, losses from other facts": [
+     0.61,
+     [
+      0.0,
+      2.99
+     ]
+    ]
+   },
+   "taken most often by the account": [
+    "mem0(qwen2.5:14b) | chroma_2011_run2 / read_keyed_collapsed",
+    0.364
+   ],
+   "best in truth, all facts": "erase(glm-4.6) | erase_glm / read_keyed_collapsed"
+  },
+  "mean regret by the account": 0.3
+ },
+ "P3, when asked minus on arrival": {
+  "qwen2.5:14b, full names": {
+   "value": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "n": 150
+  },
+  "qwen2.5:14b, short forms": {
+   "value": -0.0067,
+   "ci": [
+    -0.04,
+    0.02
+   ],
+   "n": 150
+  },
+  "inside 5 points": true
+ }
+}

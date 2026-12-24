@@ -1,0 +1,54 @@
+{
+ "other sets": {
+  "all": {
+   "chance": 8.803021556640457,
+   "account": 10.33388341503268,
+   "nothing changes": 31.22875816993464,
+   "cells": 36
+  },
+  "real histories, qwen3-1.7b": {
+   "chance": 6.3703,
+   "account": 13.978266666666663,
+   "nothing changes": 33.0,
+   "cells": 12
+  },
+  "ValidMem, qwen3-1.7b": {
+   "chance": 11.832422969187675,
+   "account": 10.96905024509804,
+   "nothing changes": 35.29411764705882,
+   "cells": 12
+  },
+  "Memora, qwen3-1.7b": {
+   "chance": 8.206341700733697,
+   "account": 6.054333333333332,
+   "nothing changes": 25.3921568627451,
+   "cells": 12
+  }
+ },
+ "own": {
+  "all": {
+   "chance": 10.06980920518298,
+   "account": 17.835944107744112,
+   "nothing changes": 31.345117845117855,
+   "cells": 36
+  },
+  "real histories, qwen3-1.7b": {
+   "chance": 6.363500000000001,
+   "account": 15.97626666666667,
+   "nothing changes": 33.0,
+   "cells": 12
+  },
+  "ValidMem, qwen3-1.7b": {
+   "chance": 13.664151515151515,
+   "account": 31.616161616161616,
+   "nothing changes": 36.666666666666664,
+   "cells": 12
+  },
+  "Memora, qwen3-1.7b": {
+   "chance": 10.181776100397423,
+   "account": 5.9154040404040416,
+   "nothing changes": 24.36868686868687,
+   "cells": 12
+  }
+ }
+}

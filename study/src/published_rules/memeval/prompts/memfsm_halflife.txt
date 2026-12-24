@@ -1,0 +1,4 @@
+Estimate how long this information remains valid:
+Information: "<<TEXT>>"
+Choose: HOURS, DAYS, WEEKS, MONTHS, or YEARS
+Answer ONE word:

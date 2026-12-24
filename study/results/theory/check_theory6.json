@@ -1,0 +1,73 @@
+{
+ "1 account plus the four covariances equals the counted change": {
+  "cases": 20000,
+  "deviations": 0,
+  "account alone differs (losses and rates from the same questions)": 16492
+ },
+ "2 kinds: closing pays iff; the question adds; the end adds; one loss c gives q < b/(b+c); c for c' is careful": {
+  "cases": 20000,
+  "deviations": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "3 rule with the share among pairs without a stated end is the best rule that sees kind and end": {
+  "cases": 20000,
+  "deviations": 0,
+  "deviations if every pair is counted (version 5)": 2769
+ },
+ "4 router: stated gain (r3 = r1); never worse than closing from the border on (any r3)": {
+  "cases": 20000,
+  "deviations": [
+   0,
+   0
+  ]
+ },
+ "5 need of the questions is at most the share on the day": {
+  "cases": 20000,
+  "deviations": 0,
+  "equal": 2670
+ },
+ "6 loss of the choice is at most twice the largest error": {
+  "cases": 20000,
+  "deviations": 0,
+  "largest ratio seen": 2.0
+ },
+ "7 limit, all orders; inside classes": {
+  "cases": [
+   1500,
+   2798
+  ],
+  "deviations": [
+   0,
+   0
+  ]
+ },
+ "8 account with p2 for every present question that loses what it needs, covariances, lists cleaned in part": {
+  "cases": 20000,
+  "deviations": 0,
+  "deviations if a present question whose older fact holds counts in p3 (first issue of version 6)": 9331
+ },
+ "9 the account with these rates is Statement 4 (a)": {
+  "cases": 20000,
+  "deviations": 0
+ },
+ "10 border for marks on a reported end, u of the pairs without a stated end": {
+  "cases": 20000,
+  "deviations": 0,
+  "deviations if u is that of the whole kind": 2759
+ },
+ "example: the reader is misled in one of two questions, the test finds the other pair": {
+  "b": 0.5,
+  "p1": 0.5,
+  "account": 0.25,
+  "counted": 0.0
+ },
+ "gpt-4o threshold and peak": [
+  0.2541,
+  0.1345
+ ]
+}

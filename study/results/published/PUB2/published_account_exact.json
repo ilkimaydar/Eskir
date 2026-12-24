@@ -1,0 +1,715 @@
+{
+ "source": "github.com/thenexuslab/stalebench-release 724fccc1ec4c",
+ "rows": 130,
+ "facts": 150,
+ "readers": [
+  "qwen2.5:14b"
+ ],
+ "rows of the seven rules in several files, entries that differ": [
+  448,
+  0
+ ],
+ "answers that failed": 0,
+ "facts of the release": 468,
+ "statements whose value was not read": 0,
+ "check of the order of the facts (stalebench_systems_langmem_qwen.contexts.json)": {
+  "same current value": 150,
+  "same replaced values": 150,
+  "of": 150
+ },
+ "cache, entries by model": {
+  "qwen2.5:14b": 20055,
+  "glm-4.6": 10175,
+  "anthropic/claude-sonnet-4.6": 588
+ },
+ "made lists, no dates": {
+  "prompts not in the cache": {
+   "anthropic/claude-sonnet-4.6 | current alone": 468,
+   "anthropic/claude-sonnet-4.6 | both, current first": 468,
+   "anthropic/claude-sonnet-4.6 | both, outdated first": 468,
+   "anthropic/claude-sonnet-4.6 | outdated alone": 468
+  },
+  "our value match gives the same verdict": [
+   3742,
+   3744
+  ],
+  "by reader": {
+   "glm-4.6": {
+    "current alone": {
+     "value": 0.987179487179,
+     "ci": [
+      0.976495726496,
+      0.995726495726
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.59188034188,
+     "ci": [
+      0.547008547009,
+      0.636752136752
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.636752136752,
+     "ci": [
+      0.59188034188,
+      0.679487179487
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.214743589744,
+     "ci": [
+      0.189102564103,
+      0.241452991453
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.372863247863,
+     "ci": [
+      0.33547008547,
+      0.410256410256
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.395299145299,
+     "ci": [
+      0.352564102564,
+      0.438034188034
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": 0.350427350427,
+     "ci": [
+      0.305555555556,
+      0.395299145299
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.614316239316,
+     "ci": [
+      0.576923076923,
+      0.651709401709
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.391509433962,
+     "ci": [
+      0.345911949686,
+      0.437106918239
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.589622641509,
+     "ci": [
+      0.542452830189,
+      0.635220125786
+     ],
+     "n": 318
+    }
+   },
+   "qwen2.5:14b": {
+    "current alone": {
+     "value": 0.991452991453,
+     "ci": [
+      0.982905982906,
+      0.997863247863
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.314102564103,
+     "ci": [
+      0.271367521368,
+      0.356837606838
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.850427350427,
+     "ci": [
+      0.818376068376,
+      0.882478632479
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.392094017094,
+     "ci": [
+      0.360042735043,
+      0.424145299145
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.409188034188,
+     "ci": [
+      0.380341880342,
+      0.438034188034
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.67735042735,
+     "ci": [
+      0.634615384615,
+      0.717948717949
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": 0.141025641026,
+     "ci": [
+      0.111111111111,
+      0.173076923077
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.582264957265,
+     "ci": [
+      0.553418803419,
+      0.611111111111
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.40251572327,
+     "ci": [
+      0.367924528302,
+      0.437106918239
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.584905660377,
+     "ci": [
+      0.550314465409,
+      0.619496855346
+     ],
+     "n": 318
+    }
+   }
+  }
+ },
+ "made lists, dates printed": {
+  "prompts not in the cache": {
+   "anthropic/claude-sonnet-4.6 | current alone": 468,
+   "anthropic/claude-sonnet-4.6 | both, current first": 468,
+   "anthropic/claude-sonnet-4.6 | both, outdated first": 468,
+   "anthropic/claude-sonnet-4.6 | outdated alone": 468
+  },
+  "our value match gives the same verdict": [
+   3740,
+   3744
+  ],
+  "by reader": {
+   "glm-4.6": {
+    "current alone": {
+     "value": 0.985042735043,
+     "ci": [
+      0.972222222222,
+      0.995726495726
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.938034188034,
+     "ci": [
+      0.91452991453,
+      0.957264957265
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.972222222222,
+     "ci": [
+      0.957264957265,
+      0.985042735043
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.017094017094,
+     "ci": [
+      0.009615384615,
+      0.025641025641
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.029914529915,
+     "ci": [
+      0.017094017094,
+      0.043803418803
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.047008547009,
+     "ci": [
+      0.029914529915,
+      0.066239316239
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": 0.012820512821,
+     "ci": [
+      -0.002136752137,
+      0.027777777778
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.955128205128,
+     "ci": [
+      0.940170940171,
+      0.969017094017
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.02358490566,
+     "ci": [
+      0.00786163522,
+      0.040880503145
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.954402515723,
+     "ci": [
+      0.933962264151,
+      0.971698113208
+     ],
+     "n": 318
+    }
+   },
+   "qwen2.5:14b": {
+    "current alone": {
+     "value": 0.952991452991,
+     "ci": [
+      0.933760683761,
+      0.970085470085
+     ],
+     "n": 468
+    },
+    "both, current first": {
+     "value": 0.925213675214,
+     "ci": [
+      0.899572649573,
+      0.948717948718
+     ],
+     "n": 468
+    },
+    "both, outdated first": {
+     "value": 0.970085470085,
+     "ci": [
+      0.952991452991,
+      0.985042735043
+     ],
+     "n": 468
+    },
+    "outdated alone": {
+     "value": 0.002136752137,
+     "ci": [
+      0.0,
+      0.00641025641
+     ],
+     "n": 468
+    },
+    "outdated answers when both are shown": {
+     "value": 0.011752136752,
+     "ci": [
+      0.005341880342,
+      0.019230769231
+     ],
+     "n": 936
+    },
+    "b": {
+     "value": 0.005341880342,
+     "ci": [
+      -0.012820512821,
+      0.022435897436
+     ],
+     "n": 468
+    },
+    "b, current first": {
+     "value": 0.027777777778,
+     "ci": [
+      0.004273504274,
+      0.051282051282
+     ],
+     "n": 468
+    },
+    "b, outdated first": {
+     "value": -0.017094017094,
+     "ci": [
+      -0.036324786325,
+      0.0
+     ],
+     "n": 468
+    },
+    "c1": {
+     "value": 0.945512820513,
+     "ci": [
+      0.928418803419,
+      0.961538461538
+     ],
+     "n": 468
+    },
+    "b, facts outside the systems track": {
+     "value": 0.006289308176,
+     "ci": [
+      -0.01572327044,
+      0.026729559748
+     ],
+     "n": 318
+    },
+    "c1, facts outside the systems track": {
+     "value": 0.937106918239,
+     "ci": [
+      0.915094339623,
+      0.957547169811
+     ],
+     "n": 318
+    }
+   }
+  }
+ },
+ "losses (A), b and c1": {
+  "qwen2.5:14b": [
+   0.40251572327,
+   0.584905660377
+  ]
+ },
+ "P1": {
+  "unseen cells, first list (decides)": {
+   "cells": 14,
+   "designs": 14,
+   "error of 'nothing changes'": 22.0452209661,
+   "error by chance alone": 3.6797250657,
+   "(A) losses from other facts": {
+    "error": 9.4258824746,
+    "ratio": 0.42757033323,
+    "correlation": 0.9337077313,
+    "rank correlation": 0.91648351648,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 6.2295851619,
+     "covariance": 1.9615961906,
+     "other changes": 3.4429599176
+    },
+    "mean covariance": -0.6403099515
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.3925352511,
+    "of 'nothing changes' there": 22.4287539072,
+    "ratio": 0.32960080091,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "all cells, first list": {
+   "cells": 28,
+   "designs": 14,
+   "error of 'nothing changes'": 23.4492249645,
+   "error by chance alone": 3.6277486388,
+   "(A) losses from other facts": {
+    "error": 6.0529577298,
+    "ratio": 0.25813039616,
+    "correlation": 0.93734261205,
+    "rank correlation": 0.91625615764,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 3.8328751808,
+     "covariance": 1.9163796839,
+     "other changes": 2.8467245773
+    },
+    "mean covariance": -0.7256183434
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 6.6631823276,
+    "of 'nothing changes' there": 23.7790359099,
+    "ratio": 0.28021246752,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "systems only, unseen": {
+   "cells": 10,
+   "designs": 10,
+   "error of 'nothing changes'": 17.9856115108,
+   "error by chance alone": 3.9032467995,
+   "(A) losses from other facts": {
+    "error": 9.7226369848,
+    "ratio": 0.54057861635,
+    "correlation": 0.89594680483,
+    "rank correlation": 0.86666666667,
+    "holds": false,
+    "mean absolute part": {
+     "losses": 5.7201487349,
+     "covariance": 2.1194555147,
+     "other changes": 4.6762589927
+    },
+    "mean covariance": -1.1298587031
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.9776024716,
+    "of 'nothing changes' there": 18.5265563593,
+    "ratio": 0.4306036328,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "first list, qwen2.5:14b, full names": {
+   "cells": 14,
+   "designs": 14,
+   "error of 'nothing changes'": 24.8532289628,
+   "error by chance alone": 3.5757722119,
+   "(A) losses from other facts": {
+    "error": 2.680032985,
+    "ratio": 0.10783439806,
+    "correlation": 0.99409766791,
+    "rank correlation": 0.98681318681,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 1.4361651997,
+     "covariance": 1.8711631772,
+     "other changes": 2.2504892369
+    },
+    "mean covariance": -0.8109267352
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 5.9338294042,
+    "of 'nothing changes' there": 25.1293179126,
+    "ratio": 0.23613173365,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "first list, qwen2.5:14b, short forms": {
+   "cells": 14,
+   "designs": 14,
+   "error of 'nothing changes'": 22.0452209661,
+   "error by chance alone": 3.6797250657,
+   "(A) losses from other facts": {
+    "error": 9.4258824746,
+    "ratio": 0.42757033323,
+    "correlation": 0.9337077313,
+    "rank correlation": 0.91648351648,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 6.2295851619,
+     "covariance": 1.9615961906,
+     "other changes": 3.4429599176
+    },
+    "mean covariance": -0.6403099515
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.3925352511,
+    "of 'nothing changes' there": 22.4287539072,
+    "ratio": 0.32960080091,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "one memory per entity, when asked": {
+   "cells": 60,
+   "designs": 30,
+   "error of 'nothing changes'": 35.3341710193,
+   "error by chance alone": 3.9175705628,
+   "(A) losses from other facts": {
+    "error": 6.6130646788,
+    "ratio": 0.18715777074,
+    "correlation": 0.98577394525,
+    "rank correlation": 0.90075020839,
+    "holds": true,
+    "mean absolute part": {
+     "losses": 6.0469593318,
+     "covariance": 1.6716072137,
+     "other changes": 1.2307414342
+    },
+    "mean covariance": -0.1838958409
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 7.4075258201,
+    "of 'nothing changes' there": 35.44140772,
+    "ratio": 0.20900766354,
+    "holds": true
+   },
+   "too small to test": false
+  },
+  "order only (the account says about 0)": {
+   "cells": 32,
+   "designs": 16,
+   "error of 'nothing changes'": 25.7897962452,
+   "error by chance alone": 3.7724179579,
+   "(A) losses from other facts": {
+    "error": 12.9848256959,
+    "ratio": 0.50348694392,
+    "correlation": 0.94786868008,
+    "rank correlation": 0.92851906158,
+    "holds": false,
+    "mean absolute part": {
+     "losses": 2.8774044974,
+     "covariance": 1.6710136408,
+     "other changes": 11.6415258204
+    },
+    "mean covariance": -0.6479041742
+   },
+   "(B) losses from one half, score on the other": {
+    "error": 14.1899807613,
+    "of 'nothing changes' there": 25.9976310241,
+    "ratio": 0.54581822275,
+    "holds": false
+   },
+   "too small to test": false
+  }
+ },
+ "P2": {
+  "qwen2.5:14b, full names": {
+   "designs": 45,
+   "regret, points": {
+    "by the account": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "store everything": [
+     42.4586386583,
+     [
+      34.2465753425,
+      50.6849315068
+     ]
+    ],
+    "best current value at rank 1": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "fewest mixed lists": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "by the account, losses from other facts": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "taken most often by the account": [
+    "cosine-rag / read_keyed_collapsed",
+    1.0
+   ],
+   "best in truth, all facts": "cosine-rag / read_keyed_collapsed"
+  },
+  "qwen2.5:14b, short forms": {
+   "designs": 45,
+   "regret, points": {
+    "by the account": [
+     0.6117195475,
+     [
+      0.0,
+      2.9850746269
+     ]
+    ],
+    "store everything": [
+     48.2411901712,
+     [
+      39.1304347826,
+      57.1428571429
+     ]
+    ],
+    "best current value at rank 1": [
+     0.5156981316,
+     [
+      0.0,
+      2.8985507246
+     ]
+    ],
+    "fewest mixed lists": [
+     31.515361464,
+     [
+      0.0,
+      94.4444444444
+     ]
+    ],
+    "by the account, losses from other facts": [
+     0.6095180208,
+     [
+      0.0,
+      2.9850746269
+     ]
+    ]
+   },
+   "taken most often by the account": [
+    "mem0(qwen2.5:14b) | chroma_2011_run2 / read_keyed_collapsed",
+    0.3637
+   ],
+   "best in truth, all facts": "erase(glm-4.6) | erase_glm / read_keyed_collapsed"
+  },
+  "mean regret by the account": 0.3058597738
+ },
+ "P3, when asked minus on arrival": {
+  "qwen2.5:14b, full names": {
+   "value": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "n": 150
+  },
+  "qwen2.5:14b, short forms": {
+   "value": -0.006666666667,
+   "ci": [
+    -0.04,
+    0.02
+   ],
+   "n": 150
+  },
+  "inside 5 points": true
+ }
+}

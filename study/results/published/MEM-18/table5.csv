@@ -1,0 +1,17 @@
+rule,old note is,reads,row of the harness,"present: outdated gone, current kept","present: outdated gone, current kept, low","present: outdated gone, current kept, high","present: outdated gone, current kept, n",present: current gone,"present: current gone, low","present: current gone, high","present: current gone, n",past: needed gone,"past: needed gone, low","past: needed gone, high","past: needed gone, n",other: needed gone,"other: needed gone, low","other: needed gone, high","other: needed gone, n"
+"all notes, dated",shown,user notes,hybrid,0.0,0.0,0.0,54,0.0,0.0,0.0,54,0.0,0.0,0.0,55,0.0,0.0,0.0,90
+similarity search,shown,user notes,dense,1.8,0.0,6.1,54,1.8,0.0,6.1,54,3.6,0.0,9.4,55,4.4,1.1,9.1,90
+BM25,shown,user notes,bm25,1.8,0.0,6.1,54,1.8,0.0,6.0,54,5.5,0.0,12.2,55,4.4,1.1,9.1,90
+"LangChain, time-weighted",ranked lower,user notes,recency_langchain,25.9,14.6,38.3,54,27.8,16.3,40.0,54,60.0,46.8,72.9,55,60.0,50.0,70.2,90
+Generative Agents,ranked lower,user notes,recency_genagents,53.7,40.0,66.7,54,24.1,13.2,36.2,54,85.5,75.4,94.0,55,57.8,47.6,67.8,90
+MemoryBank,forgotten by age,user notes,forget_memorybank,9.3,2.0,17.7,54,90.7,82.3,98.0,54,100.0,100.0,100.0,55,75.6,66.7,84.1,90
+newest first,ranked lower,user notes,newest_first,83.3,72.7,92.6,54,3.7,0.0,9.4,54,85.5,75.6,94.1,55,47.8,37.5,58.2,90
+"all facts, dated",shown,facts by GPT-4.1-mini,hybrid@fact,0.0,0.0,0.0,35,0.0,0.0,0.0,35,0.0,0.0,0.0,49,0.0,0.0,0.0,60
+"Mem0, 2026",shown,facts by GPT-4.1-mini,mem0_2026,0.0,0.0,0.0,35,0.0,0.0,0.0,35,2.0,0.0,6.8,49,0.0,0.0,0.0,60
+"Mem0, 2025",overwritten,facts by GPT-4.1-mini,overwrite_mem0,8.6,0.0,19.1,35,0.0,0.0,0.0,35,14.3,5.3,25.0,49,0.0,0.0,0.0,60
+Graphiti,shown with its end,facts by GPT-4.1-mini,invalidate_graphiti,0.0,0.0,0.0,35,0.0,0.0,0.0,35,0.0,0.0,0.0,49,1.7,0.0,5.6,60
+"Graphiti, date filter",hidden,facts by GPT-4.1-mini,"graphiti, dates",8.6,0.0,19.1,35,2.9,0.0,9.8,35,16.3,6.7,27.7,49,1.7,0.0,5.5,60
+MemStrata,closed,facts by GPT-4.1-mini,keyed_supersession,17.1,5.6,30.8,35,8.6,0.0,19.2,35,26.5,14.6,39.2,49,6.7,1.5,13.5,60
+post-graph-rag,closed if on the list,facts by GPT-4.1-mini,listed_graphrag,0.0,0.0,0.0,35,0.0,0.0,0.0,35,2.0,0.0,6.8,49,0.0,0.0,0.0,60
+Fortunate Recall,closed by category,facts by GPT-4.1-mini,typed_fortunate,20.0,7.4,34.4,35,20.0,7.7,34.3,35,44.9,30.9,59.2,49,23.3,13.3,34.4,60
+"Fortunate Recall, its authors' stores",closed by category,facts by GPT-4.1-mini,"Fortunate Recall, its own decisions",8.6,0.0,18.9,35,2.9,0.0,9.4,35,14.3,4.9,25.0,49,1.7,0.0,5.5,60

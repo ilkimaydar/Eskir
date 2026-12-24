@@ -1,0 +1,4 @@
+Do these two facts contradict each other (same subject, different values)?
+A: <<A>>
+B: <<B>>
+Answer YES or NO:

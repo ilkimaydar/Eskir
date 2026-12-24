@@ -1,0 +1,18 @@
+# Plan of MEM-18 (the baseline step; written before any real run): what published memory rules show and hide, labels only
+**Why.** Table T5 compares published memories with answers and needs a GPU (MEM-11). Its first half, what each rule leaves in front of the reader, needs none. And MEM-11 lets our Qwen3-8B extract the facts; a referee can say that a better extraction would change the picture. Here the facts come from another study: the finished stores of Fortunate Recall (GPT-4.1-mini, Zenodo 20067778, CC BY 4.0), about 400 facts per history with slots, written for the same histories.
+
+**Questions.** LongMemEval-S, the set of the main study: 55 now, 57 past (10 of the source, 47 made by rule), and all questions about single facts that nothing replaced, without those about the assistant's words (107). A question counts if the base context shows the needed notes and, for now, an outdated one.
+**Rules, published settings, nothing tuned.** Raw user notes, base = plain dated list (P): last 10, similarity, BM25, LangChain, Generative Agents, MemoryBank, newest first, ConvMemory v3. Published facts, base = the append-only list of the same facts: Mem0 2.x, Mem0 1.x, Graphiti without and with its date filter, keyed supersession, the published list of relations, Fortunate Recall (our version without and with its word list, and the decisions stored by its authors). "Same key" = the same slot in the published stores; no model of ours decides anything. Bounds: evidence only; the list without what the labels call outdated.
+Contexts: 10 memories, 1,500 tokens, dates shown; bge-base-en-v1.5; 100 candidates.
+**Measures.** p1 all outdated statements gone and the current one kept (now); p2 current one gone (now); p3 needed older one gone (past); p4 needed one gone (other). A stored fact counts as evidence if it stands in the evidence session and states the value word for word. Intervals: histories resampled, 10,000 draws. No answers, so no accuracy; with the constants of a reader (MEM-01r, MEM-20a, or published for gpt-4o) the account of the manuscript turns the rates into predicted changes.
+
+**Expectations, stated before the run**
+- R1. Published facts, now: no rule that closes by keys has p1 above 0.40, because one thing gets different slot names (known from MEM-17c: the outdated value stays active in 41 of 46 pairs).
+- R2. For keyed supersession, Mem0 1.x, Graphiti with dates and Fortunate Recall p3 lies within 0.10 of p1: a store that closes on arrival cannot tell a question about the present from one about the past.
+- R3. The same four lose the needed fact in 2 to 12 percent of the other questions (p4).
+- R4. The published list of relations has p1 below 0.10 (as X5 of PLAN_MEM11 with other facts).
+- R5. LangChain and Generative Agents change little (p1, p3 and p4 each below 0.10); MemoryBank loses the needed note in more than half of the past and other questions.
+- R6. Our version of the rule of Fortunate Recall switches off the same facts as its authors' own run in at least 99.9 percent of all facts of all stores that are read. (Known: 34,026 of 34,026 in the 156 stores of MEM-17c, originals/check_typed.json.)
+- R7. The row "hybrid" equals row P of the main study letter for letter.
+**Limits.** The published slots were made for Fortunate Recall, which helps rules that compare keys. The histories mix sessions of many invented users, so some closings come from the benchmark. The model that Graphiti, Mem0 and Fortunate Recall ask at other steps (duplicates, category of the question) is not run here.
+**Stop rules.** The cross-encoder of ConvMemory v3 is left out if one question shows that it needs more than 20 minutes; it stays in MEM-11. All rows are reported.

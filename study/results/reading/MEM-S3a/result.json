@@ -1,0 +1,652 @@
+{
+ "name": "MEM-27_dialogues",
+ "set": "Memora",
+ "counts": {
+  "questions": 31,
+  "other": 103,
+  "now": 388,
+  "past": 424,
+  "made by us": 0,
+  "dialogues": 10,
+  "clusters": 5,
+  "resampled": "person"
+ },
+ "lm": {
+  "model": "qwen3-1.7b",
+  "bits": 8,
+  "file": "Qwen/Qwen3-1.7B-GGUF@90862c4b9d",
+  "settings": {
+   "engine": "llama.cpp",
+   "dtype": "Q8_0",
+   "4bit": false
+  },
+  "speed": {
+   "read_tokens_per_s": 66.6,
+   "written_tokens_per_s": 5.0
+  },
+  "llama": "0.3.38 CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+  "minutes": 15.7,
+  "answers at the token limit": [],
+  "calls": 400,
+  "cached": 36,
+  "tok_in": 100098,
+  "tok_out": 1431,
+  "seconds": 919.1,
+  "cut": 0
+ },
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2@1110a243fd model_quint8_avx2.onnx sha256 b941bf19f1f1",
+ "settings": {
+  "candidates": 30,
+  "depth": 20,
+  "tests": 3,
+  "gate": 0.25,
+  "shown": 10,
+  "budget": 1500
+ },
+ "tests": {
+  "arrive": {
+   "comparisons": 152,
+   "seconds": 157.7
+  },
+  "ask": {
+   "comparisons": 158,
+   "seconds": 230.1
+  },
+  "questions drawn that count": 24,
+  "tested": 24,
+  "seconds for tests": 400.5,
+  "seconds expected for reading": 337.5
+ },
+ "stamps": [
+  {
+   "made": "2026-12-24T09:04:28Z",
+   "what": "losses from other sets",
+   "set": "Memora",
+   "model": "qwen3-1.7b",
+   "bits": 8,
+   "part": [
+    1,
+    12
+   ],
+   "plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+   "losses": {
+    "b": 0.1199,
+    "c1": 0.6063,
+    "c": 0.3333,
+    "c0": 0.7263
+   },
+   "questions": [
+    "monthly/academic_researcher/asof/daily_steps/0",
+    "monthly/academic_researcher/asof/daily_steps/1",
+    "monthly/content_writer/then/daily_steps/1",
+    "monthly/content_writer/then/daily_steps/3",
+    "monthly/content_writer/then/lunch/1",
+    "monthly/financial_analyst/asof/breakfast/1",
+    "monthly/financial_analyst/asof/daily_steps/0",
+    "monthly/financial_analyst/then/breakfast/0",
+    "monthly/financial_analyst/then/daily_steps/1",
+    "monthly/marketing_manager/then/grocery/0",
+    "monthly/software_engineer/then/breakfast/0",
+    "quarterly/academic_researcher/asof/lunch/2",
+    "quarterly/academic_researcher/then/dinner/0",
+    "quarterly/academic_researcher/then/grocery/2",
+    "quarterly/content_writer/asof/daily_steps/2",
+    "quarterly/content_writer/asof/daily_steps/8",
+    "quarterly/content_writer/asof/lunch/1",
+    "quarterly/content_writer/then/lunch/0",
+    "quarterly/financial_analyst/then/coffee/4",
+    "quarterly/financial_analyst/then/grocery/2",
+    "quarterly/marketing_manager/asof/dinner/0",
+    "quarterly/marketing_manager/then/daily_steps/5",
+    "quarterly/software_engineer/asof/coffee/1",
+    "quarterly/software_engineer/then/coffee/3"
+   ],
+   "rates": {
+    "P show all": {
+     "p1": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    },
+    "A close on arrival": {
+     "p1": 0.5556,
+     "p2": 0.1111,
+     "p3": 1.0,
+     "p4": 0.8
+    },
+    "B mark on arrival, router": {
+     "p1": 0.2222,
+     "p2": 0.0,
+     "p3": 0.5,
+     "p4": 0.0
+    },
+    "C test when asked": {
+     "p1": 0.0,
+     "p2": 1.0,
+     "p3": 1.0,
+     "p4": 1.0
+    },
+    "D test when asked, router": {
+     "p1": 0.0,
+     "p2": 0.4444,
+     "p3": 0.5,
+     "p4": 0.0
+    },
+    "L close, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 1.0,
+     "p4": 0.0
+    },
+    "L wait, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    }
+   },
+   "prediction, points": {
+    "P show all": {
+     "now": 0.0,
+     "past": -0.0,
+     "other": -0.0
+    },
+    "A close on arrival": {
+     "now": -0.07,
+     "past": -33.33,
+     "other": -58.1
+    },
+    "B mark on arrival, router": {
+     "now": 2.66,
+     "past": -16.66,
+     "other": -0.0
+    },
+    "C test when asked": {
+     "now": -60.63,
+     "past": -33.33,
+     "other": -72.63
+    },
+    "D test when asked, router": {
+     "now": -26.94,
+     "past": -16.66,
+     "other": -0.0
+    },
+    "L close, by labels": {
+     "now": 11.99,
+     "past": -33.33,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 11.99,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "sha256": "e534331321c6dd1e434c5ea0a51bcb6497e0d0df9e2c1d55cf815f23dc7cdfd7"
+  },
+  {
+   "made": "2026-12-24T09:07:26Z",
+   "what": "losses from a third of this set",
+   "set": "Memora",
+   "model": "qwen3-1.7b",
+   "bits": 8,
+   "part": [
+    1,
+    12
+   ],
+   "plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+   "losses": {
+    "b": 0.3333333333333333,
+    "c": 0.3333333333333333,
+    "c1": 0.6666666666666666,
+    "c0": 1.0,
+    "from": {
+     "now": 3,
+     "past": 3,
+     "other": 2
+    }
+   },
+   "questions": [
+    "monthly/academic_researcher/asof/daily_steps/1",
+    "monthly/content_writer/then/daily_steps/1",
+    "monthly/content_writer/then/lunch/1",
+    "monthly/financial_analyst/asof/breakfast/1",
+    "monthly/financial_analyst/then/breakfast/0",
+    "monthly/financial_analyst/then/daily_steps/1",
+    "monthly/marketing_manager/then/grocery/0",
+    "monthly/software_engineer/then/breakfast/0",
+    "quarterly/academic_researcher/asof/lunch/2",
+    "quarterly/content_writer/asof/daily_steps/2",
+    "quarterly/content_writer/asof/lunch/1",
+    "quarterly/financial_analyst/then/coffee/4",
+    "quarterly/marketing_manager/asof/dinner/0",
+    "quarterly/marketing_manager/then/daily_steps/5",
+    "quarterly/software_engineer/asof/coffee/1",
+    "quarterly/software_engineer/then/coffee/3"
+   ],
+   "rates": {
+    "P show all": {
+     "p1": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    },
+    "A close on arrival": {
+     "p1": 0.6667,
+     "p2": 0.1667,
+     "p3": 1.0,
+     "p4": 1.0
+    },
+    "B mark on arrival, router": {
+     "p1": 0.3333,
+     "p2": 0.0,
+     "p3": 0.2857,
+     "p4": 0.0
+    },
+    "C test when asked": {
+     "p1": 0.0,
+     "p2": 1.0,
+     "p3": 1.0,
+     "p4": 1.0
+    },
+    "D test when asked, router": {
+     "p1": 0.0,
+     "p2": 0.5,
+     "p3": 0.2857,
+     "p4": 0.0
+    },
+    "L close, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 1.0,
+     "p4": 0.0
+    },
+    "L wait, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    }
+   },
+   "prediction, points": {
+    "P show all": {
+     "now": 0.0,
+     "past": -0.0,
+     "other": -0.0
+    },
+    "A close on arrival": {
+     "now": 11.11,
+     "past": -33.33,
+     "other": -100.0
+    },
+    "B mark on arrival, router": {
+     "now": 11.11,
+     "past": -9.52,
+     "other": -0.0
+    },
+    "C test when asked": {
+     "now": -66.67,
+     "past": -33.33,
+     "other": -100.0
+    },
+    "D test when asked, router": {
+     "now": -33.33,
+     "past": -9.52,
+     "other": -0.0
+    },
+    "L close, by labels": {
+     "now": 33.33,
+     "past": -33.33,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 33.33,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "sha256": "42c42eedf6163133ab81d36a87ce1dd5d83df0bf532ec67d1d9a5738809240a1"
+  }
+ ],
+ "answers end": "2026-12-24T09:13:07Z",
+ "report": {
+  "all, losses from other sets": {
+   "questions": {
+    "now": 9,
+    "past": 10,
+    "other": 5
+   },
+   "accuracy, all notes": {
+    "now": [
+     88.89,
+     72.73,
+     100.0
+    ],
+    "past": [
+     30.0,
+     8.33,
+     62.5
+    ],
+    "other": [
+     60.0,
+     20.0,
+     100.0
+    ]
+   },
+   "predicted": {
+    "A close on arrival": {
+     "now": -0.07,
+     "past": -33.33,
+     "other": -58.1
+    },
+    "B mark on arrival, router": {
+     "now": 2.66,
+     "past": -16.66,
+     "other": -0.0
+    },
+    "C test when asked": {
+     "now": -60.63,
+     "past": -33.33,
+     "other": -72.63
+    },
+    "D test when asked, router": {
+     "now": -26.94,
+     "past": -16.66,
+     "other": -0.0
+    },
+    "L close, by labels": {
+     "now": 11.99,
+     "past": -33.33,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 11.99,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "measured": {
+    "A close on arrival": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      -30.0,
+      -60.0,
+      -8.33
+     ],
+     "other": [
+      -40.0,
+      -80.0,
+      0.0
+     ]
+    },
+    "B mark on arrival, router": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      -10.0,
+      -25.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "C test when asked": {
+     "now": [
+      -77.78,
+      -100.0,
+      -69.23
+     ],
+     "past": [
+      -30.0,
+      -60.0,
+      -8.33
+     ],
+     "other": [
+      -60.0,
+      -100.0,
+      -20.0
+     ]
+    },
+    "D test when asked, router": {
+     "now": [
+      -33.33,
+      -57.14,
+      -14.29
+     ],
+     "past": [
+      -10.0,
+      -25.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "L close, by labels": {
+     "now": [
+      11.11,
+      0.0,
+      27.27
+     ],
+     "past": [
+      -30.0,
+      -62.5,
+      -8.33
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "L wait, by labels": {
+     "now": [
+      11.11,
+      0.0,
+      27.27
+     ],
+     "past": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mean absolute error, points": {
+    "prediction": 4.56,
+    "nothing changes": 19.07,
+    "cells": 18
+   }
+  },
+  "rest, losses from a third of this set": {
+   "questions": {
+    "other": 3,
+    "now": 6,
+    "past": 7
+   },
+   "accuracy, all notes": {
+    "now": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "past": [
+     28.57,
+     0.0,
+     80.0
+    ],
+    "other": [
+     33.33,
+     0.0,
+     100.0
+    ]
+   },
+   "predicted": {
+    "A close on arrival": {
+     "now": 11.11,
+     "past": -33.33,
+     "other": -100.0
+    },
+    "B mark on arrival, router": {
+     "now": 11.11,
+     "past": -9.52,
+     "other": -0.0
+    },
+    "C test when asked": {
+     "now": -66.67,
+     "past": -33.33,
+     "other": -100.0
+    },
+    "D test when asked, router": {
+     "now": -33.33,
+     "past": -9.52,
+     "other": -0.0
+    },
+    "L close, by labels": {
+     "now": 33.33,
+     "past": -33.33,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 33.33,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "measured": {
+    "A close on arrival": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      -28.57,
+      -80.0,
+      0.0
+     ],
+     "other": [
+      -33.33,
+      -100.0,
+      0.0
+     ]
+    },
+    "B mark on arrival, router": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "C test when asked": {
+     "now": [
+      -83.33,
+      -100.0,
+      -57.14
+     ],
+     "past": [
+      -28.57,
+      -80.0,
+      0.0
+     ],
+     "other": [
+      -33.33,
+      -100.0,
+      0.0
+     ]
+    },
+    "D test when asked, router": {
+     "now": [
+      -50.0,
+      -80.0,
+      -20.0
+     ],
+     "past": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "L close, by labels": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      -28.57,
+      -80.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "L wait, by labels": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mean absolute error, points": {
+    "prediction": 16.05,
+    "nothing changes": 15.87,
+    "cells": 18
+   }
+  }
+ },
+ "code": {
+  "run_dialogues.py": "e7eb54cf4c0cd5ec",
+  "lmcore.py": "2e402ca37e3d4783",
+  "qtime/study.py": "984776320d63ac32",
+  "qtime/experiment.py": "35f3bdd7975c1876",
+  "qtime/sets.py": "b036a8fff5ac6e31",
+  "qtime/judge.py": "574bccb8fd3774f7"
+ }
+}

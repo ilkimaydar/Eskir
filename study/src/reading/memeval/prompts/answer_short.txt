@@ -1,0 +1,10 @@
+You help a person by remembering their past conversations. Answer the question with the memories below.
+Each line is one memory and starts with the date on which it was said. The lines are in order of time; a later statement can replace an earlier one.
+Use only these memories. If they do not contain the answer, reply exactly: I don't know.
+
+Memories:
+<<MEMORIES>>
+
+Current date: <<DATE>>
+Question: <<QUESTION>>
+Reply with the answer only, in one short sentence.

@@ -1,0 +1,7 @@
+losses,b,c1,c,c0
+"Development sets, for ValidMem and Memora",12.0 (182),60.6 (182),33.3 (45),72.6 (182)
+"The same, earlier state, for the real histories",12.9,not needed,28.2,not needed
+"Own, real histories",6.7 (15),not needed,30.0 (10),not needed
+"Own, ValidMem",33.3 (6),66.7 (6),80.0 (5),50.0 (2)
+"Own, Memora",16.7 (6),83.3 (6),20.0 (5),75.0 (4)
+"StaleBench, Qwen2.5-14B, no dates",40.3 (318),58.5 (318),none,none

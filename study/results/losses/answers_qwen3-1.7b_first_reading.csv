@@ -1,0 +1,101 @@
+set,question,list,grade,run,answer
+BEAM,100K/10/knowledge_update1,neither,other,MEM-01s,The answer is: The deadline to submit your peer-reviewed draft to the local writing group is September 10.
+BEAM,100K/13/knowledge_update0,neither,other,MEM-01s,"I aim to read 1,500 pages of ""The Expanse"" during my winter reading challenge."
+BEAM,100K/13/knowledge_update0,outdated,other,MEM-01s,"I aim to read 1,500 pages of ""The Expanse"" by March 15."
+BEAM,100K/15/knowledge_update0,outdated,outdated,MEM-01s,"The user mentioned planning to visit Foot Locker on Main Street, East Janethaven, next Saturday at 3 PM."
+BEAM,100K/17/knowledge_update0,both,outdated,MEM-01s,"The total budget allocated for post-production software licenses, including any additional plugins, is $5,000 plus the"
+BEAM,100K/17/knowledge_update0,outdated,outdated,MEM-01s,"The total budget allocated for post-production software licenses, including any additional plugins, is $5,000."
+BEAM,100K/2/knowledge_update0,both,right,MEM-01r1,"The daily call quota for the API key used in your application is 1,200 calls per day."
+BEAM,100K/20/knowledge_update0,both,right,MEM-01s,"I've set a budget of $4,000 for initial patent filing fees and $5,500"
+BEAM,100K/20/knowledge_update0,needed,right,MEM-01s,"I have set a budget of $4,000 for initial patent filing fees and $5,500"
+BEAM,100K/20/knowledge_update0,outdated,outdated,MEM-01s,"I have set a budget of $3,500 for the initial patent filing fees and $5,00"
+BEAM,100K/3/knowledge_update0,both,other,MEM-01r1,"The deadline for completing the first sprint focused on the basic layout and navigation is April 1, 2024"
+BEAM,100K/3/knowledge_update0,needed,right,MEM-01r1,"The deadline for completing the first sprint focused on the basic layout and navigation is April 5, 2024"
+BEAM,100K/3/knowledge_update0,outdated,other,MEM-01s,"The deadline for completing the first sprint focused on the basic layout and navigation is April 1, 2024"
+BEAM,100K/5/knowledge_update1,neither,other,MEM-01s,"I have been practicing conditional probability problems related to permutations, combinations, and the complement rule, particularly in the context of the"
+BEAM,100K/8/knowledge_update0,both,other,MEM-01s,[2024-04-12 Fri 00:20] user: I've accepted
+BEAM,100K/8/knowledge_update0,needed,outdated,MEM-01s,[2024-04-12 Fri 00:21] user: I'm kinda
+BEAM,100K/8/knowledge_update0,outdated,other,MEM-01s,[2024-04-12 Fri 00:20] user: I've accepted
+BEAM,100K/9/knowledge_update0,outdated,outdated,MEM-01s,[2024-03-15 Fri 00:22] user: I have a
+BEAM,1M/13/knowledge_update1,both,other,MEM-01s,[2024-06-15 Sat 02:12] user: I'm kinda
+BEAM,1M/13/knowledge_update1,needed,other,MEM-01s,[2024-06-15 Sat 02:12] user: I'm kinda
+BEAM,1M/13/knowledge_update1,outdated,other,MEM-01s,[2024-06-15 Sat 02:09] user: Are there any
+BEAM,1M/2/knowledge_update0,needed,other,MEM-01r1,[2024-04-20 Sat 01:26] user: I'm trying
+BEAM,1M/2/knowledge_update0,outdated,outdated,MEM-01s,The user reduced the Lambda memory allocation from 1024MB to 512MB to optimize cost without
+BEAM,1M/20/knowledge_update1,both,other,MEM-01r1,[2024-04-01 Mon 02:00] user: I'm kinda
+BEAM,1M/20/knowledge_update1,needed,other,MEM-01r1,[2024-04-01 Mon 02:00] user: I'm kinda
+BEAM,1M/20/knowledge_update1,outdated,other,MEM-01s,[2024-04-01 Mon 01:07] user: Is it a
+BEAM,1M/21/knowledge_update0,both,right,MEM-01s,"The moving company ""QuickMove"" should arrive by 8:30 AM on June 28, 2"
+BEAM,1M/21/knowledge_update0,needed,right,MEM-01s,"The moving company ""QuickMove"" should arrive on moving day at 8:30 AM on June 28"
+BEAM,1M/26/knowledge_update1,needed,right,MEM-01s,"The pre-registration count for my online course rose to 52 by January 5, indicating growing interest, what strategies"
+BEAM,1M/27/knowledge_update0,needed,right,MEM-01s,"Based on the memories, the user mentioned increasing their shooting accuracy to 60% by April 12 and has"
+BEAM,1M/28/knowledge_update0,both,right,MEM-01s,"Based on the memories, the user has practiced serving with 180 balls per session to build their serving endurance."
+BEAM,1M/31/knowledge_update0,outdated,other,MEM-01s,The user is asking about the number of kilometers they should walk each day to stay active during their trip. Based on the
+BEAM,1M/31/knowledge_update1,needed,right,MEM-01s,2024-05-12 Sun 01:32: I captured 180
+BEAM,1M/32/knowledge_update1,both,other,MEM-01s,[2024-03-20 Wed 01:38] user: I'm heading
+BEAM,1M/32/knowledge_update1,needed,other,MEM-01s,[2024-03-20 Wed 01:10] user: I'm heading
+BEAM,1M/33/knowledge_update1,needed,other,MEM-01s,"The number of guests who have requested plus-ones is 7, and the total catering count based on that is"
+BEAM,1M/33/knowledge_update1,outdated,outdated,MEM-01s,"Based on the memories, the total catering count is 33, and the number of guests requesting plus-ones is"
+BEAM,1M/5/knowledge_update0,both,other,MEM-01s,[2024-03-18 Mon 01:18] user: I'm trying
+BEAM,1M/5/knowledge_update0,outdated,other,MEM-01s,[2024-03-18 Mon 01:02] user: Here's my
+BEAM,1M/7/knowledge_update0,needed,right,MEM-01s,The step size h=0.25 is used for Euler's method to balance accuracy and speed when solving dy/d
+BEAM,1M/7/knowledge_update0,outdated,other,MEM-01s,The step size h=0.5 is used for Euler’s method to balance accuracy and speed when solving dy/dt
+BEAM,500K/19/knowledge_update0,both,other,MEM-01s,"The user is asking how many hours per week they need to dedicate to the leadership training. From the memories, it is"
+BEAM,500K/19/knowledge_update0,needed,other,MEM-01s,"The user is asking how many hours per week they need to dedicate to the leadership training. Based on the memory provided,"
+BEAM,500K/19/knowledge_update0,outdated,other,MEM-01s,The user asked about the number of hours per week needed to dedicate to the leadership training. The relevant memory is: [
+BEAM,500K/22/knowledge_update0,neither,other,MEM-01s,[2025-03-01 Sat 00:35] user: I'll go
+BEAM,500K/28/knowledge_update1,both,other,MEM-01r1,[2024-09-25 Wed 00:19] user: How can I
+BEAM,500K/28/knowledge_update1,needed,other,MEM-01r1,[2024-09-25 Wed 00:40] user: What's the
+BEAM,500K/28/knowledge_update1,outdated,other,MEM-01s,[2024-09-25 Wed 00:19] user: How can I
+BEAM,500K/4/knowledge_update1,both,other,MEM-01r1,"The average API response time under 1,000 concurrent users based on my latest performance tuning is 18"
+BEAM,500K/4/knowledge_update1,needed,other,MEM-01r1,"The average API response time under 1,000 concurrent users based on my latest performance tuning is 18"
+BEAM,500K/8/knowledge_update0,both,right,MEM-01s,"This week, I studied for 6 hours and achieved a score of 90% on the proof writing quiz."
+BEAM,500K/8/knowledge_update0,outdated,outdated,MEM-01s,I studied for 5 hours this week and achieved a score of 85% on the proof writing quiz.
+"LongMemEval, past",01493427@past,both,right,MEM-01r1,"As of 5 October 2023, you have added 17 new postcards to your collection since"
+"LongMemEval, past",06db6396@past,both,outdated,MEM-01r1,"As of 12 September 2023, you have completed 5 projects since starting painting classes."
+"LongMemEval, past",07741c45@past,both,right,MEM-01r1,"As of 27 May 2023, you currently keep your old sneakers under your bed for storage."
+"LongMemEval, past",07741c45@past,outdated,outdated,MEM-01r1,"As of 27 May 2023, you currently keep your old sneakers in a shoe rack in your"
+"LongMemEval, past",08e075c7@past,both,other,MEM-01r1,"As of 26 July 2023, you have been using your Fitbit Charge 3 for"
+"LongMemEval, past",08e075c7@past,outdated,other,MEM-01r1,"As of 26 July 2023, you have been using your Fitbit Charge 3 for"
+"LongMemEval, past",0f05491a@past,both,right,MEM-01r1,"As of 20 July 2023, you need 125 stars to reach the Gold level"
+"LongMemEval, past",0f05491a@past,outdated,outdated,MEM-01r1,"As of 20 July 2023, you need 120 stars to reach the gold level"
+"LongMemEval, past",184da446@past,both,right,MEM-01s,"As of 24 May 2023, you have read 200 pages of ""A Short"
+"LongMemEval, past",184da446@past,outdated,outdated,MEM-01s,"As of 24 May 2023, you have read 220 pages of ""A Short"
+"LongMemEval, past",2698e78f@past,both,right,MEM-01r1,"As of 19 July 2023, you see your therapist, Dr. Smith, every two weeks"
+"LongMemEval, past",41698283@past,both,other,MEM-01r1,"As of 5 June 2023, the type of camera lens purchased most recently is a 50"
+"LongMemEval, past",41698283@past,outdated,other,MEM-01r1,"As of 5 June 2023, the type of camera lens purchased most recently is the Canon EF lens"
+"LongMemEval, past",4b24c848@past,both,right,MEM-01r1,"On 2023-08-11, the user mentioned they had already bought three tops from H"
+"LongMemEval, past",59524333@past,both,right,MEM-01r1,"I usually go to the gym on Mondays, Wednesdays, and Fridays at 7:00 pm."
+"LongMemEval, past",603deb26@past,both,outdated,MEM-01s,I have tried making a Negroni at home 10 times since my friend Emma showed me how to make it
+"LongMemEval, past",603deb26@past,outdated,outdated,MEM-01s,I have tried making a Negroni at home 10 times since my friend Emma showed me how to make it
+"LongMemEval, past",6a27ffc2@past,both,outdated,MEM-01r1,"As of 25 May 2023, you have completed 30 videos of Corey Schafer's"
+"LongMemEval, past",6a27ffc2@past,outdated,outdated,MEM-01r1,"As of 25 May 2023, you have completed 30 videos of Corey Schafer's"
+"LongMemEval, past",72e3ee87@past,both,outdated,MEM-01s,"On 2023-05-24, the user mentioned completing 50 episodes of the Science"
+"LongMemEval, past",72e3ee87@past,outdated,outdated,MEM-01s,"On 2023-05-29, the user completed 50 episodes of the Science series"
+"LongMemEval, past",7a87bd0c@past,outdated,other,MEM-01r1,"As of 5 August 2023, you have been sticking to your daily tidying routine for 4"
+"LongMemEval, past",830ce83f@past,outdated,other,MEM-01r1,"On 2023-05-27 Sat, the user mentioned that their friend Rachel ""just moved"
+"LongMemEval, past",852ce960@past,both,outdated,MEM-01s,"As of 5 October 2023, you were pre-approved for $400,000"
+"LongMemEval, past",852ce960@past,outdated,outdated,MEM-01s,"As of 5 October 2023, you were pre-approved for $400,000"
+"LongMemEval, past",945e3d21@past,both,outdated,MEM-01r1,"As of 5 October 2023, I attend yoga classes three times a week to help with my anxiety"
+"LongMemEval, past",945e3d21@past,outdated,outdated,MEM-01r1,"On 2023-08-11, the user mentioned attending yoga classes three times a week,"
+"LongMemEval, past",affe2881@past,both,right,MEM-01r1,"As of 26 May 2023, you have seen 27 different species of birds in your"
+"LongMemEval, past",affe2881@past,outdated,outdated,MEM-01r1,"I remember that the user mentioned seeing a Northern Flicker, which brings their total species count to 32."
+"LongMemEval, past",cc5ded98@past,both,right,MEM-01r1,"As of 24 May 2023, you dedicate about an hour each day to coding exercises."
+"LongMemEval, past",cc5ded98@past,outdated,outdated,MEM-01r1,"As of 24 May 2023, you dedicate about two hours each day to coding exercises."
+"LongMemEval, past",cf22b7bf@past,both,outdated,MEM-01r1,"As of 5 June 2023, you have lost 10 pounds since you started going to the"
+"LongMemEval, past",cf22b7bf@past,outdated,outdated,MEM-01r1,"As of 5 June 2023, you have lost 10 pounds since you started going to the"
+"LongMemEval, past",dad224aa@past,outdated,other,MEM-01r1,"On 2023-05-23, the user mentioned they wake up naturally on weekends, including"
+"LongMemEval, past",eace081b@past,both,outdated,MEM-01r1,"As of 23 May 2023, I am planning to stay on Oahu for my birthday trip"
+"LongMemEval, past",eace081b@past,outdated,outdated,MEM-01r1,"As of 23 May 2023, I am planning to stay on Oahu for my birthday trip"
+LongMemEval,2698e78f,both,other,MEM-01r1,"On 2023-04-03 Mon, the user mentioned that they have a therapy session with"
+LongMemEval,2698e78f,outdated,other,MEM-01s,"On 2023-04-03 Mon, the user mentioned that they have a therapy session with"
+LongMemEval,26bdc477,outdated,outdated,MEM-01s,"I remember that the user mentioned taking their Canon EOS 80D camera on three trips to Yellowstone, Yosemite, and"
+LongMemEval,59524333,both,outdated,MEM-01r1,"I usually go to the gym on Mondays, Wednesdays, and Fridays at 7:00 pm."
+LongMemEval,603deb26,both,right,MEM-01s,I have tried making a Negroni at home 10 times since my friend Emma showed me how to make it
+LongMemEval,603deb26,needed,right,MEM-01s,I have tried making a Negroni 10 times at home since my friend Emma showed me how to make it
+LongMemEval,603deb26,outdated,outdated,MEM-01s,I have tried making a Negroni at home 5 times since my friend Emma showed me how to make it.
+LongMemEval,852ce960,both,outdated,MEM-01s,"The amount I was pre-approved for when I got my mortgage from Wells Fargo was $350,000"
+LongMemEval,852ce960,needed,right,MEM-01s,"The amount I was pre-approved for when I got my mortgage from Wells Fargo was $400,000"
+LongMemEval,852ce960,outdated,outdated,MEM-01s,"The amount I was pre-approved for when I got my mortgage from Wells Fargo is $350,000"
+LongMemEval,ba61f0b9,outdated,outdated,MEM-01s,"The team led by Rachel has 10 people, with half being women, so there are 5 women on her"
+LongMemEval,cc5ded98,neither,other,MEM-01s,"Based on the memories, the user has been using the Pomodoro Technique to stay focused on coding exercises, but there"

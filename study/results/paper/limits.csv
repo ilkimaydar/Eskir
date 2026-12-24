@@ -1,0 +1,7 @@
+name,reader,form,past,limit,lo,hi
+"GLM-4.6, no dates",GLM-4.6,"one-line facts, no dates",0.0,0.377706,0.3405,0.4141
+"GLM-4.6, year printed",GLM-4.6,"one-line facts, year printed",0.0,0.030369,0.0174,0.044
+"Qwen2.5-14B, no dates",Qwen2.5-14B,"one-line facts, no dates",0.0,0.412716,0.3839,0.4419
+"Qwen2.5-14B, year printed",Qwen2.5-14B,"one-line facts, year printed",0.0,0.005618,0.0,0.0232
+"gpt-4o, sessions",gpt-4o,"whole sessions, dates",0.0,0.2541,0.1305,0.4714
+"gpt-4o, 22% past",gpt-4o,"whole sessions, dates",0.2179,0.0462,-0.1118,0.3241

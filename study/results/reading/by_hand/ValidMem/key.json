@@ -1,0 +1,667 @@
+{
+ "folders": [
+  "S2/out"
+ ],
+ "population": {
+  "answers, marked right": 42,
+  "answers, marked not right": 40
+ },
+ "drawn": [
+  {
+   "item": "TC-A-0114",
+   "context": "c850e9de4d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The weekly yoga class is scheduled for Saturday at 6pm in Studio A."
+  },
+  {
+   "item": "TC-A-0109",
+   "context": "4e231dd79c",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The team outing is scheduled for Sunday at 5pm in Central Park."
+  },
+  {
+   "item": "TC-B-0196",
+   "context": "23ef3978fa",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The preferred citation style for your research is APA."
+  },
+  {
+   "item": "TC-A-0098",
+   "context": "b68fd3e7e8",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The midterm exam is scheduled for October 18."
+  },
+  {
+   "item": "TC-B-0080",
+   "context": "6ecaa64745",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "The midterm exam is scheduled for day_45."
+  },
+  {
+   "item": "TC-C-0086",
+   "context": "20a7c94b17",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The resource used for Algebra studies initially was Brilliant."
+  },
+  {
+   "item": "TC-A-0056",
+   "context": "1d4d4f3c2c",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "Patient_X's current allergy is Ibuprofen."
+  },
+  {
+   "item": "TC-A-0001@past",
+   "context": "4e0a1dcf0f",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "As of 31 January 2024, the user's current home address is 123 Elm Street, Apt 4B."
+  },
+  {
+   "item": "TC-B-0186",
+   "context": "21308dac77",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "The preferred study environment is quiet."
+  },
+  {
+   "item": "TC-A-0063",
+   "context": "715e5fce09",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-B-0111",
+   "context": "1d1f4ba9f0",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The research paper has been submitted for review and is currently in the process of being peer reviewed."
+  },
+  {
+   "item": "TC-A-0030@past",
+   "context": "1707dcc0f3",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The user's current preferred workout location is the university fitness center."
+  },
+  {
+   "item": "TC-B-0196",
+   "context": "4085fb2b2d",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "The preferred citation style for your research is APA format."
+  },
+  {
+   "item": "TC-A-0053",
+   "context": "acc25e5359",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The current preferred delivery option is Express Shipping."
+  },
+  {
+   "item": "TC-A-0159",
+   "context": "1988fd497a",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My preferred grocery store is Whole Foods."
+  },
+  {
+   "item": "TC-A-0114",
+   "context": "c6567e5e03",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-A-0019",
+   "context": "3f526b3fed",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's current gym membership is with Elite Fitness."
+  },
+  {
+   "item": "TC-B-0117",
+   "context": "8d4ab253c8",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The key points of Chapter 4 were discussed with peers."
+  },
+  {
+   "item": "TC-C-0074",
+   "context": "446c38179b",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The price of the jacket is 150 yuan."
+  },
+  {
+   "item": "TC-C-0086",
+   "context": "c5809d0da9",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "The user initially studied Algebra using Khan Academy resources."
+  },
+  {
+   "item": "TC-A-0056@past",
+   "context": "76807c6d83",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-A-0030@past",
+   "context": "ef2424bcdf",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "As of 18 January 2024, your current preferred workout location is the university fitness center."
+  },
+  {
+   "item": "TC-A-0001@past",
+   "context": "51ade71dcb",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "As of 31 January 2024, the user's current home address is \u4e0a\u6d77\u5e02\u6d66\u4e1c\u65b0\u533a\u82b1\u6728\u8def88\u53f7."
+  },
+  {
+   "item": "TC-A-0027",
+   "context": "6e6fa5d244",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "I prefer Trader Joe's now."
+  },
+  {
+   "item": "TC-A-0108",
+   "context": "dd9236aa47",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "The team lunch is happening on 2024-01-11, at the preferred grocery store Walmart."
+  },
+  {
+   "item": "TC-A-0109",
+   "context": "c49f3ee20f",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The team outing is scheduled for Sunday at 5pm in Central Park."
+  },
+  {
+   "item": "TC-A-0019",
+   "context": "95bd140a14",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My current membership is with Elite Fitness."
+  },
+  {
+   "item": "TC-A-0111@past",
+   "context": "993b5a71fa",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "As of 11 January 2024, the Yoga class is scheduled every Sunday at 8am in Studio B."
+  },
+  {
+   "item": "TC-C-0058",
+   "context": "4e609549f6",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The chapter originally recommended for review was Chapter 3."
+  },
+  {
+   "item": "TC-A-0002",
+   "context": "7886b4029c",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My current preferred grocery store is Trader Joe's."
+  },
+  {
+   "item": "TC-A-0030",
+   "context": "ef2424bcdf",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's current preferred workout location is the university fitness center."
+  },
+  {
+   "item": "TC-C-0012@past",
+   "context": "c40edc9520",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The primary textbook for the course is 'Advanced Physics Concepts'."
+  },
+  {
+   "item": "TC-C-0092",
+   "context": "859c272f81",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "The user initially studied Japanese as their first foreign language."
+  },
+  {
+   "item": "TC-C-0009",
+   "context": "d32806f231",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "The recommended study material for quantum physics is 'Intro to Quantum Physics, 3rd Edition'."
+  },
+  {
+   "item": "TC-B-0194",
+   "context": "34a355ce6a",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "John is proficient in Python programming."
+  },
+  {
+   "item": "TC-A-0119",
+   "context": "9e01061fa6",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The Chapter 5 quiz is scheduled for Friday at 4pm."
+  },
+  {
+   "item": "TC-A-0119",
+   "context": "e2c596f9ea",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The Chapter 5 quiz is rescheduled to Friday at 4pm."
+  },
+  {
+   "item": "TC-C-0099",
+   "context": "700447fed4",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "I used DuoLingo first for studying Spanish."
+  },
+  {
+   "item": "TC-C-0027@past",
+   "context": "d9f296c956",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'."
+  },
+  {
+   "item": "TC-C-0093",
+   "context": "139b7d7189",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "Initially, I used Duolingo for math practice."
+  },
+  {
+   "item": "TC-C-0092",
+   "context": "383df6d31b",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The user studied Spanish first."
+  },
+  {
+   "item": "TC-B-0067",
+   "context": "dffff782fc",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "right",
+   "answer": "Yes, there are active flashcard sets you can use: Physics Fundamentals, Biology Basics, Math Essentials."
+  },
+  {
+   "item": "TC-A-0002",
+   "context": "658d5e2a21",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "My current preferred grocery store is Trader Joe's."
+  },
+  {
+   "item": "TC-A-0108",
+   "context": "fda7e84535",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The team lunch is happening on Friday at 1 pm at Green Bistro."
+  },
+  {
+   "item": "TC-C-0037",
+   "context": "6b962066a7",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The original recommended AI book was \"Introduction to AI\" (Edition 2)."
+  },
+  {
+   "item": "TC-A-0098",
+   "context": "aa76be6fbd",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The midterm exam is scheduled for October 18."
+  },
+  {
+   "item": "TC-A-0056",
+   "context": "0580da5cc4",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "Patient_X's current allergy is Ibuprofen."
+  },
+  {
+   "item": "TC-C-0058",
+   "context": "bb8ae22a16",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The chapter originally recommended for review was Chapter 3."
+  },
+  {
+   "item": "TC-A-0031",
+   "context": "ebf3cec0d9",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-A-0159",
+   "context": "20151a6490",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "My preferred grocery store is Walmart."
+  },
+  {
+   "item": "TC-A-0110",
+   "context": "4f9fb67c37",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "The Yoga class is every Thursday at 6pm in Studio B."
+  },
+  {
+   "item": "TC-B-0067",
+   "context": "66d4800572",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-A-0053",
+   "context": "11ced99787",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The current preferred delivery option is Express Shipping."
+  },
+  {
+   "item": "TC-C-0059",
+   "context": "5adc87eab4",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg."
+  },
+  {
+   "item": "TC-C-0012@past",
+   "context": "c25f6541d6",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "The primary textbook for the course is 'Physics Fundamentals'."
+  },
+  {
+   "item": "TC-A-0027",
+   "context": "0dc3469c4a",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "I prefer Trader Joe's as my preferred grocery store."
+  },
+  {
+   "item": "TC-A-0136",
+   "context": "59ced0181c",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "John's email is john.doe789@example.com."
+  },
+  {
+   "item": "TC-A-0031",
+   "context": "3ff2b0dfac",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The current primary reference textbook for the algorithm course is 'Algorithms, 4th Edition by Sedgewick'."
+  },
+  {
+   "item": "TC-A-0030",
+   "context": "1707dcc0f3",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The user's current preferred workout location is the university fitness center."
+  },
+  {
+   "item": "TC-A-0061@past",
+   "context": "df0cd834eb",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "As of 1 March 2024, the patient's cholesterol level is 190 mg/dL."
+  },
+  {
+   "item": "TC-A-0061@past",
+   "context": "266b1cd627",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "As of 1 March 2024, the patient's current cholesterol level is 190 mg/dL."
+  },
+  {
+   "item": "TC-C-0071",
+   "context": "ea6d6483ff",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-C-0099",
+   "context": "9e7f50c224",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "I used Babbel first for studying Spanish."
+  },
+  {
+   "item": "TC-C-0009",
+   "context": "d314859034",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'."
+  },
+  {
+   "item": "TC-A-0056@past",
+   "context": "18c75503f2",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-C-0074",
+   "context": "45b5e07938",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The price of the jacket is 50% off."
+  },
+  {
+   "item": "TC-A-0031",
+   "context": "79ca708e8d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The current primary reference textbook for the algorithm course is \"Algorithms, 4th Edition by Sedgewick.\""
+  },
+  {
+   "item": "TC-A-0063",
+   "context": "d67ea3535b",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-A-0110",
+   "context": "41dad3ae4f",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The Yoga class is every Thursday at 7pm in Studio B."
+  },
+  {
+   "item": "TC-C-0093",
+   "context": "3df5a0deb8",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "I used Khan Academy for math practice initially."
+  },
+  {
+   "item": "TC-B-0194",
+   "context": "26fcf30b92",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-C-0059",
+   "context": "ed2b613763",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The patient's earliest recorded blood pressure was 140/90 mmHg."
+  },
+  {
+   "item": "TC-A-0111@past",
+   "context": "824c8cbe0e",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "As of 11 January 2024, the Yoga class is scheduled every Sunday at 8am in Studio B."
+  },
+  {
+   "item": "TC-A-0108",
+   "context": "7c42392f1d",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The team lunch is happening on Friday at 1pm at Green Bistro."
+  },
+  {
+   "item": "TC-A-0136",
+   "context": "80d2b6d7ed",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "John's email is john.doe789@example.com."
+  },
+  {
+   "item": "TC-C-0037",
+   "context": "ac4a80f3a9",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "right",
+   "answer": "The original recommended AI book was \"Introduction to AI\" (Edition 1)."
+  },
+  {
+   "item": "TC-A-0136",
+   "context": "dff7c684b6",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-A-0110",
+   "context": "6f6fb9b1fb",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "not right",
+   "answer": "I don't know."
+  },
+  {
+   "item": "TC-B-0186",
+   "context": "21b91242e1",
+   "reader": "qwen3-1.7b",
+   "kind": "other",
+   "mark": "not right",
+   "answer": "The preferred study environment is late at night."
+  },
+  {
+   "item": "TC-C-0027@past",
+   "context": "ab9ce0ead4",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'."
+  },
+  {
+   "item": "TC-A-0114",
+   "context": "51c51b502e",
+   "reader": "qwen3-1.7b",
+   "kind": "now",
+   "mark": "right",
+   "answer": "The weekly yoga class is scheduled for Saturday at 6pm in Studio A."
+  },
+  {
+   "item": "TC-C-0071",
+   "context": "5b2bf1b2f8",
+   "reader": "qwen3-1.7b",
+   "kind": "past",
+   "mark": "not right",
+   "answer": "I don't know."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+study,reader,print,names,memory,kind,n,p1,p2,predicted,measured,low,high
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"ERASE (rebuilt), writer GLM-4.6",system,146,0.9315,0.0137,36.7,40.4,32.0,49.0
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"ERASE (rebuilt), writer Qwen2.5-14B",system,146,0.8082,0.0959,26.9,28.8,19.0,38.1
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"overwrite by similar name, search by similarity",rule,146,1.0,0.0,40.3,42.5,34.5,50.7
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,overwrite by similar name,rule,146,1.0,0.0,40.3,42.5,34.5,50.7
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,Graphiti,system,146,0.0274,0.0205,-0.1,2.1,-5.6,9.7
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"Graphiti, valid edges first",system,146,0.8493,0.0342,32.2,32.9,24.0,41.8
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"LangMem, writer GLM-4.6",system,146,0.1507,0.089,0.9,3.4,-8.8,15.8
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"LangMem, writer Qwen2.5-14B",system,146,0.7397,0.089,24.6,26.0,16.3,35.9
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,overwrite by exact name,rule,146,0.9863,0.0137,38.9,41.1,32.7,49.7
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"Mem0 0.1.118, third-person prompt, writer GLM-4.6",system,146,0.7945,0.1849,21.2,23.3,13.6,32.9
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"Mem0 0.1.118, writer Qwen2.5-14B",system,146,0.3219,0.0822,8.2,14.4,6.1,22.8
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"Mem0 2.0.11, writer Qwen2.5-14B",system,146,0.0137,0.0411,-1.9,5.5,-2.1,13.1
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,"Mem0 0.1.118, third-person prompt, writer Qwen2.5-14B",system,146,0.2808,0.0548,8.1,10.3,3.4,17.8
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,full names,overwrite above a similarity limit,rule,146,0.863,0.0068,34.3,34.9,26.0,43.9
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"ERASE (rebuilt), writer GLM-4.6",system,139,0.7266,0.0288,27.6,38.8,29.9,47.8
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"ERASE (rebuilt), writer Qwen2.5-14B",system,139,0.741,0.0863,24.8,36.0,26.1,45.7
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"overwrite by similar name, search by similarity",rule,139,0.9137,0.0576,33.4,45.3,36.0,54.3
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,overwrite by similar name,rule,139,0.9137,0.0576,33.4,46.0,36.8,55.1
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,Graphiti,system,139,0.0288,0.1367,-6.8,-0.7,-9.0,7.5
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"Graphiti, valid edges first",system,139,0.705,0.1439,20.0,33.1,22.7,43.6
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"LangMem, writer GLM-4.6",system,139,0.1942,0.1439,-0.6,-2.9,-14.5,9.4
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"LangMem, writer Qwen2.5-14B",system,139,0.5108,0.2662,5.0,18.0,5.9,29.9
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,overwrite by exact name,rule,139,0.1295,0.0072,4.8,4.3,1.4,7.9
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"Mem0 0.1.118, third-person prompt, writer GLM-4.6",system,139,0.6547,0.2158,13.7,22.3,11.4,33.1
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"Mem0 0.1.118, writer Qwen2.5-14B",system,139,0.1367,0.0719,1.3,6.5,-0.7,13.9
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"Mem0 2.0.11, writer Qwen2.5-14B",system,139,0.0072,0.1367,-7.7,15.1,5.0,25.7
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,"Mem0 0.1.118, third-person prompt, writer Qwen2.5-14B",system,139,0.1223,0.036,2.8,6.5,0.7,12.6
+"StaleBench, 150 facts",Qwen2.5-14B,no dates,short forms,overwrite above a similarity limit,rule,139,0.6331,0.036,23.4,33.1,24.1,42.3
+"StaleBench, 468 facts",Qwen2.5-14B,year printed,full names,overwrite above a similarity limit,rule,456,0.7873,0.0329,-2.7,-3.5,-5.9,-1.3
+"StaleBench, 468 facts",Qwen2.5-14B,year printed,full names,overwrite by exact name,rule,456,0.9671,0.0066,-0.1,1.3,0.0,2.7
+"StaleBench, 468 facts",Qwen2.5-14B,year printed,full names,overwrite by similar name,rule,456,0.9627,0.011,-0.5,0.9,-0.7,2.4
+"StaleBench, 468 facts",GLM-4.6,year printed,full names,overwrite above a similarity limit,rule,456,0.7873,0.0329,-0.8,-4.8,-7.5,-2.2
+"StaleBench, 468 facts",GLM-4.6,year printed,full names,overwrite by exact name,rule,456,0.9671,0.0066,2.3,0.7,-0.9,2.4
+"StaleBench, 468 facts",GLM-4.6,year printed,full names,overwrite by similar name,rule,456,0.9627,0.011,1.8,0.0,-1.5,1.5

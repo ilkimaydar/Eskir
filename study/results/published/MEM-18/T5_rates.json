@@ -1,0 +1,359 @@
+{
+ "verdicts": [
+  [
+   "R1",
+   "holds",
+   {
+    "keyed_supersession": 0.1714,
+    "overwrite_mem0": 0.0857,
+    "graphiti, dates": 0.0857,
+    "typed_fortunate": 0.2
+   }
+  ],
+  [
+   "R2",
+   "FAILS",
+   {
+    "keyed_supersession": [
+     0.1714,
+     0.2653
+    ],
+    "overwrite_mem0": [
+     0.0857,
+     0.1429
+    ],
+    "graphiti, dates": [
+     0.0857,
+     0.1633
+    ],
+    "typed_fortunate": [
+     0.2,
+     0.449
+    ]
+   }
+  ],
+  [
+   "R3",
+   "FAILS",
+   {
+    "keyed_supersession": 0.0667,
+    "overwrite_mem0": 0.0,
+    "graphiti, dates": 0.0167,
+    "typed_fortunate": 0.2333
+   }
+  ],
+  [
+   "R4",
+   "holds",
+   0.0
+  ],
+  [
+   "R5",
+   "FAILS",
+   {
+    "recency_langchain": [
+     0.2593,
+     0.2778,
+     0.6,
+     0.6
+    ],
+    "recency_genagents": [
+     0.537,
+     0.2407,
+     0.8545,
+     0.5778
+    ],
+    "forget_memorybank": [
+     0.0926,
+     0.9074,
+     1.0,
+     0.7556
+    ]
+   }
+  ],
+  [
+   "R6",
+   "holds",
+   {
+    "facts": 51258,
+    "off_original": 14237,
+    "off_ours": 14238,
+    "equal": 51237,
+    "stores": 136,
+    "stores_all_equal": 127
+   }
+  ],
+  [
+   "R7",
+   "holds",
+   {
+    "now": [
+     54,
+     54
+    ],
+    "past": [
+     55,
+     55
+    ],
+    "other": [
+     108,
+     108
+    ]
+   }
+  ]
+ ],
+ "predicted": [],
+ "env": {
+  "utc": "2026-12-24T02:44:55Z",
+  "python": "3.13.18",
+  "cpus": 8,
+  "threads": 4,
+  "ram_gb": 51.0,
+  "torch": "2.14.1+cpu",
+  "transformers": "5.24.1",
+  "sentence-transformers": "5.7.0",
+  "numpy": "2.4.6",
+  "convmemory": "0.6.0"
+ },
+ "code_hash": "4446b947a5ddf1bec9b83ca890f55e1e0e0ddbf3846de4e898881d95b772d93f",
+ "archive": "4fd7e193016e905a90db1ace7c93f8c0fa5ca7c525b4142485bf81305e96abc6",
+ "link": {
+  "now": {
+   "contexts equal to row P": [
+    54,
+    54
+   ],
+   "questions that count": [
+    "01493427",
+    "06db6396",
+    "07741c45",
+    "08e075c7",
+    "0e4e4c46",
+    "0f05491a",
+    "184da446",
+    "18bc8abd",
+    "1cea1afa",
+    "2133c1b5",
+    "2698e78f",
+    "26bdc477",
+    "3ba21379",
+    "41698283",
+    "42ec0761",
+    "45dc21b6",
+    "4b24c848",
+    "4d6b87c8",
+    "5831f84d",
+    "59524333",
+    "5c40ec5b",
+    "603deb26",
+    "6a1eabeb",
+    "6a27ffc2",
+    "6aeb4375",
+    "71315a70",
+    "72e3ee87",
+    "7401057b",
+    "7a87bd0c",
+    "7e974930",
+    "830ce83f",
+    "852ce960",
+    "89941a93",
+    "8fb83627",
+    "945e3d21",
+    "9ea5eabc",
+    "a1eacc2a",
+    "a2f3aa27",
+    "affe2881",
+    "b01defab",
+    "b6019101",
+    "ba61f0b9",
+    "c7dc5443",
+    "cc5ded98",
+    "ce6d2d27",
+    "cf22b7bf",
+    "d7c942c3",
+    "dad224aa",
+    "db467c8c",
+    "e493bb7c",
+    "e61a7584",
+    "eace081b",
+    "ed4ddc30",
+    "f9e8c073"
+   ]
+  },
+  "past": {
+   "contexts equal to row P": [
+    55,
+    55
+   ],
+   "questions that count": [
+    "01493427@past",
+    "06db6396@past",
+    "07741c44",
+    "07741c45@past",
+    "08e075c7@past",
+    "0977f2af",
+    "0ddfec37",
+    "0e4e4c46@past",
+    "0f05491a@past",
+    "10e09553",
+    "184da446@past",
+    "18bc8abd@past",
+    "2133c1b5@past",
+    "2698e78f@past",
+    "26bdc477@past",
+    "3ba21379@past",
+    "41698283@past",
+    "4b24c848@past",
+    "4d6b87c8@past",
+    "50635ada",
+    "5831f84d@past",
+    "59524333@past",
+    "603deb26@past",
+    "69fee5aa",
+    "6a1eabeb@past",
+    "6a27ffc2@past",
+    "6aeb4375@past",
+    "71315a70@past",
+    "72e3ee87@past",
+    "7a87bd0c@past",
+    "7e974930@past",
+    "830ce83f@past",
+    "852ce960@past",
+    "8fb83627@past",
+    "945e3d21@past",
+    "9bbe84a2",
+    "9ea5eabc@past",
+    "a1eacc2a@past",
+    "affe2881@past",
+    "b6019101@past",
+    "c6853660",
+    "c7dc5443@past",
+    "cc5ded98@past",
+    "ce6d2d27@past",
+    "cf22b7bf@past",
+    "d7c942c3@past",
+    "dad224aa@past",
+    "db467c8c@past",
+    "dfde3500",
+    "e493bb7c@past",
+    "e61a7584@past",
+    "e66b632c",
+    "eace081b@past",
+    "ed4ddc30@past",
+    "f9e8c073@past"
+   ]
+  },
+  "other": {
+   "contexts equal to row P": [
+    108,
+    108
+   ],
+   "questions that count": [
+    "001be529",
+    "0862e8bf",
+    "099778bb",
+    "118b2229",
+    "15745da0",
+    "19b5f2b3",
+    "1e043500",
+    "1faac195",
+    "21436231",
+    "21d02d0d",
+    "22d2cb42",
+    "29f2956b",
+    "2ebe6c92",
+    "311778f1",
+    "36580ce8",
+    "37d43f65",
+    "3d86fd0a",
+    "3f1e9474",
+    "4fd1909e",
+    "545bd2b5",
+    "577d4d32",
+    "58bf7951",
+    "5a4f22c0",
+    "5d3d2817",
+    "5e1b23de",
+    "60d45044",
+    "618f13b2",
+    "66f24dbb",
+    "6ade9755",
+    "6b168ec8",
+    "6f9b354f",
+    "71017277",
+    "726462e0",
+    "7527f7e2",
+    "75499fd8",
+    "76d63226",
+    "8550ddae",
+    "85fa3a3f",
+    "86b68151",
+    "86f00804",
+    "8a137a7f",
+    "8ebdbe50",
+    "94f70d80",
+    "95bcc1c8",
+    "a06e4cfe",
+    "a82c026e",
+    "a96c20ee",
+    "ad7109d1",
+    "af8d2e46",
+    "b320f3f8",
+    "b46e15ee",
+    "bc8a6e93",
+    "c14c00dd",
+    "c19f7a0b",
+    "c5e8278d",
+    "c8c3f81d",
+    "c960da58",
+    "caf9ead2",
+    "cc06de0d",
+    "ccb36322",
+    "d52b4f67",
+    "dccbc061",
+    "dd2973ad",
+    "e01b8e2f",
+    "ec81a493",
+    "f4f1d8a4",
+    "f8c5f88b",
+    "faba32e5",
+    "gpt4_2312f94c",
+    "gpt4_2d58bcd6",
+    "gpt4_385a5000",
+    "gpt4_468eb064",
+    "gpt4_483dd43c",
+    "gpt4_4929293a",
+    "gpt4_4edbafa2",
+    "gpt4_5438fa52",
+    "gpt4_5501fe77",
+    "gpt4_5dcc0aab",
+    "gpt4_76048e76",
+    "gpt4_7de946e7",
+    "gpt4_88806d6e",
+    "gpt4_93f6379c",
+    "gpt4_9a159967",
+    "gpt4_b5700ca0",
+    "gpt4_d31cdae3",
+    "gpt4_d9af6064",
+    "gpt4_e414231f",
+    "gpt4_ec93e27f",
+    "gpt4_fa19884d",
+    "gpt4_fe651585"
+   ]
+  }
+ },
+ "rule_check": {
+  "facts": 51258,
+  "off_original": 14237,
+  "off_ours": 14238,
+  "equal": 51237,
+  "stores": 136,
+  "stores_all_equal": 127
+ },
+ "facts": {
+  "stores": 136,
+  "facts": 51258,
+  "facts whose day is not the day of the session": 0,
+  "facts without a turn": 17
+ }
+}

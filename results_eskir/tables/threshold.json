@@ -1,0 +1,126 @@
+{
+ "ways": {
+  "classes of the source": {
+   "present": 61,
+   "past": 17,
+   "b": 0.1803,
+   "b interval": [
+    0.082,
+    0.2787
+   ],
+   "c": 0.5294,
+   "c interval": [
+    0.2353,
+    0.8235
+   ],
+   "threshold": 0.2541,
+   "threshold interval": [
+    0.1305,
+    0.4714
+   ],
+   "share of past questions": 0.2179,
+   "limit": 0.0462,
+   "limit interval": [
+    -0.1118,
+    0.3241
+   ]
+  },
+  "the same, without questions about something never mentioned": {
+   "present": 58,
+   "past": 14,
+   "b": 0.1897,
+   "b interval": [
+    0.0862,
+    0.2931
+   ],
+   "c": 0.5714,
+   "c interval": [
+    0.2143,
+    0.8571
+   ],
+   "threshold": 0.2492,
+   "threshold interval": [
+    0.1265,
+    0.4912
+   ],
+   "share of past questions": 0.1944,
+   "limit": 0.068,
+   "limit interval": [
+    -0.0843,
+    0.3684
+   ]
+  },
+  "our labels, past or both values needed": {
+   "present": 55,
+   "past": 15,
+   "b": 0.2,
+   "b interval": [
+    0.0909,
+    0.3091
+   ],
+   "c": 0.5333,
+   "c interval": [
+    0.2,
+    0.8
+   ],
+   "threshold": 0.2727,
+   "threshold interval": [
+    0.1406,
+    0.5217
+   ],
+   "share of past questions": 0.2143,
+   "limit": 0.0744,
+   "limit interval": [
+    -0.0937,
+    0.3913
+   ]
+  },
+  "our labels, past alone": {
+   "present": 55,
+   "past": 9,
+   "b": 0.2,
+   "b interval": [
+    0.1091,
+    0.3091
+   ],
+   "c": 0.7778,
+   "c interval": [
+    0.4444,
+    1.0
+   ],
+   "threshold": 0.2045,
+   "threshold interval": [
+    0.1093,
+    0.3293
+   ],
+   "share of past questions": 0.1406,
+   "limit": 0.0744,
+   "limit interval": [
+    -0.0364,
+    0.2195
+   ]
+  }
+ },
+ "files": [
+  {
+   "file": "a file of ours",
+   "sha256": "6ff5acf0e0e508484a97d9db8c6fb54529a060f6d89ca34e1e435ada4ecaaddf"
+  },
+  {
+   "file": "a file of ours",
+   "sha256": "d1e1c9dfdc3ca9a6999b8b9142d5d677883833ff89e5f371577ce975e1c5d350"
+  },
+  {
+   "file": "a file of ours",
+   "sha256": "8851f20cd0e08350c3c0c3ba674e10292aeff4e71c3e919ec28308792ddfe1c4"
+  },
+  {
+   "file": "lme_pass1.tsv",
+   "sha256": "49b265e629478d1a090543ae69b8a0bf065c4889843f10aabed8f735aef338ae"
+  },
+  {
+   "file": "a file of ours",
+   "sha256": "38d51ef1e4b0dfbe4734ff456de8ff56321e4ece4ba5f41e980f5c761390689b"
+  }
+ ]
+}

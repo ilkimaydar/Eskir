@@ -1,0 +1,56 @@
+{
+ "system_prompt": "You will be given a question from a human user asking about some prvious events, as well as the time the question is asked. Infer a potential time range such that the events happening in this range is likely to help to answer the question (a start date and an end date). Write a json dict two fields: \"start\" and \"end\". Write date in the form YYYY/MM/DD. If the question does not have any temporal referencea, do not attempt to guess a time range. Instead, just say N/A.",
+ "user_prompt": "Question date: {}\nQuestion:\n{}\n\nRelevant Date Range(dict in json format; do not generate anything else):",
+ "examples": [
+  [
+   "2023/07/01 (Sat) 23:13",
+   "What was the date on which I attended the first BBQ event in June?",
+   "{\"start\": \"2023/06/01\", \"end\": \"2023/06/30\"}"
+  ],
+  [
+   "2023/04/10 (Mon) 08:05",
+   "Where did I attend the religious activity last week?",
+   "{\"start\": \"2023/04/03\", \"end\": \"2023/04/09\"}"
+  ],
+  [
+   "2023/04/01 (Sat) 20:22",
+   "What did I do with Rachel on the Wednesday two months ago?",
+   "{\"start\": \"2023/01/25\", \"end\": \"2023/02/05\"}"
+  ],
+  [
+   "2023/05/30 (Tue) 01:50",
+   "Which pair of shoes did I clean last month?",
+   "{\"start\": \"2023/04/01\", \"end\": \"2023/04/30\"}"
+  ],
+  [
+   "2023/04/18 (Tue) 02:06",
+   "Who did I meet with during the lunch last Tuesday?",
+   "{\"start\": \"2023/04/10\", \"end\": \"2023/04/12\"}"
+  ],
+  [
+   "2023/05/27 (Sat) 01:55",
+   "How many months ago did I book the Airbnb in San Francisco?",
+   "N/A"
+  ],
+  [
+   "2023/09/04 (Mon) 17:07",
+   "How long have I been using my Fitbit Charge 3?",
+   "N/A"
+  ],
+  [
+   "2023/10/27 (Fri) 13:00",
+   "How many bikes do I currently own?",
+   "N/A"
+  ],
+  [
+   "2023/12/18 (Mon) 04:17",
+   "What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?",
+   "N/A"
+  ],
+  [
+   "2023/11/10 (Fri) 04:20",
+   "How many engineers do I lead when I just started my new role as Senior Software Engineer? How many engineers do I lead now?",
+   "N/A"
+  ]
+ ]
+}

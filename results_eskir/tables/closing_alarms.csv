@@ -1,0 +1,81 @@
+set,mixed,turns_counted,threshold,share,low,high,turns,histories
+LongMemEval,0,ordinary,0.5,0.0783,0.0755,0.081,121565,500
+LongMemEval,0,ordinary,0.55,0.0439,0.0419,0.0459,121565,500
+LongMemEval,0,ordinary,0.6,0.0241,0.0227,0.0255,121565,500
+LongMemEval,0,ordinary,0.65,0.0134,0.0123,0.0146,121565,500
+LongMemEval,0,ordinary,0.7,0.0074,0.0066,0.0083,121565,500
+LongMemEval,0,ordinary,0.75,0.0043,0.0036,0.0049,121565,500
+LongMemEval,0,ordinary,0.8,0.0025,0.002,0.0031,121565,500
+LongMemEval,0,ordinary,0.85,0.0017,0.0012,0.0023,121565,500
+LongMemEval,0,"ordinary, 10 words and more",0.5,0.0817,0.0789,0.0846,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.55,0.0453,0.0433,0.0473,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.6,0.0246,0.0232,0.026,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.65,0.0133,0.0123,0.0143,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.7,0.007,0.0063,0.0077,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.75,0.0037,0.0032,0.0042,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.8,0.0019,0.0016,0.0023,113097,500
+LongMemEval,0,"ordinary, 10 words and more",0.85,0.0011,0.0008,0.0014,113097,500
+RUMBA,0,ordinary,0.5,0.1745,0.155,0.1952,15875,85
+RUMBA,0,ordinary,0.55,0.1128,0.0977,0.1292,15875,85
+RUMBA,0,ordinary,0.6,0.0726,0.0618,0.0843,15875,85
+RUMBA,0,ordinary,0.65,0.0455,0.0373,0.0547,15875,85
+RUMBA,0,ordinary,0.7,0.0293,0.0231,0.0363,15875,85
+RUMBA,0,ordinary,0.75,0.0185,0.0138,0.0236,15875,85
+RUMBA,0,ordinary,0.8,0.0125,0.009,0.0167,15875,85
+RUMBA,0,ordinary,0.85,0.0083,0.0053,0.0119,15875,85
+RUMBA,0,"ordinary, 10 words and more",0.5,0.1607,0.1418,0.1807,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.55,0.0954,0.082,0.1095,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.6,0.0547,0.0467,0.0633,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.65,0.0292,0.0235,0.0357,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.7,0.0153,0.0116,0.0193,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.75,0.007,0.0052,0.0091,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.8,0.0038,0.0025,0.0052,8243,85
+RUMBA,0,"ordinary, 10 words and more",0.85,0.0015,0.0006,0.0025,8243,85
+LoCoMo,0,ordinary,0.5,0.6372,0.6091,0.6666,4452,10
+LoCoMo,0,ordinary,0.55,0.5346,0.493,0.5784,4452,10
+LoCoMo,0,ordinary,0.6,0.4059,0.3577,0.4558,4452,10
+LoCoMo,0,ordinary,0.65,0.2615,0.216,0.3128,4452,10
+LoCoMo,0,ordinary,0.7,0.1305,0.0999,0.1648,4452,10
+LoCoMo,0,ordinary,0.75,0.0582,0.0414,0.0799,4452,10
+LoCoMo,0,ordinary,0.8,0.0222,0.013,0.0367,4452,10
+LoCoMo,0,ordinary,0.85,0.0085,0.0044,0.0139,4452,10
+LoCoMo,0,"ordinary, 10 words and more",0.5,0.6551,0.6232,0.6853,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.55,0.5514,0.5072,0.5949,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.6,0.4177,0.3673,0.4677,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.65,0.266,0.2171,0.3183,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.7,0.1283,0.0948,0.1642,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.75,0.0526,0.035,0.0746,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.8,0.0174,0.008,0.0324,3914,10
+LoCoMo,0,"ordinary, 10 words and more",0.85,0.0049,0.0015,0.0096,3914,10
+RUMBA,1,ordinary,0.5,0.0497,0.0471,0.0523,67509,340
+RUMBA,1,ordinary,0.55,0.0246,0.0229,0.0264,67509,340
+RUMBA,1,ordinary,0.6,0.0123,0.0112,0.0135,67509,340
+RUMBA,1,ordinary,0.65,0.0066,0.0058,0.0074,67509,340
+RUMBA,1,ordinary,0.7,0.0033,0.0028,0.0038,67509,340
+RUMBA,1,ordinary,0.75,0.002,0.0016,0.0025,67509,340
+RUMBA,1,ordinary,0.8,0.0012,0.0009,0.0016,67509,340
+RUMBA,1,ordinary,0.85,0.0008,0.0006,0.0011,67509,340
+RUMBA,1,"ordinary, 10 words and more",0.5,0.0395,0.0368,0.0422,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.55,0.0168,0.0152,0.0185,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.6,0.0074,0.0064,0.0084,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.65,0.0029,0.0024,0.0036,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.7,0.0009,0.0006,0.0013,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.75,0.0004,0.0002,0.0006,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.8,0.0002,0.0001,0.0003,34503,340
+RUMBA,1,"ordinary, 10 words and more",0.85,0.0001,0.0,0.0001,34503,340
+LoCoMo,1,ordinary,0.5,0.4947,0.4804,0.5078,17541,40
+LoCoMo,1,ordinary,0.55,0.3264,0.3115,0.3399,17541,40
+LoCoMo,1,ordinary,0.6,0.1791,0.1679,0.1902,17541,40
+LoCoMo,1,ordinary,0.65,0.0835,0.0773,0.0895,17541,40
+LoCoMo,1,ordinary,0.7,0.0311,0.0277,0.0343,17541,40
+LoCoMo,1,ordinary,0.75,0.0093,0.0079,0.0108,17541,40
+LoCoMo,1,ordinary,0.8,0.0027,0.0019,0.0035,17541,40
+LoCoMo,1,ordinary,0.85,0.001,0.0006,0.0015,17541,40
+LoCoMo,1,"ordinary, 10 words and more",0.5,0.5086,0.4942,0.5218,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.55,0.3376,0.3224,0.3516,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.6,0.1835,0.1716,0.1953,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.65,0.0845,0.0779,0.0907,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.7,0.0306,0.027,0.0339,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.75,0.0084,0.007,0.0098,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.8,0.0019,0.0012,0.0026,15474,40
+LoCoMo,1,"ordinary, 10 words and more",0.85,0.0005,0.0002,0.0008,15474,40

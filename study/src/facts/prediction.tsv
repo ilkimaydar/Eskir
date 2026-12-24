@@ -1,0 +1,218 @@
+property	label	type	statements_with_both_dates	declared	separators	predicted_safe	known_before
+P102	member of political party	WikibaseItem	19788			0	TempReason
+P54	member of sports team	WikibaseItem	1127282			0	TempReason
+P127	owned by	WikibaseItem	22273			0	TempReason
+P6	head of government	WikibaseItem	19603	best	P1001 P1365 P1366 P3415 P3416 P3831 P518 P580 P582	1	TempReason
+P488	chairperson	WikibaseItem	22517			0	TempReason
+P39	position held	WikibaseItem	1038889			0	TempReason
+P35	head of state	WikibaseItem	1536	best	P1001 P10663 P13883 P13884 P3831 P518 P580 P582	1	TempReason
+P108	employer	WikibaseItem	768219			0	TempReason
+P286	head coach	WikibaseItem	11958			0	TempReason
+P69	educated at	WikibaseItem	946512			0	TempReason
+P47	shares border with	WikibaseItem	903			0	
+P126	maintained by	WikibaseItem	840			0	
+P121	item operated	WikibaseItem	1074			0	
+P1075	rector	WikibaseItem	1923			0	
+P1435	heritage designation	WikibaseItem	7860			0	
+P6375	street address	Monolingualtext	1790			0	
+P511	honorific prefix	WikibaseItem	484			0	
+P14143	annual greenhouse gas emissions	Quantity	3655			0	
+P516	powered by	WikibaseItem	255			0	
+P1376	capital of	WikibaseItem	7684			0	
+P607	participated in conflict	WikibaseItem	1191			0	
+P359	Rijksmonument ID	ExternalId	1118	single	P580 P582	1	
+P5817	state of use	WikibaseItem	639	best+single	P1013 P1545 P2868 P3005 P518 P580 P582	1	
+P641	sport	WikibaseItem	770			0	
+P26	spouse	WikibaseItem	102157			0	seen by year
+P767	contributor to the creative work or subject	WikibaseItem	437			0	
+P36	capital	WikibaseItem	2277	best	P1706 P459 P518 P580 P582 P585	1	
+P1705	native label	Monolingualtext	1762			0	
+P9683	Qualis rank	WikibaseItem	250			0	
+P106	occupation	WikibaseItem	29221			0	seen by year
+P4791	commanded by	WikibaseItem	5027			0	
+P625	coordinate location	GlobeCoordinate	1716	best	P1192 P248 P3831 P518 P560 P580 P582 P585	1	
+P3896	geoshape	GeoShape	977			0	
+P6339	reports periodicity	WikibaseItem	15644			0	
+P778	Church of Sweden parish code	ExternalId	4822			0	
+P1001	applies to jurisdiction	WikibaseItem	820			0	
+P97	noble title	WikibaseItem	7686			0	
+P3984	subreddit	ExternalId	495	single	P1810 P580	1	
+P281	postal code	String	3411			0	
+P551	residence	WikibaseItem	15176			0	seen by year
+P210	party chief representative	WikibaseItem	204			0	
+P2002	X username	ExternalId	1306			0	
+P131	located in the administrative territorial entity	WikibaseItem	109527			0	seen by year
+P227	GND ID	ExternalId	1648	best	P1810 P21 P276 P2868 P4900 P518 P580 P582 P585	1	
+P279	subclass of	WikibaseItem	1497			0	
+P3215	SIRET number	ExternalId	571	single	P1001 P1810 P518 P580 P582	1	
+P236	ISSN	ExternalId	244	single	P123 P1545 P1810 P407 P437 P518 P580 P582	1	
+P1000	record held	WikibaseItem	764			0	
+P169	chief executive officer	WikibaseItem	3019			0	
+P2504	Norwegian municipality number	ExternalId	278	single	P580 P582	1	
+P1410	number of seats in assembly	Quantity	5150			0	
+P2291	charted in	WikibaseItem	337			0	
+P577	publication date	Time	4223			0	
+P4100	parliamentary group	WikibaseItem	1725			0	
+P1037	director / manager	WikibaseItem	9691			0	seen by year
+P611	religious order	WikibaseItem	817			0	
+P915	filming location	WikibaseItem	433			0	
+P41	flag image	CommonsMedia	1011			0	
+P2043	length	Quantity	509			0	
+P118	league or competition	WikibaseItem	144312			0	
+P6872	has written for	WikibaseItem	247			0	
+P18	image	CommonsMedia	543	best	P1012 P10339 P1406 P180 P1810 P2096 P21 P2701 P361 P3629 P3831 P407 P518 P5830 P585 P5961 P5980 P6072 P6254 P6375 P8798 P9302	1	
+P571	inception	Time	26568	best	P1001 P1013 P1365 P1545 P1810 P1932 P2868 P3680 P3831 P4626 P4649 P5102 P5168 P518 P8338	1	
+P291	place of publication	WikibaseItem	695			0	seen by year
+P2317	call sign	String	368			0	
+P669	located on street	WikibaseItem	314			0	
+P859	sponsor	WikibaseItem	65817			0	
+P94	coat of arms image	CommonsMedia	562			0	
+P31	instance of	WikibaseItem	35730			0	
+P2802	fleet or registration number	String	1260			0	
+P466	occupant	WikibaseItem	5406			0	
+P449	original broadcaster	WikibaseItem	2840			0	
+P176	manufacturer	WikibaseItem	4916			0	
+P3301	broadcast by	WikibaseItem	666			0	
+P1140	EHAK id	ExternalId	465	single	P580 P582	1	
+P3615	Vision of Britain unit ID	ExternalId	603	single	P2868	1	
+P190	twinned administrative body	WikibaseItem	339			0	
+P395	vehicle registration plate code	String	214			0	
+P1268	represents	WikibaseItem	588			0	
+P1476	title	Monolingualtext	2873			0	
+P1416	affiliation	WikibaseItem	8738			0	
+P38	currency	WikibaseItem	297			0	
+P150	contains the administrative territorial entity	WikibaseItem	6579			0	seen by year
+P709	Historic Environment Scotland ID	ExternalId	952	single	P131 P1545 P2868 P518 P582	1	
+P527	has part(s)	WikibaseItem	14557			0	seen by year
+P531	diplomatic mission sent	WikibaseItem	2424			0	
+P2561	name	Monolingualtext	3679			0	
+P7779	military unit	WikibaseItem	1669			0	
+P217	inventory number	String	357			0	
+P1317	floruit	Time	524			0	
+P1029	crew members	WikibaseItem	476			0	
+P410	military, police or special rank	WikibaseItem	3762			0	
+P609	terminus location	WikibaseItem	524			0	
+P140	religion or worldview	WikibaseItem	849			0	
+P17	country	WikibaseItem	128140			0	seen by year
+P836	GSS code (2011)	ExternalId	1435	best	P2868 P582	1	
+P532	port of registry	WikibaseItem	461	best	P1545 P580 P582 P585	1	
+P1448	official name	Monolingualtext	64572			0	
+P272	production company	WikibaseItem	229			0	
+P371	presenter	WikibaseItem	2413			0	
+P3919	contributed to creative work	WikibaseItem	247			0	
+P3362	operating income	Quantity	1106			0	
+P175	performer	WikibaseItem	204			0	
+P264	record label	WikibaseItem	992			0	
+P81	connecting line	WikibaseItem	517			0	
+P138	named after	WikibaseItem	3959			0	
+P734	family name	WikibaseItem	1678			0	
+P2295	net profit	Quantity	1390	single	P459 P585	1	
+P197	adjacent station	WikibaseItem	2494			0	
+P1680	subtitle	Monolingualtext	444			0	
+P937	work location	WikibaseItem	36899			0	seen by year
+P2632	place of detention	WikibaseItem	200577			0	
+P451	unmarried partner	WikibaseItem	5098			0	seen by year
+P366	has use	WikibaseItem	4511			0	
+P171	parent taxon	WikibaseItem	832			0	
+P8047	country of registry	WikibaseItem	1578			0	
+P618	source of energy	WikibaseItem	338			0	
+P1066	student of	WikibaseItem	952			0	
+P98	editor	WikibaseItem	1891			0	
+P1535	used by	WikibaseItem	429			0	
+P1110	attendance	Quantity	731			0	
+P800	notable work	WikibaseItem	715			0	
+P802	student	WikibaseItem	264			0	
+P803	professorship	WikibaseItem	212			0	
+P605	NUTS code	ExternalId	386	single	P518 P580 P582	1	
+P5324	Swedish National Archive reference code	ExternalId	266			0	
+P1114	quantity	Quantity	333			0	
+P4327	BHL bibliography ID	ExternalId	3729			0	
+P84	architect	WikibaseItem	617			0	
+P1454	legal form	WikibaseItem	1100	single	P1001 P1013 P5168 P580 P582 P749 P92	1	
+P7938	associated electoral district	WikibaseItem	2887			0	
+P1813	short name	Monolingualtext	1655			0	
+P2825	via	WikibaseItem	233			0	
+P119	place of burial	WikibaseItem	787			0	
+P6087	coach of sports team	WikibaseItem	14433			0	seen by year
+P1830	owner of	WikibaseItem	2270			0	
+P1998	UCI code of cycling team	String	1494			0	
+P361	part of	WikibaseItem	7138			0	
+P1327	professional collaborator	WikibaseItem	576			0	
+P856	official website	Url	2747	best	P1001 P123 P127 P137 P1476 P1810 P2360 P2868 P3831 P407 P4330 P518 P580 P582 P585 P921	1	
+P6720	interwiki prefix at Wikimedia	ExternalId	264			0	
+P414	stock exchange	WikibaseItem	564			0	
+P1532	country for sport	WikibaseItem	448			0	
+P242	locator map image	CommonsMedia	1067			0	
+P468	dan/kyu rank	WikibaseItem	678			0	
+P10708	settlement area code in Sweden	ExternalId	3631	single		1	
+P750	distributed by	WikibaseItem	209			0	
+P2896	publication interval	Quantity	394			0	
+P123	publisher	WikibaseItem	1457			0	
+P749	parent organization or unit	WikibaseItem	3229			0	
+P1342	number of seats	Quantity	252			0	
+P2461	ComLaw ID	ExternalId	2726			0	
+P3320	board member	WikibaseItem	1592			0	
+P5096	member of the crew of	WikibaseItem	551			0	
+P355	child organization or unit	WikibaseItem	1444			0	
+P2186	Wiki Loves Monuments ID	ExternalId	604	best		1	
+P1115	ATVK ID	ExternalId	588	single		1	
+P512	academic degree	WikibaseItem	499			0	seen by year
+P559	terminus	WikibaseItem	613			0	
+P1083	maximum capacity	Quantity	206			0	
+P798	military designation	String	442			0	
+P708	diocese	WikibaseItem	384	single	P140 P580 P582	1	
+P5769	editor-in-chief	WikibaseItem	1456			0	
+P3975	general secretary	WikibaseItem	977			0	
+P3342	significant person	WikibaseItem	1107			0	
+P598	commander of (DEPRECATED)	WikibaseItem	1533			0	
+P1441	present in work	WikibaseItem	209			0	
+P505	general manager	WikibaseItem	220			0	
+P1545	series ordinal	String	295	single	P1013 P1545 P580 P582	1	seen by year
+P161	cast member	WikibaseItem	719			0	
+P945	allegiance	WikibaseItem	689			0	
+P4711	CHGIS ID	ExternalId	467			0	
+P2670	has part(s) of the class	WikibaseItem	336			0	
+P2046	area	Quantity	235	best	P459 P518 P580 P582 P585	1	
+P6509	total goals in career	Quantity	3334			0	
+P276	location	WikibaseItem	9753			0	
+P710	participant	WikibaseItem	3011			0	
+P92	main regulatory text	WikibaseItem	516			0	
+P585	point in time	Time	1576	single	P1013 P1480 P1545 P1932 P3831 P459 P5102 P518 P7452 P805	1	
+P426	aircraft registration	String	374			0	
+P4131	annual energy output	Quantity	1757			0	
+P608	exhibition history	WikibaseItem	3498			0	
+P2139	total revenue	Quantity	1247	single	P585	1	
+P166	award received	WikibaseItem	6200			0	seen by year
+P5052	supervisory board member	WikibaseItem	313			0	
+P3872	patronage	Quantity	3594	single	P1264 P137 P2348 P459 P518 P580 P582 P585	1	seen by year
+P115	home venue	WikibaseItem	1130			0	
+P12363	clerked for	WikibaseItem	1017			0	
+P2661	target interest rate	Quantity	213			0	
+P634	team captain	WikibaseItem	201			0	
+P793	significant event	WikibaseItem	20688			0	seen by year
+P2868	subject has role	WikibaseItem	711			0	
+P2283	uses	WikibaseItem	269			0	
+P137	operator	WikibaseItem	16273			0	
+P1116	ELSTAT geographical code	ExternalId	332	single		1	
+P159	headquarters location	WikibaseItem	4129			0	
+P879	pennant number	String	305			0	
+P195	collection	WikibaseItem	22767			0	
+P5514	accredited by	WikibaseItem	4694			0	
+P463	member of	WikibaseItem	27915			0	seen by year
+P1875	represented by	WikibaseItem	458			0	
+P1618	sport number	String	1457			0	seen by year
+P3300	musical conductor	WikibaseItem	490			0	
+P742	pseudonym	String	464			0	
+P725	voice actor	WikibaseItem	321			0	
+P8413	academic appointment	WikibaseItem	903			0	
+P14	traffic sign	CommonsMedia	366			0	
+P797	authority	WikibaseItem	291			0	
+P27	country of citizenship	WikibaseItem	24348			0	seen by year
+P154	logo image	CommonsMedia	3743	best	P17 P1810 P407 P5168 P518 P580 P582 P8798	1	
+P1308	position holder	WikibaseItem	28531			0	
+P1352	ranking	Quantity	5030			0	
+P296	station code	String	380			0	
+P2348	time period	WikibaseItem	2688			0	
+P1050	medical condition	WikibaseItem	289			0	
+P241	military branch	WikibaseItem	7600			0	
+P1344	participant in	WikibaseItem	2296			0	
