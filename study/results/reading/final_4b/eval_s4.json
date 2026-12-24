@@ -1,0 +1,127 @@
+{
+ "model": "qwen3-4b",
+ "questions": {
+  "now": 30,
+  "past": 30
+ },
+ "stamp before the answers": true,
+ "answers at the token limit": 0,
+ "router": {
+  "present read as past": [
+   0,
+   30,
+   0.0,
+   0.11351339476145204
+  ],
+  "past read as present": [
+   30,
+   30,
+   0.886486605238548,
+   1.0
+  ],
+  "verdict": "does not"
+ },
+ "waiting": {
+  "points": -4.23076923076923,
+  "interval": [
+   -11.227661227661228,
+   0.0
+  ],
+  "questions whose list differs from closing at once": 0,
+  "verdict": "worth nothing"
+ },
+ "moment": {
+  "questions whose list differs": 0,
+  "points": 0.0,
+  "interval": [
+   0.0,
+   0.0
+  ],
+  "verdict": "no difference"
+ },
+ "waiting, told": {
+  "points": 5.213675213675214,
+  "interval": [
+   0.0,
+   10.786914235190096
+  ]
+ },
+ "test": {
+  "arrive, ended": [
+   228,
+   228
+  ],
+  "arrive, went on": [
+   2,
+   2
+  ],
+  "ask, ended": [
+   228,
+   228
+  ],
+  "ask, went on": [
+   2,
+   2
+  ]
+ },
+ "error of the prediction, losses from dialogues": {
+  "own losses": 16.16,
+  "losses on dialogues": 7.3,
+  "nothing changes": 20.93,
+  "cells": 18
+ },
+ "cells": {
+  "A, now": {
+   "measured": 6.666666666666667,
+   "predicted": 15.32
+  },
+  "A, past": {
+   "measured": -43.333333333333336,
+   "predicted": -34.78
+  },
+  "E, now": {
+   "measured": 6.666666666666667,
+   "predicted": 12.256
+  },
+  "E, past": {
+   "measured": -33.33333333333333,
+   "predicted": -26.66466666666667
+  },
+  "B, now": {
+   "measured": 6.666666666666667,
+   "predicted": 15.32
+  },
+  "B, past": {
+   "measured": -43.333333333333336,
+   "predicted": -34.78
+  },
+  "F, now": {
+   "measured": 6.666666666666667,
+   "predicted": 12.256
+  },
+  "F, past": {
+   "measured": -33.33333333333333,
+   "predicted": -26.66466666666667
+  },
+  "C, now": {
+   "measured": 6.666666666666667,
+   "predicted": 15.32
+  },
+  "C, past": {
+   "measured": -43.333333333333336,
+   "predicted": -34.78
+  },
+  "D, now": {
+   "measured": 6.666666666666667,
+   "predicted": 15.32
+  },
+  "D, past": {
+   "measured": -43.333333333333336,
+   "predicted": -34.78
+  }
+ },
+ "right with all notes": {
+  "now": 86.66666666666667,
+  "past": 43.333333333333336
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "real": true,
+ "made": "2026-12-24T14:36:26Z",
+ "how": "Numbers of RQ5 and RQ6 for the text, from the unpacked output folders of the runs, by the functions of eval_cpu.py. Runs no model.\nUsage: python3 -B numbers_main.py EVAL.json OUT.json real|standin FOLDER [FOLDER ...]     EVAL.json is the report of eval_cpu.py on the same folders\nKeys (points or percent; an interval stands in lo, hi):\n  main.<set>.<model>.<design>.pred        gain over showing all notes per question about a changed pair at 17/78 = 21.8 percent of past questions, predicted with the losses of the set's own calibration questions\n  main.<set>.<model>.<design>.predother   the same, losses from other sets;   .meas  measured, 95 percent interval over cases or persons (2,000 resamples);   .p1 .p2 .p3 .p4  the four rates, percent\n  main.<set>.<model>.all.<kind>           accuracy with all notes, percent;   main.<set>.<model>.n.<kind>  number of questions behind the measured columns\n  loss.<set>.<model>.<b|c1|c|c0>          losses of the calibration questions, points\n  h2.<own|other>.<error|nothing|ratio|losses|covariance|otherchanges|holds>     h3.<choice or design>.<all|low>  mean regret over 21 mixes, over the 7 up to 30 percent     h4.<set>.<model>.<waiting|seeing|waitingtold|seeingtold>     h5.<design>.<model>.<from>.<to>.<loss|allowed|n>\nset: real, validmem, memora, lme; model: q17, q4b; design: close, closesafe and marksafe (real histories only), mark, ask, askroute, marktold and asktold (the memory is told whether the question looks back), labels; kind: now (present), past, other\nA file made with standin has \"real\": false and 99.9 wherever a run is missing: for testing the build only, never for print.",
+ "eval_report_sha256": "e09cc038bbeeefe65eda99a9a54dc2f258bafe7bd2aa8b9e48fce8eac84b19c7",
+ "eval_program_sha256": "667612536e89e68e8362ad178dd9191484a8cabdfccd0256c4698b7b7eb450f6",
+ "sources": {
+  "S4/out": "503dcd76306d8832c32a90bc864e29c59eea5d5d589878022e17a6166d9405a8"
+ },
+ "numbers": {
+  "h2.other.covariance": {
+   "value": 0.24074074
+  },
+  "h2.other.error": {
+   "value": 7.77855555
+  },
+  "h2.other.holds": {
+   "value": true
+  },
+  "h2.other.losses": {
+   "value": 7.98225926
+  },
+  "h2.other.nothing": {
+   "value": 23.33333333
+  },
+  "h2.other.otherchanges": {
+   "value": 0.0
+  },
+  "h2.other.ratio": {
+   "value": 0.33336667
+  },
+  "h2.own.covariance": {
+   "value": 0.24074074
+  },
+  "h2.own.error": {
+   "value": 17.91666667
+  },
+  "h2.own.holds": {
+   "value": false
+  },
+  "h2.own.losses": {
+   "value": 17.71296297
+  },
+  "h2.own.nothing": {
+   "value": 23.33333333
+  },
+  "h2.own.otherchanges": {
+   "value": 0.0
+  },
+  "h2.own.ratio": {
+   "value": 0.76785714
+  },
+  "h3.ask.all": {
+   "value": 19.03174603
+  },
+  "h3.ask.low": {
+   "value": 2.92857143
+  },
+  "h3.askroute.all": {
+   "value": 19.03174603
+  },
+  "h3.askroute.low": {
+   "value": 2.92857143
+  },
+  "h3.chosen.all": {
+   "value": 0.6984127
+  },
+  "h3.chosen.low": {
+   "value": 2.0952381
+  },
+  "h3.chosenother.all": {
+   "value": 0.83333333
+  },
+  "h3.chosenother.low": {
+   "value": 2.5
+  },
+  "h3.close.all": {
+   "value": 19.03174603
+  },
+  "h3.close.low": {
+   "value": 2.92857143
+  },
+  "h3.closesafe.all": {
+   "value": 14.03174603
+  },
+  "h3.closesafe.low": {
+   "value": 1.42857143
+  },
+  "h3.mark.all": {
+   "value": 19.03174603
+  },
+  "h3.mark.low": {
+   "value": 2.92857143
+  },
+  "h3.marksafe.all": {
+   "value": 14.03174603
+  },
+  "h3.marksafe.low": {
+   "value": 1.42857143
+  },
+  "h3.show.all": {
+   "value": 0.6984127
+  },
+  "h3.show.low": {
+   "value": 2.0952381
+  },
+  "h4.real.q4b.seeing": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "h4.real.q4b.seeingtold": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "h4.real.q4b.waiting": {
+   "value": -4.23076923,
+   "lo": -11.22766123,
+   "hi": 0.0
+  },
+  "h4.real.q4b.waitingtold": {
+   "value": 5.21367521,
+   "lo": 0.0,
+   "hi": 10.78691424
+  },
+  "loss.real.q4b.b": {
+   "value": 0.0
+  },
+  "loss.real.q4b.c": {
+   "value": 75.0
+  },
+  "loss.real.q4b.c0": {
+   "value": 0.0
+  },
+  "loss.real.q4b.c1": {
+   "value": 100.0
+  },
+  "main.past_share": {
+   "value": 21.79487179
+  },
+  "main.real.q4b.all.now": {
+   "value": 86.66666667
+  },
+  "main.real.q4b.all.past": {
+   "value": 43.33333333
+  },
+  "main.real.q4b.ask.meas": {
+   "value": -4.23076923,
+   "lo": -11.22766123,
+   "hi": 4.69129457
+  },
+  "main.real.q4b.ask.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.ask.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.ask.p3": {
+   "value": 100.0
+  },
+  "main.real.q4b.ask.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.ask.pred": {
+   "value": -16.34615385
+  },
+  "main.real.q4b.ask.predother": {
+   "value": 4.40076923
+  },
+  "main.real.q4b.askroute.meas": {
+   "value": -4.23076923,
+   "lo": -11.22766123,
+   "hi": 4.69129457
+  },
+  "main.real.q4b.askroute.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.askroute.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.askroute.p3": {
+   "value": 100.0
+  },
+  "main.real.q4b.askroute.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.askroute.pred": {
+   "value": -16.34615385
+  },
+  "main.real.q4b.askroute.predother": {
+   "value": 4.40076923
+  },
+  "main.real.q4b.asktold.meas": {
+   "value": 5.21367521,
+   "lo": 0.0,
+   "hi": 13.80090498
+  },
+  "main.real.q4b.asktold.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.asktold.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.asktold.p3": {
+   "value": 0.0
+  },
+  "main.real.q4b.asktold.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.asktold.pred": {
+   "value": 0.0
+  },
+  "main.real.q4b.asktold.predother": {
+   "value": 11.98102564
+  },
+  "main.real.q4b.close.meas": {
+   "value": -4.23076923,
+   "lo": -11.22766123,
+   "hi": 4.69129457
+  },
+  "main.real.q4b.close.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.close.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.close.p3": {
+   "value": 100.0
+  },
+  "main.real.q4b.close.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.close.pred": {
+   "value": -16.34615385
+  },
+  "main.real.q4b.close.predother": {
+   "value": 4.40076923
+  },
+  "main.real.q4b.closesafe.meas": {
+   "value": -2.05128205,
+   "lo": -8.97435897,
+   "hi": 6.90842491
+  },
+  "main.real.q4b.closesafe.p1": {
+   "value": 80.0
+  },
+  "main.real.q4b.closesafe.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.closesafe.p3": {
+   "value": 76.66666667
+  },
+  "main.real.q4b.closesafe.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.closesafe.pred": {
+   "value": -12.53205128
+  },
+  "main.real.q4b.closesafe.predother": {
+   "value": 3.7732906
+  },
+  "main.real.q4b.labels.meas": {
+   "value": 5.21367521,
+   "lo": 0.0,
+   "hi": 13.80090498
+  },
+  "main.real.q4b.labels.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.labels.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.labels.p3": {
+   "value": 0.0
+  },
+  "main.real.q4b.labels.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.labels.pred": {
+   "value": 0.0
+  },
+  "main.real.q4b.labels.predother": {
+   "value": 11.98102564
+  },
+  "main.real.q4b.mark.meas": {
+   "value": -4.23076923,
+   "lo": -11.22766123,
+   "hi": 4.69129457
+  },
+  "main.real.q4b.mark.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.mark.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.mark.p3": {
+   "value": 100.0
+  },
+  "main.real.q4b.mark.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.mark.pred": {
+   "value": -16.34615385
+  },
+  "main.real.q4b.mark.predother": {
+   "value": 4.40076923
+  },
+  "main.real.q4b.marksafe.meas": {
+   "value": -2.05128205,
+   "lo": -8.97435897,
+   "hi": 6.90842491
+  },
+  "main.real.q4b.marksafe.p1": {
+   "value": 80.0
+  },
+  "main.real.q4b.marksafe.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.marksafe.p3": {
+   "value": 76.66666667
+  },
+  "main.real.q4b.marksafe.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.marksafe.pred": {
+   "value": -12.53205128
+  },
+  "main.real.q4b.marksafe.predother": {
+   "value": 3.7732906
+  },
+  "main.real.q4b.marktold.meas": {
+   "value": 5.21367521,
+   "lo": 0.0,
+   "hi": 13.80090498
+  },
+  "main.real.q4b.marktold.p1": {
+   "value": 100.0
+  },
+  "main.real.q4b.marktold.p2": {
+   "value": 0.0
+  },
+  "main.real.q4b.marktold.p3": {
+   "value": 0.0
+  },
+  "main.real.q4b.marktold.p4": {
+   "value": 0.0
+  },
+  "main.real.q4b.marktold.pred": {
+   "value": 0.0
+  },
+  "main.real.q4b.marktold.predother": {
+   "value": 11.98102564
+  },
+  "main.real.q4b.n.now": {
+   "value": 30.0
+  },
+  "main.real.q4b.n.past": {
+   "value": 30.0
+  }
+ }
+}

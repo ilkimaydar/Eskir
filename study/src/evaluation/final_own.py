@@ -74,13 +74,15 @@ def extra(folders, RUN):
             for q, t, x in v:
                 if t == "router" and q in half:
                     k = {"present": "now"}.get(q.split("|")[0], q.split("|")[0]); rt[k][0] += x > 0; rt[k][1] += 1
+            X["answers"] += sum(t == "read" for _, t, _ in v); X["exchanged dates"] = {k: v[0] if isinstance(v, list) else v for k, v in r["losses on half A"]["twins, dates of the last two facts exchanged"].items()}
+            if not os.path.isfile(os.path.join(HERE, "..", "..", "results", "losses", "losses_" + r["lm"]["model"] + ".json")):
+                continue                                                  # no final losses for this model
             half_a, used, final = r["losses on half A"], r["stamp"]["losses on dialogues"], json.load(open(os.path.join(HERE, "..", "..", "results", "losses", "losses_" + r["lm"]["model"] + ".json"), encoding="utf-8"))["losses"]
             final = {"b": final["b"]["mean, equal weights"]["value"], "c": final["c"]["LongMemEval, past"]["value"]}
             X["questions behind the own losses of the histories"] = {"now": half_a["b"]["n"], "past": half_a["c"]["n"]}; X["losses used for the histories"], X["final losses"] = used, final
             T = RUN[next(k for k in RUN if N.short(k[0]) == "real")][0]
             share = lambda k, z: max(sum(t["effect"][d] == z for t in T.values() if t["kind"] == k) / sum(t["kind"] == k for t in T.values()) for d in E.plans(T)[1:])      # noqa: E731
             X["largest shift of a cell with the final losses"] = 100 * max(share("now", "f") * abs(used["b"] - final["b"]), share("past", "h") * abs(used["c"] - final["c"]))
-            X["answers"] += sum(t == "read" for _, t, _ in v); X["exchanged dates"] = {k: v[0] if isinstance(v, list) else v for k, v in r["losses on half A"]["twins, dates of the last two facts exchanged"].items()}
         else:
             C = json.load(open(f + "/cases.json", encoding="utf-8"))["cases"]; X["answers"] += len(a)
             for w in ("arrive", "ask"):

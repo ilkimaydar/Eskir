@@ -136,20 +136,24 @@ MIX, STEPS = 17 / 78, [i / 20 for i in range(21)]                      # share o
 TURN = {"now": 0, "past": 1, "other": 2}
 
 
-def own_questions():
-    """every question that our own model has read: set -> list of (id, kind, person or case, behind the own losses, {design: (right, state)}), and the losses that were used"""
-    Q, L = {}, {}
-    r = js("reading", "MEM-S1", "result.json")
+def histories(run):
+    """one run on the real histories: its questions in the form of own_questions, and the losses that were used"""
+    r = js("reading", run, "result.json")
     by = {}
-    with open(os.path.join(RES, "reading", "MEM-S1", "rows.tsv"), encoding="utf-8") as f:
+    with open(os.path.join(RES, "reading", run, "rows.tsv"), encoding="utf-8") as f:
         for x in csv.DictReader(f, delimiter="\t"):
             if x["half"] == "B":
                 d = {"all notes": "show", "every older note closed by rule": "old notes gone", "by rule, for present questions only": "labels", "strict list by rule": "strict"}.get(x["design"], x["design"][0])
                 by.setdefault(x["id"], (x["id"], "now" if x["kind"] == "present" else x["kind"], x["id"].split("|")[1], False, {}))[4][d] = (x["grade"] in ("right", "both"), x["effect"])
-    Q["real"] = list(by.values())
     base = r["losses on half A"]["b"]["right with all notes"]
     o, w = r["stamp"]["losses on dialogues"], r["stamp"]["losses of half A"]
-    L["real"] = {"other": (o["b"], o["c"], base, 0.0), "own": (w["b"], w["c"], base, 0.0)}
+    return list(by.values()), {"other": (o["b"], o["c"], base, 0.0), "own": (w["b"], w["c"], base, 0.0)}
+
+
+def own_questions():
+    """every question that our own model has read: set -> list of (id, kind, person or case, behind the own losses, {design: (right, state)}), and the losses that were used"""
+    Q, L = {}, {}
+    Q["real"], L["real"] = histories("MEM-S1")
     for name, runs in (("vm", ("MEM-S2",)), ("me", ("MEM-S3a", "MEM-S3b"))):
         Q[name], own = [], []
         for run in runs:
@@ -226,6 +230,25 @@ def own_designs(rng, draws):
         B.append(100 * (mixed(told, v, "A", MIX, w) - max(0.0, mixed(change, v, "A", MIX, w))))
     for e, x in zip(("lo", "hi"), np.percentile(B, [2.5, 97.5])):
         add(f"h4.real.q17.waitingtold.{e}", x, f"end of its 95 percent interval ({e})", 0.6)
+    v, loss = histories("MEM-S4")                                        # the larger model on some questions of the same histories
+    for k, m in (("now", sum(q[1] == "now" for q in v)), ("past", sum(q[1] == "past" for q in v)), ("n", len(v))):
+        add(f"s4.{k}", m, f"questions that the larger model has read ({k})")
+
+    def larger(w=None):
+        """closing at once; marking and routing, and closing with a router without errors, each against the better of closing and showing all notes"""
+        x = mixed(change, v, "A", MIX, w)
+        return x, mixed(change, v, "B", MIX, w) - max(0.0, x), mixed(told, v, "A", MIX, w) - max(0.0, x)
+    who = sorted({q[2] for q in v})
+    B = [larger(collections.Counter(who[i] for i in rng.integers(0, len(who), len(who)))) for _ in range(draws)]
+    for key, x, ends in zip(("main.real4b.q4b.close.meas", "s4.waiting", "s4.told"), larger(), 100 * np.percentile(B, [2.5, 97.5], axis=0).T):
+        add(key, 100 * x, "larger model: " + {"m": "closing at once", "w": "value of waiting", "t": "the same with a router without errors"}[key.removeprefix("s4.")[0]] + ", points")
+        for e, y in zip(("lo", "hi"), ends):
+            add(f"{key}.{e}", y, f"end of its 95 percent interval ({e})", 0.9)
+    for d, name in (("B", "mark"), ("C", "ask"), ("D", "askroute")):
+        add(f"main.real4b.q4b.{name}.meas", 100 * mixed(change, v, d, MIX), "larger model: the same list as closing at once, points")
+    cells = [(change(v, d, k), foretold(v, d, k, loss["other"])) for d in "AEBFCD" for k in ("now", "past")]
+    add("s4.error", 100 * np.mean([abs(x - y) for x, y in cells]), f"larger model: mean error of the cost model over {len(cells)} cells")
+    add("s4.nothing", 100 * np.mean([abs(x) for x, _ in cells]), "larger model: the same for constant accuracy")
     for which, P in (("other", Q), ("own", rest)):
         err, none = [], []
         for s, v in P.items():

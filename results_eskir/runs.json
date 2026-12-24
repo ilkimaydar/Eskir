@@ -71,6 +71,12 @@
    "minutes": 27.0
   },
   {
+   "name": "MEM-S4",
+   "what": "real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 run_facts.py qwen3-4b 8 53 1/4 24,16,0 120,120",
+   "minutes": 46.1
+  },
+  {
    "name": "MEM-S2",
    "what": "ValidMem: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",

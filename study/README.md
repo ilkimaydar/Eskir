@@ -14,7 +14,7 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `src/losses/` | what an outdated and what a missing note cost a small model: `measure_losses.py`, with the modules as they were at that time; `threshold_own.py` (the threshold that follows) |
 | `src/facts/` | counts on Wikidata, TempReason, software versions and dialogues |
 | `src/published/` | the cost model on answers that others published (StaleBench, MemFSM on ValidMem, Fortunate Recall, Izgorodin and Timoshina) |
-| `src/evaluation/` | predicted against measured changes, regret, limits, from the stored answers: `final_own.py` runs `eval_cpu.py` and `numbers_main.py` without rounding in between; `own_dots.py` gives every single cell; `intervals.py`, `revision.py`, `regret.py`, `threshold_published.py` and `need_once.py` give the intervals and the further counts that the text prints; `score_by_hand.py` compares the value match with a reading by hand |
+| `src/evaluation/` | predicted against measured changes, regret, limits, from the stored answers: `final_own.py` runs `eval_cpu.py` and `numbers_main.py` without rounding in between; `own_dots.py` gives every single cell; `eval_s4.py` judges the run with the larger model by the rules that its plan fixed beforehand; `intervals.py`, `revision.py`, `regret.py`, `threshold_published.py` and `need_once.py` give the intervals and the further counts that the text prints; `score_by_hand.py` compares the value match with a reading by hand |
 | `src/theory/` | a program that tests every statement of the supplement on random small cases in exact fractions |
 | `src/tables/recount.py` | counts the main numbers again from the stored rows, with code of its own |
 | `src/fetch_public.py` | fetches the published answers with their checksums |
@@ -69,11 +69,12 @@ Machine of all runs: Google Colab, high-memory runtime without a graphics proces
 | MEM-01s | losses of Qwen3-1.7B, the rest | `the same` | 70.0 | alone | `results/losses` |
 | MEM-01t | losses of Qwen3-1.7B, cut answers read again | `the same` | 20.3 | alone | `results/losses` |
 | MEM-S1 | real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_facts.py qwen3-1.7b 8 26 1/4` | 27.0 | alone | `results/reading/MEM-S1` |
+| MEM-S4 | real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_facts.py qwen3-4b 8 53 1/4 24,16,0 120,120` | 46.1 | alone | `results/reading/MEM-S4` |
 | MEM-S2 | ValidMem: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 17.9 | beside other jobs | `results/reading/MEM-S2` |
 | MEM-S3a | Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 1/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 19.2 | alone | `results/reading/MEM-S3a` |
 | MEM-S3b | Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 18.9 | alone | `results/reading/MEM-S3b` |
 
-Together about 14.0 hours. The runs with our own reading model that are in this archive: MEM-S1 (real histories), MEM-S2 (ValidMem), MEM-S3a (Memora), MEM-S3b (Memora). The programs in `src/published/`, `src/evaluation/`, `src/theory/` and `src/tables/` need seconds to a few minutes each on two processors.
+Together about 14.8 hours. The runs with our own reading model that are in this archive: MEM-S1 (real histories), MEM-S4 (real histories), MEM-S2 (ValidMem), MEM-S3a (Memora), MEM-S3b (Memora). The programs in `src/published/`, `src/evaluation/`, `src/theory/` and `src/tables/` need seconds to a few minutes each on two processors.
 
 ## Data
 All data are public. Addresses, versions, sizes, SHA-256, licences and what may be passed on stand in `DATA_SOURCES.md` and `data_files.csv`. The programs fetch what they need from the official address and stop if a checksum differs. Wikidata is read live through its public query services, so counts made later differ a little from ours of December 2026; our counts per subject are stored.
@@ -91,6 +92,7 @@ python3 src/published/published_validmem.py public/memfsm out/pub3
 python3 src/losses/threshold_own.py qwen3-1.7b out/threshold.json                                       # threshold of the small model
 python3 src/evaluation/score_by_hand.py results/reading/by_hand/ValidMem                                # value match against a reading by hand
 R=results/reading; python3 src/evaluation/final_own.py out/final - real $R/MEM-S1 $R/MEM-S2 $R/MEM-S3a $R/MEM-S3b      # our own designs, error rates, choice and regret
+python3 src/evaluation/final_own.py out/final_4b - real $R/MEM-S4; python3 src/evaluation/eval_s4.py out/final_4b/eval_s4.json $R/MEM-S4      # the larger model on 60 questions of the real histories
 for f in intervals revision; do python3 src/evaluation/$f.py public/stalebench out/paper; done      # intervals and further counts, as in results/paper
 for f in regret threshold_published; do python3 src/evaluation/$f.py public/merge-accountability out/paper; done; python3 src/evaluation/need_once.py out/paper
 python3 src/tables/recount.py --public public                # main numbers, PASS or FAIL

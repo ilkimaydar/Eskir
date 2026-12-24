@@ -31,7 +31,8 @@
   ],
   "rules_after": [
    4,
-   9
+   6,
+   11
   ],
   "groups": [
    {
@@ -44,6 +45,7 @@
   ],
   "rename": {
    "real": "**Real histories**, all notes shown",
+   "real4b": "**Same, larger model**, all notes shown",
    "vm": "**ValidMem**, all notes shown",
    "me": "**Memora**, all notes shown"
   }

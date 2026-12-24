@@ -1,6 +1,6 @@
 {
- "hours": 14.0,
- "minutes": 842.3,
+ "hours": 14.8,
+ "minutes": 888.4,
  "processor": "AMD EPYC 7B12",
  "threads": 8,
  "memory_GB": 51,
@@ -17,6 +17,7 @@
   "MEM-01s_constants_1.7b",
   "MEM-01t_cut_1.7b",
   "MEM-S1_histories_17b",
+  "MEM-S4_histories_4b",
   "MEM-S2_validmem_17b",
   "MEM-S3a_memora_17b",
   "MEM-S3b_memora_17b"

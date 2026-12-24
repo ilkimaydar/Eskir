@@ -1,12 +1,13 @@
 file	sha256 of the file as it was used	difference
 DATA_SOURCES.md	8c23a710b9e7310fcadbb0d69292297014a5417dd9b40dcb6b3f5b16895382b1	words replaced in comments and texts, the program is the same
-README.md	7d3070ffa2c2003f97f35a97079c59fe726b6870d5b77044a8b18f894974e831	front page of the experiments, written for the public repository
+README.md	403756959cde776d9cf6067b339b6fb4e17c228de61feb164e578d4bc33c205c	front page of the experiments, written for the public repository
 plans/PLAN_KINDS_ADDENDUM_1.md	649205848a6ddcd8290297ff79639793f04e9d033faa01da53cbcdfd0c93c769	words replaced in comments and texts, the program is the same
 plans/PLAN_KINDS_ADDENDUM_10.md	5bd82173dddfc8ea641eb967bb2878ebe51120628888a263af33b8400c955cde	words replaced in comments and texts, the program is the same
 plans/PLAN_MEM18.md	4318d1a403232a8593b686f50ba2efbdc34746cd4e080730a53000a3042a00d5	words replaced in comments and texts, the program is the same
+plans/PLAN_MEM_S4.md	db197ada651af7d0acd14da45bdc0776b650c1a2ec0c012004597b5c08609a63	words replaced in comments and texts, the program is the same
 plans/PLAN_SEALED.md	e44ba101ed54f387b541cfcb490c38c62078ec4d0cdd193461731837b8946334	words replaced in comments and texts, the program is the same
 plans/PLAN_SEALED_AMENDMENT_2.md	4d978f5ccd47233a8f7dcb3020c60dfcb1bf5cf17c72bb9ad45e20d4bddc2770	words replaced in comments and texts, the program is the same
-src/evaluation/final_own.py	8e2f2668c6eaac4acbc2d7cfe3abab1764094ad56230f2a4939e7f126f4a716d	words replaced in comments and texts, the program is the same
+src/evaluation/final_own.py	fd7b55aa7bd428b88e1e13ac28dd78dfdf5bcf4ddc3421468f109c930be90a0f	words replaced in comments and texts, the program is the same
 src/fetch_public.py	0b125cca9bd4e94aa1fd5523bed3529754446648547c9628d0b15a2326ca6cb2	words replaced in comments and texts, the program is the same
 src/losses/measure_losses.py	70d6b349f38903b12e7be14b595e23723b3fae44ee3e178bb4bae03285fdb276	words replaced in comments and texts, the program is the same
 src/losses/memeval/embed.py	930d09918c96a56c3514f441df608cccd1ed920512d930e0ff9b7b04993525f4	words replaced in comments and texts, the program is the same
@@ -21,5 +22,5 @@ src/published_rules/memeval/prompts/SOURCES.md	a4d01df6f752bfa223788bf0424ce6415
 src/reading/PLAN_SEALED.md	e44ba101ed54f387b541cfcb490c38c62078ec4d0cdd193461731837b8946334	words replaced in comments and texts, the program is the same
 src/reading/memeval/embed.py	930d09918c96a56c3514f441df608cccd1ed920512d930e0ff9b7b04993525f4	words replaced in comments and texts, the program is the same
 src/reading/memeval/prompts/SOURCES.md	a4d01df6f752bfa223788bf0424ce64151dcbb98488f431eae5fab9f4c6e5566	words replaced in comments and texts, the program is the same
-src/tables/recount.py	bebe2c8fd875fc9f5475aa7d2a25f1f0dc37089fa5762edbfdb710f32c23b18d	words replaced in comments and texts, the program is the same
+src/tables/recount.py	5f4bda334deb2f23b567ef88cfe1c6962f8ed443b0f49d93676e06b99557a9e1	words replaced in comments and texts, the program is the same
 tests/test_known_result.py	53af7a8a9ad883e1a99b92f79fa3efcd9a881d1361e83f0854cf2409ea99b313	words replaced in comments and texts, the program is the same

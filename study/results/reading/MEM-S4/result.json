@@ -1,0 +1,492 @@
+{
+ "name": "MEM-24_real_histories",
+ "lm": {
+  "model": "qwen3-4b",
+  "bits": 8,
+  "file": "Qwen/Qwen3-4B-GGUF@bc640142c6",
+  "settings": {
+   "engine": "llama.cpp",
+   "dtype": "Q8_0",
+   "4bit": false
+  },
+  "speed": {
+   "read_tokens_per_s": 18.0,
+   "written_tokens_per_s": 8000000000.0
+  },
+  "llama": "0.3.38 CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+  "minutes": 43.5,
+  "answers at the token limit": [],
+  "calls": 660,
+  "cached": 25,
+  "tok_in": 127026,
+  "tok_out": 2442,
+  "seconds": 2539.0,
+  "cut": 0
+ },
+ "losses on half A": {
+  "b": {
+   "n": 6,
+   "right with all notes": 1.0,
+   "right after closing": 0.8333,
+   "loss": [
+    -0.1667,
+    -0.5,
+    0.0
+   ],
+   "names a wrong value, all notes": 0.0
+  },
+  "c": {
+   "n": 4,
+   "right with all notes": 0.75,
+   "right after closing": 0.0,
+   "loss": [
+    0.75,
+    0.25,
+    1.0
+   ],
+   "names a wrong value, all notes": 0.0
+  },
+  "twins, dates of the last two facts exchanged": {
+   "n": 0,
+   "right on the original": null,
+   "right on the twin": null,
+   "right on both": null,
+   "same answer on both": null,
+   "pair test marks the note with the older date, original": null,
+   "twin": null
+  }
+ },
+ "stamp": {
+  "made": "2026-12-24T14:04:19Z",
+  "model": "qwen3-4b",
+  "bits": 8,
+  "part": [
+   1,
+   4
+  ],
+  "questions": [
+   "present|Q2871|P6|2013-11",
+   "present|Q4587473|P127|2022-06",
+   "present|Q783625|P488|2013-06",
+   "present|Q391275|P39|2008-07",
+   "present|Q2827624|P102|1985-07",
+   "present|Q9085|P6|2005-11",
+   "present|Q22951281|P127|1990-12",
+   "present|Q1204933|P488|1929-08",
+   "present|Q3275786|P39|2016-04",
+   "present|Q715893|P102|1999-06",
+   "present|Q512540|P6|2002-07",
+   "present|Q1810165|P127|2012-08",
+   "present|Q7172|P488|1967-07",
+   "present|Q1082481|P39|2005-01",
+   "present|Q3723951|P102|1998-07",
+   "present|Q505151|P6|2014-04",
+   "present|Q800751|P127|1939-11",
+   "present|Q18199188|P488|1985-12",
+   "present|Q2516950|P39|1991-12",
+   "present|Q2526083|P102|2015-04",
+   "present|Q3530435|P6|2002-12",
+   "present|Q573094|P127|1920-08",
+   "present|Q15646111|P488|1962-02",
+   "present|Q450463|P39|1919-12",
+   "present|Q271966|P102|2006-08",
+   "present|Q193826|P6|1905-02",
+   "present|Q113262|P127|1879-02",
+   "present|Q13192452|P488|1992-10",
+   "present|Q4799743|P39|1953-05",
+   "present|Q7900720|P102|2009-04",
+   "past|Q2415|P6|2011-07",
+   "past|Q3062264|P127|1990-05",
+   "past|Q3399079|P488|1990-04",
+   "past|Q5600206|P39|1972-10",
+   "past|Q16914041|P102|1994-12",
+   "past|Q215|P6|2022-03",
+   "past|Q11705283|P127|1970-09",
+   "past|Q145106|P488|1984-06",
+   "past|Q3101917|P39|1886-01",
+   "past|Q722610|P102|1958-06",
+   "past|Q5057113|P6|2018-11",
+   "past|Q6718072|P127|1992-06",
+   "past|Q466748|P488|2008-04",
+   "past|Q233984|P39|2018-02",
+   "past|Q5056185|P102|1918-04",
+   "past|Q2014359|P6|1999-01",
+   "past|Q17322369|P127|1856-01",
+   "past|Q311841|P488|2001-10",
+   "past|Q24574394|P39|1970-01",
+   "past|Q583533|P102|2013-05",
+   "past|Q5055124|P6|2020-05",
+   "past|Q8030760|P127|1900-08",
+   "past|Q157062|P488|2017-12",
+   "past|Q11336634|P286|2020-09",
+   "past|Q256974|P108|1982-12",
+   "past|Q1782823|P39|1889-06",
+   "past|Q3511760|P102|1989-06",
+   "past|Q27063030|P69|1972-08",
+   "past|Q3357018|P54|1957-10",
+   "past|Q5056967|P6|2018-05"
+  ],
+  "rates": {
+   "A close at once": {
+    "p1": 1.0,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "E close safe kinds": {
+    "p1": 0.8,
+    "p2": 0.0,
+    "p3": 0.7667
+   },
+   "B mark and route": {
+    "p1": 1.0,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "F mark safe kinds and route": {
+    "p1": 0.8,
+    "p2": 0.0,
+    "p3": 0.7667
+   },
+   "C test when asked": {
+    "p1": 1.0,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "D test and route": {
+    "p1": 1.0,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "every older note closed by rule": {
+    "p1": 1.0,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "by rule, for present questions only": {
+    "p1": 1.0,
+    "p2": 0.0,
+    "p3": 0.0
+   },
+   "strict list by rule": {
+    "p1": 0.8,
+    "p2": 0.0,
+    "p3": 0.7667
+   }
+  },
+  "router": {
+   "present read as past": 0.0,
+   "past read as present": 1.0
+  },
+  "pairs marked": {
+   "arrive": {
+    "ended": {
+     "pairs": 228,
+     "marked": 1.0
+    },
+    "went on": {
+     "pairs": 2,
+     "marked": 1.0
+    }
+   },
+   "ask": {
+    "ended": {
+     "pairs": 228,
+     "marked": 1.0
+    },
+    "went on": {
+     "pairs": 2,
+     "marked": 1.0
+    }
+   }
+  },
+  "losses of half A": {
+   "b": 0.0,
+   "c": 0.75
+  },
+  "losses on dialogues": {
+   "b": 0.1532,
+   "c": 0.3478
+  },
+  "prediction, losses of half A": {
+   "A close at once": {
+    "present": 0.0,
+    "past": -75.0
+   },
+   "E close safe kinds": {
+    "present": 0.0,
+    "past": -57.5
+   },
+   "B mark and route": {
+    "present": 0.0,
+    "past": -75.0
+   },
+   "F mark safe kinds and route": {
+    "present": 0.0,
+    "past": -57.5
+   },
+   "C test when asked": {
+    "present": 0.0,
+    "past": -75.0
+   },
+   "D test and route": {
+    "present": 0.0,
+    "past": -75.0
+   },
+   "every older note closed by rule": {
+    "present": 0.0,
+    "past": -75.0
+   },
+   "by rule, for present questions only": {
+    "present": 0.0,
+    "past": -0.0
+   },
+   "strict list by rule": {
+    "present": 0.0,
+    "past": -57.5
+   }
+  },
+  "prediction, losses on dialogues": {
+   "A close at once": {
+    "present": 15.32,
+    "past": -34.78
+   },
+   "E close safe kinds": {
+    "present": 12.26,
+    "past": -26.67
+   },
+   "B mark and route": {
+    "present": 15.32,
+    "past": -34.78
+   },
+   "F mark safe kinds and route": {
+    "present": 12.26,
+    "past": -26.67
+   },
+   "C test when asked": {
+    "present": 15.32,
+    "past": -34.78
+   },
+   "D test and route": {
+    "present": 15.32,
+    "past": -34.78
+   },
+   "every older note closed by rule": {
+    "present": 15.32,
+    "past": -34.78
+   },
+   "by rule, for present questions only": {
+    "present": 15.32,
+    "past": -0.0
+   },
+   "strict list by rule": {
+    "present": 12.26,
+    "past": -26.67
+   }
+  }
+ },
+ "stamp_sha256": "3dcfea891b45c9c2a2e3d6286a3e039414de0a07b350f263ac3c0f026c0f79fd",
+ "answers end": "2026-12-24T14:22:11Z",
+ "measured": {
+  "A close at once": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -43.33,
+    -60.0,
+    -26.67
+   ]
+  },
+  "E close safe kinds": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -33.33,
+    -50.0,
+    -16.67
+   ]
+  },
+  "B mark and route": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -43.33,
+    -60.0,
+    -26.67
+   ]
+  },
+  "F mark safe kinds and route": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -33.33,
+    -50.0,
+    -16.67
+   ]
+  },
+  "C test when asked": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -43.33,
+    -60.0,
+    -26.67
+   ]
+  },
+  "D test and route": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -43.33,
+    -60.0,
+    -26.67
+   ]
+  },
+  "every older note closed by rule": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -43.33,
+    -60.0,
+    -26.67
+   ]
+  },
+  "by rule, for present questions only": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "strict list by rule": {
+   "present": [
+    6.67,
+    0.0,
+    16.67
+   ],
+   "past": [
+    -33.33,
+    -50.0,
+    -16.67
+   ]
+  }
+ },
+ "predicted on the questions read, own losses": {
+  "A close at once": {
+   "present": 0.0,
+   "past": -75.0
+  },
+  "E close safe kinds": {
+   "present": 0.0,
+   "past": -57.5
+  },
+  "B mark and route": {
+   "present": 0.0,
+   "past": -75.0
+  },
+  "F mark safe kinds and route": {
+   "present": 0.0,
+   "past": -57.5
+  },
+  "C test when asked": {
+   "present": 0.0,
+   "past": -75.0
+  },
+  "D test and route": {
+   "present": 0.0,
+   "past": -75.0
+  },
+  "every older note closed by rule": {
+   "present": 0.0,
+   "past": -75.0
+  },
+  "by rule, for present questions only": {
+   "present": 0.0,
+   "past": -0.0
+  },
+  "strict list by rule": {
+   "present": 0.0,
+   "past": -57.5
+  }
+ },
+ "with losses on dialogues": {
+  "A close at once": {
+   "present": 15.32,
+   "past": -34.78
+  },
+  "E close safe kinds": {
+   "present": 12.26,
+   "past": -26.67
+  },
+  "B mark and route": {
+   "present": 15.32,
+   "past": -34.78
+  },
+  "F mark safe kinds and route": {
+   "present": 12.26,
+   "past": -26.67
+  },
+  "C test when asked": {
+   "present": 15.32,
+   "past": -34.78
+  },
+  "D test and route": {
+   "present": 15.32,
+   "past": -34.78
+  },
+  "every older note closed by rule": {
+   "present": 15.32,
+   "past": -34.78
+  },
+  "by rule, for present questions only": {
+   "present": 15.32,
+   "past": -0.0
+  },
+  "strict list by rule": {
+   "present": 12.26,
+   "past": -26.67
+  }
+ },
+ "mean absolute error": {
+  "own losses": 16.16,
+  "losses on dialogues": 7.3,
+  "nothing changes": 20.93,
+  "cells": 18
+ },
+ "questions read": {
+  "present": 30,
+  "past": 30
+ },
+ "code": {
+  "run_facts.py": "c259ca6319a9b485",
+  "facts_read.py": "192dd69d492fba96",
+  "lmcore.py": "2e402ca37e3d4783",
+  "tr.py": "5355029b75b95d18",
+  "qtime/judge.py": "574bccb8fd3774f7"
+ }
+}

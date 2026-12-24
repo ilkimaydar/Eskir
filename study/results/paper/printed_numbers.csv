@@ -97,7 +97,6 @@ hand.vm.n,82,0,1,answers,final,results/reading/by_hand/ValidMem/score.json,
 hand.vm.same,79,0,1,answers,final,results/reading/by_hand/ValidMem/score.json,
 harm.floor,30,0,1,times,final,results/paper/revision.json,"both ratios c1 / b of the one-line facts with the year printed, 31.9 and 177, lie above this round number"
 hist.q17.b,34,0,100,points,final,results/reading/dots_own.csv,held-back real histories: accuracy without minus with the outdated notes on present questions (b); with minus without the older notes on past questions (c)
-kw.day.head_of_state,2.0,1,100,fraction,final,results/paper/closing_wikidata.csv,older facts that still hold divided by changes
 kw.day.highest,30,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.day.lowest,1,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.day.second,11,0,100,fraction,final,results/paper/closing_wikidata.csv,largest share of the nine relations other than position held
@@ -296,6 +295,17 @@ rules.notes.n.other,90,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.past,55,0,1,questions,final,results/published/MEM-18/table5.csv,
 run.hours,14,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up"
 run.memory,51,0,1,GB,final,results/paper/runtime.json,
+s4.error,7.8,1,1,points,final,results/reading/final_4b/numbers.json,
+s4.n,60,0,1,questions,final,results/reading/final_4b/eval_s4.json,present and past questions together
+s4.nothing,23.3,1,1,points,final,results/reading/final_4b/numbers.json,
+s4.now,30,0,1,questions,final,results/reading/final_4b/eval_s4.json,
+s4.past,30,0,1,questions,final,results/reading/final_4b/eval_s4.json,
+s4.told,5.2,1,1,points,final,results/reading/final_4b/eval_s4.json,
+s4.told.hi,10.8,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
+s4.told.lo,0.0,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
+s4.waiting,-4.2,1,1,points,final,results/reading/final_4b/eval_s4.json,
+s4.waiting.hi,0.0,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
+s4.waiting.lo,-11.2,1,1,points,final,results/reading/final_4b/eval_s4.json,end of the 95 percent interval
 sec.arrive,1.02,2,1,seconds,final,results/reading/final/extra.json,
 sec.ask,1.47,2,1,seconds,final,results/reading/final/extra.json,
 sec.notes,29,0,1,notes,final,results/reading/final/extra.json,60 tests when asked take as long as 3 tests for each of this many notes
@@ -314,6 +324,7 @@ size.mom,35,0,1,billion parameters,setting,results/paper/numbers_of_other_papers
 size.obsolete.large,14,0,1,billion parameters,setting,results/paper/numbers_of_other_papers.csv,
 size.obsolete.small,7,0,1,billion parameters,setting,results/paper/numbers_of_other_papers.csv,
 size.own,1.7,1,1,billion parameters,setting,results/losses/losses_qwen3-1.7b.json,
+size.s4,4,0,1,billion parameters,setting,results/reading/final_4b/eval_s4.json,
 size.stale,14,0,1,billion parameters,setting,results/published/PUB2/published_account.json,
 size.trust.large,8,0,1,billion parameters,setting,results/paper/numbers_of_other_papers.csv,
 size.trust.small,1.7,1,1,billion parameters,setting,results/paper/numbers_of_other_papers.csv,
