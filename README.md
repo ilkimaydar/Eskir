@@ -112,7 +112,7 @@ prints
 | full names | 2.7 points | 24.9 points |
 | short forms | 9.4 points | 22.0 points |
 
-**Marks against hiding.** Two models with open weights, Qwen3-8B and phi-4, answered 923 questions each from dated notes of three sources, 330 of them about the past. Hiding at once left the answers about the present as they were and wiped out nearly every right answer about the past. Marks that a plain rule switches off when a question names a date were 3 to 15 points better. Still, nothing that hides notes clearly beat showing all of them. Hiding can win back only what an outdated note costs the reader, and these two readers lose little to one, 2 and 5 points in our measurements.
+**Marks against hiding.** Two models with open weights, Qwen3-8B and phi-4, answered 923 questions each from dated notes of three sources, 330 of them about the past. Hiding at once left the answers about the present as they were and wiped out nearly every right answer about the past. Marks that a plain rule switches off when a question names a date were 3 to 15 points better. Still, nothing that hides notes clearly beat showing all of them. Hiding can win back only what an outdated note costs the reader, and these two readers lose only a few points to one.
 
 **Best of all: hide nothing and print the mark.** With `(replaced on DATE)` behind each marked note the answers were 1 to 12 points better than with the bare notes, beyond chance in three of the six cases. [TEM](https://arxiv.org/abs/2610.21900) and A-TMA print such marks, too. In this package it is `Memory("print marks")`. The cost model has no forecast for it.
 
