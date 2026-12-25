@@ -21,9 +21,28 @@ def run(*cmd, cwd=ROOT):
     return subprocess.run([sys.executable, "-B", *cmd], cwd=cwd, capture_output=True, text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"))
 
 
+def read(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f) if path.endswith(".json") else list(csv.DictReader(f))
+
+
+def near(a, b):
+    """the same content; numbers may differ in the last digits between versions of Python and numpy"""
+    if isinstance(a, dict):
+        return isinstance(b, dict) and list(a) == list(b) and all(near(a[k], b[k]) for k in a)
+    if isinstance(a, list):
+        return isinstance(b, list) and len(a) == len(b) and all(map(near, a, b))
+    try:
+        return a == b or abs(float(a) - float(b)) <= 1e-6 * max(1, abs(float(a)))
+    except (TypeError, ValueError):
+        return False
+
+
 def main():
     r = run("-m", "eskir.selftest")
     check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1])
+    r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests")
+    check("the model, the promised limit and every design of the memory against their definitions, on questions and notes that hypothesis draws", r.returncode == 0, r.stdout.strip().split("\n")[-1] + (r.stdout[-800:] + r.stderr[-400:] if r.returncode else ""))
     r = run("sync_metadata.py", "--check")
     check("name, author, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
     import importlib
@@ -55,6 +74,11 @@ def main():
     check("printed numbers counted again with other code", r.returncode == 0, r.stdout.strip().split("\n")[-1])
     if r.returncode:
         print("\n".join(x for x in r.stdout.split("\n") if x.startswith("FAIL")))
+    with tempfile.TemporaryDirectory() as d:                              # differences between the designs, the figure that compares them, the run with exchanged dates: from the stored rows, no model
+        r = [run(f"src/evaluation/{f}.py", d, cwd=os.path.join(ROOT, "study")) for f in ("contrasts", "twins", "eager_lazy")]
+        made = sorted(os.listdir(d))
+        same = [f for f in made if near(read(os.path.join(d, f)), read(os.path.join(ROOT, "study", "results", "paper", f)))]
+        check("comparisons of the designs and of exchanged dates made again from the stored rows", len(made) == len(same) == 3 and not any(x.returncode for x in r), f"{len(same)} of {len(made)} files equal the stored ones" + "".join(x.stderr[-300:] for x in r if x.returncode))
     with tempfile.TemporaryDirectory() as d:
         r = run("export_eskir_tables.py", "--out", d)
         check("tables", r.returncode == 0 and os.path.getsize(os.path.join(d, "tables.md")) > 300, r.stdout.strip())

@@ -1,4 +1,4 @@
-"""Counts every statement of the supplement, question by question on random small cases, in exact fractions where possible.
+"""Counts every statement behind the method, question by question on random small cases, in exact fractions where possible.
 Usage: python3 -B check_theory6.py  -> check_theory6.json. Items 8 to 10 were added after the proof check (06:01Z)."""
 import json, random
 from fractions import Fraction as F
@@ -49,7 +49,7 @@ for _ in range(20000):
     free = [h for e, h in pairs if not e]; s1 = F(sum(free), len(free)) if free else F(0); s0 = F(sum(h for _, h in pairs), n)
     best = max(g([(x if e else y) for e, _ in pairs]) for x in (0, 1) for y in (0, 1))
     bad += g([e or s1 < b / (b + c) for e, _ in pairs]) != best; badold += g([e or s0 < b / (b + c) for e, _ in pairs]) != best
-OUT["3 rule with the share among pairs without a stated end is the best rule that sees kind and end"] = {"cases": 20000, "deviations": bad, "deviations if every pair is counted (version 5)": badold}
+OUT["3 rule with the share among pairs without a stated end is the best rule that sees kind and end"] = {"cases": 20000, "deviations": bad, "deviations if every pair is counted": badold}
 
 # 4. Router: late rule never worse than closing from the border on, whatever share r3 of the other questions is misread; the stated gain needs r3 = r1
 bad = [0, 0]; k = 0
@@ -110,12 +110,12 @@ for _ in range(20000):
     acc = (1 - pi) * (mean(bi) * mean(hi) - mean(ci) * mean(gi)) - pi * mean(cp) * mean(kp) - lam * mean(co) * mean(ko)
     rest = (1 - pi) * (cov(bi, hi) - cov(ci, gi)) - (pi * cov(cp, kp) if past else 0) - (lam * cov(co, ko) if oth else 0); part = (1 - pi) * mean([p - b if s == "p" else F(0) for a, b, x, p, h, s in now])
     bad += true != acc + rest + part
-    # first issue of version 6: these questions in p3 with the past ones, pi still the share of past questions
+    # these questions in p3 with the past ones, pi still the share of past questions
     a1 = [q for q in now if not q[4]]; a2 = [q for q in now if q[4]]; grp = [(b - x, F(s == "x")) for a, b, x, p, h, s in a2] + list(zip(cp, kp))
     old = (1 - pi) * (mean([a - b for a, b, *_ in a1]) * mean([F(q[5] == "c") for q in a1]) - mean([b - x for a, b, x, *_ in a1]) * mean([F(q[5] == "x") for q in a1])) - pi * mean([g for g, _ in grp]) * mean([k for _, k in grp]) - lam * mean(co) * mean(ko)
     old += (1 - pi) * ((cov([a - b for a, b, *_ in a1], [F(q[5] == "c") for q in a1]) - cov([b - x for a, b, x, *_ in a1], [F(q[5] == "x") for q in a1])) if a1 else 0) - (pi * cov([g for g, _ in grp], [k for _, k in grp]) if grp else 0) - (lam * cov(co, ko) if oth else 0)
     badp3 += true != old + part
-OUT["8 account with p2 for every present question that loses what it needs, covariances, lists cleaned in part"] = {"cases": 20000, "deviations": bad, "deviations if a present question whose older fact holds counts in p3 (first issue of version 6)": badp3}
+OUT["8 account with p2 for every present question that loses what it needs, covariances, lists cleaned in part"] = {"cases": 20000, "deviations": bad, "deviations if a present question whose older fact holds counts in p3": badp3}
 
 # 9. The same account gives Statement 4 (a): p1 = t (1 - s), p2 = t s with loss c', p3 = t, p4 = f
 bad = 0

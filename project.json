@@ -1,7 +1,7 @@
 {
  "name": "Eskir",
  "package": "eskir",
- "summary": "whether an assistant should hide an old note at once or decide when a question comes",
+ "summary": "predicts whether the memory of an AI agent should overwrite an outdated fact at once or decide when a question comes",
  "version": "0.1.0",
  "year": 2026,
  "license": "MIT",

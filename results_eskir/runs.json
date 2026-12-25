@@ -47,56 +47,50 @@
    "minutes": 294.6
   },
   {
-   "name": "MEM-01r1",
-   "what": "losses of Qwen3-1.7B and Qwen3-4B, first part",
-   "command": "src/losses/measure_losses.py joins the three runs",
-   "minutes": 122.2
-  },
-  {
-   "name": "MEM-01s",
-   "what": "losses of Qwen3-1.7B, the rest",
-   "command": "the same",
-   "minutes": 70.0
-  },
-  {
-   "name": "MEM-01t",
-   "what": "losses of Qwen3-1.7B, cut answers read again",
-   "command": "the same",
-   "minutes": 20.3
+   "name": "MEM-01",
+   "what": "what an outdated and what a missing note cost Qwen3-1.7B, with a first part for Qwen3-4B (three runs when we measured; the program makes them in one)",
+   "command": "cd src/losses; python3 measure_losses.py qwen3-1.7b OUT",
+   "minutes": 212.5
   },
   {
    "name": "MEM-S1",
-   "what": "real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "what": "real histories: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_facts.py qwen3-1.7b 8 26 1/4",
    "minutes": 27.0
   },
   {
    "name": "MEM-S4",
-   "what": "real histories: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "what": "real histories: tests, routes and answers of Qwen3-4B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_facts.py qwen3-4b 8 53 1/4 24,16,0 120,120",
    "minutes": 46.1
   },
   {
    "name": "MEM-S2",
-   "what": "ValidMem: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "what": "ValidMem: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
    "minutes": 17.9
   },
   {
    "name": "MEM-S3a",
-   "what": "Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "what": "Memora: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 1/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
    "minutes": 19.2
   },
   {
    "name": "MEM-S3b",
-   "what": "Memora: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "what": "Memora: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)",
    "minutes": 18.9
   },
   {
+   "name": "MEM-25a",
+   "what": "exchanged dates: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "command": "cd src/reading; python3 run_twins.py qwen3-1.7b 8 70 1/1",
+   "minutes": 71.0
+  },
+  {
    "name": "MEM-R1",
-   "what": "the router once more, with the day of asking in its prompt: tests, routes and answers of one small model (GGUF file with 8 bits, llama.cpp on 8 threads)",
+   "what": "the router once more, with the day of asking in its prompt: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 router_date.py 18.5",
    "minutes": 5.7
   }

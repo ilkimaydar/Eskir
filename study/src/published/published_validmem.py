@@ -10,7 +10,7 @@ Labels: ours (src/reading, loaders.parse_validmem and qtime.sets.validmem_set), 
 note is needed (asked for the first value, or a passing exception has ended); other: one value, nothing replaced. Beside them, only in the extra tables: nothing (no value holds any more),
 lapsed (a passing note that has ended stands beside the value that holds).
 Counted questions: the list of A shows the needed note and, for now, an outdated one (nothing, lapsed: the note that no longer holds). freed: D hides every note that misleads and keeps the
-needed one; hidden: D hides the needed one; everything else is "unchanged" (THEORY.md, section 2).
+needed one; hidden: D hides the needed one; everything else is "unchanged".
 Terms of the account: now freed (+b), now hidden (-c1), past hidden (-c), other hidden (-c0). A term with fewer than 10 questions gets no loss; its questions count as unchanged.
 """
 import argparse

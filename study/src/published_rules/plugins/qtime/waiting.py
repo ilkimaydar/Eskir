@@ -3,7 +3,7 @@
 A changed pair is an older and a newer note about the same thing with different values. A question about it is a "now"
 question (the older note misleads) or a "past" question (the older note is needed). `pi` is the share of past questions;
 for every question about a changed pair there are `lam` other questions, which need a note that nothing replaced. All gains
-are accuracy per question about a changed pair, against the memory that shows everything. THEORY.md, sections 2 to 4. The
+are accuracy per question about a changed pair, against the memory that shows everything. The
 model of `bound`, `value` and `border` is the cost-loss model of decision theory, not ours.
 """
 from __future__ import annotations

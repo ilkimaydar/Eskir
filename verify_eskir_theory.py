@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks the statements of our experiments by numbers: every proposition of the supplement is counted question by question on random small cases, in exact fractions
+"""Checks the statements of our experiments by numbers: every proposition behind the method is counted question by question on random small cases, in exact fractions
 where possible (study/src/theory/check_theory6.py), and the result must be the stored one. Half a minute."""
 import json
 import os

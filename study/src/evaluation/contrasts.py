@@ -3,6 +3,8 @@
  2  test when asked minus closing at once, with the time of the question told without error and without a router
  3  why: present questions whose list loses the note they need, on arrival and when asked; how many notes this note is compared with in both cases; how often the test says yes
  4  the choice by the cost model minus showing all notes, mean over 21 shares of past questions, losses from the development sets, all questions that were read; also for the larger model
+ 5  second reading (a last reading of our text): test and route against marks with the same router and against closing at once; in how many questions two designs differ; in how many questions of Table 3 the router
+    ignores the marks; pairs of the real histories, tested and marked at both moments; past questions of the real histories that the designs with and without a list answer rightly
 Weights, 17/78 past questions, clusters and resamples as in Table 3 (functions of eval_cpu.py; 2,000 multinomial draws of subjects, cases or persons, seed as in eval_r1.py).
 Writes results/contrasts.json. Usage: python3 contrasts.py [FOLDER_OF_RESULTS]"""
 import collections
@@ -43,9 +45,11 @@ for s, runs in SETS.items():
     one = E.gains(T, qs, collections.defaultdict(lambda: 1.0), ds)
     B = [E.gains(T, qs, dict(zip(cl, rng.multinomial(len(cl), [1 / len(cl)] * len(cl)))), ds) for _ in range(2000)]
     for name, a, b in (("marks with the model as router minus closing at once", "B", "A"), ("test when asked minus closing at once", "C", "A"),
-                       ("test when asked, told, minus closing at once", "N", "A"), ("test when asked, told, minus marks, told", "N", "M"), ("marks, told, minus closing at once", "M", "A")):
+                       ("test when asked, told, minus closing at once", "N", "A"), ("test when asked, told, minus marks, told", "N", "M"), ("marks, told, minus closing at once", "M", "A"),
+                       ("test and route minus closing at once", "D", "A"), ("test and route minus marks with the model as router", "D", "B")):
         lo, hi = np.quantile([mix(g, a) - mix(g, b) for g in B], [.025, .975])
-        OUT[f"{s}: {name}"] = {"value": round(mix(one, a) - mix(one, b), 4), "lo": round(float(lo), 4), "hi": round(float(hi), 4), "questions": len(qs)}
+        OUT[f"{s}: {name}"] = {"value": round(mix(one, a) - mix(one, b), 4), "lo": round(float(lo), 4), "hi": round(float(hi), 4), "questions": len(qs),
+                                  "other answer": sum(T[q]["right"][a] != T[q]["right"][b] for q in qs), "other list": sum(T[q]["list"][a] != T[q]["list"][b] for q in qs)}
     v = OUT[f"{s}: marks with the model as router minus closing at once"]
     w = R1[{"real": "r1.real.q17", "real4b": "r1.real.q4b", "validmem": "r1.validmem.q17", "memora": "r1.memora.q17"}[s] + ".mark.stored.close"]
     assert abs(v["value"] - w["value"]) < 1e-3 and abs(v["lo"] - w["lo"]) < 1e-3 and abs(v["hi"] - w["hi"]) < 1e-3, (s, v, w)      # the report of MEM-R1 has the same difference with the same draws
@@ -54,6 +58,7 @@ for s, runs in SETS.items():
     for d, name in (("A", "on arrival"), ("C", "when asked")):
         OUT[f"{s}: present questions that lose the note they need, test {name}"] = {"value": sum(x["effect"][d] == "h" for x in now), "of": len(now)}
     if cases:
+        OUT[f"{s}: questions of Table 3 in which the router ignores the marks"] = {"value": sum(cases[q]["router"] <= 0 for q in qs), "of": len(qs)}
         yes, met = collections.Counter(), collections.defaultdict(list)
         for x in cases.values():
             need = {i for g in x["needed"] for i in g}
@@ -68,6 +73,18 @@ for s, runs in SETS.items():
         for m in ("on arrival", "when asked"):
             OUT[f"{s}: tests {m} that say yes"] = {"value": yes[m, "yes"], "of": yes[m, "of"]}
             OUT[f"{s}: notes that the note a present question needs is compared with, {m}, mean"] = {"value": round(float(np.mean(met[m])), 4), "of": len(met[m])}
+
+    else:                                                   # the real histories: both moments test the same pairs, the list of kinds leaves some relations open
+        m = json.load(open(f"{RUNS}/MEM-{runs[0]}/result.json", encoding="utf-8"))["stamp"]["pairs marked"]
+        for a, name in (("arrive", "on arrival"), ("ask", "when asked")):
+            OUT[f"{s}: pairs tested {name}, marked"] = {"value": round(sum(v["pairs"] * v["marked"] for v in m[a].values())), "of": sum(v["pairs"] for v in m[a].values())}
+        past = [q for q in qs if T[q]["kind"] == "past"]
+        for name, group in (("with a list", ("E", "F")), ("without a list", ("A", "B", "C", "D"))):
+            n = {sum(T[q]["right"][d] for q in past) for d in group}
+            assert len(n) == 1, (s, name, n)                # the designs of a group give the same answers
+            OUT[f"{s}: past questions answered rightly by the designs {name}"] = {"value": int(n.pop()), "of": len(past)}
+        same = [q for q in qs if len({T[q]["right"][d] for d in ("A", "B", "C", "D", "E", "F")}) == 1]
+        OUT[f"{s}: questions with the same answer under all six designs"] = {"value": len(same), "of": len(qs)}
 
     al, D = list(T), E.plans(T)                             # 4: all questions that were read, losses from the development sets
     n = collections.Counter(x["kind"] for x in T.values())

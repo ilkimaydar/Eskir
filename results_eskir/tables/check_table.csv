@@ -1,18 +1,19 @@
 set,design,other,own,meas,lo,hi
-real,real,,,66 / 32,,
+real,real,,,,,
 real,Four designs without a list,3.75368718,-1.42650513,19.61538462,8.6746329,30.56596317
 real,Two designs with a list,2.76045128,-1.26639487,19.61538462,8.6746329,30.56596317
 real,"Date rule, told, and by labels",9.90202051,5.11195641,26.58974359,15.96023025,36.80241327
-real4b,real4b,,,87 / 43,,
+real4b,real4b,,,,,
 real4b,Four designs without a list,4.40076923,,-4.23076923,-11.22766123,4.69129457
-real4b,"Date rule, told",11.98102564,,5.21367521,0.0,13.80090498
-validmem,vm,,,82 / 36,,
+real4b,Two designs with a list,3.7732906,,-2.05128205,-8.97435897,6.90842491
+real4b,"Date rule, told, and by labels",11.98102564,,5.21367521,0.0,13.80090498
+validmem,vm,,,,,
 validmem,"Close at once, test when asked",-23.28040793,-19.51437451,-35.78088578,-66.14448052,-5.44847514
 validmem,"Mark and route, test and route",-19.82231935,-17.14452214,-28.67132867,-57.27377324,-1.31331169
 validmem,"Mark, date rule",-18.6577,-8.4188,-31.818181818181817,-61.63639601139601,-0.2162247474747768
 validmem,"Told, test at either moment",-16.01617716,-2.07847708,-27.85547786,-57.67898768,1.43221362
 validmem,By labels,9.37679487,26.06837607,7.10955711,0.0,22.34432234
-memora,me,,,91 / 33,,
+memora,me,,,,,
 memora,Close at once,-16.53413652,-12.66274788,-15.96060944,-38.72371188,10.24182792
 memora,Mark and route,1.23541667,4.10839161,-1.81623932,-24.64692715,21.28205128
 memora,"Mark and route, date rule or told",-9.26990575,-8.30377352,-8.69565217,-31.11554931,15.82916269

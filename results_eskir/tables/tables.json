@@ -1,67 +1,16 @@
 [
  {
-  "name": "check table",
-  "source": "check_table.csv",
-  "columns": [
-   {
-    "field": "design",
-    "head": "Set and designs"
-   },
-   {
-    "field": "other",
-    "head": "dev. sets",
-    "format": ".1f",
-    "na": ""
-   },
-   {
-    "field": "own",
-    "head": "own",
-    "format": ".1f",
-    "na": ""
-   },
-   {
-    "field": "meas",
-    "head": "Measured",
-    "format": ".1f",
-    "interval": [
-     "lo",
-     "hi"
-    ]
-   }
-  ],
-  "rules_after": [
-   4,
-   7,
-   13
-  ],
-  "groups": [
-   {
-    "head": "Predicted, losses",
-    "columns": [
-     "other",
-     "own"
-    ]
-   }
-  ],
-  "rename": {
-   "real": "**Real histories**, all notes shown",
-   "real4b": "**Same, larger model**, all notes shown",
-   "vm": "**ValidMem**, all notes shown",
-   "me": "**Memora**, all notes shown"
-  }
- },
- {
   "name": "question adds",
   "source": "question_adds.csv",
   "columns": [
    {
     "field": "s",
-    "head": "Still holds ($s$)",
+    "head": "Still holds (s)",
     "format": ".2f"
    },
    {
     "field": "q",
-    "head": "Needed ($q$)",
+    "head": "Needed (q)",
     "format": ".2f"
    },
    {
@@ -76,7 +25,8 @@
     "format": ".1f",
     "scale": 100
    }
-  ]
+  ],
+  "title": "what a memory gains when it reads the question before it hides a note, in points"
  },
  {
   "name": "data sources",
@@ -102,7 +52,8 @@
     "field": "sha",
     "head": "SHA-256 or commit"
    }
-  ]
+  ],
+  "title": "data sets with address, licence and checksum or commit"
  },
  {
   "name": "models",
@@ -124,7 +75,8 @@
     "field": "licence",
     "head": "Licence"
    }
-  ]
+  ],
+  "title": "language models with their fixed revisions"
  },
  {
   "name": "losses used",
@@ -136,27 +88,28 @@
    },
    {
     "field": "b",
-    "head": "$b$",
+    "head": "b",
     "format": "text"
    },
    {
     "field": "c1",
-    "head": "$c_1$",
+    "head": "c1",
     "format": "text"
    },
    {
     "field": "c",
-    "head": "$c$",
+    "head": "c",
     "format": "text",
     "na": "none"
    },
    {
     "field": "c0",
-    "head": "$c_0$",
+    "head": "c0",
     "format": "text",
     "na": "none"
    }
-  ]
+  ],
+  "title": "the losses behind the predictions, in points, with the number of questions"
  },
  {
   "name": "rates used",
@@ -173,25 +126,25 @@
    },
    {
     "field": "p1",
-    "head": "$p_1$",
+    "head": "p1",
     "format": ".0f",
     "scale": 100
    },
    {
     "field": "p2",
-    "head": "$p_2$",
+    "head": "p2",
     "format": ".0f",
     "scale": 100
    },
    {
     "field": "p3",
-    "head": "$p_3$",
+    "head": "p3",
     "format": ".0f",
     "scale": 100
    },
    {
     "field": "p4",
-    "head": "$p_4$",
+    "head": "p4",
     "format": ".0f",
     "scale": 100,
     "na": "none"
@@ -200,7 +153,8 @@
   "rules_after": [
    4,
    8
-  ]
+  ],
+  "title": "what each design hid or showed in the lists that were read, percent"
  },
  {
   "name": "systems records",
@@ -212,13 +166,15 @@
    },
    {
     "field": "r1",
-    "head": "$p_1$",
-    "format": ".2f"
+    "head": "p1",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "r2",
-    "head": "$p_2$",
-    "format": ".2f"
+    "head": "p2",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "rpred",
@@ -232,13 +188,15 @@
    },
    {
     "field": "s1",
-    "head": "$p_1$",
-    "format": ".2f"
+    "head": "p1",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "s2",
-    "head": "$p_2$",
-    "format": ".2f"
+    "head": "p2",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "spred",
@@ -273,16 +231,122 @@
      "smeas"
     ]
    }
-  ]
+  ],
+  "title": "memories of StaleBench judged by the record that wrote a note last, not by its text"
+ },
+ {
+  "name": "check table",
+  "source": "check_table.csv",
+  "columns": [
+   {
+    "field": "design",
+    "head": "Set and designs"
+   },
+   {
+    "field": "other",
+    "head": "dev. sets",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "own",
+    "head": "own",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "meas",
+    "head": "Measured",
+    "format": ".1f",
+    "interval": [
+     "lo",
+     "hi"
+    ],
+    "na": ""
+   }
+  ],
+  "rules_after": [
+   4,
+   8,
+   14
+  ],
+  "groups": [
+   {
+    "head": "Predicted, losses",
+    "columns": [
+     "other",
+     "own"
+    ]
+   }
+  ],
+  "rename": {
+   "real": "**Real histories**, 75 questions, all notes shown, 66 percent right on present and 32 on past ones",
+   "real4b": "**Same, larger model**, 60 questions, all notes shown, 87 percent right on present and 43 on past ones",
+   "vm": "**ValidMem**, 27 questions, all notes shown, 82 percent right on present and 36 on past ones",
+   "me": "**Memora**, 29 questions, all notes shown, 91 percent right on present and 33 on past ones"
+  },
+  "title": "our small check: predicted and measured change against a list with all notes, in points"
+ },
+ {
+  "name": "contrast table",
+  "source": "contrast_table.csv",
+  "columns": [
+   {
+    "field": "compared",
+    "head": "Compared",
+    "merge": true
+   },
+   {
+    "field": "router",
+    "head": "Router"
+   },
+   {
+    "field": "real",
+    "head": "Real histories",
+    "format": ".1f",
+    "interval": [
+     "real_lo",
+     "real_hi"
+    ]
+   },
+   {
+    "field": "real4b",
+    "head": "Same, larger model",
+    "format": ".1f",
+    "interval": [
+     "real4b_lo",
+     "real4b_hi"
+    ]
+   },
+   {
+    "field": "validmem",
+    "head": "ValidMem",
+    "format": ".1f",
+    "interval": [
+     "validmem_lo",
+     "validmem_hi"
+    ]
+   },
+   {
+    "field": "memora",
+    "head": "Memora",
+    "format": ".1f",
+    "interval": [
+     "memora_lo",
+     "memora_hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   5,
+   8
+  ],
+  "title": "our small check: one design minus another, in points with 95 percent intervals"
  },
  {
   "name": "fact kinds",
   "source": "fact_kinds.csv",
   "columns": [
-   {
-    "field": "letter",
-    "head": "Letter"
-   },
    {
     "field": "name",
     "head": "Kind"
@@ -295,7 +359,8 @@
     "field": "several",
     "head": "Two at once"
    }
-  ]
+  ],
+  "title": "the kinds of fact, and whether two facts of one kind can hold at once"
  },
  {
   "name": "personal table",
@@ -327,7 +392,8 @@
   ],
   "rules_after": [
    12
-  ]
+  ],
+  "title": "changed facts in four sets of conversations, by kind"
  },
  {
   "name": "closing wikidata",
@@ -401,7 +467,8 @@
     "format": ".1f",
     "scale": 100
    }
-  ]
+  ],
+  "title": "ten relations of Wikidata: does the older fact still hold when the next one begins, and do questions need it, percent"
  },
  {
   "name": "two values",
@@ -435,7 +502,8 @@
      "early_hi"
     ]
    }
-  ]
+  ],
+  "title": "the same by the pair of values that follow each other"
  },
  {
   "name": "closing questions",
@@ -480,7 +548,8 @@
    "nothing": "close nothing",
    "safe": "close the seven listed relations",
    "all": "close every relation"
-  }
+  },
+  "title": "three memories and the dated questions on Wikidata, percent of the questions"
  },
  {
   "name": "systems short",
@@ -492,13 +561,15 @@
    },
    {
     "field": "p1",
-    "head": "$p_1$",
-    "format": ".2f"
+    "head": "p1",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "p2",
-    "head": "$p_2$",
-    "format": ".2f"
+    "head": "p2",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "pred",
@@ -517,7 +588,8 @@
   ],
   "rules_after": [
    4
-  ]
+  ],
+  "title": "memories of StaleBench that use short names: predicted and measured change, in points"
  },
  {
   "name": "systems full",
@@ -529,13 +601,15 @@
    },
    {
     "field": "p1",
-    "head": "$p_1$",
-    "format": ".2f"
+    "head": "p1",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "p2",
-    "head": "$p_2$",
-    "format": ".2f"
+    "head": "p2",
+    "format": ".0f",
+    "scale": 100
    },
    {
     "field": "pred",
@@ -554,7 +628,8 @@
   ],
   "rules_after": [
    4
-  ]
+  ],
+  "title": "the same memories with full names"
  },
  {
   "name": "personal kinds",
@@ -604,7 +679,8 @@
     "head": "Needs both",
     "format": "d"
    }
-  ]
+  ],
+  "title": "changed facts by kind and set, first pass of the labels"
  },
  {
   "name": "published rules",
@@ -625,7 +701,7 @@
    },
    {
     "field": "p1",
-    "head": "$p_1$",
+    "head": "p1",
     "format": ".0f",
     "scale": 100,
     "interval": [
@@ -635,7 +711,7 @@
    },
    {
     "field": "p2",
-    "head": "$p_2$",
+    "head": "p2",
     "format": ".0f",
     "scale": 100,
     "interval": [
@@ -645,7 +721,7 @@
    },
    {
     "field": "p3",
-    "head": "$p_3$",
+    "head": "p3",
     "format": ".0f",
     "scale": 100,
     "interval": [
@@ -655,7 +731,7 @@
    },
    {
     "field": "p4",
-    "head": "$p_4$",
+    "head": "p4",
     "format": ".0f",
     "scale": 100,
     "interval": [
@@ -664,9 +740,13 @@
     ]
    }
   ],
+  "where": {
+   "reference": "no"
+  },
   "rules_after": [
-   7
-  ]
+   6
+  ],
+  "title": "published rules on LongMemEval: share of the questions for which they hide or show the wrong note"
  },
  {
   "name": "alarms all",
@@ -738,6 +818,22 @@
     "format": ".1f",
     "scale": 100
    }
-  ]
+  ],
+  "groups": [
+   {
+    "head": "Similarity from which a turn closes the older one",
+    "columns": [
+     "t50",
+     "t55",
+     "t60",
+     "t65",
+     "t70",
+     "t75",
+     "t80",
+     "t85"
+    ]
+   }
+  ],
+  "title": "turns without any change that a rule on similarity would close, percent"
  }
 ]

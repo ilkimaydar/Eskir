@@ -3,31 +3,57 @@
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 75
+  "questions": 75,
+  "other answer": 0,
+  "other list": 0
  },
  "real: test when asked minus closing at once": {
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 75
+  "questions": 75,
+  "other answer": 0,
+  "other list": 0
  },
  "real: test when asked, told, minus closing at once": {
   "value": 6.9744,
   "lo": 3.0062,
   "hi": 10.8974,
-  "questions": 75
+  "questions": 75,
+  "other answer": 8,
+  "other list": 25
  },
  "real: test when asked, told, minus marks, told": {
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 75
+  "questions": 75,
+  "other answer": 0,
+  "other list": 0
  },
  "real: marks, told, minus closing at once": {
   "value": 6.9744,
   "lo": 3.0062,
   "hi": 10.8974,
-  "questions": 75
+  "questions": 75,
+  "other answer": 8,
+  "other list": 25
+ },
+ "real: test and route minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 75,
+  "other answer": 0,
+  "other list": 0
+ },
+ "real: test and route minus marks with the model as router": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 75,
+  "other answer": 0,
+  "other list": 0
  },
  "real: present questions that lose the note they need, test on arrival": {
   "value": 0,
@@ -36,6 +62,26 @@
  "real: present questions that lose the note they need, test when asked": {
   "value": 0,
   "of": 50
+ },
+ "real: pairs tested on arrival, marked": {
+  "value": 282,
+  "of": 282
+ },
+ "real: pairs tested when asked, marked": {
+  "value": 282,
+  "of": 282
+ },
+ "real: past questions answered rightly by the designs with a list": {
+  "value": 0,
+  "of": 25
+ },
+ "real: past questions answered rightly by the designs without a list": {
+  "value": 0,
+  "of": 25
+ },
+ "real: questions with the same answer under all six designs": {
+  "value": 75,
+  "of": 75
  },
  "real: choice by the cost model minus showing all notes, mean over 21 shares": {
   "value": 8.0333,
@@ -49,31 +95,57 @@
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 60
+  "questions": 60,
+  "other answer": 0,
+  "other list": 0
  },
  "real4b: test when asked minus closing at once": {
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 60
+  "questions": 60,
+  "other answer": 0,
+  "other list": 0
  },
  "real4b: test when asked, told, minus closing at once": {
   "value": 9.4444,
   "lo": 5.6499,
   "hi": 13.4623,
-  "questions": 60
+  "questions": 60,
+  "other answer": 13,
+  "other list": 30
  },
  "real4b: test when asked, told, minus marks, told": {
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 60
+  "questions": 60,
+  "other answer": 0,
+  "other list": 0
  },
  "real4b: marks, told, minus closing at once": {
   "value": 9.4444,
   "lo": 5.6499,
   "hi": 13.4623,
-  "questions": 60
+  "questions": 60,
+  "other answer": 13,
+  "other list": 30
+ },
+ "real4b: test and route minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 60,
+  "other answer": 0,
+  "other list": 0
+ },
+ "real4b: test and route minus marks with the model as router": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 60,
+  "other answer": 0,
+  "other list": 0
  },
  "real4b: present questions that lose the note they need, test on arrival": {
   "value": 0,
@@ -82,6 +154,26 @@
  "real4b: present questions that lose the note they need, test when asked": {
   "value": 0,
   "of": 30
+ },
+ "real4b: pairs tested on arrival, marked": {
+  "value": 230,
+  "of": 230
+ },
+ "real4b: pairs tested when asked, marked": {
+  "value": 230,
+  "of": 230
+ },
+ "real4b: past questions answered rightly by the designs with a list": {
+  "value": 3,
+  "of": 30
+ },
+ "real4b: past questions answered rightly by the designs without a list": {
+  "value": 0,
+  "of": 30
+ },
+ "real4b: questions with the same answer under all six designs": {
+  "value": 57,
+  "of": 60
  },
  "real4b: choice by the cost model minus showing all notes, mean over 21 shares": {
   "value": -0.1349,
@@ -96,31 +188,57 @@
   "value": 7.1096,
   "lo": 0.0,
   "hi": 23.4615,
-  "questions": 27
+  "questions": 27,
+  "other answer": 1,
+  "other list": 2
  },
  "validmem: test when asked minus closing at once": {
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 27
+  "questions": 27,
+  "other answer": 0,
+  "other list": 0
  },
  "validmem: test when asked, told, minus closing at once": {
   "value": 7.9254,
   "lo": 1.9814,
   "hi": 14.5299,
-  "questions": 27
+  "questions": 27,
+  "other answer": 4,
+  "other list": 11
  },
  "validmem: test when asked, told, minus marks, told": {
   "value": 0.0,
   "lo": 0.0,
   "hi": 0.0,
-  "questions": 27
+  "questions": 27,
+  "other answer": 0,
+  "other list": 0
  },
  "validmem: marks, told, minus closing at once": {
   "value": 7.9254,
   "lo": 1.9814,
   "hi": 14.5299,
-  "questions": 27
+  "questions": 27,
+  "other answer": 4,
+  "other list": 11
+ },
+ "validmem: test and route minus closing at once": {
+  "value": 7.1096,
+  "lo": 0.0,
+  "hi": 23.4615,
+  "questions": 27,
+  "other answer": 1,
+  "other list": 2
+ },
+ "validmem: test and route minus marks with the model as router": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 27,
+  "other answer": 0,
+  "other list": 0
  },
  "validmem: present questions that lose the note they need, test on arrival": {
   "value": 4,
@@ -129,6 +247,10 @@
  "validmem: present questions that lose the note they need, test when asked": {
   "value": 5,
   "of": 17
+ },
+ "validmem: questions of Table 3 in which the router ignores the marks": {
+  "value": 3,
+  "of": 27
  },
  "validmem: tests on arrival that say yes": {
   "value": 83,
@@ -157,31 +279,57 @@
   "value": 14.1444,
   "lo": 4.6625,
   "hi": 23.4361,
-  "questions": 29
+  "questions": 29,
+  "other answer": 5,
+  "other list": 16
  },
  "memora: test when asked minus closing at once": {
   "value": -63.7559,
   "lo": -82.3055,
   "hi": -41.2648,
-  "questions": 29
+  "questions": 29,
+  "other answer": 11,
+  "other list": 12
  },
  "memora: test when asked, told, minus closing at once": {
   "value": -58.3072,
   "lo": -81.0622,
   "hi": -31.8012,
-  "questions": 29
+  "questions": 29,
+  "other answer": 14,
+  "other list": 23
  },
  "memora: test when asked, told, minus marks, told": {
   "value": -65.5721,
   "lo": -85.6585,
   "hi": -42.2121,
-  "questions": 29
+  "questions": 29,
+  "other answer": 10,
+  "other list": 11
  },
  "memora: marks, told, minus closing at once": {
   "value": 7.265,
   "lo": 1.8162,
   "hi": 13.8695,
-  "questions": 29
+  "questions": 29,
+  "other answer": 4,
+  "other list": 12
+ },
+ "memora: test and route minus closing at once": {
+  "value": -16.8254,
+  "lo": -39.2915,
+  "hi": 8.3079,
+  "questions": 29,
+  "other answer": 11,
+  "other list": 23
+ },
+ "memora: test and route minus marks with the model as router": {
+  "value": -30.9698,
+  "lo": -48.6661,
+  "hi": -13.5377,
+  "questions": 29,
+  "other answer": 6,
+  "other list": 7
  },
  "memora: present questions that lose the note they need, test on arrival": {
   "value": 1,
@@ -190,6 +338,10 @@
  "memora: present questions that lose the note they need, test when asked": {
   "value": 16,
   "of": 17
+ },
+ "memora: questions of Table 3 in which the router ignores the marks": {
+  "value": 17,
+  "of": 29
  },
  "memora: tests on arrival that say yes": {
   "value": 323,

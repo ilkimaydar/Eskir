@@ -326,7 +326,7 @@ def main():
         good = abs(v - p) <= 0.5000001 * 10 ** -digits + tol
         bad += not good
         print(f"{'PASS' if good else 'FAIL':11s} {key:32s} {v:10.3f}  printed {P[key]['printed']:>8s}  {what}")
-    print(f"{len(rows) - bad - left} PASS, {bad} FAIL, {left} not printed in the paper")
+    print(f"{len(rows) - bad - left} PASS, {bad} FAIL, {left} kept in the list but not used on the front page")
     return bad
 
 

@@ -25,24 +25,37 @@ class Choice:
     gains: dict[str, float]
 
 
+def _shares(**v: float) -> None:
+    """a share is written as 0.20; 20 would give a wrong number without a word"""
+    bad = {k: x for k, x in v.items() if not 0 <= x <= 1}
+    if bad:
+        raise ValueError(f"{', '.join(f'{k} = {x}' for k, x in bad.items())}: a share lies between 0 and 1, write 20 percent as 0.20")
+
+
 def threshold(reader: Costs) -> float:
-    """b / (b + c): hiding an old note pays if fewer than this share of the questions need it"""
-    return reader.b / (reader.b + reader.c) if reader.b + reader.c > 0 else 0.0
+    """b / (b + c): hiding an old note pays if fewer than this share of the questions need it. 0 if outdated notes cost nothing (b not above 0): then never hide"""
+    _shares(b=abs(reader.b), c=abs(reader.c))                            # a measured loss can fall a little below 0 by chance
+    return reader.b / (reader.b + max(reader.c, 0.0)) if reader.b > 0 else 0.0
 
 
 def may_close(still_holds: float, reader: Costs, past: float = 0.0) -> bool:
     """May a memory hide the old note as soon as the new one arrives? still_holds: how often an old fact of this kind still holds; past: share of questions about the past"""
+    _shares(still_holds=still_holds, past=past)
     return needs_older(past, still_holds) < threshold(reader)
 
 
 def may_mark(still_holds: float, reader: Costs) -> bool:
     """The same for a memory that keeps the note with a mark and applies the mark to questions about the present only: the mix of questions does not matter"""
+    _shares(still_holds=still_holds)
     return still_holds < threshold(reader)
 
 
 def foretell(rates: Rates, reader: Costs, past: float = 0.0, others: float = 0.0) -> float:
     """Expected change in accuracy per question about a changed fact, against showing all notes. past: share of questions about the past among them;
     others: number of other questions for each of them"""
+    _shares(past=past, p1=rates.p1, p2=rates.p2, p3=rates.p3, p4=rates.p4)
+    if others < 0:
+        raise ValueError(f"others = {others}: the number of other questions for each question about a changed fact, 0 or more")
     return mix(gains(rates, reader), past, others)
 
 

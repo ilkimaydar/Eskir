@@ -19,6 +19,14 @@ def example(design):
     return first, second
 
 
+def refused(call):
+    try:
+        call()
+    except (ValueError, TypeError) as e:
+        return len(str(e)) > 20
+    return False
+
+
 def main():
     ok = []
 
@@ -36,7 +44,10 @@ def main():
     for _ in range(4000):                                                # promised: at most 10 percent of new questions lose a note
         s = [rng.random() for _ in range(41)]
         lost += s[-1] > conformal_cut(s[:-1], 0.1)
-    check(f"cut with a promised limit of 10 percent: {lost / 40:.1f} percent lost in 4,000 trials", lost / 4000 < 0.115)
+    check(f"cut with a promised limit of 10 percent: {lost / 40:.1f} percent lost in 4,000 trials (9.8 expected, chance allows 11.5)", lost / 4000 < 0.115)
+    wrong = (lambda: Memory("mark & route"), lambda: foretell(Rates(0.8, 0.05, 0.3, 0.02), r, past=20), lambda: may_close(still_holds=10, reader=r), lambda: threshold(Reader(b=18, c=57, c1=40, c0=50)),
+             lambda: Memory("show all").arrive("Ada works for the city library"))
+    check("a wrong name, percent in place of shares and a text in place of a note are refused with a message", all(map(refused, wrong)))
     want = {"show all": (True, True), "close at once": (False, False), "close listed kinds": (True, True), "mark and route": (False, True), "mark listed kinds and route": (True, True), "test when asked": (False, False), "test and route": (False, True)}
     for d in DESIGNS:
         check(f"example of our experiments, {d}: needed notes in view {example(d)}", example(d) == want[d])

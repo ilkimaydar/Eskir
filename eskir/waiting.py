@@ -3,7 +3,7 @@
 A changed pair is an older and a newer note about the same thing with different values. A question about it is a "now"
 question (the older note misleads) or a "past" question (the older note is needed). `pi` is the share of past questions;
 for every question about a changed pair there are `lam` other questions, which need a note that nothing replaced. All gains
-are accuracy per question about a changed pair, against the memory that shows everything. THEORY.md, sections 2 to 4. The
+are accuracy per question about a changed pair, against the memory that shows everything. The
 model of `bound`, `value` and `border` is the cost-loss model of decision theory, not ours.
 """
 from __future__ import annotations
@@ -40,7 +40,7 @@ class Rates:
 
 def gains(r: Rates, k: Costs) -> dict[str, float]:
     """Expected change of accuracy for each kind of question, if the design acts independently of how the reader answers. The counted
-    change has the covariance of the two on top (THEORY.md, Statement 1)."""
+    change has the covariance of the two on top."""
     return {"now": k.b * r.p1 - k.c1 * r.p2, "past": -k.c * r.p3, "other": -k.c0 * r.p4}
 
 
@@ -87,7 +87,7 @@ def safe_to_close(pi: float, still_holds: float, b: float, c: float) -> bool:
 
 def question_adds(pi: float, still_holds: float, b: float, c: float) -> float:
     """What a router adds that tells whether the question looks back, but not whether the older fact has ended, for a test without
-    errors; a test without false alarms that finds a share t of the pairs adds t times as much (THEORY.md, Statement 4)."""
+    errors; a test without false alarms that finds a share t of the pairs adds t times as much."""
     return min(pi * c, (1 - pi) * max(0.0, (1 - still_holds) * b - still_holds * c))
 
 

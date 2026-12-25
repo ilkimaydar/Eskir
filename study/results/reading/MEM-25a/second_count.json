@@ -1,0 +1,60 @@
+{
+ "source": "result, items and answers of this folder, plan plans/PLAN_MEM25.md",
+ "model": "Qwen3-1.7B, 8 bit",
+ "pairs": 182,
+ "pairs_that_allow_the_exchange": 103,
+ "pairs_read": 64,
+ "order_of_time": {
+  "original": 37,
+  "exchanged": 33,
+  "both": 15,
+  "both_interval": [
+   0.2344,
+   0.1406,
+   0.3438
+  ],
+  "same_value": 33
+ },
+ "places_kept": {
+  "original": 33,
+  "exchanged": 22,
+  "both": 3,
+  "both_interval": [
+   0.0469,
+   0.0,
+   0.1094
+  ],
+  "same_value": 49,
+  "same_text": 53
+ },
+ "pair_test_says_outdated": {
+  "arrive.pair": [
+   182,
+   182
+  ],
+  "arrive.unrelated": [
+   177,
+   182
+  ],
+  "arrive.twin": [
+   103,
+   103
+  ],
+  "ask.pair": [
+   182,
+   182
+  ],
+  "ask.unrelated": [
+   162,
+   182
+  ],
+  "ask.past": [
+   50,
+   50
+  ],
+  "ask.twin": [
+   103,
+   103
+  ]
+ }
+}

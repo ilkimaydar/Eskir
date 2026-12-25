@@ -8,15 +8,45 @@ arrive.memora.lost,1,0,1,questions,final,results/paper/contrasts.json,questions 
 arrive.memora.met,0.06,2,1,notes,final,results/paper/contrasts.json,"later notes that the current note of a question about the present is compared with, mean"
 arrive.memora.yes,323,0,1,tests,final,results/paper/contrasts.json,
 arrive.memora.yes.of,330,0,1,tests,final,results/paper/contrasts.json,
+arrive.validmem.lost,4,0,1,questions,final,results/paper/contrasts.json,questions of ValidMem about the present whose list loses the note they need
 ask.memora.lost,16,0,1,questions,final,results/paper/contrasts.json,questions of Memora about the present whose list loses the current note
 ask.memora.lost.of,17,0,1,questions,final,results/paper/contrasts.json,
 ask.memora.met,2.4,1,1,notes,final,results/paper/contrasts.json,"later notes that the current note of a question about the present is compared with, mean"
-ask.memora.told.close.abs,58.3,1,1,points,final,results/paper/contrasts.json,"closing at once minus the test when asked of a memory that is told which questions concern the past, Memora, 17/78 past questions"
-ask.memora.told.close.abs.hi,81.1,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
-ask.memora.told.close.abs.lo,31.8,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
 ask.memora.yes.of,350,0,1,tests,final,results/paper/contrasts.json,
+ask.validmem.lost,5,0,1,questions,final,results/paper/contrasts.json,questions of ValidMem about the present whose list loses the note they need
+ask.validmem.lost.of,17,0,1,questions,final,results/paper/contrasts.json,
 case.jerusalem.years,12,0,1,years,final,results/paper/case.json,
 case.michigan.years,6,0,1,years,final,results/paper/case.json,
+check.ask.close,58,0,1,points,final,results/paper/contrasts.json,"Memora, test when asked, told, minus closing at once, with the other sign; the word rule reads every question of Memora rightly, so it gives the answers of a memory that is told"
+check.ask.close.hi,81,0,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+check.ask.close.lo,32,0,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+check.ask.mark,66,0,1,points,final,results/paper/contrasts.json,"Memora, test when asked, told, minus marks, told, with the other sign; the word rule reads every question of Memora rightly, so it gives the answers of a memory that is told"
+check.ask.mark.hi,86,0,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+check.ask.mark.lo,42,0,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+check.askroute.mark,31,0,1,points,final,results/paper/contrasts.json,"Memora, test and route minus marks with the model as router, with the other sign; the word rule reads every question of Memora rightly, so it gives the answers of a memory that is told"
+check.askroute.mark.hi,49,0,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+check.askroute.mark.lo,14,0,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+check.close.real,20,0,1,points,final,results/reading/main_numbers.json,"closing at once minus showing all notes, smaller model on the real histories, 17/78 past questions"
+check.date.validmem,4,0,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions"
+check.date.validmem.hi,10,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.date.validmem.lo,0,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.n.memora,29,0,1,questions,final,results/reading/main_numbers.json,"questions behind the measured changes of this set, without those behind the own losses"
+check.n.real,75,0,1,questions,final,results/reading/main_numbers.json,"questions behind the measured changes of this set, without those behind the own losses"
+check.n.validmem,27,0,1,questions,final,results/reading/main_numbers.json,"questions behind the measured changes of this set, without those behind the own losses"
+check.router.memora,14,0,1,points,final,results/paper/contrasts.json,"marks set on arrival with the smaller model as router minus closing at once, 17/78 past questions"
+check.router.validmem,7,0,1,points,final,results/paper/contrasts.json,"marks set on arrival with the smaller model as router minus closing at once, 17/78 past questions"
+check.word.memora,7,0,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions"
+check.word.memora.hi,14,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.memora.lo,2,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.real,7,0,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions"
+check.word.real.hi,11,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.real.lo,3,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.real4b,9,0,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions"
+check.word.real4b.hi,13,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.real4b.lo,6,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.validmem,8,0,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions"
+check.word.validmem.hi,15,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
+check.word.validmem.lo,2,0,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 choice.4o.abs.max,0.25,2,1,points,final,results/paper/regret_check.json,largest change of a mean if the three present questions about something never mentioned are left out as well
 choice.4o.all.chosen,1.0,1,1,points,final,results/published/choice_halves.json,
 choice.4o.all.close,22.3,1,1,points,final,results/published/choice_halves.json,
@@ -24,6 +54,7 @@ choice.4o.all.show,2.7,1,1,points,final,results/published/choice_halves.json,
 choice.4o.low.chosen,2.0,1,1,points,final,results/published/choice_halves.json,
 choice.4o.low.close,1.3,1,1,points,final,results/published/choice_halves.json,
 choice.4o.low.show,8.1,1,1,points,final,results/published/choice_halves.json,
+choice.4o.n,75,0,1,questions,final,results/published/choice_halves.json,present and past questions of the test of the choice
 choice.4o.n.left,3,0,1,questions,final,results/published/choice_halves.json,past questions of the release that ask for something never mentioned (identifier ends with _abs)
 choice.4o.n.past,14,0,1,questions,final,results/published/choice_halves.json,
 choice.4o.router,6.3,1,1,points,final,results/published/choice_halves.json,gain of routing without errors over the better one of closing and showing
@@ -53,15 +84,11 @@ day.memora.sign.after,41,0,1,percent,final,results/reading/MEM-R1/numbers.json,"
 day.memora.sign.after.hi,64,0,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 day.memora.sign.after.lo,19,0,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 day.memora.sign.before,49,0,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router without the day"
-day.real.close,-1.6,1,1,points,final,results/reading/MEM-R1/numbers.json,marks with the router that knows the day minus closing at once
-day.real.close.hi,0.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-day.real.close.lo,-5.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 day.real.sign.after,1.0,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router with the day"
 day.real.sign.after.hi,3.2,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 day.real.sign.after.lo,0.0,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 day.real.sign.before,0.5,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router without the day"
 day.real.wrong.present.after,12,0,1,questions,final,results/reading/MEM-R1/numbers.json,questions that the router reads wrongly
-day.real4b.close,0.0,1,1,points,final,results/reading/MEM-R1/numbers.json,marks with the router that knows the day minus closing at once
 day.real4b.sign.after,61.8,1,1,percent,final,results/reading/MEM-R1/numbers.json,"pairs in which a question about the present scores higher than one about the past, prompt of the router with the day"
 day.real4b.sign.after.hi,76.3,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 day.real4b.sign.after.lo,46.3,1,1,percent,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
@@ -111,10 +138,10 @@ h2.own.ratio.pct.lo,44,0,1,percent,final,results/paper/intervals.json,end of the
 h3.chosen.all,1.9,1,1,points,final,results/reading/main_numbers.json,
 h3.chosenother.all,0.5,1,1,points,final,results/reading/main_numbers.json,
 h3.close.all,24.8,1,1,points,final,results/reading/main_numbers.json,
+h3.rule.chosen,3.1,1,1,points,final,results/paper/router_rows.csv,"mean over 21 shares of past questions and the three sets: best design, with the marks routed by the word rule among the designs, minus this one"
+h3.rule.close,27.4,1,1,points,final,results/paper/router_rows.csv,"mean over 21 shares of past questions and the three sets: best design, with the marks routed by the word rule among the designs, minus this one"
+h3.rule.show,5.7,1,1,points,final,results/paper/router_rows.csv,"mean over 21 shares of past questions and the three sets: best design, with the marks routed by the word rule among the designs, minus this one"
 h3.show.all,3.1,1,1,points,final,results/reading/main_numbers.json,
-h4.real.q17.waitingtold,7.0,1,1,points,final,results/reading/main_numbers.json,
-h4.real.q17.waitingtold.hi,10.9,1,1,points,final,results/reading/main_numbers.json,end of the 95 percent interval
-h4.real.q17.waitingtold.lo,3.0,1,1,points,final,results/reading/main_numbers.json,end of the 95 percent interval
 h5.asktold.q17.validmem.memora.allowed,11.9,1,1,points,final,results/reading/main_numbers.json,
 h5.asktold.q17.validmem.memora.loss,25.9,1,1,points,final,results/reading/main_numbers.json,
 h5.asktold.q17.validmem.memora.n,27,0,1,points,final,results/reading/main_numbers.json,
@@ -169,7 +196,12 @@ list.q25.year,2.4,1,1,points,final,results/paper/revision.json,"closing the rela
 list.q25.year.hi,2.6,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 list.q25.year.lo,2.1,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 lme.other.per.pair,5,0,1,questions,final,results/paper/numbers_of_other_papers_2.csv,"(500 - 78) / 78 = 5.4, rounded down; questions about other facts for each update question of LongMemEval"
-main.real.q17.close.meas,19.6,1,1,points,final,results/reading/main_numbers.json,
+main.memora.q17.all.now,91,0,1,points,final,results/reading/main_numbers.json,
+main.memora.q17.all.past,33,0,1,points,final,results/reading/main_numbers.json,
+main.real.q17.all.now,66,0,1,points,final,results/reading/main_numbers.json,
+main.real.q17.all.past,32,0,1,points,final,results/reading/main_numbers.json,
+main.validmem.q17.all.now,82,0,1,points,final,results/reading/main_numbers.json,
+main.validmem.q17.all.past,36,0,1,points,final,results/reading/main_numbers.json,
 match.long.agree,90,0,100,fraction,final,results/published/published_match.json,
 match.long.both,271,0,1,answers,final,results/published/published_match.json,
 match.long.n,"1,640",0,1,answers,final,results/published/published_match.json,
@@ -193,11 +225,13 @@ personal.back,15,0,1,questions,final,results/paper/personal_kinds.csv,questions 
 personal.both.first,28,0,1,pairs,final,results/paper/personal_kinds.csv,
 personal.pairs,771,0,1,pairs,final,results/paper/personal_kinds.csv,
 personal.same,97,0,100,fraction,final,src/facts/labels/lme_pass1.tsv,"pairs with the same kind in both passes divided by all pairs, smallest of LongMemEval, BEAM and RUMBA"
+pub.gemini.c.points,71,0,1,points,final,results/paper/numbers_of_other_papers.csv,"loss c in points, the gain of closing at once with the other sign if every question concerns the past"
 pub.gemini.past.hide,4,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
 pub.gemini.past.show,14,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
 pub.gpt4o.all.choose,72,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
 pub.gpt4o.all.hide,63,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
 pub.gpt4o.all.show,61,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
+pub.gpt4o.c.points,53,0,1,points,final,results/paper/numbers_of_other_papers.csv,"loss c in points, the gain of closing at once with the other sign if every question concerns the past"
 pub.gpt4o.fact.border,4.6,1,100,fraction,final,results/paper/numbers_of_other_papers.csv,(b / (b + c) - pi) / (1 - pi)
 pub.gpt4o.fact.border.hi,32,0,100,fraction,final,results/paper/threshold.json,upper end of the 95 percent interval of the limit at 17 of 78 past questions; the lower end lies below zero
 pub.gpt4o.n,78,0,1,questions,final,results/paper/numbers_of_other_papers.csv,
@@ -309,25 +343,11 @@ read.validmem.other,7,0,1,questions,final,results/reading/final/extra.json,
 read.validmem.past,16,0,1,questions,final,results/reading/final/extra.json,
 real.open.past,5,0,1,questions,final,results/paper/revision.json,"questions of the real histories on employers, teams and positions"
 real.open.present,12,0,1,questions,final,results/paper/revision.json,"questions of the real histories on employers, teams and positions"
-router.memora.close,14.1,1,1,points,final,results/paper/contrasts.json,"marks set on arrival with the smaller model as router minus closing at once, 17/78 past questions; baselines/runs/R1/report.json has the same value"
-router.memora.close.hi,23.4,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
-router.memora.close.lo,4.7,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
-router.memora.share,61,0,100,fraction,final,results/paper/revision.json,router.memora.aside divided by read.memora
+router.memora.rest,29,0,1,questions,final,results/paper/contrasts.json,
+router.memora.rest.aside,17,0,1,questions,final,results/paper/contrasts.json,questions of Memora behind the measured column of Table 3 that the router does not take for questions about the present
 router.now.share,65,0,100,fraction,final,results/paper/revision.json,router.now.yes divided by router.now.n
 router.past.share,70,0,100,fraction,final,results/paper/revision.json,router.past.yes divided by router.past.n
-router.validmem.close,7.1,1,1,points,final,results/paper/contrasts.json,"marks set on arrival with the smaller model as router minus closing at once, 17/78 past questions; baselines/runs/R1/report.json has the same value"
-router.validmem.close.hi,23.5,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
-router.validmem.close.lo,0.0,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
 rule.date.lme.present,1,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
-rule.date.memora.close,7.3,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
-rule.date.memora.close.hi,13.9,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-rule.date.memora.close.lo,1.8,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-rule.date.real4b.close,9.4,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
-rule.date.real4b.close.hi,13.5,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-rule.date.real4b.close.lo,5.6,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-rule.date.validmem.close,4.0,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
-rule.date.validmem.close.hi,9.7,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-rule.date.validmem.close.lo,0.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 rule.date.validmem.past,7,0,1,questions,final,results/paper/router.json,questions of ValidMem about the past that the rule takes for such
 rule.word.gpt4o,65,0,1,answers,final,results/paper/router.json,right answers of gpt-4o if the word rule decides whether the older session is hidden
 rule.word.gpt4o.less.hide,2.6,1,1,points,final,results/paper/router.json,right answers with the word rule minus those with both sessions (show) or with the newer one alone (hide)
@@ -338,9 +358,6 @@ rule.word.gpt4o.less.show.hi,12.8,1,1,points,final,results/paper/router.json,end
 rule.word.gpt4o.less.show.lo,-1.3,1,1,points,final,results/paper/router.json,end of the 95 percent interval
 rule.word.lme.past,14,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
 rule.word.lme.present,14,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
-rule.word.validmem.close,7.9,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
-rule.word.validmem.close.hi,14.5,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
-rule.word.validmem.close.lo,2.0,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
 rule.word.validmem.other,1,0,1,questions,final,results/paper/router.json,questions of ValidMem about other facts that the word rule takes for questions about the past
 rule.word.validmem.past,14,0,1,questions,final,results/paper/router.json,questions of ValidMem about the past that the rule takes for such
 rules.close.p1.hi,20,0,100,fraction,final,results/published/MEM-18/table5.csv,smallest and largest rate of the four rules that close on arrival
@@ -356,10 +373,13 @@ rules.fr.stores,136,0,1,stores,final,results/published/MEM-18/T5_rates.json,
 rules.notes.n.now,54,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.other,90,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.past,55,0,1,questions,final,results/published/MEM-18/table5.csv,
-run.hours,15,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up"
+run.hours,16,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up, among them the 71 minutes of MEM-25a (colab/RESULTS/MEM-25a_twins_17b)"
 run.memory,51,0,1,GB,final,results/paper/runtime.json,
+s4.all.now,87,0,1,percent,final,results/reading/final_4b/numbers.json,right answers of the larger model with all notes shown
+s4.all.past,43,0,1,percent,final,results/reading/final_4b/numbers.json,right answers of the larger model with all notes shown
 s4.choice.less.abs,0.1,1,1,points,final,results/paper/contrasts.json,"showing all notes minus the choice by the cost model, larger model on the real histories, mean over 21 shares of past questions"
 s4.error,7.8,1,1,points,final,results/reading/final_4b/numbers.json,
+s4.list.past,3,0,1,questions,final,results/paper/contrasts.json,past questions of the real histories that the larger model answers rightly under the two designs with a list
 s4.n,60,0,1,questions,final,results/reading/final_4b/eval_s4.json,present and past questions together
 s4.nothing,23.3,1,1,points,final,results/reading/final_4b/numbers.json,
 s4.now,30,0,1,questions,final,results/reading/final_4b/eval_s4.json,
@@ -424,10 +444,26 @@ thr.glm.bare,38,0,100,fraction,final,results/paper/revision.json,"b / (b + c1) o
 thr.glm.year,3,0,100,fraction,final,results/paper/revision.json,"b / (b + c1) on the 468 facts of StaleBench, both losses drawn again together"
 thr.glm.year.hi,4,0,100,fraction,final,results/paper/revision.json,end of the 95 percent interval
 thr.glm.year.lo,2,0,100,fraction,final,results/paper/revision.json,end of the 95 percent interval
+thr.q25.bare,41,0,100,fraction,final,results/paper/revision.json,"b / (b + c1) on the 468 facts of StaleBench, both losses drawn again together"
+thr.q25.year,0.6,1,100,fraction,final,results/paper/revision.json,"b / (b + c1) on the 468 facts of StaleBench, both losses drawn again together"
 twins.both,7,0,1,questions,final,results/reading/final/extra.json,
 twins.first,8,0,1,questions,final,results/reading/final/extra.json,
 twins.n,10,0,1,histories,final,results/reading/final/extra.json,
 twins.second,7,0,1,questions,final,results/reading/final/extra.json,
+twinsd.all,103,0,1,pairs,final,results/paper/twins_dialogues.json,pairs that allow the exchange
+twinsd.both,15,0,1,pairs,final,results/paper/twins_dialogues.json,in order of time: right in both forms
+twinsd.both.pct,23,0,1,percent,final,results/paper/twins_dialogues.json,
+twinsd.both.pct.hi,34,0,1,percent,final,results/paper/twins_dialogues.json,end of the 95 percent interval
+twinsd.both.pct.lo,14,0,1,percent,final,results/paper/twins_dialogues.json,end of the 95 percent interval
+twinsd.first,37,0,1,pairs,final,results/paper/twins_dialogues.json,in order of time: right in the original form
+twinsd.kept.both,3,0,1,pairs,final,results/paper/twins_dialogues.json,places kept: right in both forms
+twinsd.kept.same,53,0,1,pairs,final,results/paper/twins_dialogues.json,places kept: the same answer word for word
+twinsd.n,64,0,1,pairs,final,results/paper/twins_dialogues.json,pairs read
+twinsd.second,33,0,1,pairs,final,results/paper/twins_dialogues.json,in order of time: right in the exchanged form
+twinsd.test.arrive,177,0,1,pairs,final,results/paper/twins_dialogues.json,"test, arrive, unrelated: says outdated"
+twinsd.test.ask,162,0,1,pairs,final,results/paper/twins_dialogues.json,"test, ask, unrelated: says outdated"
+twinsd.test.n,182,0,1,pairs,final,results/paper/twins_dialogues.json,pairs
+twinsd.test.past,50,0,1,pairs,final,results/paper/twins_dialogues.json,"test, ask, past: says outdated"
 used.real.b,12.9,1,1,points,final,results/reading/final/extra.json,
 used.real.c,28.2,1,1,points,final,results/reading/final/extra.json,
 used.real.shift,5.1,1,1,points,final,results/reading/final/extra.json,

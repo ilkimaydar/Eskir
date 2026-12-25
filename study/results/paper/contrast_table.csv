@@ -1,0 +1,11 @@
+compared,router,real,real_lo,real_hi,real4b,real4b_lo,real4b_hi,validmem,validmem_lo,validmem_hi,memora,memora_lo,memora_hi
+Marks set on arrival against closing at once,language model,0.0,,,0.0,,,7.1096,0.0,23.4615,14.1444,4.6625,23.4361
+Marks set on arrival against closing at once,"language model, with the day",-1.564103,-4.991816693944351,0.0,0.0,,,7.109557,0.0,23.461538461538467,8.695652,0.0,19.565217391304344
+Marks set on arrival against closing at once,date rule,6.974359,3.006189213085765,10.897435897435898,9.444444,5.649871335355206,13.462301587301582,3.962704,0.0,9.686609686609685,7.264957,1.8162393162393151,13.869463869463868
+Marks set on arrival against closing at once,word rule,6.974359,3.006189213085765,10.897435897435898,9.444444,5.649871335355206,13.462301587301582,7.925408,1.981351981351981,14.529914529914528,7.264957,1.8162393162393151,13.869463869463868
+Marks set on arrival against closing at once,told,6.9744,3.0062,10.8974,9.4444,5.6499,13.4623,7.9254,1.9814,14.5299,7.265,1.8162,13.8695
+Test at the question against closing at once,no router,0.0,,,0.0,,,0.0,,,-63.7559,-82.3055,-41.2648
+Test at the question against closing at once,language model,0.0,,,0.0,,,7.1096,0.0,23.4615,-16.8254,-39.2915,8.3079
+Test at the question against closing at once,told,6.9744,3.0062,10.8974,9.4444,5.6499,13.4623,7.9254,1.9814,14.5299,-58.3072,-81.0622,-31.8012
+Test at the question against marks,language model,0.0,,,0.0,,,0.0,,,-30.9698,-48.6661,-13.5377
+Test at the question against marks,told,0.0,,,0.0,,,0.0,,,-65.5721,-85.6585,-42.2121

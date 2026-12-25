@@ -17,7 +17,7 @@
  "3 rule with the share among pairs without a stated end is the best rule that sees kind and end": {
   "cases": 20000,
   "deviations": 0,
-  "deviations if every pair is counted (version 5)": 2769
+  "deviations if every pair is counted": 2769
  },
  "4 router: stated gain (r3 = r1); never worse than closing from the border on (any r3)": {
   "cases": 20000,
@@ -49,7 +49,7 @@
  "8 account with p2 for every present question that loses what it needs, covariances, lists cleaned in part": {
   "cases": 20000,
   "deviations": 0,
-  "deviations if a present question whose older fact holds counts in p3 (first issue of version 6)": 9331
+  "deviations if a present question whose older fact holds counts in p3": 9331
  },
  "9 the account with these rates is Statement 4 (a)": {
   "cases": 20000,

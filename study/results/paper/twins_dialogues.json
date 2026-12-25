@@ -1,0 +1,105 @@
+{
+ "pairs": {
+  "value": 182
+ },
+ "pairs that allow the exchange": {
+  "value": 103
+ },
+ "pairs read": {
+  "value": 64
+ },
+ "sets": {
+  "BEAM": 45,
+  "LongMemEval": 19
+ },
+ "in order of time: right in the original form": {
+  "value": 37,
+  "of": 64,
+  "share": 0.5781,
+  "lo": 0.4531,
+  "hi": 0.7031
+ },
+ "in order of time: right in the exchanged form": {
+  "value": 33,
+  "of": 64,
+  "share": 0.5156,
+  "lo": 0.3906,
+  "hi": 0.6406
+ },
+ "in order of time: right in both forms": {
+  "value": 15,
+  "of": 64,
+  "share": 0.2344,
+  "lo": 0.1406,
+  "hi": 0.3438
+ },
+ "in order of time: the same value named in both forms": {
+  "value": 33,
+  "of": 64,
+  "share": 0.5156,
+  "lo": 0.3906,
+  "hi": 0.6406
+ },
+ "in order of time: the same answer word for word": {
+  "value": 23,
+  "of": 64,
+  "share": 0.3594,
+  "lo": 0.25,
+  "hi": 0.4844
+ },
+ "places kept: right in the original form": {
+  "value": 33,
+  "of": 64,
+  "share": 0.5156,
+  "lo": 0.3906,
+  "hi": 0.6406
+ },
+ "places kept: right in the exchanged form": {
+  "value": 22,
+  "of": 64,
+  "share": 0.3438,
+  "lo": 0.2344,
+  "hi": 0.4688
+ },
+ "places kept: right in both forms": {
+  "value": 3,
+  "of": 64,
+  "share": 0.0469,
+  "lo": 0.0,
+  "hi": 0.1094
+ },
+ "places kept: the same value named in both forms": {
+  "value": 49,
+  "of": 64,
+  "share": 0.7656,
+  "lo": 0.6562,
+  "hi": 0.8594
+ },
+ "places kept: the same answer word for word": {
+  "value": 53,
+  "of": 64,
+  "share": 0.8281,
+  "lo": 0.7344,
+  "hi": 0.9219
+ },
+ "test, arrive, pair: says outdated": {
+  "value": 182,
+  "of": 182
+ },
+ "test, arrive, unrelated: says outdated": {
+  "value": 177,
+  "of": 182
+ },
+ "test, ask, pair: says outdated": {
+  "value": 182,
+  "of": 182
+ },
+ "test, ask, unrelated: says outdated": {
+  "value": 162,
+  "of": 182
+ },
+ "test, ask, past: says outdated": {
+  "value": 50,
+  "of": 50
+ }
+}

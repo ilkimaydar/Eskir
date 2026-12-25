@@ -39,8 +39,17 @@ def shared_words(text: str, notes: Sequence[Note]) -> list[int]:
 
 
 class Memory:
+    """Memory(design, replaces=..., about_past=..., kinds=...): a list of dated notes that runs one of the designs in DESIGNS.
+
+    replaces(old, new, question)   says whether a note replaces an older one; question is None when the note arrives
+    about_past(question)           says whether a question concerns the past (designs with a router)
+    kinds                          kinds of fact that have one value at a time (designs with a list)
+    near, candidates, tested       how many nearest notes a note is compared with; how many notes a question fetches; how many of them are tested when a question comes"""
+
     def __init__(self, design: str = "mark and route", replaces: Callable[[Note, Note, str | None], bool] | None = None, about_past: Callable[[str], bool] | None = None,
                  kinds: Collection[str] | None = None, rank: Callable[[str, Sequence[Note]], Sequence[int]] = shared_words, near: int = 3, candidates: int = 30, tested: int = 20):
+        if design not in DESIGNS:
+            raise ValueError(f"unknown design {design!r}; choose one of: {', '.join(DESIGNS)}")
         self.arrival, self.asked, self.router, self.listed = DESIGNS[design]
         if (self.arrival or self.asked) and replaces is None:
             raise ValueError(f"{design!r} needs the function replaces(old, new, question)")
@@ -55,6 +64,8 @@ class Memory:
 
     def arrive(self, note: Note) -> list[Note]:
         """Appends the note; designs that test on arrival compare it with its nearest earlier notes. Returns the notes that it marks."""
+        if not isinstance(note, Note):
+            raise TypeError("arrive takes a Note, for example Note('Ada works for the city library', valid=2019)")
         hit = []
         if self.arrival:
             for i in list(self.rank(note.text, self.notes))[:self.near] if self.notes else []:

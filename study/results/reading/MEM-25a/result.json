@@ -1,0 +1,438 @@
+{
+ "name": "MEM-25_twins",
+ "part": [
+  1,
+  1
+ ],
+ "lm": {
+  "model": "qwen3-1.7b",
+  "bits": 8,
+  "file": "Qwen/Qwen3-1.7B-GGUF@90862c4b9d",
+  "settings": {
+   "engine": "llama.cpp",
+   "dtype": "Q8_0",
+   "4bit": false
+  },
+  "speed": {
+   "read_tokens_per_s": 71.9,
+   "written_tokens_per_s": 8.3
+  },
+  "llama": "0.3.38 CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+  "minutes": 69.6,
+  "answers at the token limit": [
+   "1M/31/knowledge_update0|T2"
+  ],
+  "calls": 1240,
+  "cached": 1,
+  "tok_in": 403475,
+  "tok_out": 4579,
+  "seconds": 4155.2,
+  "cut": 0
+ },
+ "items": 182,
+ "twins": 103,
+ "read": 64,
+ "reading": {
+  "all": {
+   "in order of time, original": {
+    "n": 64,
+    "share": [
+     0.5781,
+     0.4531,
+     0.7031
+    ]
+   },
+   "in order of time, dates exchanged": {
+    "n": 64,
+    "share": [
+     0.5156,
+     0.3906,
+     0.6406
+    ]
+   },
+   "right on both": {
+    "n": 64,
+    "share": [
+     0.2344,
+     0.1406,
+     0.3438
+    ]
+   },
+   "places kept, original": {
+    "n": 64,
+    "share": [
+     0.5156,
+     0.3906,
+     0.6406
+    ]
+   },
+   "places kept, dates exchanged": {
+    "n": 64,
+    "share": [
+     0.3438,
+     0.2344,
+     0.4688
+    ]
+   },
+   "places kept, right on both": {
+    "n": 64,
+    "share": [
+     0.0469,
+     0.0,
+     0.1094
+    ]
+   },
+   "same value named on both, in order of time": {
+    "n": 64,
+    "share": [
+     0.5156,
+     0.3906,
+     0.6406
+    ]
+   },
+   "same value named on both, places kept": {
+    "n": 64,
+    "share": [
+     0.7656,
+     0.6562,
+     0.8594
+    ]
+   }
+  },
+  "LongMemEval": {
+   "in order of time, original": {
+    "n": 19,
+    "share": [
+     0.5789,
+     0.3684,
+     0.7895
+    ]
+   },
+   "in order of time, dates exchanged": {
+    "n": 19,
+    "share": [
+     0.4737,
+     0.2632,
+     0.6842
+    ]
+   },
+   "right on both": {
+    "n": 19,
+    "share": [
+     0.2632,
+     0.1053,
+     0.4737
+    ]
+   },
+   "places kept, original": {
+    "n": 19,
+    "share": [
+     0.4737,
+     0.2632,
+     0.6842
+    ]
+   },
+   "places kept, dates exchanged": {
+    "n": 19,
+    "share": [
+     0.2105,
+     0.0526,
+     0.4211
+    ]
+   },
+   "places kept, right on both": {
+    "n": 19,
+    "share": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "same value named on both, in order of time": {
+    "n": 19,
+    "share": [
+     0.4737,
+     0.2632,
+     0.6842
+    ]
+   },
+   "same value named on both, places kept": {
+    "n": 19,
+    "share": [
+     0.6842,
+     0.4737,
+     0.8947
+    ]
+   }
+  },
+  "BEAM": {
+   "in order of time, original": {
+    "n": 45,
+    "share": [
+     0.5778,
+     0.4444,
+     0.7111
+    ]
+   },
+   "in order of time, dates exchanged": {
+    "n": 45,
+    "share": [
+     0.5333,
+     0.3778,
+     0.6889
+    ]
+   },
+   "right on both": {
+    "n": 45,
+    "share": [
+     0.2222,
+     0.1111,
+     0.3556
+    ]
+   },
+   "places kept, original": {
+    "n": 45,
+    "share": [
+     0.5333,
+     0.3778,
+     0.6667
+    ]
+   },
+   "places kept, dates exchanged": {
+    "n": 45,
+    "share": [
+     0.4,
+     0.2667,
+     0.5333
+    ]
+   },
+   "places kept, right on both": {
+    "n": 45,
+    "share": [
+     0.0667,
+     0.0,
+     0.1556
+    ]
+   },
+   "same value named on both, in order of time": {
+    "n": 45,
+    "share": [
+     0.5333,
+     0.4,
+     0.6889
+    ]
+   },
+   "same value named on both, places kept": {
+    "n": 45,
+    "share": [
+     0.8,
+     0.6667,
+     0.9111
+    ]
+   }
+  },
+  "newer note with a word of change": {
+   "in order of time, original": {
+    "n": 46,
+    "share": [
+     0.6522,
+     0.5217,
+     0.7826
+    ]
+   },
+   "in order of time, dates exchanged": {
+    "n": 46,
+    "share": [
+     0.4565,
+     0.3043,
+     0.6087
+    ]
+   },
+   "right on both": {
+    "n": 46,
+    "share": [
+     0.2609,
+     0.1304,
+     0.3913
+    ]
+   },
+   "places kept, original": {
+    "n": 46,
+    "share": [
+     0.5652,
+     0.413,
+     0.7174
+    ]
+   },
+   "places kept, dates exchanged": {
+    "n": 46,
+    "share": [
+     0.2826,
+     0.1522,
+     0.413
+    ]
+   },
+   "places kept, right on both": {
+    "n": 46,
+    "share": [
+     0.0652,
+     0.0,
+     0.1522
+    ]
+   },
+   "same value named on both, in order of time": {
+    "n": 46,
+    "share": [
+     0.5217,
+     0.3696,
+     0.6739
+    ]
+   },
+   "same value named on both, places kept": {
+    "n": 46,
+    "share": [
+     0.7174,
+     0.587,
+     0.8478
+    ]
+   }
+  },
+  "without": {
+   "in order of time, original": {
+    "n": 18,
+    "share": [
+     0.3889,
+     0.1667,
+     0.6111
+    ]
+   },
+   "in order of time, dates exchanged": {
+    "n": 18,
+    "share": [
+     0.6667,
+     0.4444,
+     0.8889
+    ]
+   },
+   "right on both": {
+    "n": 18,
+    "share": [
+     0.1667,
+     0.0,
+     0.3333
+    ]
+   },
+   "places kept, original": {
+    "n": 18,
+    "share": [
+     0.3889,
+     0.1667,
+     0.6111
+    ]
+   },
+   "places kept, dates exchanged": {
+    "n": 18,
+    "share": [
+     0.5,
+     0.2778,
+     0.7222
+    ]
+   },
+   "places kept, right on both": {
+    "n": 18,
+    "share": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "same value named on both, in order of time": {
+    "n": 18,
+    "share": [
+     0.5,
+     0.2778,
+     0.7222
+    ]
+   },
+   "same value named on both, places kept": {
+    "n": 18,
+    "share": [
+     0.8889,
+     0.7222,
+     1.0
+    ]
+   }
+  }
+ },
+ "pair test says outdated": {
+  "arrive": {
+   "pair": {
+    "n": 182,
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "twin": {
+    "n": 103,
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unrelated": {
+    "n": 182,
+    "share": [
+     0.9725,
+     0.9451,
+     0.9945
+    ]
+   },
+   "past": {
+    "n": 0
+   }
+  },
+  "ask": {
+   "pair": {
+    "n": 182,
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "twin": {
+    "n": 103,
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unrelated": {
+    "n": 182,
+    "share": [
+     0.8901,
+     0.8407,
+     0.9341
+    ]
+   },
+   "past": {
+    "n": 50,
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "code": {
+  "run_twins.py": "8a52e47100a21a39",
+  "lmcore.py": "2e402ca37e3d4783",
+  "qtime/items.py": "44fe7b0a5cc6944f",
+  "qtime/judge.py": "574bccb8fd3774f7"
+ }
+}

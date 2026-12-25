@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use Eskir, please cite the software. A manuscript that describes the method is in preparation."
-title: "Eskir: whether an assistant should hide an old note at once or decide when a question comes"
+title: "Eskir: predicts whether the memory of an AI agent should overwrite an outdated fact at once or decide when a question comes"
 type: software
 version: "0.1.0"
 license: MIT

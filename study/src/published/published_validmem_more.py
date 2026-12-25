@@ -1,7 +1,7 @@
 """PUB3, after the look (not planned). Three questions the numbers raised; nothing here decides Q1 to Q3. No text of a case is printed.
 1. Do the notes say themselves which one is newer? b of the ten models with and without a word of change or a date in the two notes (word list below).
 2. What does each design of MemFSM do to the lists, for the two groups of past questions: "asks for the first value" and "the old value holds again" (a passing exception has ended)?
-3. The loss of a hidden older note for the second group alone (c' of THEORY.md, section 4), and for the 50 questions about the replaced value that the authors made (GPT-4o mini only).
+3. The loss of a hidden older note for the second group alone (c'), and for the 50 questions about the replaced value that the authors made (GPT-4o mini only).
 Usage: python3 -B published_validmem_more.py <folder of the release> <out.json>"""
 import collections
 import json

@@ -42,13 +42,14 @@ for n, f in enumerate([f for f in case["facts"] if f["employer"] in PLACE]):
     bar(X(a), y - 0.008 - H, X(k) - X(a), H, False)
     m, ty = off.get(f["employer"]), y - H / 2 - 0.012
     if m is not None and m < 0:
-        c.text(X(1969.3), ty, f"closed {-m // 12} years too early", ha="left", size=8)
+        c.text(X(1969.3), ty, f"closed {-m // 12} years early", ha="left", size=8)
     elif m:
-        t = c.text(X(k) + 0.05, ty, f"closed {m // 12} years too late", ha="left", size=8)
+        t = c.text(X(k) + 0.05, ty, f"closed {m // 12} years late", ha="left", size=8)
         t.set_bbox(over)
         t.set_zorder(8)
     elif name == "Vancouver":
-        c.text(X(a) - 0.05, ty, "closed on time", ha="right", size=8)
+        assert case["past question"]["asked in"][:4] == "1987"               # the third error: closed on the right day, but the second question needs the note
+        c.text(X(a) - 0.03, y - 0.008, "closed on time,\nneeded later", ha="right", size=8)
     drawn.append({"employer": f["employer"], "row": name, "true_from": f["from"], "true_to": f["to"], "believed_to": b["to"], "months_off": m, "years_off": None if m is None else round(abs(m) / 12)})
 # axis
 ya = YTOP - 4 * DY - DY / 2
@@ -74,7 +75,7 @@ for asked, about, l1, l2, r1, r2 in ((now["month"], now["month"], "Asked in Nov.
     c.text(xt, yb, r1, size=8)
     c.text(xt, yb - 0.145, r2, size=8)
 # the answers below have heads of their own; the legend of the bars stands under them
-c.text(0.04, yb, "right", ha="left", size=8)
+c.text(0.04, yb, "right answer", ha="left", size=8)
 c.text(0.04, yb - 0.145, "memory shows", ha="left", size=8)
 for x, true, t in ((X0, True, "worked there"), (X0 + 1.02, False, "note open in the memory")):
     bar(x, yb - 0.36, 0.15, 0.08, true)

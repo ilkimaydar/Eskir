@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "eskir"
 version = "0.1.0"
-description = "whether an assistant should hide an old note at once or decide when a question comes"
+description = "predicts whether the memory of an AI agent should overwrite an outdated fact at once or decide when a question comes"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
