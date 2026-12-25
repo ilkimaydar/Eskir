@@ -83,9 +83,11 @@ def main():
         study, stored = os.path.join(ROOT, "study"), "results/reading/MEM-51"
         r = [run("src/evaluation/eval_51.py", stored, f"{d}/m", cwd=study), run("src/evaluation/second_count_51.py", stored, f"{d}/m/numbers.json", cwd=study), run("src/evaluation/large.py", f"{d}/l", cwd=study)]
         made = [(f"{d}/m/{f}", f"{study}/{stored}/{f}") for f in ("numbers.json", "rows.csv")] + [(f"{d}/l/{f}", f"{study}/results/paper/{f}") for f in (sorted(os.listdir(f"{d}/l")) if os.path.isdir(f"{d}/l") else []) if f.endswith(".csv")]
+        r.append(run("src/evaluation/order.py", f"{d}/o", cwd=study))     # the run on dates and places
+        made += [(f"{d}/o/{f}", f"{study}/results/paper/{f}") for f in ("order_table.csv", "order_rows.csv")]
         same = sum(os.path.isfile(a) and near(read(a), read(b)) for a, b in made)
         count = r[1].stdout.strip().split("\n")[-1]
-        check("two larger models: evaluation, second count and tables made again from the stored answers", same == len(made) == 8 and count.endswith("differ: 0") and not any(x.returncode for x in r),
+        check("two larger models, and dates or places: evaluation, second count and tables made again from the stored answers", same == len(made) == 10 and count.endswith("differ: 0") and not any(x.returncode for x in r),
               f"{same} of {len(made)} files equal the stored ones, {count}" + "".join(x.stderr[-300:] for x in r))
     with tempfile.TemporaryDirectory() as d:
         r = run("export_eskir_tables.py", "--out", d)

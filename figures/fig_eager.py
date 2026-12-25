@@ -17,7 +17,7 @@ TEAL, OCHRE, GREY, BLUE = "#04a69a", fs.SLOTS[1]["color"], "#7a7a7a", fs.SLOTS[0
 LOOK = {"date rule": dict(marker="o", ms=4.8, color=TEAL, mfc=TEAL, mec=TEAL, mew=1.0), "model": dict(marker="o", ms=4.6, color=TEAL, mfc="white", mec=TEAL, mew=1.1),
         "show all": dict(marker="s", ms=4.2, color=GREY, mfc=GREY, mec=GREY, mew=0.8), "show all, marks printed": dict(marker="D", ms=4.2, color=BLUE, mfc=BLUE, mec=BLUE, mew=0.8)}
 OFF = {"date rule": 0.2, "model": -0.2, "": 0.0}
-fig, axs = fs.new("column", 3.2, 1, 2, sharey=True)
+fig, axs = fs.new("column", 2.8, 1, 2, sharey=True)
 LEFT = -24                                                 # values further left are drawn as arrows with their number
 for ax, (m, title), letter in zip(axs, MODELS, "ab"):
     y, ticks, heads = 0.0, [], []
@@ -54,9 +54,9 @@ for y0, g in heads:
 fig.supxlabel("Accuracy against closing at once (points)", fontsize=8.5)
 L = fs.plt.Line2D
 h = [L([], [], ls="", **LOOK["date rule"]), L([], [], ls="", **LOOK["model"]), L([], [], ls="", marker="|", ms=6.5, color=fs.INK, mew=1.3)]
-fig.legend(h, ["plain rule as router", "model as router", "predicted"], loc="outside upper center", ncols=3, handletextpad=0.0, columnspacing=1.2, frameon=False, borderpad=0.0)
+fig.legend(h, ["date rule as router", "model as router", "predicted"], loc="outside upper center", ncols=3, handletextpad=0.0, columnspacing=1.2, frameon=False, borderpad=0.0)
 fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "eager"), status="final", data=R,
-        alt="Two panels, Qwen3-8B and phi-4, with dots and 95 percent intervals of the accuracy against closing at once, in points, on three sets of questions. With a plain rule as router, mark and route gains 11 and 14 points on the real histories, 8 and 15 on ValidMem and 3 and 9 on Memora. With the model as router it gains 3 and 13, 0 and 6, and 3 and 10 points. Test and route gives the same values on the real histories, less on ValidMem, and on Memora it loses 58 and 64 points with the plain rule. Showing all notes gains 10 and 13, 10 and 16, and 3 and 14 points. Showing all notes with printed marks gains most, 14 and 18, 11 and 17, and 16 and 19 points. The predicted changes lie near the measured ones.")
+        alt="Two panels, Qwen3-8B and phi-4, with dots and 95 percent intervals of the accuracy against closing at once, in points, on three sets of questions. With the date rule as router, mark and route gains 11 and 14 points on the real histories, 9 and 15 on ValidMem and 3 and 9 on Memora. With the model as router it gains 3 and 13, 0 and 6, and 3 and 10 points. Test and route gives the same values on the real histories, less on ValidMem, and on Memora it loses 58 and 64 points with the date rule. Showing all notes gains 10 and 13, 10 and 16, and 3 and 14 points. Showing all notes with printed marks gains most, 14 and 18, 11 and 17, and 16 and 19 points. The predicted changes lie near the measured ones.")
 sys.path.insert(0, HERE)
 from series import put                                     # noqa: E402
 put(os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "eager"), [(f"{g}, {k or 'no router'}, {m}, {w}", [r["set"] for r in R if (r["design"], r["router"], r["model"]) == (g, k, m)], [float(r[w]) for r in R if (r["design"], r["router"], r["model"]) == (g, k, m)])

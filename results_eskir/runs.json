@@ -99,6 +99,18 @@
    "what": "two larger models, Qwen3-8B and phi-4 (16 bits, transformers, on a graphics processor NVIDIA A100 with 80 GB): losses, then tests, routes and answers for the real histories, ValidMem and Memora",
    "command": "bash src/reading_large/run.sh out/large_run",
    "minutes": 33.0
+  },
+  {
+   "name": "MEM-52a",
+   "what": "do the dates count or the place in the list: the same dated notes in order of time, shuffled, and without dates, read by Qwen3-8B (GGUF file with 4 bits, llama.cpp on 8 threads), part 1 of 2",
+   "command": "cd src/reading_order; PYTHONPATH=../reading python3 order_read.py 1/2 47",
+   "minutes": 46.6
+  },
+  {
+   "name": "MEM-52b",
+   "what": "do the dates count or the place in the list: the same dated notes in order of time, shuffled, and without dates, read by Qwen3-8B (GGUF file with 4 bits, llama.cpp on 8 threads), part 2 of 2",
+   "command": "cd src/reading_order; PYTHONPATH=../reading python3 order_read.py 2/2 47",
+   "minutes": 46.8
   }
  ]
 }

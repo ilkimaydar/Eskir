@@ -1,6 +1,6 @@
 {
- "hours": 16.1,
- "minutes": 965.1,
+ "hours": 17.6,
+ "minutes": 1058.5,
  "processor": "AMD EPYC 7B12",
  "threads": 8,
  "memory_GB": 51,
@@ -22,6 +22,8 @@
   "MEM-S3a_memora_17b",
   "MEM-S3b_memora_17b",
   "MEM-25a_twins_17b",
-  "MEM-R1_router_date"
+  "MEM-R1_router_date",
+  "MEM-52a_order",
+  "MEM-52b_order"
  ]
 }

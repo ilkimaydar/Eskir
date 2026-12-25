@@ -49,6 +49,9 @@ choice.4o.router.hi,8.7,1,1,points,final,results/paper/intervals.json,end of the
 choice.4o.router.lo,1.2,1,1,points,final,results/paper/intervals.json,end of the 95 percent interval
 choice.4o.router20,1.2,1,1,points,final,results/published/choice_halves.json,loss of routing with errors in one case of five against the better one of closing and showing
 choice.4o.threshold,24,0,100,fraction,final,results/published/choice_halves.json,
+choice.closing.most,25,0,1,points,final,results/reading/main_numbers.json,"largest mean loss of always closing in the comparisons that have it, smallest Qwen3"
+choice.least,0.1,1,1,points,final,results/paper/large.json,"smallest mean loss of the choice in the four comparisons, two larger models"
+choice.most,2.6,1,1,points,final,results/paper/second_program.csv,"largest mean loss of the choice in the four comparisons, StaleBench"
 cost.4o.b,18,0,100,points,final,results/paper/numbers_of_other_papers.csv,"right without minus right with the older session, 61 present questions"
 cost.facts4o.b,7,0,100,points,final,results/published/published_losses.csv,
 cost.glm.bare.b,37,0,100,points,final,results/published/published_losses.csv,
@@ -153,7 +156,6 @@ kw.noend.max,14,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.noend.min,1,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.questions,"81,888",0,1,questions,final,results/facts/tables/figure4_need_two_readings.csv,
 kw.subjects,"23,735",0,1,subjects,final,results/facts/tables/figure4_need_two_readings.csv,
-large.b.hi,5,0,1,points,final,results/paper/large.json,"largest loss b behind a prediction, of the development sets and of the three sets"
 large.cases,6,0,1,cases,final,results/paper/large_contrasts.csv,"three sets, two models"
 large.drawn.memora,360,0,1,questions,setting,plans/PLAN_SEALED_AMENDMENT_3.md,drawn before any model had read them
 large.drawn.real,300,0,1,questions,setting,plans/PLAN_SEALED_AMENDMENT_3.md,drawn before any model had read them
@@ -177,39 +179,33 @@ large.own.lo,14,0,1,questions,final,results/paper/large.json,
 large.past.n,330,0,1,questions,final,results/paper/large.json,
 large.phi4.dev.b,5,0,1,points,final,results/paper/large.json,
 large.phi4.limit,3.8,1,1,points,final,results/paper/large.json,"(1 - pi) b, the most that hiding can gain by the cost model, 17/78 past questions, losses of the development sets"
-large.phi4.memora.ask.abs,73,0,1,points,final,results/paper/large_contrasts.csv,
+large.phi4.memora.askclose.abs,64,0,1,points,final,results/paper/large_contrasts.csv,
 large.phi4.memora.asklost,81,0,1,percent,final,results/paper/large.json,present questions whose list loses the current note if the test is made only when asked
 large.phi4.memora.now.misread,67,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.phi4.memora.now.show,96,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.memora.past.close,5,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.memora.past.show,49,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
-large.phi4.memora.printshow,4,0,1,points,final,results/paper/large_contrasts.csv,"marks printed - show all, at 17/78 past questions"
-large.phi4.memora.rule,9,0,1,points,final,results/paper/large_contrasts.csv,"marks, date rule - closing, at 17/78 past questions"
 large.phi4.real.now.misread,158,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.phi4.real.now.show,100,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.real.past.close,0,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.real.past.misread,1,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.phi4.real.past.print,81,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.real.past.show,62,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
-large.phi4.real.printshow,5,0,1,points,final,results/paper/large_contrasts.csv,"marks printed - show all, at 17/78 past questions"
-large.phi4.real.rule,14,0,1,points,final,results/paper/large_contrasts.csv,"marks, date rule - closing, at 17/78 past questions"
 large.phi4.thr,7,0,1,percent,final,results/paper/large.json,"b / (b + c) with the losses of the development sets, the questions of the three groups drawn again independently, a loss below zero counts as zero"
 large.phi4.thr.hi,16,0,1,percent,final,results/paper/large.json,"b / (b + c) with the losses of the development sets, the questions of the three groups drawn again independently, a loss below zero counts as zero"
 large.phi4.thr.lo,0,0,1,percent,final,results/paper/large.json,"b / (b + c) with the losses of the development sets, the questions of the three groups drawn again independently, a loss below zero counts as zero"
 large.phi4.twins,40,0,1,pairs,final,results/paper/large.json,"histories of the first half of TempReason, right with the dates of the last two facts as they are and exchanged"
-large.phi4.validmem.ask.abs,5,0,1,points,final,results/paper/large_contrasts.csv,
 large.phi4.validmem.now.misread,70,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.phi4.validmem.now.show,99,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.validmem.past.close,7,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.phi4.validmem.past.misread,66,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.phi4.validmem.past.show,75,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
-large.phi4.validmem.printshow,1,0,1,points,final,results/paper/large_contrasts.csv,"marks printed - show all, at 17/78 past questions"
 large.phi4.validmem.rule,15,0,1,points,final,results/paper/large_contrasts.csv,"marks, date rule - closing, at 17/78 past questions"
 large.print.clear,3,0,1,cases,final,results/paper/large_contrasts.csv,cases whose 95 percent interval lies above zero: marks printed - show all
 large.printrule.clear,5,0,1,cases,final,results/paper/large_contrasts.csv,"cases whose 95 percent interval lies above zero: marks printed - marks, date rule"
 large.q8b.dev.b,2,0,1,points,final,results/paper/large.json,
 large.q8b.limit,1.6,1,1,points,final,results/paper/large.json,"(1 - pi) b, the most that hiding can gain by the cost model, 17/78 past questions, losses of the development sets"
-large.q8b.memora.ask.abs,62,0,1,points,final,results/paper/large_contrasts.csv,
+large.q8b.memora.askclose.abs,58,0,1,points,final,results/paper/large_contrasts.csv,
 large.q8b.memora.asklost,90,0,1,percent,final,results/paper/large.json,present questions whose list loses the current note if the test is made only when asked
 large.q8b.memora.now.print,83,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.memora.now.show,72,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
@@ -221,19 +217,15 @@ large.q8b.real.now.show,94,0,1,percent,final,results/paper/large.json,"right ans
 large.q8b.real.past.close,0,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.real.past.misread,78,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.q8b.real.past.show,49,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
-large.q8b.real.printshow,4,0,1,points,final,results/paper/large_contrasts.csv,"marks printed - show all, at 17/78 past questions"
-large.q8b.real.rule,11,0,1,points,final,results/paper/large_contrasts.csv,"marks, date rule - closing, at 17/78 past questions"
 large.q8b.thr,8,0,1,percent,final,results/paper/large.json,"b / (b + c) with the losses of the development sets, the questions of the three groups drawn again independently, a loss below zero counts as zero"
 large.q8b.thr.hi,28,0,1,percent,final,results/paper/large.json,"b / (b + c) with the losses of the development sets, the questions of the three groups drawn again independently, a loss below zero counts as zero"
 large.q8b.thr.lo,0,0,1,percent,final,results/paper/large.json,"b / (b + c) with the losses of the development sets, the questions of the three groups drawn again independently, a loss below zero counts as zero"
 large.q8b.twins,38,0,1,pairs,final,results/paper/large.json,"histories of the first half of TempReason, right with the dates of the last two facts as they are and exchanged"
-large.q8b.validmem.ask.abs,8,0,1,points,final,results/paper/large_contrasts.csv,
 large.q8b.validmem.now.show,97,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.validmem.past.close,6,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.validmem.past.misread,118,0,1,questions,final,results/reading/MEM-51/numbers.json,"questions that the model as router takes for the other kind, day of asking in the prompt"
 large.q8b.validmem.past.show,54,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.validmem.printshow,1,0,1,points,final,results/paper/large_contrasts.csv,"marks printed - show all, at 17/78 past questions"
-large.q8b.validmem.rule,9,0,1,points,final,results/paper/large_contrasts.csv,"marks, date rule - closing, at 17/78 past questions"
 large.ratio.other.all,0.29,2,1,ratio,final,results/paper/large.json,error of the cost model over that of constant accuracy
 large.ratio.other.all.hi,0.36,2,1,ratio,final,results/paper/large.json,"error of the cost model over that of constant accuracy, end of the 95 percent interval"
 large.ratio.other.all.lo,0.25,2,1,ratio,final,results/paper/large.json,"error of the cost model over that of constant accuracy, end of the 95 percent interval"
@@ -283,14 +275,18 @@ limit.n,19,0,1,questions,final,computed from the statement in the supplement,sma
 list.glm.year,2.1,1,1,points,final,results/paper/revision.json,"closing the relations of the list minus closing every relation, losses of one-line facts with the year printed"
 list.glm.year.hi,2.3,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 list.glm.year.lo,1.8,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
+list.glm.year0,2,0,1,points,final,results/paper/revision.json,"the list of relations minus closing every relation, GLM-4.6 with the year printed; Qwen2.5-14B rounds to the same"
 list.q25.year,2.4,1,1,points,final,results/paper/revision.json,"closing the relations of the list minus closing every relation, losses of one-line facts with the year printed"
 list.q25.year.hi,2.6,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 list.q25.year.lo,2.1,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 lme.other.per.pair,5,0,1,questions,final,results/paper/numbers_of_other_papers_2.csv,"(500 - 78) / 78 = 5.4, rounded down; questions about other facts for each update question of LongMemEval"
+loss.real.q17.b0,7,0,1,points,final,results/reading/main_numbers.json,"loss b of the first half of TempReason, 15 questions"
 main.memora.q17.all.now,91,0,1,points,final,results/reading/main_numbers.json,
 main.memora.q17.all.past,33,0,1,points,final,results/reading/main_numbers.json,
 main.real.q17.all.now,66,0,1,points,final,results/reading/main_numbers.json,
 main.real.q17.all.past,32,0,1,points,final,results/reading/main_numbers.json,
+main.real.q17.close.pred,-1.4,1,1,points,final,results/reading/main_numbers.json,
+main.real.q17.close.predother,3.8,1,1,points,final,results/reading/main_numbers.json,
 main.validmem.q17.all.now,82,0,1,points,final,results/reading/main_numbers.json,
 main.validmem.q17.all.past,36,0,1,points,final,results/reading/main_numbers.json,
 match.long.agree,90,0,100,fraction,final,results/published/published_match.json,
@@ -303,12 +299,29 @@ near.close,3.0,1,1,points,final,results/paper/revision.json,"mean regret at 20, 
 near.from,20,0,1,percent,setting,results/paper/revision.json,ends of the range of shares of past questions around the threshold
 near.show,2.2,1,1,points,final,results/paper/revision.json,"mean regret at 20, 25 and 30 percent of past questions, results/regret.csv"
 near.to,30,0,1,percent,setting,results/paper/revision.json,ends of the range of shares of past questions around the threshold
+order.margin,10,0,1,points,setting,plans/PLAN_MEM52.md,"rule of decision, fixed before the run"
+order.n,135,0,1,questions,final,results/paper/order.json,questions of the real histories that were read in all three forms
+order.now.last.loss,69,0,1,points,final,results/paper/order.json,"the same loss of a reader that takes the last line on the subject, from the lists alone"
+order.now.n,90,0,1,questions,final,results/paper/order.json,
+order.now.nodates.loss,4,0,1,points,final,results/paper/order.json,"right with the sorted form minus right with this form, paired by question, 10,000 draws of persons"
+order.now.nodates.loss.hi,10,0,1,points,final,results/paper/order.json,"right with the sorted form minus right with this form, paired by question, 10,000 draws of persons, end of the 95 percent interval"
+order.now.nodates.loss.lo,0,0,1,points,final,results/paper/order.json,"right with the sorted form minus right with this form, paired by question, 10,000 draws of persons, end of the 95 percent interval"
+order.now.pick.last,27,0,1,percent,final,results/paper/order.json,answers that name this value
+order.now.pick.n,63,0,1,questions,final,results/paper/order.json,lists in random order whose last line on the subject is not the newest note
+order.now.pick.new,68,0,1,percent,final,results/paper/order.json,answers that name this value
+order.now.random.loss,23,0,1,points,final,results/paper/order.json,"right with the sorted form minus right with this form, paired by question, 10,000 draws of persons"
+order.now.random.loss.hi,32,0,1,points,final,results/paper/order.json,"right with the sorted form minus right with this form, paired by question, 10,000 draws of persons, end of the 95 percent interval"
+order.now.random.loss.lo,14,0,1,points,final,results/paper/order.json,"right with the sorted form minus right with this form, paired by question, 10,000 draws of persons, end of the 95 percent interval"
+order.past.n,45,0,1,questions,final,results/paper/order.json,
+order.past.nodates.right,11,0,1,percent,final,results/paper/order.json,right answers with the same notes in this form
+order.past.sorted.right,44,0,1,percent,final,results/paper/order.json,right answers with the same notes in this form
+order.same,133,0,1,questions,final,results/paper/order.json,"same verdict as the answers of MEM-51 at 16 bits, sorted form"
+order.same.n,135,0,1,questions,final,results/paper/order.json,
 own.n.memora,15,0,1,questions,final,results/reading/final/extra.json,"questions behind the own losses: 15 and 10 of the first half of TempReason, else the questions read minus those that the table measures"
 own.n.real,25,0,1,questions,final,results/reading/final/extra.json,"questions behind the own losses: 15 and 10 of the first half of TempReason, else the questions read minus those that the table measures"
 own.n.validmem,13,0,1,questions,final,results/reading/final/extra.json,"questions behind the own losses: 15 and 10 of the first half of TempReason, else the questions read minus those that the table measures"
 pairs.club.club,5,0,100,fraction,final,results/paper/two_values.csv,
 pairs.club.nation,66,0,100,fraction,final,results/paper/two_values.csv,
-pairs.seat.post,35,0,100,fraction,final,results/paper/two_values.csv,
 personal.all,779,0,1,questions,final,results/paper/personal_kinds.csv,with the eight update questions of LongMemEval that have no older value
 personal.back,15,0,1,questions,final,results/paper/personal_kinds.csv,questions that ask for the past plus questions that need both values
 personal.both.first,28,0,1,pairs,final,results/paper/personal_kinds.csv,
@@ -353,8 +366,6 @@ pub.wfd.add,"1,533",0,1,groups,final,results/paper/numbers_of_other_papers_2.csv
 pub.wfd.replace,"32,875",0,1,groups,final,results/paper/numbers_of_other_papers_2.csv,
 pub2.all,468,0,1,facts,final,results/published/PUB2/published_account.json,
 pub2.facts,150,0,1,facts,final,results/published/PUB2/published_account.json,
-pub2.full.error,2.7,1,1,points,final,results/published/PUB2/published_account_exact.json,
-pub2.full.nothing,24.9,1,1,points,final,results/published/PUB2/published_account_exact.json,
 pub2.glm.bare.similar,26.8,1,1,points,final,results/published/PUB2/stale_readers.json,
 pub2.glm.year.similar.abs,4.8,1,1,points,final,results/published/PUB2/stale_readers.json,the loss as a positive number
 pub2.glm.year.similar.abs.hi,7.5,1,1,points,final,results/published/PUB2/stale_readers.json,end of the 95 percent interval
@@ -376,7 +387,6 @@ pub2.regret.chosen,0.6,1,1,points,final,results/published/PUB2/published_account
 pub2.regret.other,2.6,1,1,points,final,results/paper/second_program.csv,"second program (T16): losses and rates from one half of the facts, regret on the other half; ties shared"
 pub2.regret.show,48,0,1,points,final,results/published/PUB2/published_account.json,
 pub2.short.error,9.4,1,1,points,final,results/published/PUB2/published_account_exact.json,
-pub2.short.nothing,22.0,1,1,points,final,results/published/PUB2/published_account_exact.json,
 pub2.similar.lost,6.1,1,100,fraction,final,results/published/PUB2/stale_readers.json,"questions whose sentence with the current value is gone, 28 of 456"
 pub2.similar.year.label,0.8,1,1,points,final,results/published/PUB2/stale_readers.json,"predicted loss with the label of the release, as a positive number"
 pub2.similar.year.pred,3.5,1,1,points,final,results/published/PUB2/stale_readers.json,"predicted loss if states are counted by sentence, as a positive number"
@@ -405,7 +415,6 @@ q17.threshold.lo,7,0,100,fraction,final,results/losses/threshold_qwen3-1.7b.json
 ratio.both,0.26,2,1,ratio,final,results/paper/intervals.json,"StaleBench, both names, 28 cells: error over that of constant accuracy"
 ratio.both.hi,0.42,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
 ratio.both.lo,0.18,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
-ratio.mem0,0.80,2,1,ratio,final,results/paper/systems_short.csv,"error of the cost model over that of constant accuracy, the four runs of Mem0, short names"
 ratio.other,0.33,2,1,ratio,final,results/paper/intervals.json,"own designs, losses other sets: error over that of constant accuracy"
 ratio.other.hi,0.51,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
 ratio.other.lo,0.29,2,1,ratio,final,results/paper/intervals.json,end of the 95 percent interval
@@ -457,7 +466,7 @@ rules.fr.stores,136,0,1,stores,final,results/published/MEM-18/T5_rates.json,
 rules.notes.n.now,54,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.other,90,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.past,55,0,1,questions,final,results/published/MEM-18/table5.csv,
-run.hours,16,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up, among them the 71 minutes of MEM-25a (colab/RESULTS/MEM-25a_twins_17b)"
+run.hours,18,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up, among them the 71 minutes of MEM-25a and the minutes of MEM-52a and MEM-52b (colab/RESULTS)"
 run.memory,51,0,1,GB,final,results/paper/runtime.json,
 s4.all.now,87,0,1,percent,final,results/reading/final_4b/numbers.json,right answers of the larger model with all notes shown
 s4.all.past,43,0,1,percent,final,results/reading/final_4b/numbers.json,right answers of the larger model with all notes shown
@@ -500,8 +509,6 @@ small.past.ratio,0.28,2,1,ratio,final,results/paper/revision.json,"error of the 
 small.rest.n,131,0,1,questions,final,results/reading/main_numbers.json,"questions behind the measured columns, that is, without those that gave own losses"
 stale.cells,28,0,1,cases,final,results/paper/revision.json,
 stale.full.facts,146,0,1,facts,final,results/paper/revision.json,facts whose list shows both values if everything is stored
-stale.full.mean.ratio,0.19,2,1,ratio,final,results/paper/revision.json,error of the cost model divided by the error of predicting the mean measured change of the other 13 memories
-stale.full.onlyb,2.7,1,1,points,final,results/paper/revision.json,mean absolute error of b p1 alone
 stale.full.onlyb.less,0.0,1,1,points,final,results/paper/revision.json,error of the cost model minus that of b p1 alone
 stale.full.onlyb.less.hi,3.0,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 stale.full.onlyb.less.lo,-2.7,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
@@ -510,8 +517,6 @@ stale.full.order.hi,1.00,2,1,correlation,final,results/paper/revision.json,end o
 stale.full.order.lo,0.95,2,1,correlation,final,results/paper/revision.json,end of the 95 percent interval
 stale.low,26,0,1,cases,final,results/paper/revision.json,memories and forms of names whose measured change is larger than the predicted one
 stale.short.facts,139,0,1,facts,final,results/paper/revision.json,facts whose list shows both values if everything is stored
-stale.short.mean.ratio,0.59,2,1,ratio,final,results/paper/revision.json,error of the cost model divided by the error of predicting the mean measured change of the other 13 memories
-stale.short.onlyb,6.0,1,1,points,final,results/paper/revision.json,mean absolute error of b p1 alone
 stale.short.onlyb.less,3.5,1,1,points,final,results/paper/revision.json,error of the cost model minus that of b p1 alone
 stale.short.onlyb.less.hi,5.8,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
 stale.short.onlyb.less.lo,-1.1,1,1,points,final,results/paper/revision.json,end of the 95 percent interval
@@ -545,6 +550,7 @@ twinsd.test.ask,162,0,1,pairs,final,results/paper/twins_dialogues.json,"test, as
 twinsd.test.n,182,0,1,pairs,final,results/paper/twins_dialogues.json,pairs
 twinsd.test.past,50,0,1,pairs,final,results/paper/twins_dialogues.json,"test, ask, past: says outdated"
 used.real.b,12.9,1,1,points,final,results/reading/final/extra.json,
+used.real.b0,13,0,1,points,final,results/reading/final/extra.json,loss b of the stored prediction with losses from the development sets
 used.real.c,28.2,1,1,points,final,results/reading/final/extra.json,
 used.real.shift,5.1,1,1,points,final,results/reading/final/extra.json,
 vm.cases,466,0,1,questions,final,results/published/PUB3/published_validmem.json,

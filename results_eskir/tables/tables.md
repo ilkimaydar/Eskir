@@ -1,6 +1,15 @@
 # Our tables
 Written by `export_eskir_tables.py` from the files in this folder.
 
+**mean error of the forecast and of three simpler ones, in points** (`error_table.csv`)
+
+| Prediction | Short names | Real systems | Mem0 | Full names |
+|---|---|---|---|---|
+| No change | 22.0 | 18.0 | 12.6 | 24.9 |
+| Mean change of the others | 16.0 | 14.1 | 10.0 | 13.9 |
+| First term alone | 6.0 | 5.7 | 5.4 | 2.7 |
+| Cost model | 9.4 | 9.7 | 10.1 | 2.7 |
+
 **what a memory gains when it reads the question before it hides a note, in points** (`question_adds.csv`)
 
 | Still holds (s) | Needed (q) | Question adds | Both add |
@@ -38,6 +47,7 @@ Written by `export_eskir_tables.py` from the files in this folder.
 |---|---|---|---|
 | Qwen/Qwen3-8B, 16 bits | b968826d9c46 | test, router, answers | Apache-2.0 |
 | microsoft/phi-4, 16 bits | 2db69c1c3e91 | test, router, answers | MIT |
+| Qwen/Qwen3-8B-GGUF, 4 bits | 7c41481f57cb | answers in changed order | Apache-2.0 |
 | Qwen/Qwen3-1.7B-GGUF, 8 bits | 90862c4b9d27 | small check: test, router, answers | Apache-2.0 |
 | Qwen/Qwen3-4B-GGUF, 8 bits | bc640142c66e | small check, part of the real histories | Apache-2.0 |
 | sentence-transformers/all-MiniLM-L6-v2, 8 bits | 1110a243fdf4 | similarity of notes | Apache-2.0 |
@@ -374,6 +384,14 @@ Written by `export_eskir_tables.py` from the files in this folder.
 |  | post-graph-rag | closed if on the list | 0 [0, 0] | 0 [0, 0] | 2 [0, 7] | 0 [0, 0] |
 |  | Fortunate Recall | closed by category | 20 [7, 34] | 20 [8, 34] | 45 [31, 59] | 23 [13, 34] |
 |  | Fortunate Recall, as stored | closed by category | 9 [0, 19] | 3 [0, 9] | 14 [5, 25] | 2 [0, 6] |
+
+**dates or places: the same dated notes in order of time, shuffled, and without dates, read by Qwen3-8B, percent** (`order_table.csv`)
+
+| Notes | Questions about the present: Right | Questions about the present: Loss | Questions about the present: Last line | Questions about the past: Right | Questions about the past: Loss | Questions about the past: Last line |
+|---|---|---|---|---|---|---|
+| Sorted, with dates | 98.9 | – | 100.0 | 44.4 | – | 0.0 |
+| Random order, with dates | 75.6 | 23.3 [14.4, 32.2] | 31.1 | 42.2 | 2.2 [-11.1, 17.8] | 24.4 |
+| Sorted, without dates | 94.4 | 4.4 [0.0, 10.0] | 100.0 | 11.1 | 33.3 [17.8, 48.9] | 0.0 |
 
 **turns without any change that a rule on similarity would close, percent** (`alarms_all.csv`)
 

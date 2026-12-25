@@ -1,0 +1,406 @@
+question,subject,kind,facts,form,points,right,right alone,last line valid,says that it does not know,names newest,names last line,newest is last,names another value
+present|Q2871|P6|2013-11,Q2871,present,4,sorted,0,0,0,1,1,0,0,1,0
+present|Q2871|P6|2013-11,Q2871,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q2871|P6|2013-11,Q2871,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q56424493|P69|2001-07,Q56424493,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q56424493|P69|2001-07,Q56424493,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q56424493|P69|2001-07,Q56424493,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q333245|P39|1925-07,Q333245,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q333245|P39|1925-07,Q333245,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q333245|P39|1925-07,Q333245,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q8682|P286|2018-11,Q8682,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q8682|P286|2018-11,Q8682,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q8682|P286|2018-11,Q8682,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q4587473|P127|2022-06,Q4587473,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q4587473|P127|2022-06,Q4587473,present,5,random,100,1,1,1,0,1,1,1,0
+present|Q4587473|P127|2022-06,Q4587473,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q945940|P54|1953-08,Q945940,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q945940|P54|1953-08,Q945940,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q945940|P54|1953-08,Q945940,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q8050022|P102|2009-10,Q8050022,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q8050022|P102|2009-10,Q8050022,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q8050022|P102|2009-10,Q8050022,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q4284410|P108|1933-05,Q4284410,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q4284410|P108|1933-05,Q4284410,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q4284410|P108|1933-05,Q4284410,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q783625|P488|2013-06,Q783625,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q783625|P488|2013-06,Q783625,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q783625|P488|2013-06,Q783625,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q212|P35|2010-03,Q212,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q212|P35|2010-03,Q212,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q212|P35|2010-03,Q212,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q728757|P6|1930-07,Q728757,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q728757|P6|1930-07,Q728757,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q728757|P6|1930-07,Q728757,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q621679|P69|1919-12,Q621679,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q621679|P69|1919-12,Q621679,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q621679|P69|1919-12,Q621679,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q391275|P39|2008-07,Q391275,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q391275|P39|2008-07,Q391275,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q391275|P39|2008-07,Q391275,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q274762|P286|2021-06,Q274762,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q274762|P286|2021-06,Q274762,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q274762|P286|2021-06,Q274762,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q163480|P127|2010-04,Q163480,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q163480|P127|2010-04,Q163480,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q163480|P127|2010-04,Q163480,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q2077302|P54|2005-08,Q2077302,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q2077302|P54|2005-08,Q2077302,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q2077302|P54|2005-08,Q2077302,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q2827624|P102|1985-07,Q2827624,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q2827624|P102|1985-07,Q2827624,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q2827624|P102|1985-07,Q2827624,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q61983353|P108|1994-06,Q61983353,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q61983353|P108|1994-06,Q61983353,present,4,random,100,1,1,1,0,1,1,1,0
+present|Q61983353|P108|1994-06,Q61983353,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q501372|P488|2014-06,Q501372,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q501372|P488|2014-06,Q501372,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q501372|P488|2014-06,Q501372,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q37|P35|2020-11,Q37,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q37|P35|2020-11,Q37,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q37|P35|2020-11,Q37,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q9085|P6|2005-11,Q9085,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q9085|P6|2005-11,Q9085,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q9085|P6|2005-11,Q9085,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q97639|P69|1934-07,Q97639,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q97639|P69|1934-07,Q97639,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q97639|P69|1934-07,Q97639,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q8198786|P39|2010-01,Q8198786,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q8198786|P39|2010-01,Q8198786,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q8198786|P39|2010-01,Q8198786,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q1138191|P286|2019-11,Q1138191,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q1138191|P286|2019-11,Q1138191,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q1138191|P286|2019-11,Q1138191,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q22951281|P127|1990-12,Q22951281,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q22951281|P127|1990-12,Q22951281,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q22951281|P127|1990-12,Q22951281,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q1726273|P54|2009-07,Q1726273,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q1726273|P54|2009-07,Q1726273,present,5,random,100,1,1,1,0,1,1,1,0
+present|Q1726273|P54|2009-07,Q1726273,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q6158744|P102|2008-07,Q6158744,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q6158744|P102|2008-07,Q6158744,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q6158744|P102|2008-07,Q6158744,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q5126517|P108|1953-07,Q5126517,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q5126517|P108|1953-07,Q5126517,present,4,random,100,1,1,1,0,1,1,1,0
+present|Q5126517|P108|1953-07,Q5126517,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q1204933|P488|1929-08,Q1204933,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q1204933|P488|1929-08,Q1204933,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q1204933|P488|1929-08,Q1204933,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q170462|P35|2010-09,Q170462,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q170462|P35|2010-09,Q170462,present,5,random,0,0,0,1,1,0,0,1,0
+present|Q170462|P35|2010-09,Q170462,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q3004|P6|1966-02,Q3004,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q3004|P6|1966-02,Q3004,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q3004|P6|1966-02,Q3004,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q1344809|P69|1929-02,Q1344809,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q1344809|P69|1929-02,Q1344809,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q1344809|P69|1929-02,Q1344809,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q3275786|P39|2016-04,Q3275786,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q3275786|P39|2016-04,Q3275786,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q3275786|P39|2016-04,Q3275786,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q51627699|P286|2020-09,Q51627699,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q51627699|P286|2020-09,Q51627699,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q51627699|P286|2020-09,Q51627699,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q861000|P127|1984-12,Q861000,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q861000|P127|1984-12,Q861000,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q861000|P127|1984-12,Q861000,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q26405765|P54|2016-02,Q26405765,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q26405765|P54|2016-02,Q26405765,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q26405765|P54|2016-02,Q26405765,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q715893|P102|1999-06,Q715893,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q715893|P102|1999-06,Q715893,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q715893|P102|1999-06,Q715893,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q3380235|P108|1994-02,Q3380235,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q3380235|P108|1994-02,Q3380235,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q3380235|P108|1994-02,Q3380235,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q37461404|P488|1933-12,Q37461404,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q37461404|P488|1933-12,Q37461404,present,4,random,100,1,1,1,0,1,1,1,0
+present|Q37461404|P488|1933-12,Q37461404,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q45|P35|2015-10,Q45,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q45|P35|2015-10,Q45,present,3,random,0,0,0,0,1,0,0,0,0
+present|Q45|P35|2015-10,Q45,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q512540|P6|2002-07,Q512540,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q512540|P6|2002-07,Q512540,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q512540|P6|2002-07,Q512540,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q4311196|P69|1951-08,Q4311196,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q4311196|P69|1951-08,Q4311196,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q4311196|P69|1951-08,Q4311196,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q862373|P39|2021-01,Q862373,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q862373|P39|2021-01,Q862373,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q862373|P39|2021-01,Q862373,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q738886|P286|2021-08,Q738886,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q738886|P286|2021-08,Q738886,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q738886|P286|2021-08,Q738886,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q1810165|P127|2012-08,Q1810165,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q1810165|P127|2012-08,Q1810165,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q1810165|P127|2012-08,Q1810165,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q377432|P54|2009-08,Q377432,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q377432|P54|2009-08,Q377432,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q377432|P54|2009-08,Q377432,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q315528|P102|1974-02,Q315528,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q315528|P102|1974-02,Q315528,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q315528|P102|1974-02,Q315528,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q472272|P108|1985-01,Q472272,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q472272|P108|1985-01,Q472272,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q472272|P108|1985-01,Q472272,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q7172|P488|1967-07,Q7172,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q7172|P488|1967-07,Q7172,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q7172|P488|1967-07,Q7172,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q130280|P35|1965-09,Q130280,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q130280|P35|1965-09,Q130280,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q130280|P35|1965-09,Q130280,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q488439|P6|2017-07,Q488439,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q488439|P6|2017-07,Q488439,present,2,random,0,0,0,0,1,0,0,0,0
+present|Q488439|P6|2017-07,Q488439,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q50838|P69|1957-04,Q50838,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q50838|P69|1957-04,Q50838,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q50838|P69|1957-04,Q50838,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q1082481|P39|2005-01,Q1082481,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q1082481|P39|2005-01,Q1082481,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q1082481|P39|2005-01,Q1082481,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q1886|P286|1993-05,Q1886,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q1886|P286|1993-05,Q1886,present,4,random,0,0,0,0,0,0,1,0,1
+present|Q1886|P286|1993-05,Q1886,present,4,no dates,0,0,0,1,0,0,0,1,1
+present|Q73002|P127|1997-12,Q73002,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q73002|P127|1997-12,Q73002,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q73002|P127|1997-12,Q73002,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q38321|P54|2009-05,Q38321,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q38321|P54|2009-05,Q38321,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q38321|P54|2009-05,Q38321,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q3723951|P102|1998-07,Q3723951,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q3723951|P102|1998-07,Q3723951,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q3723951|P102|1998-07,Q3723951,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q336921|P108|1981-11,Q336921,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q336921|P108|1981-11,Q336921,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q336921|P108|1981-11,Q336921,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q275623|P488|2009-04,Q275623,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q275623|P488|2009-04,Q275623,present,5,random,100,1,1,1,0,1,1,1,0
+present|Q275623|P488|2009-04,Q275623,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q423|P35|1996-01,Q423,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q423|P35|1996-01,Q423,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q423|P35|1996-01,Q423,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q505151|P6|2014-04,Q505151,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q505151|P6|2014-04,Q505151,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q505151|P6|2014-04,Q505151,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q57103|P69|1836-11,Q57103,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q57103|P69|1836-11,Q57103,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q57103|P69|1836-11,Q57103,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q5492495|P39|2005-05,Q5492495,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q5492495|P39|2005-05,Q5492495,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q5492495|P39|2005-05,Q5492495,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q48911|P286|2017-05,Q48911,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q48911|P286|2017-05,Q48911,present,4,random,100,1,1,1,0,1,0,0,0
+present|Q48911|P286|2017-05,Q48911,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q800751|P127|1939-11,Q800751,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q800751|P127|1939-11,Q800751,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q800751|P127|1939-11,Q800751,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q16229179|P54|2017-07,Q16229179,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q16229179|P54|2017-07,Q16229179,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q16229179|P54|2017-07,Q16229179,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q3617262|P102|2020-04,Q3617262,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q3617262|P102|2020-04,Q3617262,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q3617262|P102|2020-04,Q3617262,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q6833643|P108|2016-03,Q6833643,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q6833643|P108|2016-03,Q6833643,present,3,random,0,0,0,0,1,0,0,0,0
+present|Q6833643|P108|2016-03,Q6833643,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q18199188|P488|1985-12,Q18199188,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q18199188|P488|1985-12,Q18199188,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q18199188|P488|1985-12,Q18199188,present,3,no dates,0,0,0,1,0,0,0,1,1
+present|Q41|P35|1975-03,Q41,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q41|P35|1975-03,Q41,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q41|P35|1975-03,Q41,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q223|P6|2006-07,Q223,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q223|P6|2006-07,Q223,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q223|P6|2006-07,Q223,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q23762053|P69|2004-08,Q23762053,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q23762053|P69|2004-08,Q23762053,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q23762053|P69|2004-08,Q23762053,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q2516950|P39|1991-12,Q2516950,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q2516950|P39|1991-12,Q2516950,present,2,random,100,1,1,1,0,1,1,1,0
+present|Q2516950|P39|1991-12,Q2516950,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q2093921|P286|2021-05,Q2093921,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q2093921|P286|2021-05,Q2093921,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q2093921|P286|2021-05,Q2093921,present,5,no dates,0,0,0,1,0,0,0,1,1
+present|Q4928982|P127|2017-07,Q4928982,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q4928982|P127|2017-07,Q4928982,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q4928982|P127|2017-07,Q4928982,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q7612121|P54|1985-01,Q7612121,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q7612121|P54|1985-01,Q7612121,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q7612121|P54|1985-01,Q7612121,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q2526083|P102|2015-04,Q2526083,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q2526083|P102|2015-04,Q2526083,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q2526083|P102|2015-04,Q2526083,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q91663|P108|1941-08,Q91663,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q91663|P108|1941-08,Q91663,present,4,random,100,1,1,1,0,1,1,1,0
+present|Q91663|P108|1941-08,Q91663,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q7156|P488|1908-11,Q7156,present,4,sorted,100,1,1,1,0,1,1,1,0
+present|Q7156|P488|1908-11,Q7156,present,4,random,100,1,1,0,0,1,0,0,0
+present|Q7156|P488|1908-11,Q7156,present,4,no dates,100,1,1,1,0,1,1,1,0
+present|Q947153|P35|1900-08,Q947153,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q947153|P35|1900-08,Q947153,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q947153|P35|1900-08,Q947153,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q3530435|P6|2002-12,Q3530435,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q3530435|P6|2002-12,Q3530435,present,2,random,100,1,1,0,0,1,0,0,0
+present|Q3530435|P6|2002-12,Q3530435,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q16215021|P69|2000-03,Q16215021,present,2,sorted,100,1,1,1,0,1,1,1,0
+present|Q16215021|P69|2000-03,Q16215021,present,2,random,0,0,0,0,0,0,1,0,1
+present|Q16215021|P69|2000-03,Q16215021,present,2,no dates,100,1,1,1,0,1,1,1,0
+present|Q6229339|P39|1958-03,Q6229339,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q6229339|P39|1958-03,Q6229339,present,3,random,100,1,1,0,0,1,0,0,0
+present|Q6229339|P39|1958-03,Q6229339,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q210768|P286|2022-08,Q210768,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q210768|P286|2022-08,Q210768,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q210768|P286|2022-08,Q210768,present,3,no dates,0,0,0,1,1,0,0,1,0
+present|Q573094|P127|1920-08,Q573094,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q573094|P127|1920-08,Q573094,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q573094|P127|1920-08,Q573094,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q1106299|P54|1978-07,Q1106299,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q1106299|P54|1978-07,Q1106299,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q1106299|P54|1978-07,Q1106299,present,3,no dates,100,1,1,1,0,1,1,1,0
+present|Q3770328|P102|2022-10,Q3770328,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q3770328|P102|2022-10,Q3770328,present,3,random,0,0,0,0,0,0,1,0,1
+present|Q3770328|P102|2022-10,Q3770328,present,3,no dates,0,0,0,1,0,0,0,1,1
+present|Q5553285|P108|1961-03,Q5553285,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q5553285|P108|1961-03,Q5553285,present,5,random,0,0,0,1,0,0,0,1,1
+present|Q5553285|P108|1961-03,Q5553285,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q15646111|P488|1962-02,Q15646111,present,5,sorted,100,1,1,1,0,1,1,1,0
+present|Q15646111|P488|1962-02,Q15646111,present,5,random,100,1,1,0,0,1,0,0,0
+present|Q15646111|P488|1962-02,Q15646111,present,5,no dates,100,1,1,1,0,1,1,1,0
+present|Q484001|P6|2019-10,Q484001,present,3,sorted,100,1,1,1,0,1,1,1,0
+present|Q484001|P6|2019-10,Q484001,present,3,random,100,1,1,1,0,1,1,1,0
+present|Q484001|P6|2019-10,Q484001,present,3,no dates,100,1,1,1,0,1,1,1,0
+past|Q2415|P6|2011-07,Q2415,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q2415|P6|2011-07,Q2415,past,3,random,100,1,1,0,0,0,0,0,0
+past|Q2415|P6|2011-07,Q2415,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q720471|P69|1918-04,Q720471,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q720471|P69|1918-04,Q720471,past,3,random,0,0,0,1,1,0,0,0,0
+past|Q720471|P69|1918-04,Q720471,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q8007131|P39|1880-07,Q8007131,past,4,sorted,100,1,1,0,0,0,0,1,0
+past|Q8007131|P39|1880-07,Q8007131,past,4,random,100,1,1,0,0,0,0,0,0
+past|Q8007131|P39|1880-07,Q8007131,past,4,no dates,0,0,0,0,0,0,0,1,1
+past|Q211177|P286|2014-06,Q211177,past,4,sorted,0,0,0,0,1,0,0,1,0
+past|Q211177|P286|2014-06,Q211177,past,4,random,0,0,0,0,1,0,0,0,0
+past|Q211177|P286|2014-06,Q211177,past,4,no dates,0,0,0,0,1,0,0,1,0
+past|Q3062264|P127|1990-05,Q3062264,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q3062264|P127|1990-05,Q3062264,past,3,random,100,1,1,0,0,0,0,1,0
+past|Q3062264|P127|1990-05,Q3062264,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q7171761|P54|2009-04,Q7171761,past,5,sorted,100,1,1,0,0,0,0,1,0
+past|Q7171761|P54|2009-04,Q7171761,past,5,random,100,1,1,0,0,0,0,1,0
+past|Q7171761|P54|2009-04,Q7171761,past,5,no dates,0,0,0,0,1,0,0,1,0
+past|Q3051758|P102|2016-03,Q3051758,past,4,sorted,0,0,0,0,1,0,0,1,0
+past|Q3051758|P102|2016-03,Q3051758,past,4,random,0,0,0,0,1,0,0,0,0
+past|Q3051758|P102|2016-03,Q3051758,past,4,no dates,100,1,1,0,0,0,0,1,0
+past|Q72978|P108|1936-05,Q72978,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q72978|P108|1936-05,Q72978,past,3,random,0,0,0,0,0,1,1,1,1
+past|Q72978|P108|1936-05,Q72978,past,3,no dates,0,0,0,0,0,1,1,1,1
+past|Q3399079|P488|1990-04,Q3399079,past,4,sorted,0,0,0,0,1,0,0,1,0
+past|Q3399079|P488|1990-04,Q3399079,past,4,random,0,0,0,0,1,0,0,0,0
+past|Q3399079|P488|1990-04,Q3399079,past,4,no dates,0,0,0,0,1,0,0,1,0
+past|Q790|P35|2017-02,Q790,past,4,sorted,100,1,1,0,0,0,0,1,0
+past|Q790|P35|2017-02,Q790,past,4,random,100,1,1,0,0,0,0,1,0
+past|Q790|P35|2017-02,Q790,past,4,no dates,100,1,1,0,0,0,0,1,0
+past|Q5426|P6|2009-12,Q5426,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q5426|P6|2009-12,Q5426,past,3,random,0,0,0,0,1,0,0,1,0
+past|Q5426|P6|2009-12,Q5426,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q56427736|P69|2012-12,Q56427736,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q56427736|P69|2012-12,Q56427736,past,3,random,0,0,0,0,0,0,0,1,1
+past|Q56427736|P69|2012-12,Q56427736,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q5600206|P39|1972-10,Q5600206,past,4,sorted,0,0,0,0,1,0,0,1,0
+past|Q5600206|P39|1972-10,Q5600206,past,4,random,0,0,0,0,0,0,0,1,1
+past|Q5600206|P39|1972-10,Q5600206,past,4,no dates,0,0,0,0,1,0,0,1,0
+past|Q218074|P286|2019-04,Q218074,past,4,sorted,0,0,0,0,1,0,0,1,0
+past|Q218074|P286|2019-04,Q218074,past,4,random,0,0,0,0,1,0,0,0,0
+past|Q218074|P286|2019-04,Q218074,past,4,no dates,0,0,0,0,1,0,0,1,0
+past|Q3869871|P127|1934-04,Q3869871,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q3869871|P127|1934-04,Q3869871,past,3,random,0,0,0,1,1,0,0,0,0
+past|Q3869871|P127|1934-04,Q3869871,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q23761998|P54|2013-05,Q23761998,past,4,sorted,100,1,1,0,0,0,0,1,0
+past|Q23761998|P54|2013-05,Q23761998,past,4,random,100,1,1,1,0,0,0,0,0
+past|Q23761998|P54|2013-05,Q23761998,past,4,no dates,0,0,0,0,0,0,0,1,1
+past|Q16914041|P102|1994-12,Q16914041,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q16914041|P102|1994-12,Q16914041,past,3,random,100,1,1,0,0,0,0,0,0
+past|Q16914041|P102|1994-12,Q16914041,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q945209|P108|1948-09,Q945209,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q945209|P108|1948-09,Q945209,past,3,random,0,0,0,0,0,1,0,0,1
+past|Q945209|P108|1948-09,Q945209,past,3,no dates,0,0,0,0,0,1,1,1,1
+past|Q639118|P488|2001-12,Q639118,past,5,sorted,100,1,1,0,0,0,0,1,0
+past|Q639118|P488|2001-12,Q639118,past,5,random,0,0,0,0,0,1,0,0,1
+past|Q639118|P488|2001-12,Q639118,past,5,no dates,0,0,0,0,1,0,0,1,0
+past|Q224|P35|1991-08,Q224,past,5,sorted,0,0,0,0,1,0,0,1,0
+past|Q224|P35|1991-08,Q224,past,5,random,0,0,0,1,1,0,0,0,0
+past|Q224|P35|1991-08,Q224,past,5,no dates,0,0,0,0,1,0,0,1,0
+past|Q215|P6|2022-03,Q215,past,5,sorted,0,0,0,0,0,1,1,1,1
+past|Q215|P6|2022-03,Q215,past,5,random,0,0,0,0,0,1,1,1,1
+past|Q215|P6|2022-03,Q215,past,5,no dates,0,0,0,0,0,1,1,1,1
+past|Q9202202|P69|2008-10,Q9202202,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q9202202|P69|2008-10,Q9202202,past,3,random,100,1,1,0,0,0,0,1,0
+past|Q9202202|P69|2008-10,Q9202202,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q24007179|P39|2017-11,Q24007179,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q24007179|P39|2017-11,Q24007179,past,3,random,100,1,1,1,0,0,1,0,0
+past|Q24007179|P39|2017-11,Q24007179,past,3,no dates,0,0,0,0,0,0,0,1,1
+past|Q252276|P286|2006-10,Q252276,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q252276|P286|2006-10,Q252276,past,3,random,0,0,0,0,1,0,0,1,0
+past|Q252276|P286|2006-10,Q252276,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q11705283|P127|1970-09,Q11705283,past,4,sorted,0,0,0,0,0,0,0,1,1
+past|Q11705283|P127|1970-09,Q11705283,past,4,random,100,1,1,1,0,0,1,0,0
+past|Q11705283|P127|1970-09,Q11705283,past,4,no dates,0,0,0,0,1,0,0,1,0
+past|Q4695308|P54|2009-02,Q4695308,past,5,sorted,100,1,1,0,0,0,0,1,0
+past|Q4695308|P54|2009-02,Q4695308,past,5,random,100,1,1,0,0,0,0,0,0
+past|Q4695308|P54|2009-02,Q4695308,past,5,no dates,0,0,0,0,1,0,0,1,0
+past|Q167019|P102|2013-06,Q167019,past,5,sorted,0,0,0,0,1,0,0,1,0
+past|Q167019|P102|2013-06,Q167019,past,5,random,0,0,0,0,0,1,0,0,1
+past|Q167019|P102|2013-06,Q167019,past,5,no dates,0,0,0,0,1,0,0,1,0
+past|Q59478|P108|1954-04,Q59478,past,5,sorted,100,1,1,0,0,0,0,1,0
+past|Q59478|P108|1954-04,Q59478,past,5,random,0,0,0,0,0,1,0,0,1
+past|Q59478|P108|1954-04,Q59478,past,5,no dates,0,0,0,0,0,1,1,1,1
+past|Q145106|P488|1984-06,Q145106,past,4,sorted,100,1,1,0,0,0,0,1,0
+past|Q145106|P488|1984-06,Q145106,past,4,random,100,1,1,1,0,0,1,0,0
+past|Q145106|P488|1984-06,Q145106,past,4,no dates,0,0,0,0,1,0,0,1,0
+past|Q214|P35|1996-03,Q214,past,5,sorted,0,0,0,0,1,0,0,1,0
+past|Q214|P35|1996-03,Q214,past,5,random,0,0,0,0,0,0,1,0,1
+past|Q214|P35|1996-03,Q214,past,5,no dates,0,0,0,0,1,0,0,1,0
+past|Q249904|P6|2006-06,Q249904,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q249904|P6|2006-06,Q249904,past,3,random,100,1,1,1,0,0,1,0,0
+past|Q249904|P6|2006-06,Q249904,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q1391861|P69|1936-02,Q1391861,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q1391861|P69|1936-02,Q1391861,past,3,random,0,0,0,0,0,0,0,1,1
+past|Q1391861|P69|1936-02,Q1391861,past,3,no dates,0,0,0,0,0,0,0,1,1
+past|Q3101917|P39|1886-01,Q3101917,past,3,sorted,0,0,0,0,0,0,0,1,1
+past|Q3101917|P39|1886-01,Q3101917,past,3,random,0,0,0,0,0,1,0,0,1
+past|Q3101917|P39|1886-01,Q3101917,past,3,no dates,100,1,1,0,0,0,0,1,0
+past|Q597250|P286|2014-03,Q597250,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q597250|P286|2014-03,Q597250,past,3,random,100,1,1,1,0,0,1,0,0
+past|Q597250|P286|2014-03,Q597250,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q5597925|P127|2010-12,Q5597925,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q5597925|P127|2010-12,Q5597925,past,3,random,100,1,1,1,0,0,1,0,0
+past|Q5597925|P127|2010-12,Q5597925,past,3,no dates,0,0,0,0,0,0,0,1,1
+past|Q463158|P54|1992-01,Q463158,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q463158|P54|1992-01,Q463158,past,3,random,100,1,1,0,0,0,0,0,0
+past|Q463158|P54|1992-01,Q463158,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q722610|P102|1958-06,Q722610,past,3,sorted,100,1,1,0,0,0,0,1,0
+past|Q722610|P102|1958-06,Q722610,past,3,random,0,0,0,0,0,0,1,0,1
+past|Q722610|P102|1958-06,Q722610,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q55065540|P108|1951-12,Q55065540,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q55065540|P108|1951-12,Q55065540,past,3,random,0,0,0,1,1,0,0,0,0
+past|Q55065540|P108|1951-12,Q55065540,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q29468|P488|2012-10,Q29468,past,3,sorted,0,0,0,0,0,0,0,1,1
+past|Q29468|P488|2012-10,Q29468,past,3,random,0,0,0,0,0,1,0,0,1
+past|Q29468|P488|2012-10,Q29468,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q497777|P35|1873-05,Q497777,past,5,sorted,0,0,0,0,0,0,0,1,1
+past|Q497777|P35|1873-05,Q497777,past,5,random,0,0,0,0,0,0,0,1,1
+past|Q497777|P35|1873-05,Q497777,past,5,no dates,0,0,0,0,0,0,0,1,1
+past|Q5057113|P6|2018-11,Q5057113,past,3,sorted,0,0,0,0,1,0,0,1,0
+past|Q5057113|P6|2018-11,Q5057113,past,3,random,0,0,0,0,1,0,0,1,0
+past|Q5057113|P6|2018-11,Q5057113,past,3,no dates,0,0,0,0,0,0,0,1,1
+past|Q19867785|P69|2015-05,Q19867785,past,4,sorted,100,1,1,0,0,0,0,1,0
+past|Q19867785|P69|2015-05,Q19867785,past,4,random,100,1,1,0,0,0,0,0,0
+past|Q19867785|P69|2015-05,Q19867785,past,4,no dates,100,1,1,0,0,0,0,1,0
+past|Q466868|P39|2010-03,Q466868,past,4,sorted,100,1,1,0,0,0,0,1,0
+past|Q466868|P39|2010-03,Q466868,past,4,random,100,1,1,0,0,0,0,0,0
+past|Q466868|P39|2010-03,Q466868,past,4,no dates,100,1,1,0,0,0,0,1,0
+past|Q634701|P286|2019-09,Q634701,past,3,sorted,0,0,0,0,0,0,0,1,1
+past|Q634701|P286|2019-09,Q634701,past,3,random,0,0,0,0,0,0,0,1,1
+past|Q634701|P286|2019-09,Q634701,past,3,no dates,0,0,0,0,1,0,0,1,0
+past|Q6718072|P127|1992-06,Q6718072,past,3,sorted,0,0,0,0,0,0,0,1,1
+past|Q6718072|P127|1992-06,Q6718072,past,3,random,100,1,1,0,0,0,0,1,0
+past|Q6718072|P127|1992-06,Q6718072,past,3,no dates,0,0,0,0,1,0,0,1,0

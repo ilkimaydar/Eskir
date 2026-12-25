@@ -1,6 +1,7 @@
 model,revision,use,licence
 "Qwen/Qwen3-8B, 16 bits",b968826d9c46,"test, router, answers",Apache-2.0
 "microsoft/phi-4, 16 bits",2db69c1c3e91,"test, router, answers",MIT
+"Qwen/Qwen3-8B-GGUF, 4 bits",7c41481f57cb,answers in changed order,Apache-2.0
 "Qwen/Qwen3-1.7B-GGUF, 8 bits",90862c4b9d27,"small check: test, router, answers",Apache-2.0
 "Qwen/Qwen3-4B-GGUF, 8 bits",bc640142c66e,"small check, part of the real histories",Apache-2.0
 "sentence-transformers/all-MiniLM-L6-v2, 8 bits",1110a243fdf4,similarity of notes,Apache-2.0

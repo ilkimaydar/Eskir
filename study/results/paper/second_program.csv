@@ -1,4 +1,5 @@
 key,printed,how
+choice.most,2.6,"largest mean loss of the choice in the four comparisons, StaleBench"
 pub2.regret.other,2.6,"second program (T16): losses and rates from one half of the facts, regret on the other half; ties shared"
 q.strict.lost,3.2,"second program, a fact over in the month of its end and closed as soon as the new one begins"
 q.strict.outdated,4.5,the same

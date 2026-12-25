@@ -1,0 +1,4 @@
+form,now.right,now.loss,now.lo,now.hi,now.last,past.right,past.loss,past.lo,past.hi,past.last
+"Sorted, with dates",98.89,,,,100.0,44.44,,,,0.0
+"Random order, with dates",75.56,23.33,14.44,32.22,31.11,42.22,2.22,-11.11,17.78,24.44
+"Sorted, without dates",94.44,4.44,0.0,10.0,100.0,11.11,33.33,17.78,48.89,0.0

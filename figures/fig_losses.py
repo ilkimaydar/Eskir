@@ -10,7 +10,7 @@ import figstyle as fs                                       # noqa: E402
 
 R = list(csv.DictReader(open(os.path.join(HERE, "..", "results_eskir", "tables", "losses.csv"), encoding="utf-8")))
 GROUPS = [("turns of dialogues", "Dialogue turns"), ("whole sessions", "Whole sessions"), ("short facts", "Short facts"), ("one-line facts", "One-line facts")]
-fig, axs = fs.new("column", 3.35, 1, 2, sharey=True)
+fig, axs = fs.new("column", 2.95, 1, 2, sharey=True)
 BLUE = fs.SLOTS[0]["color"]
 y, ticks, heads = 0.0, [], []
 for g, name in GROUPS:                                      # from top to bottom: the head of a group, then its rows

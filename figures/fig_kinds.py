@@ -15,7 +15,7 @@ rows = sorted((r for r in read("figure_kinds.csv") if r["relation"] != "version"
 LIM = {r["name"]: r for r in read("limits.csv")}
 limits = [(n, LIM[n]) for n in ("GLM-4.6, year printed", "gpt-4o, 22% past", "gpt-4o, sessions", "GLM-4.6, no dates")]
 LEFT, RIGHT = 0.09, 62
-fig, ax = fs.new("column", 2.6)
+fig, ax = fs.new("column", 2.35)
 BLUE, RED = fs.SLOTS[0]["color"], fs.SLOTS[3]["color"]
 low = len(rows) + 0.35                                      # the first row of the limits
 top = low + len(limits) - 0.45
@@ -33,7 +33,7 @@ for i, (name, r) in enumerate(limits):
     if a < LEFT:                                            # the interval goes on below zero
         ax.plot([1.25 * LEFT], [y], marker="<", ms=4.0, color=RED, mec=RED, zorder=4)
     ax.plot([x], [y], marker="D", ms=4.6, color=RED, mfc=RED, mec="white", mew=0.5, zorder=5)
-ax.text(1.35 * LEFT, low + 2.55, "shaded: closing pays\nunder all four limits", ha="left", va="center", fontsize=8, color=fs.INK, linespacing=1.05)
+ax.text(1.35 * LEFT, low + 2.55, "shaded: closing pays\nby all thresholds", ha="left", va="center", fontsize=8, color=fs.INK, linespacing=1.05)
 ax.set_xscale("log")
 ax.set_xlim(LEFT, RIGHT)
 ax.set_xticks([0.1, 0.5, 1, 2, 5, 10, 20, 50], ["0.1", "0.5", "1", "2", "5", "10", "20", "50"])

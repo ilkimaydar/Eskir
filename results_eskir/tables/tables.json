@@ -1,5 +1,36 @@
 [
  {
+  "name": "error table",
+  "source": "error_table.csv",
+  "columns": [
+   {
+    "field": "predictor",
+    "head": "Prediction"
+   },
+   {
+    "field": "short",
+    "head": "Short names",
+    "format": ".1f"
+   },
+   {
+    "field": "sys",
+    "head": "Real systems",
+    "format": ".1f"
+   },
+   {
+    "field": "mem0",
+    "head": "Mem0",
+    "format": ".1f"
+   },
+   {
+    "field": "full",
+    "head": "Full names",
+    "format": ".1f"
+   }
+  ],
+  "title": "mean error of the forecast and of three simpler ones, in points"
+ },
+ {
   "name": "question adds",
   "source": "question_adds.csv",
   "columns": [
@@ -1018,6 +1049,75 @@
    6
   ],
   "title": "published rules on LongMemEval: share of the questions for which they hide or show the wrong note"
+ },
+ {
+  "name": "order table",
+  "source": "order_table.csv",
+  "columns": [
+   {
+    "field": "form",
+    "head": "Notes"
+   },
+   {
+    "field": "now.right",
+    "head": "Right",
+    "format": ".1f"
+   },
+   {
+    "field": "now.loss",
+    "head": "Loss",
+    "format": ".1f",
+    "interval": [
+     "now.lo",
+     "now.hi"
+    ],
+    "na": ""
+   },
+   {
+    "field": "now.last",
+    "head": "Last line",
+    "format": ".1f"
+   },
+   {
+    "field": "past.right",
+    "head": "Right",
+    "format": ".1f"
+   },
+   {
+    "field": "past.loss",
+    "head": "Loss",
+    "format": ".1f",
+    "interval": [
+     "past.lo",
+     "past.hi"
+    ],
+    "na": ""
+   },
+   {
+    "field": "past.last",
+    "head": "Last line",
+    "format": ".1f"
+   }
+  ],
+  "groups": [
+   {
+    "head": "Questions about the present",
+    "columns": [
+     "now.right",
+     "now.loss",
+     "now.last"
+    ]
+   },
+   {
+    "head": "Questions about the past",
+    "columns": [
+     "past.right",
+     "past.loss",
+     "past.last"
+    ]
+   }
+  ],
+  "title": "dates or places: the same dated notes in order of time, shuffled, and without dates, read by Qwen3-8B, percent"
  },
  {
   "name": "alarms all",

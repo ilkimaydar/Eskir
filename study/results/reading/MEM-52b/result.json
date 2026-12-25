@@ -1,0 +1,257 @@
+{
+ "questions": {
+  "present": 44,
+  "past": 22
+ },
+ "margin": 10.0,
+ "present": {
+  "right, sorted": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0
+  },
+  "right alone, sorted": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0
+  },
+  "last line valid, sorted": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0
+  },
+  "does not know, sorted": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "right, random": {
+   "value": 70.45,
+   "lo": 56.82,
+   "hi": 84.09
+  },
+  "right alone, random": {
+   "value": 70.45,
+   "lo": 56.82,
+   "hi": 84.09
+  },
+  "last line valid, random": {
+   "value": 31.82,
+   "lo": 18.18,
+   "hi": 45.45
+  },
+  "does not know, random": {
+   "value": 6.82,
+   "lo": 0.0,
+   "hi": 15.91
+  },
+  "right, no dates": {
+   "value": 93.18,
+   "lo": 84.09,
+   "hi": 100.0
+  },
+  "right alone, no dates": {
+   "value": 93.18,
+   "lo": 84.09,
+   "hi": 100.0
+  },
+  "last line valid, no dates": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0
+  },
+  "does not know, no dates": {
+   "value": 2.27,
+   "lo": 0.0,
+   "hi": 6.82
+  },
+  "loss, random": {
+   "value": 29.55,
+   "lo": 15.91,
+   "hi": 43.18
+  },
+  "loss, no dates": {
+   "value": 6.82,
+   "lo": 0.0,
+   "hi": 15.91
+  },
+  "loss of a reader of the last line, random": {
+   "value": 68.18,
+   "lo": 54.55,
+   "hi": 81.82
+  },
+  "loss, random, as a share of that of a reader of the last line": {
+   "value": 0.43,
+   "lo": 0.25,
+   "hi": 0.64
+  },
+  "random, newest note not in the last line": {
+   "questions": 31,
+   "names newest": {
+    "value": 64.52,
+    "lo": 48.39,
+    "hi": 80.65
+   },
+   "names last line": {
+    "value": 29.03,
+    "lo": 12.9,
+    "hi": 45.16
+   },
+   "right": {
+    "value": 64.52,
+    "lo": 48.39,
+    "hi": 80.65
+   }
+  },
+  "sorted right, other wrong": {
+   "random": 13,
+   "no dates": 3
+  },
+  "sorted wrong, other right": {
+   "random": 0,
+   "no dates": 0
+  }
+ },
+ "past": {
+  "right, sorted": {
+   "value": 50.0,
+   "lo": 27.27,
+   "hi": 72.73
+  },
+  "right alone, sorted": {
+   "value": 50.0,
+   "lo": 27.27,
+   "hi": 72.73
+  },
+  "last line valid, sorted": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "does not know, sorted": {
+   "value": 40.91,
+   "lo": 22.73,
+   "hi": 63.64
+  },
+  "right, random": {
+   "value": 36.36,
+   "lo": 18.18,
+   "hi": 59.09
+  },
+  "right alone, random": {
+   "value": 36.36,
+   "lo": 18.18,
+   "hi": 59.09
+  },
+  "last line valid, random": {
+   "value": 22.73,
+   "lo": 4.55,
+   "hi": 40.91
+  },
+  "does not know, random": {
+   "value": 27.27,
+   "lo": 9.09,
+   "hi": 45.45
+  },
+  "right, no dates": {
+   "value": 9.09,
+   "lo": 0.0,
+   "hi": 22.73
+  },
+  "right alone, no dates": {
+   "value": 9.09,
+   "lo": 0.0,
+   "hi": 22.73
+  },
+  "last line valid, no dates": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "does not know, no dates": {
+   "value": 63.64,
+   "lo": 45.45,
+   "hi": 81.82
+  },
+  "loss, random": {
+   "value": 13.64,
+   "lo": -4.55,
+   "hi": 31.82
+  },
+  "loss, no dates": {
+   "value": 40.91,
+   "lo": 22.73,
+   "hi": 63.64
+  },
+  "loss of a reader of the last line, random": {
+   "value": -22.73,
+   "lo": -40.91,
+   "hi": -4.55
+  },
+  "random, newest note not in the last line": {
+   "questions": 13,
+   "names newest": {
+    "value": 15.38,
+    "lo": 0.0,
+    "hi": 38.46
+   },
+   "names last line": {
+    "value": 15.38,
+    "lo": 0.0,
+    "hi": 38.46
+   },
+   "right": {
+    "value": 38.46,
+    "lo": 15.38,
+    "hi": 69.23
+   }
+  },
+  "sorted right, other wrong": {
+   "random": 4,
+   "no dates": 9
+  },
+  "sorted wrong, other right": {
+   "random": 1,
+   "no dates": 0
+  }
+ },
+ "decision": "B, the order carries it",
+ "order alone": "open",
+ "dates in the sorted list, questions about the past": "used",
+ "against the answers of MEM-51 at 16 bits, sorted": {
+  "questions": 66,
+  "same verdict": 66,
+  "same words": 58,
+  "right there": 55,
+  "right here": 55
+ },
+ "part": [
+  2,
+  2
+ ],
+ "groups read": 22,
+ "lm": {
+  "model": "qwen3-8b",
+  "bits": 4,
+  "file": "Qwen/Qwen3-8B-GGUF@7c41481f57",
+  "settings": {
+   "engine": "llama.cpp",
+   "dtype": "Q4_K_M",
+   "4bit": false
+  },
+  "speed": {
+   "read_tokens_per_s": 19.5,
+   "written_tokens_per_s": 10.6
+  },
+  "llama": "0.3.38 CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+  "minutes": 46.3,
+  "answers at the token limit": [],
+  "calls": 198,
+  "cached": 0,
+  "tok_in": 54684,
+  "tok_out": 2214,
+  "seconds": 2707.5,
+  "cut": 0
+ },
+ "peak memory GB": 8.71
+}

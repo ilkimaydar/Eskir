@@ -9,7 +9,7 @@ sys.path.insert(0, HERE)
 import figstyle as fs                                       # noqa: E402
 
 R = list(csv.DictReader(open(os.path.join(HERE, "..", "results_eskir", "tables", "dots.csv"), encoding="utf-8")))
-fig, ax = fs.new("column", 2.5)
+fig, ax = fs.new("column", 2.0)
 f = lambda r, k: float(r[k])                                # noqa: E731
 BLUE, OCHRE = fs.SLOTS[0]["color"], fs.SLOTS[1]["color"]
 SETS = [("names in full", lambda r: r["names"] == "full names" and r["study"].endswith("150 facts"), dict(marker="o", ms=4.8, color=BLUE, mfc="white", mec=BLUE, mew=1.0)),
