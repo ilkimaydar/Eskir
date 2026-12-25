@@ -1,0 +1,112 @@
+{
+ "name": "losses on other sets",
+ "losses": {
+  "phi-4": {
+   "b": 0.0483,
+   "c1": 0.8126,
+   "c": 0.6,
+   "c0": 0.861,
+   "from": "first step of this job: lists of MEM-01s, 48 new tokens, sha256 of the marks 710cd54f8df500199ec2f9e1296ed77b23ca1b5f94ef3c3bb9deadbc7d72500b"
+  }
+ },
+ "by set": {
+  "b": {
+   "LongMemEval": {
+    "n": 54,
+    "value": 0.0185,
+    "interval": [
+     -0.0741,
+     0.1111
+    ]
+   },
+   "BEAM": {
+    "n": 128,
+    "value": 0.0781,
+    "interval": [
+     0.0078,
+     0.1484
+    ]
+   }
+  },
+  "c1": {
+   "LongMemEval": {
+    "n": 54,
+    "value": 0.8519,
+    "interval": [
+     0.7407,
+     0.9444
+    ]
+   },
+   "BEAM": {
+    "n": 128,
+    "value": 0.7734,
+    "interval": [
+     0.7031,
+     0.8438
+    ]
+   }
+  },
+  "c0": {
+   "LongMemEval": {
+    "n": 54,
+    "value": 0.8704,
+    "interval": [
+     0.7778,
+     0.9444
+    ]
+   },
+   "BEAM": {
+    "n": 128,
+    "value": 0.8516,
+    "interval": [
+     0.7891,
+     0.9141
+    ]
+   }
+  },
+  "c": {
+   "n": 45,
+   "value": 0.6,
+   "interval": [
+    0.4444,
+    0.7333
+   ],
+   "left out, the old value grows with the calendar": [
+    "08e075c7@past",
+    "2133c1b5@past",
+    "7a87bd0c@past",
+    "db467c8c@past",
+    "e61a7584@past"
+   ]
+  }
+ },
+ "lm": {
+  "model": "phi-4",
+  "bits": 16,
+  "file": "microsoft/phi-4@2db69c1c3e",
+  "settings": {
+   "engine": "transformers",
+   "dtype": "bfloat16",
+   "4bit": false,
+   "batch_tokens": 60000,
+   "max_batch": 64
+  },
+  "speed": {
+   "read_tokens_per_s": 4336.1,
+   "written_tokens_per_s": 21.7
+  },
+  "llama": "transformers 5.24.1, torch 2.14.1+cu130, NVIDIA A100-SXM4-80GB, 79 GB",
+  "minutes": 1.4,
+  "answers at the token limit": [
+   "BEAM|1M/8/knowledge_update0|outdated|A"
+  ],
+  "blocks not read, time was up": 0,
+  "calls": 828,
+  "cached": 0,
+  "tok_in": 369212,
+  "tok_out": 11857,
+  "seconds": 84.9,
+  "cut": 0
+ },
+ "ended": "2026-12-25T11:22:28Z"
+}

@@ -1,0 +1,1 @@
+{"name": "microsoft/phi-4@2db69c1c3e", "settings": {"engine": "transformers", "dtype": "bfloat16", "4bit": false, "batch_tokens": 60000, "max_batch": 64}}

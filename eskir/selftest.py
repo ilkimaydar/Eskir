@@ -1,4 +1,4 @@
-"""python -m eskir.selftest: the formulas on numbers that can be checked by hand, and the example of our experiments. Takes less than a second."""
+"""python -m eskir.selftest: the formulas on numbers that can be checked by hand, and an example with five employers of one person. Takes less than a second."""
 import random
 import sys
 
@@ -48,9 +48,13 @@ def main():
     wrong = (lambda: Memory("mark & route"), lambda: foretell(Rates(0.8, 0.05, 0.3, 0.02), r, past=20), lambda: may_close(still_holds=10, reader=r), lambda: threshold(Reader(b=18, c=57, c1=40, c0=50)),
              lambda: Memory("show all").arrive("Ada works for the city library"))
     check("a wrong name, percent in place of shares and a text in place of a note are refused with a message", all(map(refused, wrong)))
-    want = {"show all": (True, True), "close at once": (False, False), "close listed kinds": (True, True), "mark and route": (False, True), "mark listed kinds and route": (True, True), "test when asked": (False, False), "test and route": (False, True)}
+    want = {"show all": (True, True), "print marks": (True, True), "close at once": (False, False), "close listed kinds": (True, True), "mark and route": (False, True), "mark listed kinds and route": (True, True), "test when asked": (False, False), "test and route": (False, True)}
     for d in DESIGNS:
-        check(f"example of our experiments, {d}: needed notes in view {example(d)}", example(d) == want[d])
+        check(f"five employers of one person, {d}: needed notes in view {example(d)}", example(d) == want[d])
+    m = Memory("print marks", replaces=lambda old, new, q: old.kind == new.kind)
+    for n in JOBS[:2]:
+        m.arrive(n)
+    check("print marks: the older note stays and says when it was replaced", [n.text.partition("(")[2] for n in m.ask("Who does Daniel Kahneman work for?")] == ["replaced on 1965)", ""])
     print(f"eskir {__version__}: {sum(ok)} of {len(ok)} checks passed")
     return 0 if all(ok) else 1
 

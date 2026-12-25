@@ -1,0 +1,841 @@
+[
+{
+"made": "2026-12-25T11:33:03Z",
+"what": "losses from other sets",
+"set": "Memora",
+"model": "phi-4",
+"bits": 16,
+"part": [
+1,
+1
+],
+"plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+"losses": {
+"b": 0.0483,
+"c1": 0.8126,
+"c": 0.6,
+"c0": 0.861
+},
+"questions": [
+"monthly/academic_researcher/asof/coffee/0",
+"monthly/academic_researcher/asof/daily_steps/0",
+"monthly/academic_researcher/asof/daily_steps/1",
+"monthly/academic_researcher/then/coffee/1",
+"monthly/academic_researcher/then/daily_steps/0",
+"monthly/academic_researcher/then/daily_steps/1",
+"monthly/academic_researcher/then/lunch/0",
+"monthly/academic_researcher/then/lunch/2",
+"monthly/business_executive/then/coffee/0",
+"monthly/business_executive/then/daily_steps/0",
+"monthly/business_executive/then/dinner/0",
+"monthly/content_writer/asof/grocery/0",
+"monthly/content_writer/then/daily_steps/0",
+"monthly/content_writer/then/daily_steps/1",
+"monthly/content_writer/then/daily_steps/2",
+"monthly/content_writer/then/daily_steps/3",
+"monthly/content_writer/then/lunch/0",
+"monthly/content_writer/then/lunch/1",
+"monthly/creative_designer/asof/daily_steps/1",
+"monthly/creative_designer/asof/daily_steps/2",
+"monthly/creative_designer/asof/grocery/0",
+"monthly/creative_designer/asof/lunch/0",
+"monthly/creative_designer/then/daily_steps/0",
+"monthly/creative_designer/then/grocery/0",
+"monthly/creative_designer/then/grocery/1",
+"monthly/creative_designer/then/lunch/0",
+"monthly/financial_analyst/asof/breakfast/1",
+"monthly/financial_analyst/asof/daily_steps/0",
+"monthly/financial_analyst/asof/daily_steps/2",
+"monthly/financial_analyst/asof/grocery/0",
+"monthly/financial_analyst/then/breakfast/0",
+"monthly/financial_analyst/then/daily_steps/1",
+"monthly/financial_analyst/then/daily_steps/2",
+"monthly/management_consultant/then/breakfast/0",
+"monthly/management_consultant/then/breakfast/1",
+"monthly/management_consultant/then/coffee/0",
+"monthly/management_consultant/then/coffee/1",
+"monthly/management_consultant/then/daily_steps/0",
+"monthly/management_consultant/then/dinner/1",
+"monthly/management_consultant/then/grocery/0",
+"monthly/marketing_manager/asof/coffee/0",
+"monthly/marketing_manager/then/coffee/1",
+"monthly/marketing_manager/then/daily_steps/0",
+"monthly/marketing_manager/then/daily_steps/3",
+"monthly/marketing_manager/then/grocery/0",
+"monthly/sales_manager/asof/daily_steps/1",
+"monthly/sales_manager/then/coffee/0",
+"monthly/sales_manager/then/daily_steps/0",
+"monthly/sales_manager/then/daily_steps/1",
+"monthly/sales_manager/then/lunch/0",
+"monthly/software_engineer/asof/coffee/1",
+"monthly/software_engineer/asof/dinner/0",
+"monthly/software_engineer/then/breakfast/0",
+"monthly/software_engineer/then/coffee/0",
+"monthly/software_engineer/then/coffee/2",
+"monthly/software_engineer/then/lunch/1",
+"monthly/startup_founder/asof/daily_steps/1",
+"monthly/startup_founder/then/coffee/0",
+"monthly/startup_founder/then/daily_steps/1",
+"monthly/startup_founder/then/daily_steps/2",
+"monthly/startup_founder/then/daily_steps/3",
+"quarterly/academic_researcher/asof/breakfast/2",
+"quarterly/academic_researcher/asof/daily_steps/12",
+"quarterly/academic_researcher/asof/dinner/1",
+"quarterly/academic_researcher/asof/lunch/2",
+"quarterly/academic_researcher/then/breakfast/0",
+"quarterly/academic_researcher/then/breakfast/2",
+"quarterly/academic_researcher/then/coffee/2",
+"quarterly/academic_researcher/then/daily_steps/11",
+"quarterly/academic_researcher/then/daily_steps/2",
+"quarterly/academic_researcher/then/daily_steps/8",
+"quarterly/academic_researcher/then/dinner/0",
+"quarterly/academic_researcher/then/grocery/0",
+"quarterly/academic_researcher/then/grocery/2",
+"quarterly/business_executive/asof/breakfast/1",
+"quarterly/business_executive/asof/breakfast/2",
+"quarterly/business_executive/asof/breakfast/4",
+"quarterly/business_executive/asof/coffee/1",
+"quarterly/business_executive/asof/coffee/2",
+"quarterly/business_executive/asof/daily_steps/1",
+"quarterly/business_executive/asof/daily_steps/12",
+"quarterly/business_executive/asof/daily_steps/3",
+"quarterly/business_executive/then/breakfast/3",
+"quarterly/business_executive/then/breakfast/4",
+"quarterly/business_executive/then/coffee/2",
+"quarterly/business_executive/then/coffee/4",
+"quarterly/business_executive/then/daily_steps/0",
+"quarterly/business_executive/then/daily_steps/12",
+"quarterly/business_executive/then/daily_steps/6",
+"quarterly/business_executive/then/daily_steps/8",
+"quarterly/business_executive/then/lunch/0",
+"quarterly/business_executive/then/lunch/1",
+"quarterly/content_writer/asof/coffee/0",
+"quarterly/content_writer/asof/daily_steps/10",
+"quarterly/content_writer/asof/daily_steps/2",
+"quarterly/content_writer/asof/daily_steps/8",
+"quarterly/content_writer/asof/grocery/5",
+"quarterly/content_writer/asof/lunch/0",
+"quarterly/content_writer/asof/lunch/1",
+"quarterly/content_writer/then/breakfast/0",
+"quarterly/content_writer/then/breakfast/3",
+"quarterly/content_writer/then/coffee/0",
+"quarterly/content_writer/then/daily_steps/10",
+"quarterly/content_writer/then/daily_steps/7",
+"quarterly/content_writer/then/daily_steps/8",
+"quarterly/content_writer/then/dinner/0",
+"quarterly/content_writer/then/grocery/1",
+"quarterly/content_writer/then/grocery/3",
+"quarterly/content_writer/then/grocery/4",
+"quarterly/content_writer/then/grocery/5",
+"quarterly/content_writer/then/lunch/0",
+"quarterly/creative_designer/asof/coffee/1",
+"quarterly/creative_designer/asof/coffee/4",
+"quarterly/creative_designer/asof/coffee/6",
+"quarterly/creative_designer/asof/daily_steps/2",
+"quarterly/creative_designer/asof/dinner/1",
+"quarterly/creative_designer/then/breakfast/3",
+"quarterly/creative_designer/then/coffee/3",
+"quarterly/creative_designer/then/coffee/4",
+"quarterly/creative_designer/then/coffee/5",
+"quarterly/creative_designer/then/daily_steps/11",
+"quarterly/creative_designer/then/dinner/0",
+"quarterly/creative_designer/then/dinner/4",
+"quarterly/creative_designer/then/grocery/2",
+"quarterly/creative_designer/then/lunch/0",
+"quarterly/financial_analyst/asof/coffee/0",
+"quarterly/financial_analyst/asof/daily_steps/7",
+"quarterly/financial_analyst/asof/dinner/0",
+"quarterly/financial_analyst/asof/grocery/0",
+"quarterly/financial_analyst/asof/lunch/2",
+"quarterly/financial_analyst/then/breakfast/0",
+"quarterly/financial_analyst/then/coffee/0",
+"quarterly/financial_analyst/then/coffee/1",
+"quarterly/financial_analyst/then/coffee/2",
+"quarterly/financial_analyst/then/coffee/4",
+"quarterly/financial_analyst/then/daily_steps/0",
+"quarterly/financial_analyst/then/daily_steps/5",
+"quarterly/financial_analyst/then/daily_steps/7",
+"quarterly/financial_analyst/then/dinner/0",
+"quarterly/financial_analyst/then/grocery/1",
+"quarterly/financial_analyst/then/grocery/2",
+"quarterly/financial_analyst/then/grocery/4",
+"quarterly/financial_analyst/then/grocery/5",
+"quarterly/financial_analyst/then/lunch/0",
+"quarterly/financial_analyst/then/lunch/3",
+"quarterly/financial_analyst/then/lunch/4",
+"quarterly/management_consultant/asof/breakfast/3",
+"quarterly/management_consultant/asof/daily_steps/0",
+"quarterly/management_consultant/asof/daily_steps/1",
+"quarterly/management_consultant/asof/dinner/0",
+"quarterly/management_consultant/asof/dinner/4",
+"quarterly/management_consultant/asof/grocery/0",
+"quarterly/management_consultant/asof/grocery/3",
+"quarterly/management_consultant/asof/grocery/4",
+"quarterly/management_consultant/asof/grocery/5",
+"quarterly/management_consultant/asof/lunch/0",
+"quarterly/management_consultant/then/breakfast/4",
+"quarterly/management_consultant/then/coffee/0",
+"quarterly/management_consultant/then/coffee/4",
+"quarterly/management_consultant/then/coffee/6",
+"quarterly/management_consultant/then/dinner/0",
+"quarterly/management_consultant/then/grocery/2",
+"quarterly/management_consultant/then/grocery/5",
+"quarterly/management_consultant/then/grocery/6",
+"quarterly/management_consultant/then/lunch/4",
+"quarterly/marketing_manager/asof/breakfast/0",
+"quarterly/marketing_manager/asof/daily_steps/3",
+"quarterly/marketing_manager/asof/dinner/0",
+"quarterly/marketing_manager/asof/dinner/4",
+"quarterly/marketing_manager/asof/grocery/0",
+"quarterly/marketing_manager/then/breakfast/0",
+"quarterly/marketing_manager/then/coffee/2",
+"quarterly/marketing_manager/then/daily_steps/12",
+"quarterly/marketing_manager/then/daily_steps/2",
+"quarterly/marketing_manager/then/daily_steps/3",
+"quarterly/marketing_manager/then/daily_steps/4",
+"quarterly/marketing_manager/then/daily_steps/5",
+"quarterly/marketing_manager/then/dinner/2",
+"quarterly/marketing_manager/then/dinner/3",
+"quarterly/marketing_manager/then/grocery/0",
+"quarterly/marketing_manager/then/grocery/2",
+"quarterly/marketing_manager/then/lunch/0",
+"quarterly/marketing_manager/then/lunch/1",
+"quarterly/marketing_manager/then/lunch/2",
+"quarterly/marketing_manager/then/lunch/6",
+"quarterly/sales_manager/asof/coffee/0",
+"quarterly/sales_manager/asof/daily_steps/1",
+"quarterly/sales_manager/asof/daily_steps/11",
+"quarterly/sales_manager/asof/daily_steps/5",
+"quarterly/sales_manager/asof/daily_steps/7",
+"quarterly/sales_manager/asof/grocery/0",
+"quarterly/sales_manager/asof/grocery/2",
+"quarterly/sales_manager/asof/grocery/6",
+"quarterly/sales_manager/then/breakfast/2",
+"quarterly/sales_manager/then/coffee/0",
+"quarterly/sales_manager/then/coffee/1",
+"quarterly/sales_manager/then/coffee/2",
+"quarterly/sales_manager/then/daily_steps/1",
+"quarterly/sales_manager/then/daily_steps/10",
+"quarterly/sales_manager/then/daily_steps/11",
+"quarterly/sales_manager/then/daily_steps/7",
+"quarterly/sales_manager/then/dinner/0",
+"quarterly/sales_manager/then/grocery/1",
+"quarterly/sales_manager/then/grocery/2",
+"quarterly/sales_manager/then/grocery/4",
+"quarterly/software_engineer/asof/coffee/1",
+"quarterly/software_engineer/asof/coffee/2",
+"quarterly/software_engineer/asof/daily_steps/1",
+"quarterly/software_engineer/asof/grocery/2",
+"quarterly/software_engineer/asof/grocery/4",
+"quarterly/software_engineer/then/breakfast/0",
+"quarterly/software_engineer/then/coffee/2",
+"quarterly/software_engineer/then/coffee/3",
+"quarterly/software_engineer/then/daily_steps/6",
+"quarterly/software_engineer/then/daily_steps/9",
+"quarterly/software_engineer/then/dinner/0",
+"quarterly/software_engineer/then/dinner/1",
+"quarterly/software_engineer/then/grocery/0",
+"quarterly/software_engineer/then/grocery/1",
+"quarterly/software_engineer/then/grocery/4",
+"quarterly/software_engineer/then/grocery/5",
+"quarterly/software_engineer/then/lunch/0",
+"quarterly/startup_founder/asof/coffee/2",
+"quarterly/startup_founder/asof/coffee/3",
+"quarterly/startup_founder/asof/daily_steps/10",
+"quarterly/startup_founder/asof/daily_steps/11",
+"quarterly/startup_founder/asof/lunch/3",
+"quarterly/startup_founder/asof/lunch/5",
+"quarterly/startup_founder/then/coffee/0",
+"quarterly/startup_founder/then/coffee/3",
+"quarterly/startup_founder/then/daily_steps/0",
+"quarterly/startup_founder/then/daily_steps/11",
+"quarterly/startup_founder/then/daily_steps/5",
+"quarterly/startup_founder/then/daily_steps/7",
+"quarterly/startup_founder/then/dinner/0",
+"quarterly/startup_founder/then/dinner/1",
+"quarterly/startup_founder/then/dinner/3",
+"quarterly/startup_founder/then/grocery/0",
+"quarterly/startup_founder/then/grocery/3"
+],
+"rates": {
+"P show all": {
+"p1": 0.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+},
+"A close on arrival": {
+"p1": 0.6765,
+"p2": 0.0098,
+"p3": 0.85,
+"p4": 0.1754
+},
+"B mark on arrival, router": {
+"p1": 0.1471,
+"p2": 0.0098,
+"p3": 0.0,
+"p4": 0.0526
+},
+"C test when asked": {
+"p1": 0.1863,
+"p2": 0.8137,
+"p3": 0.6125,
+"p4": 0.9474
+},
+"D test when asked, router": {
+"p1": 0.0686,
+"p2": 0.2745,
+"p3": 0.0,
+"p4": 0.2105
+},
+"L close, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.0
+},
+"L wait, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+}
+},
+"prediction, points": {
+"P show all": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"A close on arrival": {
+"now": 2.47,
+"past": -51.0,
+"other": -15.1
+},
+"B mark on arrival, router": {
+"now": -0.09,
+"past": -0.0,
+"other": -4.53
+},
+"C test when asked": {
+"now": -65.22,
+"past": -36.75,
+"other": -81.57
+},
+"D test when asked, router": {
+"now": -21.97,
+"past": -0.0,
+"other": -18.12
+},
+"L close, by labels": {
+"now": 4.83,
+"past": -60.0,
+"other": -0.0
+},
+"L wait, by labels": {
+"now": 4.83,
+"past": -0.0,
+"other": -0.0
+}
+},
+"every router": {
+"rates": {
+"mark and route, with the day": {
+"p1": 0.1471,
+"p2": 0.0098,
+"p3": 0.0,
+"p4": 0.0526
+},
+"mark and route, without the day": {
+"p1": 0.1471,
+"p2": 0.0098,
+"p3": 0.0,
+"p4": 0.0526
+},
+"mark and route, date rule": {
+"p1": 0.6765,
+"p2": 0.0098,
+"p3": 0.0,
+"p4": 0.1754
+},
+"mark and route, word rule": {
+"p1": 0.6765,
+"p2": 0.0098,
+"p3": 0.0,
+"p4": 0.1754
+},
+"mark and route, told": {
+"p1": 0.6765,
+"p2": 0.0098,
+"p3": 0.0,
+"p4": 0.1754
+},
+"test and route, with the day": {
+"p1": 0.0686,
+"p2": 0.2745,
+"p3": 0.0,
+"p4": 0.2105
+},
+"test and route, without the day": {
+"p1": 0.0686,
+"p2": 0.2745,
+"p3": 0.0,
+"p4": 0.2105
+},
+"test and route, date rule": {
+"p1": 0.1863,
+"p2": 0.8137,
+"p3": 0.0,
+"p4": 0.9474
+},
+"test and route, word rule": {
+"p1": 0.1863,
+"p2": 0.8137,
+"p3": 0.0,
+"p4": 0.9474
+},
+"test and route, told": {
+"p1": 0.1863,
+"p2": 0.8137,
+"p3": 0.0,
+"p4": 0.9474
+}
+},
+"prediction, points": {
+"mark and route, with the day": {
+"now": -0.09,
+"past": -0.0,
+"other": -4.53
+},
+"mark and route, without the day": {
+"now": -0.09,
+"past": -0.0,
+"other": -4.53
+},
+"mark and route, date rule": {
+"now": 2.47,
+"past": -0.0,
+"other": -15.1
+},
+"mark and route, word rule": {
+"now": 2.47,
+"past": -0.0,
+"other": -15.1
+},
+"mark and route, told": {
+"now": 2.47,
+"past": -0.0,
+"other": -15.1
+},
+"test and route, with the day": {
+"now": -21.97,
+"past": -0.0,
+"other": -18.12
+},
+"test and route, without the day": {
+"now": -21.97,
+"past": -0.0,
+"other": -18.12
+},
+"test and route, date rule": {
+"now": -65.22,
+"past": -0.0,
+"other": -81.57
+},
+"test and route, word rule": {
+"now": -65.22,
+"past": -0.0,
+"other": -81.57
+},
+"test and route, told": {
+"now": -65.22,
+"past": -0.0,
+"other": -81.57
+}
+}
+},
+"sha256": "db6e4da22441a194ef90e57842b1f006884e4e1cf627d063602002bfe6da741b"
+},
+{
+"made": "2026-12-25T11:33:25Z",
+"what": "losses from a third of this set",
+"set": "Memora",
+"model": "phi-4",
+"bits": 16,
+"part": [
+1,
+1
+],
+"plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+"losses": {
+"b": 0.0,
+"c": 0.5555555555555556,
+"c1": 1.0,
+"c0": 1.0,
+"from": {
+"now": 34,
+"past": 27,
+"other": 19
+}
+},
+"questions": [
+"monthly/academic_researcher/asof/daily_steps/1",
+"monthly/academic_researcher/then/daily_steps/0",
+"monthly/academic_researcher/then/daily_steps/1",
+"monthly/academic_researcher/then/lunch/2",
+"monthly/business_executive/then/daily_steps/0",
+"monthly/business_executive/then/dinner/0",
+"monthly/content_writer/asof/grocery/0",
+"monthly/content_writer/then/daily_steps/0",
+"monthly/content_writer/then/daily_steps/1",
+"monthly/content_writer/then/lunch/0",
+"monthly/content_writer/then/lunch/1",
+"monthly/creative_designer/asof/daily_steps/2",
+"monthly/creative_designer/asof/grocery/0",
+"monthly/creative_designer/then/daily_steps/0",
+"monthly/creative_designer/then/grocery/0",
+"monthly/creative_designer/then/grocery/1",
+"monthly/creative_designer/then/lunch/0",
+"monthly/financial_analyst/asof/breakfast/1",
+"monthly/financial_analyst/asof/grocery/0",
+"monthly/financial_analyst/then/breakfast/0",
+"monthly/financial_analyst/then/daily_steps/1",
+"monthly/financial_analyst/then/daily_steps/2",
+"monthly/management_consultant/then/coffee/0",
+"monthly/management_consultant/then/daily_steps/0",
+"monthly/management_consultant/then/dinner/1",
+"monthly/marketing_manager/then/coffee/1",
+"monthly/marketing_manager/then/grocery/0",
+"monthly/sales_manager/asof/daily_steps/1",
+"monthly/sales_manager/then/coffee/0",
+"monthly/sales_manager/then/daily_steps/0",
+"monthly/sales_manager/then/daily_steps/1",
+"monthly/software_engineer/then/breakfast/0",
+"monthly/software_engineer/then/coffee/0",
+"monthly/software_engineer/then/coffee/2",
+"monthly/startup_founder/asof/daily_steps/1",
+"monthly/startup_founder/then/coffee/0",
+"monthly/startup_founder/then/daily_steps/1",
+"monthly/startup_founder/then/daily_steps/2",
+"quarterly/academic_researcher/asof/breakfast/2",
+"quarterly/academic_researcher/asof/daily_steps/12",
+"quarterly/academic_researcher/asof/lunch/2",
+"quarterly/academic_researcher/then/breakfast/0",
+"quarterly/academic_researcher/then/coffee/2",
+"quarterly/academic_researcher/then/daily_steps/11",
+"quarterly/academic_researcher/then/daily_steps/2",
+"quarterly/academic_researcher/then/grocery/0",
+"quarterly/business_executive/asof/breakfast/1",
+"quarterly/business_executive/asof/breakfast/2",
+"quarterly/business_executive/asof/coffee/1",
+"quarterly/business_executive/asof/coffee/2",
+"quarterly/business_executive/asof/daily_steps/1",
+"quarterly/business_executive/asof/daily_steps/12",
+"quarterly/business_executive/asof/daily_steps/3",
+"quarterly/business_executive/then/breakfast/3",
+"quarterly/business_executive/then/breakfast/4",
+"quarterly/business_executive/then/coffee/2",
+"quarterly/business_executive/then/coffee/4",
+"quarterly/business_executive/then/daily_steps/12",
+"quarterly/business_executive/then/daily_steps/6",
+"quarterly/business_executive/then/daily_steps/8",
+"quarterly/business_executive/then/lunch/0",
+"quarterly/content_writer/asof/coffee/0",
+"quarterly/content_writer/asof/daily_steps/10",
+"quarterly/content_writer/asof/daily_steps/2",
+"quarterly/content_writer/asof/lunch/0",
+"quarterly/content_writer/asof/lunch/1",
+"quarterly/content_writer/then/breakfast/0",
+"quarterly/content_writer/then/coffee/0",
+"quarterly/content_writer/then/daily_steps/10",
+"quarterly/content_writer/then/daily_steps/7",
+"quarterly/content_writer/then/grocery/3",
+"quarterly/content_writer/then/grocery/4",
+"quarterly/content_writer/then/grocery/5",
+"quarterly/creative_designer/asof/coffee/1",
+"quarterly/creative_designer/asof/coffee/4",
+"quarterly/creative_designer/asof/daily_steps/2",
+"quarterly/creative_designer/asof/dinner/1",
+"quarterly/creative_designer/then/breakfast/3",
+"quarterly/creative_designer/then/coffee/3",
+"quarterly/creative_designer/then/coffee/4",
+"quarterly/creative_designer/then/coffee/5",
+"quarterly/creative_designer/then/grocery/2",
+"quarterly/financial_analyst/asof/coffee/0",
+"quarterly/financial_analyst/asof/daily_steps/7",
+"quarterly/financial_analyst/asof/dinner/0",
+"quarterly/financial_analyst/asof/grocery/0",
+"quarterly/financial_analyst/then/coffee/0",
+"quarterly/financial_analyst/then/coffee/1",
+"quarterly/financial_analyst/then/coffee/4",
+"quarterly/financial_analyst/then/daily_steps/5",
+"quarterly/financial_analyst/then/daily_steps/7",
+"quarterly/financial_analyst/then/dinner/0",
+"quarterly/financial_analyst/then/grocery/4",
+"quarterly/financial_analyst/then/lunch/0",
+"quarterly/financial_analyst/then/lunch/3",
+"quarterly/management_consultant/asof/breakfast/3",
+"quarterly/management_consultant/asof/dinner/0",
+"quarterly/management_consultant/asof/dinner/4",
+"quarterly/management_consultant/asof/grocery/3",
+"quarterly/management_consultant/asof/grocery/4",
+"quarterly/management_consultant/then/breakfast/4",
+"quarterly/management_consultant/then/coffee/0",
+"quarterly/management_consultant/then/dinner/0",
+"quarterly/management_consultant/then/grocery/2",
+"quarterly/management_consultant/then/grocery/6",
+"quarterly/management_consultant/then/lunch/4",
+"quarterly/marketing_manager/asof/breakfast/0",
+"quarterly/marketing_manager/asof/daily_steps/3",
+"quarterly/marketing_manager/asof/grocery/0",
+"quarterly/marketing_manager/then/breakfast/0",
+"quarterly/marketing_manager/then/daily_steps/2",
+"quarterly/marketing_manager/then/daily_steps/3",
+"quarterly/marketing_manager/then/daily_steps/4",
+"quarterly/marketing_manager/then/daily_steps/5",
+"quarterly/marketing_manager/then/dinner/2",
+"quarterly/marketing_manager/then/dinner/3",
+"quarterly/marketing_manager/then/grocery/0",
+"quarterly/marketing_manager/then/grocery/2",
+"quarterly/marketing_manager/then/lunch/0",
+"quarterly/marketing_manager/then/lunch/2",
+"quarterly/sales_manager/asof/coffee/0",
+"quarterly/sales_manager/asof/daily_steps/1",
+"quarterly/sales_manager/asof/daily_steps/11",
+"quarterly/sales_manager/asof/daily_steps/5",
+"quarterly/sales_manager/asof/grocery/2",
+"quarterly/sales_manager/then/breakfast/2",
+"quarterly/sales_manager/then/coffee/0",
+"quarterly/sales_manager/then/coffee/1",
+"quarterly/sales_manager/then/coffee/2",
+"quarterly/sales_manager/then/daily_steps/10",
+"quarterly/sales_manager/then/daily_steps/11",
+"quarterly/sales_manager/then/daily_steps/7",
+"quarterly/sales_manager/then/dinner/0",
+"quarterly/sales_manager/then/grocery/1",
+"quarterly/software_engineer/asof/coffee/1",
+"quarterly/software_engineer/asof/coffee/2",
+"quarterly/software_engineer/asof/daily_steps/1",
+"quarterly/software_engineer/asof/grocery/4",
+"quarterly/software_engineer/then/coffee/2",
+"quarterly/software_engineer/then/coffee/3",
+"quarterly/software_engineer/then/dinner/0",
+"quarterly/software_engineer/then/dinner/1",
+"quarterly/software_engineer/then/grocery/0",
+"quarterly/software_engineer/then/grocery/1",
+"quarterly/software_engineer/then/grocery/4",
+"quarterly/software_engineer/then/grocery/5",
+"quarterly/startup_founder/asof/coffee/2",
+"quarterly/startup_founder/asof/coffee/3",
+"quarterly/startup_founder/asof/daily_steps/11",
+"quarterly/startup_founder/asof/lunch/3",
+"quarterly/startup_founder/asof/lunch/5",
+"quarterly/startup_founder/then/coffee/0",
+"quarterly/startup_founder/then/coffee/3",
+"quarterly/startup_founder/then/daily_steps/0",
+"quarterly/startup_founder/then/daily_steps/11",
+"quarterly/startup_founder/then/daily_steps/7",
+"quarterly/startup_founder/then/dinner/3",
+"quarterly/startup_founder/then/grocery/0",
+"quarterly/startup_founder/then/grocery/3"
+],
+"rates": {
+"P show all": {
+"p1": 0.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+},
+"A close on arrival": {
+"p1": 0.7206,
+"p2": 0.0147,
+"p3": 0.8491,
+"p4": 0.1842
+},
+"B mark on arrival, router": {
+"p1": 0.1765,
+"p2": 0.0147,
+"p3": 0.0,
+"p4": 0.0789
+},
+"C test when asked": {
+"p1": 0.2206,
+"p2": 0.7794,
+"p3": 0.6415,
+"p4": 0.9211
+},
+"D test when asked, router": {
+"p1": 0.0735,
+"p2": 0.2794,
+"p3": 0.0,
+"p4": 0.2105
+},
+"L close, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 1.0,
+"p4": 0.0
+},
+"L wait, by labels": {
+"p1": 1.0,
+"p2": 0.0,
+"p3": 0.0,
+"p4": 0.0
+}
+},
+"prediction, points": {
+"P show all": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+},
+"A close on arrival": {
+"now": -1.47,
+"past": -47.17,
+"other": -18.42
+},
+"B mark on arrival, router": {
+"now": -1.47,
+"past": -0.0,
+"other": -7.89
+},
+"C test when asked": {
+"now": -77.94,
+"past": -35.64,
+"other": -92.11
+},
+"D test when asked, router": {
+"now": -27.94,
+"past": -0.0,
+"other": -21.05
+},
+"L close, by labels": {
+"now": 0.0,
+"past": -55.56,
+"other": -0.0
+},
+"L wait, by labels": {
+"now": 0.0,
+"past": -0.0,
+"other": -0.0
+}
+},
+"every router": {
+"rates": {
+"mark and route, with the day": {
+"p1": 0.1765,
+"p2": 0.0147,
+"p3": 0.0,
+"p4": 0.0789
+},
+"mark and route, without the day": {
+"p1": 0.1765,
+"p2": 0.0147,
+"p3": 0.0,
+"p4": 0.0789
+},
+"mark and route, date rule": {
+"p1": 0.7206,
+"p2": 0.0147,
+"p3": 0.0,
+"p4": 0.1842
+},
+"mark and route, word rule": {
+"p1": 0.7206,
+"p2": 0.0147,
+"p3": 0.0,
+"p4": 0.1842
+},
+"mark and route, told": {
+"p1": 0.7206,
+"p2": 0.0147,
+"p3": 0.0,
+"p4": 0.1842
+},
+"test and route, with the day": {
+"p1": 0.0735,
+"p2": 0.2794,
+"p3": 0.0,
+"p4": 0.2105
+},
+"test and route, without the day": {
+"p1": 0.0735,
+"p2": 0.2794,
+"p3": 0.0,
+"p4": 0.2105
+},
+"test and route, date rule": {
+"p1": 0.2206,
+"p2": 0.7794,
+"p3": 0.0,
+"p4": 0.9211
+},
+"test and route, word rule": {
+"p1": 0.2206,
+"p2": 0.7794,
+"p3": 0.0,
+"p4": 0.9211
+},
+"test and route, told": {
+"p1": 0.2206,
+"p2": 0.7794,
+"p3": 0.0,
+"p4": 0.9211
+}
+},
+"prediction, points": {
+"mark and route, with the day": {
+"now": -1.47,
+"past": -0.0,
+"other": -7.89
+},
+"mark and route, without the day": {
+"now": -1.47,
+"past": -0.0,
+"other": -7.89
+},
+"mark and route, date rule": {
+"now": -1.47,
+"past": -0.0,
+"other": -18.42
+},
+"mark and route, word rule": {
+"now": -1.47,
+"past": -0.0,
+"other": -18.42
+},
+"mark and route, told": {
+"now": -1.47,
+"past": -0.0,
+"other": -18.42
+},
+"test and route, with the day": {
+"now": -27.94,
+"past": -0.0,
+"other": -21.05
+},
+"test and route, without the day": {
+"now": -27.94,
+"past": -0.0,
+"other": -21.05
+},
+"test and route, date rule": {
+"now": -77.94,
+"past": -0.0,
+"other": -92.11
+},
+"test and route, word rule": {
+"now": -77.94,
+"past": -0.0,
+"other": -92.11
+},
+"test and route, told": {
+"now": -77.94,
+"past": -0.0,
+"other": -92.11
+}
+}
+},
+"sha256": "83a9a1f853c6f57e91a4731e2e559035ae3dfd17958c4fe4adc235521eede3f6"
+}
+]

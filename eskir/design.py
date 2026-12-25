@@ -1,4 +1,4 @@
-"""The choice of a design, as in the manuscript: four counted error rates times four losses of the model that reads the notes.
+"""The choice of a design: four counted error rates times four losses of the model that reads the notes.
 
 Losses of the reader (class Reader, all as shares of right answers):
     b    an outdated note stands beside the current one (question about the present)

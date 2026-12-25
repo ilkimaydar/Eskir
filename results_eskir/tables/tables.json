@@ -235,6 +235,277 @@
   "title": "memories of StaleBench judged by the record that wrote a note last, not by its text"
  },
  {
+  "name": "large table",
+  "source": "large_table.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "design",
+    "head": "Design"
+   },
+   {
+    "field": "q8b.other",
+    "head": "Pred., dev. sets",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "q8b.own",
+    "head": "Pred., own",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "q8b.meas",
+    "head": "Measured",
+    "format": ".1f",
+    "interval": [
+     "q8b.lo",
+     "q8b.hi"
+    ]
+   },
+   {
+    "field": "phi4.other",
+    "head": "Pred., dev. sets",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "phi4.own",
+    "head": "Pred., own",
+    "format": ".1f",
+    "na": ""
+   },
+   {
+    "field": "phi4.meas",
+    "head": "Measured",
+    "format": ".1f",
+    "interval": [
+     "phi4.lo",
+     "phi4.hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   11,
+   20
+  ],
+  "groups": [
+   {
+    "head": "Qwen3-8B",
+    "columns": [
+     "q8b.other",
+     "q8b.own",
+     "q8b.meas"
+    ]
+   },
+   {
+    "head": "phi-4",
+    "columns": [
+     "phi4.other",
+     "phi4.own",
+     "phi4.meas"
+    ]
+   }
+  ],
+  "title": "Qwen3-8B and phi-4: predicted and measured change against a list with all notes, in points"
+ },
+ {
+  "name": "large differences",
+  "source": "large_differences.csv",
+  "columns": [
+   {
+    "field": "compared",
+    "head": "Compared",
+    "merge": true
+   },
+   {
+    "field": "router",
+    "head": "Router"
+   },
+   {
+    "field": "which",
+    "head": "Questions"
+   },
+   {
+    "field": "real.q8b",
+    "head": "8B",
+    "format": ".1f",
+    "interval": [
+     "real.q8b.lo",
+     "real.q8b.hi"
+    ]
+   },
+   {
+    "field": "real.phi4",
+    "head": "phi-4",
+    "format": ".1f",
+    "interval": [
+     "real.phi4.lo",
+     "real.phi4.hi"
+    ]
+   },
+   {
+    "field": "validmem.q8b",
+    "head": "8B",
+    "format": ".1f",
+    "interval": [
+     "validmem.q8b.lo",
+     "validmem.q8b.hi"
+    ]
+   },
+   {
+    "field": "validmem.phi4",
+    "head": "phi-4",
+    "format": ".1f",
+    "interval": [
+     "validmem.phi4.lo",
+     "validmem.phi4.hi"
+    ]
+   },
+   {
+    "field": "memora.q8b",
+    "head": "8B",
+    "format": ".1f",
+    "interval": [
+     "memora.q8b.lo",
+     "memora.q8b.hi"
+    ]
+   },
+   {
+    "field": "memora.phi4",
+    "head": "phi-4",
+    "format": ".1f",
+    "interval": [
+     "memora.phi4.lo",
+     "memora.phi4.hi"
+    ]
+   }
+  ],
+  "rules_after": [
+   6,
+   10
+  ],
+  "groups": [
+   {
+    "head": "Real histories",
+    "columns": [
+     "real.q8b",
+     "real.phi4"
+    ]
+   },
+   {
+    "head": "ValidMem",
+    "columns": [
+     "validmem.q8b",
+     "validmem.phi4"
+    ]
+   },
+   {
+    "head": "Memora",
+    "columns": [
+     "memora.q8b",
+     "memora.phi4"
+    ]
+   }
+  ],
+  "title": "Qwen3-8B and phi-4: one design minus another, in points with 95 percent intervals"
+ },
+ {
+  "name": "large rates",
+  "source": "large_rates.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "design",
+    "head": "Design"
+   },
+   {
+    "field": "q8b.p1",
+    "head": "p1",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "q8b.p2",
+    "head": "p2",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "q8b.p3",
+    "head": "p3",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "q8b.p4",
+    "head": "p4",
+    "format": ".0f",
+    "scale": 100,
+    "na": "none"
+   },
+   {
+    "field": "phi4.p1",
+    "head": "p1",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "phi4.p2",
+    "head": "p2",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "phi4.p3",
+    "head": "p3",
+    "format": ".0f",
+    "scale": 100
+   },
+   {
+    "field": "phi4.p4",
+    "head": "p4",
+    "format": ".0f",
+    "scale": 100,
+    "na": "none"
+   }
+  ],
+  "rules_after": [
+   6,
+   12
+  ],
+  "groups": [
+   {
+    "head": "Qwen3-8B",
+    "columns": [
+     "q8b.p1",
+     "q8b.p2",
+     "q8b.p3",
+     "q8b.p4"
+    ]
+   },
+   {
+    "head": "phi-4",
+    "columns": [
+     "phi4.p1",
+     "phi4.p2",
+     "phi4.p3",
+     "phi4.p4"
+    ]
+   }
+  ],
+  "title": "Qwen3-8B and phi-4: what each design hid, percent of the questions"
+ },
+ {
   "name": "check table",
   "source": "check_table.csv",
   "columns": [
@@ -281,11 +552,11 @@
   ],
   "rename": {
    "real": "**Real histories**, 75 questions, all notes shown, 66 percent right on present and 32 on past ones",
-   "real4b": "**Same, larger model**, 60 questions, all notes shown, 87 percent right on present and 43 on past ones",
+   "real4b": "**Same, Qwen3-4B**, 60 questions, all notes shown, 87 percent right on present and 43 on past ones",
    "vm": "**ValidMem**, 27 questions, all notes shown, 82 percent right on present and 36 on past ones",
    "me": "**Memora**, 29 questions, all notes shown, 91 percent right on present and 33 on past ones"
   },
-  "title": "our small check: predicted and measured change against a list with all notes, in points"
+  "title": "the small models, Qwen3 with 1.7 and 4 billion parameters: predicted and measured change against a list with all notes, in points"
  },
  {
   "name": "contrast table",
@@ -311,7 +582,7 @@
    },
    {
     "field": "real4b",
-    "head": "Same, larger model",
+    "head": "Same, Qwen3-4B",
     "format": ".1f",
     "interval": [
      "real4b_lo",
@@ -341,7 +612,7 @@
    5,
    8
   ],
-  "title": "our small check: one design minus another, in points with 95 percent intervals"
+  "title": "the small models: one design minus another, in points with 95 percent intervals"
  },
  {
   "name": "fact kinds",

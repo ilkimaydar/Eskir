@@ -1,0 +1,1020 @@
+{
+ "run": "20261225T115908Z",
+ "losses": {
+  "q8b.real": {
+   "own": {
+    "b": 0.0,
+    "c": 57.5,
+    "c1": 93.33,
+    "c0": 0.0,
+    "from": {
+     "now": 60,
+     "past": 40,
+     "other": 0
+    }
+   },
+   "other sets": {
+    "b": 2.0,
+    "c": 24.44,
+    "c1": 93.33,
+    "c0": 0.0
+   },
+   "b on the questions of the set": {
+    "n": 194,
+    "value": 0.52,
+    "interval": [
+     -3.6,
+     4.7
+    ]
+   },
+   "closing, now": {
+    "n": 200,
+    "value": 0.5,
+    "interval": [
+     -3.5,
+     4.5
+    ]
+   },
+   "closing, past": {
+    "n": 100,
+    "value": 49.0,
+    "interval": [
+     39.0,
+     59.0
+    ]
+   }
+  },
+  "q8b.validmem": {
+   "own": {
+    "b": 1.56,
+    "c": 62.0,
+    "c1": 93.75,
+    "c0": 85.71,
+    "from": {
+     "now": 64,
+     "past": 50,
+     "other": 14
+    }
+   },
+   "other sets": {
+    "b": 2.0,
+    "c": 24.44,
+    "c1": 71.7,
+    "c0": 72.77
+   },
+   "b on the questions of the set": {
+    "n": 193,
+    "value": 0.52,
+    "interval": [
+     -1.6,
+     3.1
+    ]
+   }
+  },
+  "q8b.memora": {
+   "own": {
+    "b": 2.94,
+    "c": 3.7,
+    "c1": 73.53,
+    "c0": 57.89,
+    "from": {
+     "now": 34,
+     "past": 27,
+     "other": 19
+    }
+   },
+   "other sets": {
+    "b": 2.0,
+    "c": 24.44,
+    "c1": 71.7,
+    "c0": 72.77
+   },
+   "b on the questions of the set": {
+    "n": 102,
+    "value": 5.88,
+    "interval": [
+     -5.0,
+     16.0
+    ]
+   }
+  },
+  "phi4.real": {
+   "own": {
+    "b": 0.0,
+    "c": 67.5,
+    "c1": 100.0,
+    "c0": 0.0,
+    "from": {
+     "now": 60,
+     "past": 40,
+     "other": 0
+    }
+   },
+   "other sets": {
+    "b": 4.83,
+    "c": 60.0,
+    "c1": 100.0,
+    "c0": 0.0
+   },
+   "b on the questions of the set": {
+    "n": 194,
+    "value": 0.52,
+    "interval": [
+     0.0,
+     1.6
+    ]
+   },
+   "closing, now": {
+    "n": 200,
+    "value": 0.5,
+    "interval": [
+     0.0,
+     1.5
+    ]
+   },
+   "closing, past": {
+    "n": 100,
+    "value": 62.0,
+    "interval": [
+     52.0,
+     72.0
+    ]
+   }
+  },
+  "phi4.validmem": {
+   "own": {
+    "b": 0.0,
+    "c": 62.0,
+    "c1": 98.44,
+    "c0": 78.57,
+    "from": {
+     "now": 64,
+     "past": 50,
+     "other": 14
+    }
+   },
+   "other sets": {
+    "b": 4.83,
+    "c": 60.0,
+    "c1": 81.26,
+    "c0": 86.1
+   },
+   "b on the questions of the set": {
+    "n": 193,
+    "value": -1.04,
+    "interval": [
+     -2.6,
+     0.0
+    ]
+   }
+  },
+  "phi4.memora": {
+   "own": {
+    "b": 0.0,
+    "c": 55.56,
+    "c1": 100.0,
+    "c0": 100.0,
+    "from": {
+     "now": 34,
+     "past": 27,
+     "other": 19
+    }
+   },
+   "other sets": {
+    "b": 4.83,
+    "c": 60.0,
+    "c1": 81.26,
+    "c0": 86.1
+   },
+   "b on the questions of the set": {
+    "n": 102,
+    "value": 3.92,
+    "interval": [
+     0.0,
+     10.3
+    ]
+   }
+  },
+  "q8b.development": {
+   "b": 2.0,
+   "c": 24.44,
+   "c1": 71.7,
+   "c0": 72.77,
+   "by set": {
+    "b": {
+     "LongMemEval": {
+      "n": 54,
+      "value": 0.0556,
+      "interval": [
+       -0.0185,
+       0.1481
+      ]
+     },
+     "BEAM": {
+      "n": 128,
+      "value": -0.0156,
+      "interval": [
+       -0.1016,
+       0.0703
+      ]
+     }
+    },
+    "c1": {
+     "LongMemEval": {
+      "n": 54,
+      "value": 0.7778,
+      "interval": [
+       0.6667,
+       0.8889
+      ]
+     },
+     "BEAM": {
+      "n": 128,
+      "value": 0.6562,
+      "interval": [
+       0.5703,
+       0.7344
+      ]
+     }
+    },
+    "c0": {
+     "LongMemEval": {
+      "n": 54,
+      "value": 0.8148,
+      "interval": [
+       0.7037,
+       0.9074
+      ]
+     },
+     "BEAM": {
+      "n": 128,
+      "value": 0.6406,
+      "interval": [
+       0.5547,
+       0.7266
+      ]
+     }
+    },
+    "c": {
+     "n": 45,
+     "value": 0.2444,
+     "interval": [
+      0.1333,
+      0.3778
+     ],
+     "left out, the old value grows with the calendar": [
+      "08e075c7@past",
+      "2133c1b5@past",
+      "7a87bd0c@past",
+      "db467c8c@past",
+      "e61a7584@past"
+     ]
+    }
+   },
+   "b with interval": {
+    "n": 182,
+    "value": 1.997,
+    "interval": [
+     -3.7,
+     7.9
+    ]
+   },
+   "c with interval": {
+    "n": 45,
+    "value": 24.44,
+    "interval": [
+     13.33,
+     37.78
+    ]
+   }
+  },
+  "phi4.development": {
+   "b": 4.83,
+   "c": 60.0,
+   "c1": 81.26,
+   "c0": 86.1,
+   "by set": {
+    "b": {
+     "LongMemEval": {
+      "n": 54,
+      "value": 0.0185,
+      "interval": [
+       -0.0741,
+       0.1111
+      ]
+     },
+     "BEAM": {
+      "n": 128,
+      "value": 0.0781,
+      "interval": [
+       0.0078,
+       0.1484
+      ]
+     }
+    },
+    "c1": {
+     "LongMemEval": {
+      "n": 54,
+      "value": 0.8519,
+      "interval": [
+       0.7407,
+       0.9444
+      ]
+     },
+     "BEAM": {
+      "n": 128,
+      "value": 0.7734,
+      "interval": [
+       0.7031,
+       0.8438
+      ]
+     }
+    },
+    "c0": {
+     "LongMemEval": {
+      "n": 54,
+      "value": 0.8704,
+      "interval": [
+       0.7778,
+       0.9444
+      ]
+     },
+     "BEAM": {
+      "n": 128,
+      "value": 0.8516,
+      "interval": [
+       0.7891,
+       0.9141
+      ]
+     }
+    },
+    "c": {
+     "n": 45,
+     "value": 0.6,
+     "interval": [
+      0.4444,
+      0.7333
+     ],
+     "left out, the old value grows with the calendar": [
+      "08e075c7@past",
+      "2133c1b5@past",
+      "7a87bd0c@past",
+      "db467c8c@past",
+      "e61a7584@past"
+     ]
+    }
+   },
+   "b with interval": {
+    "n": 182,
+    "value": 4.832,
+    "interval": [
+     -0.9,
+     10.9
+    ]
+   },
+   "c with interval": {
+    "n": 45,
+    "value": 60.0,
+    "interval": [
+     44.440000000000005,
+     73.33
+    ]
+   }
+  }
+ },
+ "rates": {
+  "q8b.real.now": {
+   "A": {
+    "f": 0.975,
+    "h": 0.0
+   },
+   "C": {
+    "f": 0.99,
+    "h": 0.0
+   },
+   "B|date rule": {
+    "f": 0.975,
+    "h": 0.0
+   }
+  },
+  "q8b.real.past": {
+   "A": {
+    "f": 0.0,
+    "h": 0.99
+   },
+   "C": {
+    "f": 0.0,
+    "h": 1.0
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.0
+   }
+  },
+  "q8b.validmem.now": {
+   "A": {
+    "f": 0.979,
+    "h": 0.01
+   },
+   "C": {
+    "f": 0.912,
+    "h": 0.088
+   },
+   "B|date rule": {
+    "f": 0.979,
+    "h": 0.01
+   }
+  },
+  "q8b.validmem.past": {
+   "A": {
+    "f": 0.0,
+    "h": 0.987
+   },
+   "C": {
+    "f": 0.0,
+    "h": 0.993
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.347
+   }
+  },
+  "q8b.validmem.other": {
+   "A": {
+    "f": 0.0,
+    "h": 0.024
+   },
+   "C": {
+    "f": 0.0,
+    "h": 0.244
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.024
+   }
+  },
+  "q8b.memora.now": {
+   "A": {
+    "f": 0.627,
+    "h": 0.0
+   },
+   "C": {
+    "f": 0.098,
+    "h": 0.902
+   },
+   "B|date rule": {
+    "f": 0.627,
+    "h": 0.0
+   }
+  },
+  "q8b.memora.past": {
+   "A": {
+    "f": 0.0,
+    "h": 0.863
+   },
+   "C": {
+    "f": 0.0,
+    "h": 1.0
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.0
+   }
+  },
+  "q8b.memora.other": {
+   "A": {
+    "f": 0.0,
+    "h": 0.228
+   },
+   "C": {
+    "f": 0.0,
+    "h": 1.0
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.228
+   }
+  },
+  "phi4.real.now": {
+   "A": {
+    "f": 0.99,
+    "h": 0.0
+   },
+   "C": {
+    "f": 0.99,
+    "h": 0.0
+   },
+   "B|date rule": {
+    "f": 0.99,
+    "h": 0.0
+   }
+  },
+  "phi4.real.past": {
+   "A": {
+    "f": 0.0,
+    "h": 0.99
+   },
+   "C": {
+    "f": 0.0,
+    "h": 1.0
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.0
+   }
+  },
+  "phi4.validmem.now": {
+   "A": {
+    "f": 0.984,
+    "h": 0.005
+   },
+   "C": {
+    "f": 0.912,
+    "h": 0.088
+   },
+   "B|date rule": {
+    "f": 0.984,
+    "h": 0.005
+   }
+  },
+  "phi4.validmem.past": {
+   "A": {
+    "f": 0.0,
+    "h": 0.953
+   },
+   "C": {
+    "f": 0.0,
+    "h": 0.82
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.313
+   }
+  },
+  "phi4.validmem.other": {
+   "A": {
+    "f": 0.0,
+    "h": 0.0
+   },
+   "C": {
+    "f": 0.0,
+    "h": 0.122
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.0
+   }
+  },
+  "phi4.memora.now": {
+   "A": {
+    "f": 0.676,
+    "h": 0.01
+   },
+   "C": {
+    "f": 0.186,
+    "h": 0.814
+   },
+   "B|date rule": {
+    "f": 0.676,
+    "h": 0.01
+   }
+  },
+  "phi4.memora.past": {
+   "A": {
+    "f": 0.0,
+    "h": 0.85
+   },
+   "C": {
+    "f": 0.0,
+    "h": 0.613
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.0
+   }
+  },
+  "phi4.memora.other": {
+   "A": {
+    "f": 0.0,
+    "h": 0.175
+   },
+   "C": {
+    "f": 0.0,
+    "h": 0.947
+   },
+   "B|date rule": {
+    "f": 0.0,
+    "h": 0.175
+   }
+  }
+ },
+ "tests": {
+  "q8b.validmem": {
+   "router": 384,
+   "each": 384,
+   "kinds": 384,
+   "stamps": 1
+  },
+  "q8b.memora": {
+   "router": 239,
+   "each": 239,
+   "kinds": 239,
+   "stamps": 1
+  },
+  "phi4.validmem": {
+   "router": 384,
+   "each": 384,
+   "kinds": 384,
+   "stamps": 1
+  },
+  "phi4.memora": {
+   "router": 239,
+   "each": 239,
+   "kinds": 239,
+   "stamps": 1
+  }
+ },
+ "right": {
+  "q8b.real.now": {
+   "P": 94.0,
+   "A": 94.5,
+   "G": 98.5,
+   "B|date rule": 94.5,
+   "n": 200
+  },
+  "q8b.real.past": {
+   "P": 49.0,
+   "A": 0.0,
+   "G": 50.0,
+   "B|date rule": 49.0,
+   "n": 100
+  },
+  "q8b.validmem.now": {
+   "P": 97.4,
+   "A": 97.4,
+   "G": 96.4,
+   "B|date rule": 97.4,
+   "n": 193
+  },
+  "q8b.validmem.past": {
+   "P": 54.0,
+   "A": 6.0,
+   "G": 56.7,
+   "B|date rule": 32.0,
+   "n": 150
+  },
+  "q8b.validmem.other": {
+   "P": 78.0,
+   "A": 75.6,
+   "G": 78.0,
+   "B|date rule": 75.6,
+   "n": 41
+  },
+  "q8b.memora.now": {
+   "P": 71.6,
+   "A": 72.5,
+   "G": 83.3,
+   "B|date rule": 72.5,
+   "n": 102
+  },
+  "q8b.memora.past": {
+   "P": 11.2,
+   "A": 0.0,
+   "G": 11.2,
+   "B|date rule": 11.2,
+   "n": 80
+  },
+  "q8b.memora.other": {
+   "P": 52.6,
+   "A": 45.6,
+   "G": 52.6,
+   "B|date rule": 45.6,
+   "n": 57
+  },
+  "phi4.real.now": {
+   "P": 99.5,
+   "A": 100.0,
+   "G": 100.0,
+   "B|date rule": 100.0,
+   "n": 200
+  },
+  "phi4.real.past": {
+   "P": 62.0,
+   "A": 0.0,
+   "G": 81.0,
+   "B|date rule": 62.0,
+   "n": 100
+  },
+  "phi4.validmem.now": {
+   "P": 99.0,
+   "A": 97.9,
+   "G": 99.0,
+   "B|date rule": 97.9,
+   "n": 193
+  },
+  "phi4.validmem.past": {
+   "P": 74.7,
+   "A": 7.3,
+   "G": 77.3,
+   "B|date rule": 53.3,
+   "n": 150
+  },
+  "phi4.validmem.other": {
+   "P": 78.0,
+   "A": 78.0,
+   "G": 78.0,
+   "B|date rule": 78.0,
+   "n": 41
+  },
+  "phi4.memora.now": {
+   "P": 96.1,
+   "A": 96.1,
+   "G": 99.0,
+   "B|date rule": 96.1,
+   "n": 102
+  },
+  "phi4.memora.past": {
+   "P": 48.8,
+   "A": 5.0,
+   "G": 53.8,
+   "B|date rule": 48.8,
+   "n": 80
+  },
+  "phi4.memora.other": {
+   "P": 98.2,
+   "A": 80.7,
+   "G": 98.2,
+   "B|date rule": 80.7,
+   "n": 57
+  }
+ },
+ "h2": {
+  "other.all": {
+   "cells": 72,
+   "error": 5.532,
+   "nothing": 19.229,
+   "ratio": 0.2877,
+   "interval": [
+    0.248,
+    0.357
+   ]
+  },
+  "other.q8b": {
+   "cells": 36,
+   "error": 8.161,
+   "nothing": 19.597,
+   "ratio": 0.4164,
+   "interval": [
+    0.333,
+    0.527
+   ]
+  },
+  "other.phi4": {
+   "cells": 36,
+   "error": 2.903,
+   "nothing": 18.861,
+   "ratio": 0.1539,
+   "interval": [
+    0.129,
+    0.221
+   ]
+  },
+  "other.past": {
+   "cells": 28,
+   "error": 8.472,
+   "nothing": 29.411,
+   "ratio": 0.2881,
+   "interval": [
+    0.233,
+    0.368
+   ]
+  },
+  "other.now": {
+   "cells": 28,
+   "error": 2.505,
+   "nothing": 8.884,
+   "ratio": 0.282,
+   "interval": [
+    0.224,
+    0.441
+   ]
+  },
+  "own.all": {
+   "cells": 72,
+   "error": 4.266,
+   "nothing": 19.917,
+   "ratio": 0.2142,
+   "interval": [
+    0.168,
+    0.309
+   ]
+  },
+  "own.q8b": {
+   "cells": 36,
+   "error": 5.675,
+   "nothing": 19.997,
+   "ratio": 0.2838,
+   "interval": [
+    0.201,
+    0.448
+   ]
+  },
+  "own.phi4": {
+   "cells": 36,
+   "error": 2.857,
+   "nothing": 19.836,
+   "ratio": 0.144,
+   "interval": [
+    0.092,
+    0.227
+   ]
+  },
+  "own.past": {
+   "cells": 28,
+   "error": 7.777,
+   "nothing": 31.429,
+   "ratio": 0.2474,
+   "interval": [
+    0.162,
+    0.377
+   ]
+  },
+  "own.now": {
+   "cells": 28,
+   "error": 1.897,
+   "nothing": 8.911,
+   "ratio": 0.2129,
+   "interval": [
+    0.153,
+    0.441
+   ]
+  }
+ },
+ "h3": {
+  "designs chosen, own, q8b.real": "PPPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, other sets, q8b.real": "CDPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, own, q8b.validmem": "APPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, other sets, q8b.validmem": "APPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, own, q8b.memora": "PPPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, other sets, q8b.memora": "PPPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, own, phi4.real": "PPPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, other sets, phi4.real": "AABBBBBBBBBBBPPPPPPPP",
+  "designs chosen, own, phi4.validmem": "PPPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, other sets, phi4.validmem": "AAPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, own, phi4.memora": "PPPPPPPPPPPPPPPPPPPPP",
+  "designs chosen, other sets, phi4.memora": "PPPPPPPPPPPPPPPPPPPPP",
+  "both": {
+   "chosen, own": 0.025,
+   "chosen, other sets": 0.131,
+   "always P": 0.016,
+   "always A": 24.391,
+   "always B": 10.984,
+   "always C": 41.76,
+   "always D": 21.858
+  },
+  "both: show all minus chosen, own": {
+   "value": -0.01,
+   "interval": [
+    -0.026,
+    0.0
+   ]
+  },
+  "both: show all minus chosen, other sets": {
+   "value": -0.116,
+   "interval": [
+    -0.216,
+    -0.024
+   ]
+  },
+  "q8b": {
+   "chosen, own": 0.042,
+   "chosen, other sets": 0.056,
+   "always P": 0.023,
+   "always A": 18.067,
+   "always B": 13.384,
+   "always C": 34.495,
+   "always D": 29.998
+  },
+  "q8b: show all minus chosen, own": {
+   "value": -0.019,
+   "interval": [
+    -0.052,
+    0.0
+   ]
+  },
+  "q8b: show all minus chosen, other sets": {
+   "value": -0.033,
+   "interval": [
+    -0.16,
+    0.093
+   ]
+  },
+  "phi4": {
+   "chosen, own": 0.008,
+   "chosen, other sets": 0.206,
+   "always P": 0.008,
+   "always A": 30.715,
+   "always B": 8.583,
+   "always C": 49.025,
+   "always D": 13.717
+  },
+  "phi4: show all minus chosen, own": {
+   "value": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "phi4: show all minus chosen, other sets": {
+   "value": -0.198,
+   "interval": [
+    -0.357,
+    -0.083
+   ]
+  }
+ },
+ "questions": {
+  "real": {
+   "all": {
+    "now": 200,
+    "past": 100
+   },
+   "without those that gave own losses": {
+    "now": 200,
+    "past": 100
+   }
+  },
+  "validmem": {
+   "all": {
+    "now": 193,
+    "past": 150,
+    "other": 41
+   },
+   "without those that gave own losses": {
+    "other": 27,
+    "past": 100,
+    "now": 129
+   }
+  },
+  "memora": {
+   "all": {
+    "now": 102,
+    "past": 80,
+    "other": 57
+   },
+   "without those that gave own losses": {
+    "other": 38,
+    "past": 53,
+    "now": 68
+   }
+  }
+ },
+ "thresholds": {
+  "q8b": {
+   "n of b and c": [
+    182,
+    45
+   ],
+   "value": 7.56,
+   "interval": [
+    0.0,
+    27.8
+   ],
+   "interval, losses below zero kept": [
+    -20.0,
+    27.8
+   ],
+   "share of draws with b at or below zero": 0.251,
+   "share of draws at or above 17/78": 0.079
+  },
+  "phi4": {
+   "n of b and c": [
+    182,
+    45
+   ],
+   "value": 7.45,
+   "interval": [
+    0.0,
+    15.9
+   ],
+   "interval, losses below zero kept": [
+    -1.9,
+    15.9
+   ],
+   "share of draws with b at or below zero": 0.055,
+   "share of draws at or above 17/78": 0.001
+  }
+ },
+ "twins": {
+  "q8b": {
+   "n": 40,
+   "right on both": 38,
+   "same answer on both": 1
+  },
+  "phi4": {
+   "n": 40,
+   "right on both": 40,
+   "same answer on both": 1
+  }
+ }
+}

@@ -1,7 +1,7 @@
 """Eskir: decide whether a memory of dated notes should hide an outdated note, and when.
 
-    from eskir import Reader, Rates, foretell, choose, threshold  the cost model of the manuscript
-    from eskir import Memory, Note                                a small memory that can run every design of our experiments
+    from eskir import Reader, Rates, foretell, choose, threshold  the cost model
+    from eskir import Memory, Note                                a small memory that can run every design that we compared
     from eskir import conformal_cut                               a cut with a promised limit on lost notes
 Needs numpy only."""
 from dataclasses import dataclass

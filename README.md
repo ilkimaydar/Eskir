@@ -21,6 +21,8 @@ One person, five employers. A memory that closes the old note whenever a new one
 1. **A cost model for designs** (`foretell`, `choose`). Four counted error rates of a design and four losses of the model that reads the notes give the expected change in accuracy.
 2. **A threshold for hiding** (`threshold`, `may_close`, `may_mark`). Hiding an old note pays only if fewer than *b* / (*b* + *c*) of the questions still need it, where *b* is what an outdated note costs the reader and *c* what a missing one costs. A memory that marks the note and applies the mark to questions about the present can use this threshold whatever the mix of questions; a memory that hides the note on arrival cannot.
 
+**Older and neighbouring work.** Setting two losses against each other is old: weather forecasters price a perfect forecast that way, and [ERRAND](https://arxiv.org/abs/2609.29545) (Wu, Ding and Huang, 2026) prices a second look at a stored belief with the same formula. Marking replaced notes and sorting the questions is known from MemFSM (EMNLP 2026) and, with rules in place of a model, from [A-TMA](https://arxiv.org/abs/2607.01935) (Shi, Tang and Tung, 2026). What Eskir adds is the forecast of right answers from counted errors and measured losses.
+
 ## Installation and quick start
 
 ```bash
@@ -66,11 +68,12 @@ choose: mark and route
 
 ### In place of "overwrite when the fact changes"
 
-`Memory` runs seven designs. They differ in when they look:
+`Memory` runs eight designs. They differ in when they look:
 
 | design | when a note arrives | when a question comes |
 |---|---|---|
 | show all | nothing | nothing is hidden |
+| print marks | the test only marks the old note | nothing is hidden, and "(replaced on ...)" stands behind each marked note |
 | close at once | a test hides the old note for good | nothing |
 | mark and route | the test only marks the old note | a router hides marked notes if the question is about the present |
 | test when asked | nothing | the test runs on the notes that were found |
@@ -82,7 +85,7 @@ You give `Memory` two functions, usually a call of a language model each: one sa
 ```python
 from eskir import Memory, Note
 
-# or "close at once", "test when asked", ... see eskir.DESIGNS
+# or "print marks", "close at once", ... see eskir.DESIGNS
 m = Memory("mark and route",
            replaces=lambda old, new, question: old.kind == new.kind,
            about_past=lambda question: "did" in question.split())
@@ -102,28 +105,30 @@ prints
 
 ## What we measured
 
-**The forecast.** Others published what 14 memories answered about 150 facts that had changed (StaleBench). From counted error rates alone the cost model foretells how much each memory gains over showing all notes:
+**The forecast.** Others published what 14 memories answered about 150 facts that had changed (StaleBench). From counted error rates, and from what outdated and missing notes cost the reader on other facts, the cost model foretells how much each memory gains over showing all notes:
 
 | names in the printed notes | mean error of the forecast | error of "nothing changes" |
 |---|---|---|
 | full names | 2.7 points | 24.9 points |
 | short forms | 9.4 points | 22.0 points |
 
-**Marks against hiding.** We ran two small models (Qwen3 with 1.7 and 4 billion parameters) on questions that also ask about the past. Marks that are set when a note arrives, read with a plain rule that recognises such questions, beat hiding at once on all four sets: by 7 points on histories of real facts, by 9 on the same with the larger model, and by 8 and 7 points on two sets of dialogues (27 to 75 questions each). In the dialogues nothing beat showing all notes.
+**Marks against hiding.** Two models with open weights, Qwen3-8B and phi-4, answered 923 questions each from dated notes of three sources, 330 of them about the past. Hiding at once left the answers about the present as they were and wiped out nearly every right answer about the past. Marks that a plain rule switches off when a question names a date were 3 to 15 points better. Still, nothing that hides notes clearly beat showing all of them. Hiding can win back only what an outdated note costs the reader, and these two readers lose little to one, 2 and 5 points in our measurements.
 
-<p align="center"><img src="results_eskir/figures/eager.png" width="520" alt="Differences in accuracy against hiding at once, in points with 95 percent intervals, on four sets of questions: marks set on arrival gain 7 to 9 points with a plain rule as router; a test that waits for the question loses 58 points on one set; showing all notes is ahead on both sets of dialogues."></p>
+**Best of all: hide nothing and print the mark.** With `(replaced on DATE)` behind each marked note the answers were 1 to 12 points better than with the bare notes, beyond chance in three of the six cases. [TEM](https://arxiv.org/abs/2610.21900) and A-TMA print such marks, too. In this package it is `Memory("print marks")`. The cost model has no forecast for it.
+
+<p align="center"><img src="results_eskir/figures/eager.png" width="520" alt="Accuracy against hiding at once for Qwen3-8B and phi-4 on three sources of questions, in points with 95 percent intervals. Marks set on arrival gain 3 to 15 points with a plain rule as router. A test that waits for the question loses 58 and 64 points on one source. Showing all notes gains 3 to 16 points, and printing the marks 11 to 19."></p>
 
 All tables: [`results_eskir/tables/tables.md`](results_eskir/tables/tables.md).
 
 ## Where it does not help
 
-* **Outdated notes do no harm.** Measure the loss *b* of your reading model first. If it is near zero, show all notes; there is nothing to choose. That is so when dates are printed beside short facts: the reading models of the published answers then lost almost nothing to outdated notes, and a needed note that was hidden by mistake still cost the answer nearly every time.
+* **Outdated notes do no harm.** Measure the loss *b* of your reading model first. If it is near zero, show all notes; there is nothing to choose. That is so when dates are printed beside short facts: the reading models of the published answers then lost almost nothing to outdated notes, and a needed note that was hidden by mistake still cost the answer nearly every time. Qwen3-8B and phi-4 lost at most 5 points to an outdated note with a date. The cost model then says show all, and that was right.
 * **Many questions concern the past.** A memory that hides notes on arrival then loses more than it gains, whatever its test is worth.
-* **Marking needs something that recognises a question about the past.** On histories of real facts both Qwen3 models took every such question for a present one, and the marks were worth no more than hiding. The plain rule made no error there, but our questions name a date, which people seldom do: in LongMemEval a rule that looks for dates found none of 17. We added the rules when all results were known.
-* **A test that waits for the question can do far worse.** On one set of dialogues (Memora) it ended 31 points below marks set on arrival (95 percent interval 14 to 49). At that moment later notes stand beside the right one, and 16 of 17 questions about the present lost the note that they needed.
-* **A small model hardly uses the dates of long notes.** We exchanged the two dates in 64 pairs of notes from real dialogues and left everything else in place. The smaller Qwen3 then gave the same answer word for word 53 times.
+* **Marking needs something that recognises a question about the past.** On histories of real facts the two small models, Qwen3 with 1.7 and 4 billion parameters, took every such question for a present one, and their marks were worth no more than hiding. Qwen3-8B still did so with 78 of 100, phi-4 with 1. The plain rule made no error there, but our questions name a date, which people seldom do: in LongMemEval a rule that looks for dates found none of 17. We chose the rules after the answers of the small models and before the larger ones had read a question.
+* **A test that waits for the question can do far worse.** On one set of dialogues (Memora) it ended 62 and 73 points below marks set on arrival. At that moment later notes stand beside the right one, and 90 and 81 percent of the questions about the present lost the note that they needed.
+* **A small model hardly uses the dates of long notes.** We exchanged the two dates in 64 pairs of notes from real dialogues and left everything else in place. The smallest Qwen3 then gave the same answer word for word 53 times.
 * **Single memories can miss the forecast by far.** For Mem0 2.0.11 with short names the model foretold a change of -7.7 points, and +15.1 were measured.
-* **Our own check is small.** The designs that the cost model chose lost 2.6 points less than showing all notes, and the 95 percent interval from -0.2 to 5.2 holds zero.
+* **Our test has two models and three sources.** Small models of ours had opened these sources before. What was fixed ahead of the run, and what was known by then, stands in [`PLAN_SEALED_AMENDMENT_3.md`](study/plans/PLAN_SEALED_AMENDMENT_3.md).
 * The rates have to be counted on questions like those of the later use, and the losses belong to one reading model and one way of printing the notes.
 
 ## Notebooks for Google Colab
@@ -138,9 +143,10 @@ All tables: [`results_eskir/tables/tables.md`](results_eskir/tables/tables.md).
 |---|---|---|
 | package, verification, tables, figures | any computer with two processors | minutes |
 | cost model on published answers, counts on TempReason | the same, 200 MB of public files | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 16.1 hours together |
+| all runs but one | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 16 hours together |
+| the two larger models (Qwen3-8B, phi-4) | graphics processor NVIDIA A100, 80 GB | 33 minutes |
 
-No graphics processor was used. The language models are Qwen3 files of 1.7 and 4 billion parameters that run on the processor.
+Only the last row needs a graphics processor. The other language models are Qwen3 files of 1.7 and 4 billion parameters that run on the processor.
 
 ### 1. Set-up and verification
 
@@ -155,7 +161,7 @@ python verify_eskir_harness.py
 
 ### 2. The runs
 
-[`results_eskir/runs.md`](results_eskir/runs.md) is the table of the 15 runs with their commands and minutes, 16.1 hours together. `python run_eskir_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments.
+[`results_eskir/runs.md`](results_eskir/runs.md) is the table of the 16 runs with their commands and minutes, 16.6 hours together. `python run_eskir_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments.
 
 ### 3. Tables and figures from the stored results
 

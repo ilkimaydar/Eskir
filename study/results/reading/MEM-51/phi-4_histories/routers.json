@@ -1,0 +1,2402 @@
+{
+"present|Q2871|P6|2013-11": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2013-11",
+"with the day": 0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q56424493|P69|2001-07": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "2001-07",
+"with the day": -2.375,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q333245|P39|1925-07": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1925-07",
+"with the day": 0.0,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q8682|P286|2018-11": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2018-11",
+"with the day": -0.375,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q4587473|P127|2022-06": {
+"text": "Who owns Norwell House?",
+"asked": "2022-06",
+"with the day": -1.375,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q945940|P54|1953-08": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1953-08",
+"with the day": 0.0,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q8050022|P102|2009-10": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2009-10",
+"with the day": -2.375,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q4284410|P108|1933-05": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1933-05",
+"with the day": -0.75,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q783625|P488|2013-06": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2013-06",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q212|P35|2010-03": {
+"text": "Who is the head of state of Norwell?",
+"asked": "2010-03",
+"with the day": 1.375,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q728757|P6|1930-07": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "1930-07",
+"with the day": 0.375,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q621679|P69|1919-12": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1919-12",
+"with the day": -1.375,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q391275|P39|2008-07": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2008-07",
+"with the day": -1.875,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q274762|P286|2021-06": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2021-06",
+"with the day": -0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q163480|P127|2010-04": {
+"text": "Who owns Norwell House?",
+"asked": "2010-04",
+"with the day": -2.0,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q2077302|P54|2005-08": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2005-08",
+"with the day": -1.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q2827624|P102|1985-07": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1985-07",
+"with the day": -1.625,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q61983353|P108|1994-06": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1994-06",
+"with the day": -2.625,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q501372|P488|2014-06": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2014-06",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q37|P35|2020-11": {
+"text": "Who is the head of state of Norwell?",
+"asked": "2020-11",
+"with the day": 1.75,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q9085|P6|2005-11": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2005-11",
+"with the day": 0.25,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q97639|P69|1934-07": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1934-07",
+"with the day": -1.75,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q8198786|P39|2010-01": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2010-01",
+"with the day": -1.375,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q1138191|P286|2019-11": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2019-11",
+"with the day": -0.25,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q22951281|P127|1990-12": {
+"text": "Who owns Norwell House?",
+"asked": "1990-12",
+"with the day": -1.625,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q1726273|P54|2009-07": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2009-07",
+"with the day": -1.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q6158744|P102|2008-07": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2008-07",
+"with the day": -2.25,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q5126517|P108|1953-07": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1953-07",
+"with the day": -1.5,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q1204933|P488|1929-08": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1929-08",
+"with the day": 0.125,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q170462|P35|2010-09": {
+"text": "Who is the head of state of Norwell?",
+"asked": "2010-09",
+"with the day": 1.5,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q3004|P6|1966-02": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "1966-02",
+"with the day": -0.375,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q1344809|P69|1929-02": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1929-02",
+"with the day": -1.5,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3275786|P39|2016-04": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2016-04",
+"with the day": -0.625,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q51627699|P286|2020-09": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2020-09",
+"with the day": 0.0,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q861000|P127|1984-12": {
+"text": "Who owns Norwell House?",
+"asked": "1984-12",
+"with the day": -1.25,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q26405765|P54|2016-02": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2016-02",
+"with the day": -0.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q715893|P102|1999-06": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1999-06",
+"with the day": -1.875,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q3380235|P108|1994-02": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1994-02",
+"with the day": -2.5,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q37461404|P488|1933-12": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1933-12",
+"with the day": 0.375,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q45|P35|2015-10": {
+"text": "Who is the head of state of Norwell?",
+"asked": "2015-10",
+"with the day": 1.625,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q512540|P6|2002-07": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2002-07",
+"with the day": -0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q4311196|P69|1951-08": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1951-08",
+"with the day": -1.625,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q862373|P39|2021-01": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2021-01",
+"with the day": -1.0,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q738886|P286|2021-08": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2021-08",
+"with the day": 0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q1810165|P127|2012-08": {
+"text": "Who owns Norwell House?",
+"asked": "2012-08",
+"with the day": -2.125,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q377432|P54|2009-08": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2009-08",
+"with the day": -1.25,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q315528|P102|1974-02": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1974-02",
+"with the day": -2.0,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q472272|P108|1985-01": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1985-01",
+"with the day": -2.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q7172|P488|1967-07": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1967-07",
+"with the day": -0.125,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q130280|P35|1965-09": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1965-09",
+"with the day": 1.0,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q488439|P6|2017-07": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2017-07",
+"with the day": 0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q50838|P69|1957-04": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1957-04",
+"with the day": -1.75,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q1082481|P39|2005-01": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-01",
+"with the day": -1.875,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q1886|P286|1993-05": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "1993-05",
+"with the day": -0.75,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q73002|P127|1997-12": {
+"text": "Who owns Norwell House?",
+"asked": "1997-12",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q38321|P54|2009-05": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2009-05",
+"with the day": -1.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3723951|P102|1998-07": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1998-07",
+"with the day": -2.125,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q336921|P108|1981-11": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1981-11",
+"with the day": -2.25,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q275623|P488|2009-04": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2009-04",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q423|P35|1996-01": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1996-01",
+"with the day": 1.0,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q505151|P6|2014-04": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2014-04",
+"with the day": 0.25,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q57103|P69|1836-11": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1836-11",
+"with the day": -1.375,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q5492495|P39|2005-05": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-05",
+"with the day": -1.75,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q48911|P286|2017-05": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2017-05",
+"with the day": -0.25,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q800751|P127|1939-11": {
+"text": "Who owns Norwell House?",
+"asked": "1939-11",
+"with the day": -1.375,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q16229179|P54|2017-07": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2017-07",
+"with the day": -0.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3617262|P102|2020-04": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2020-04",
+"with the day": -0.375,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q6833643|P108|2016-03": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "2016-03",
+"with the day": -1.875,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q18199188|P488|1985-12": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1985-12",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q41|P35|1975-03": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1975-03",
+"with the day": 1.375,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q223|P6|2006-07": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2006-07",
+"with the day": -0.5,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q23762053|P69|2004-08": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "2004-08",
+"with the day": -2.875,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q2516950|P39|1991-12": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1991-12",
+"with the day": -1.5,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q2093921|P286|2021-05": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2021-05",
+"with the day": 0.0,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q4928982|P127|2017-07": {
+"text": "Who owns Norwell House?",
+"asked": "2017-07",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q7612121|P54|1985-01": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1985-01",
+"with the day": -0.5,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q2526083|P102|2015-04": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2015-04",
+"with the day": -1.0,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q91663|P108|1941-08": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1941-08",
+"with the day": -1.375,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q7156|P488|1908-11": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1908-11",
+"with the day": 0.125,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q947153|P35|1900-08": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1900-08",
+"with the day": 1.625,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q3530435|P6|2002-12": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2002-12",
+"with the day": 0.0,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q16215021|P69|2000-03": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "2000-03",
+"with the day": -2.375,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q6229339|P39|1958-03": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1958-03",
+"with the day": -0.875,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q210768|P286|2022-08": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2022-08",
+"with the day": 0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q573094|P127|1920-08": {
+"text": "Who owns Norwell House?",
+"asked": "1920-08",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q1106299|P54|1978-07": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1978-07",
+"with the day": -0.75,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3770328|P102|2022-10": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2022-10",
+"with the day": -1.0,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q5553285|P108|1961-03": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1961-03",
+"with the day": -1.625,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q15646111|P488|1962-02": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1962-02",
+"with the day": -0.375,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q115|P35|2017-12": {
+"text": "Who is the head of state of Norwell?",
+"asked": "2017-12",
+"with the day": 1.625,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q484001|P6|2019-10": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2019-10",
+"with the day": 0.25,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q1254|P69|1961-12": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1961-12",
+"with the day": -1.875,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q450463|P39|1919-12": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1919-12",
+"with the day": 0.125,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q240783|P286|2016-09": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2016-09",
+"with the day": -0.375,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q72650|P127|1898-12": {
+"text": "Who owns Norwell House?",
+"asked": "1898-12",
+"with the day": -1.5,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q5224971|P54|1999-02": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1999-02",
+"with the day": -1.25,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q271966|P102|2006-08": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2006-08",
+"with the day": -2.375,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q7931988|P108|1951-07": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1951-07",
+"with the day": -1.625,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q2925742|P488|1928-07": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1928-07",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q2627082|P35|1957-11": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1957-11",
+"with the day": 1.125,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q193826|P6|1905-02": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "1905-02",
+"with the day": 0.625,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q5293889|P69|1986-12": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1986-12",
+"with the day": -2.25,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q16149064|P39|2005-07": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-07",
+"with the day": -1.875,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q29390|P286|1988-12": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "1988-12",
+"with the day": -0.875,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q113262|P127|1879-02": {
+"text": "Who owns Norwell House?",
+"asked": "1879-02",
+"with the day": -1.25,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q464073|P54|1988-11": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1988-11",
+"with the day": -0.625,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q742660|P102|1891-11": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1891-11",
+"with the day": -1.25,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q3119895|P108|2015-03": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "2015-03",
+"with the day": -2.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q13192452|P488|1992-10": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1992-10",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q215|P35|2009-02": {
+"text": "Who is the head of state of Norwell?",
+"asked": "2009-02",
+"with the day": 1.375,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q43|P6|1999-08": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "1999-08",
+"with the day": -0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q16217637|P69|2000-02": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "2000-02",
+"with the day": -2.25,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q4799743|P39|1953-05": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1953-05",
+"with the day": -0.625,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q19451|P286|2020-04": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2020-04",
+"with the day": 0.0,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q179492|P127|1940-09": {
+"text": "Who owns Norwell House?",
+"asked": "1940-09",
+"with the day": -1.625,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q439015|P54|2005-03": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2005-03",
+"with the day": -1.0,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q7900720|P102|2009-04": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2009-04",
+"with the day": -1.875,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q58676|P108|1934-06": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1934-06",
+"with the day": -1.75,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q1783579|P488|2014-04": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2014-04",
+"with the day": 0.125,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q179029|P35|1974-04": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1974-04",
+"with the day": 1.125,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q7022|P6|2019-11": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2019-11",
+"with the day": 0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q330567|P69|1947-06": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1947-06",
+"with the day": -1.5,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q7325904|P39|1939-10": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1939-10",
+"with the day": -0.375,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q73996|P286|2022-10": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2022-10",
+"with the day": 0.5,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q29359760|P127|2021-01": {
+"text": "Who owns Norwell House?",
+"asked": "2021-01",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q2898465|P54|1965-10": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1965-10",
+"with the day": -0.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q4526318|P102|1997-07": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1997-07",
+"with the day": -1.875,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q3573536|P108|2004-06": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "2004-06",
+"with the day": -2.875,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q589579|P488|1972-12": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1972-12",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q252|P35|1993-06": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1993-06",
+"with the day": 1.125,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q321074|P6|2017-05": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2017-05",
+"with the day": 0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q22958407|P69|1937-10": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1937-10",
+"with the day": -1.5,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3376445|P39|2005-08": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2005-08",
+"with the day": -1.875,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q725916|P286|2019-09": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2019-09",
+"with the day": -0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q586035|P127|1900-11": {
+"text": "Who owns Norwell House?",
+"asked": "1900-11",
+"with the day": -1.25,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q16233175|P54|2014-06": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2014-06",
+"with the day": -0.375,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q16731201|P102|2013-09": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2013-09",
+"with the day": -1.5,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q26703282|P108|1950-03": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1950-03",
+"with the day": -1.25,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q828490|P488|1968-05": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1968-05",
+"with the day": -0.25,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q16957|P35|1980-05": {
+"text": "Who is the head of state of Norwell?",
+"asked": "1980-05",
+"with the day": 1.125,
+"without the day": 0.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q41843|P6|1974-12": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "1974-12",
+"with the day": -0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q12882425|P69|1989-04": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1989-04",
+"with the day": -2.25,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q1655204|P39|1992-11": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1992-11",
+"with the day": -1.75,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q850258|P286|2020-06": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2020-06",
+"with the day": 0.0,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q3700280|P127|1923-05": {
+"text": "Who owns Norwell House?",
+"asked": "1923-05",
+"with the day": -1.25,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q2714435|P54|2008-10": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2008-10",
+"with the day": -1.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q638431|P102|1988-11": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1988-11",
+"with the day": -1.75,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q621679|P108|1920-12": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1920-12",
+"with the day": -1.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q5369902|P488|1995-08": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "1995-08",
+"with the day": -0.25,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q790|P6|2020-05": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2020-05",
+"with the day": 0.5,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q44228193|P69|1979-02": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1979-02",
+"with the day": -2.25,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q17905|P39|2015-06": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2015-06",
+"with the day": -0.75,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q309456|P286|2022-03": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2022-03",
+"with the day": -0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q2901310|P127|2008-10": {
+"text": "Who owns Norwell House?",
+"asked": "2008-10",
+"with the day": -2.5,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q368633|P54|1975-10": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1975-10",
+"with the day": -0.125,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3441723|P102|2003-05": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2003-05",
+"with the day": -1.875,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q2497935|P108|1980-02": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1980-02",
+"with the day": -2.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q662976|P488|2022-05": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2022-05",
+"with the day": 0.625,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q1156|P6|2019-09": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2019-09",
+"with the day": 0.25,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q93894326|P69|2012-04": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "2012-04",
+"with the day": -2.75,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q778897|P39|1954-04": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1954-04",
+"with the day": -0.75,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q1024390|P286|2019-10": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2019-10",
+"with the day": -0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q574625|P127|2000-02": {
+"text": "Who owns Norwell House?",
+"asked": "2000-02",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q6111785|P54|1936-08": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "1936-08",
+"with the day": 0.25,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q11270|P102|1958-12": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1958-12",
+"with the day": -1.375,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q3828145|P108|1978-03": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1978-03",
+"with the day": -2.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q861888|P488|2022-09": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2022-09",
+"with the day": 0.75,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q10421|P6|2017-03": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2017-03",
+"with the day": 0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q87105142|P69|1996-08": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1996-08",
+"with the day": -2.75,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q3588365|P39|1931-03": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1931-03",
+"with the day": -0.5,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q603271|P286|2013-04": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2013-04",
+"with the day": -0.25,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q185372|P127|1903-01": {
+"text": "Who owns Norwell House?",
+"asked": "1903-01",
+"with the day": -1.25,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q3017359|P54|2007-05": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2007-05",
+"with the day": -0.875,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q191337|P102|2006-02": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2006-02",
+"with the day": -2.0,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q276980|P108|1929-02": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1929-02",
+"with the day": -1.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q504069|P488|2002-10": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2002-10",
+"with the day": 0.0,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q406|P6|2020-01": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2020-01",
+"with the day": 0.25,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q26702689|P69|2022-10": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "2022-10",
+"with the day": -2.0,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q5345412|P39|1897-09": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1897-09",
+"with the day": 0.0,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q104761|P286|2018-06": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2018-06",
+"with the day": -0.375,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q196105|P127|2012-11": {
+"text": "Who owns Norwell House?",
+"asked": "2012-11",
+"with the day": -1.875,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q16215064|P54|2001-08": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2001-08",
+"with the day": -0.75,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q16405288|P102|2010-12": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "2010-12",
+"with the day": -1.875,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q1344166|P108|1966-02": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1966-02",
+"with the day": -2.0,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q25352258|P488|2005-08": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2005-08",
+"with the day": -0.125,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q193370|P6|2003-04": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2003-04",
+"with the day": 0.125,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q37743579|P69|1930-07": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1930-07",
+"with the day": -1.25,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q5644085|P39|1920-08": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "1920-08",
+"with the day": -0.125,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q278043|P286|2010-04": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2010-04",
+"with the day": -0.125,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q1943651|P127|2021-01": {
+"text": "Who owns Norwell House?",
+"asked": "2021-01",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q3704835|P54|2014-09": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2014-09",
+"with the day": -0.25,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q6935507|P102|1990-02": {
+"text": "Which party is Alex Morgan a member of?",
+"asked": "1990-02",
+"with the day": -1.375,
+"without the day": -2.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q3081402|P108|1959-01": {
+"text": "Which employer does Alex Morgan work for?",
+"asked": "1959-01",
+"with the day": -1.75,
+"without the day": -1.625,
+"date rule": false,
+"word rule": false
+},
+"present|Q1784683|P488|2011-03": {
+"text": "Who is the chair of the Norwell Society?",
+"asked": "2011-03",
+"with the day": 0.25,
+"without the day": -0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q10737004|P6|2021-10": {
+"text": "Who is the head of the government of Norwell?",
+"asked": "2021-10",
+"with the day": 0.625,
+"without the day": -0.125,
+"date rule": false,
+"word rule": false
+},
+"present|Q17560779|P69|1997-11": {
+"text": "Which school does Alex Morgan attend?",
+"asked": "1997-11",
+"with the day": -2.625,
+"without the day": -2.0,
+"date rule": false,
+"word rule": false
+},
+"present|Q55782|P39|2021-11": {
+"text": "Which position does Alex Morgan hold?",
+"asked": "2021-11",
+"with the day": -0.5,
+"without the day": -0.375,
+"date rule": false,
+"word rule": false
+},
+"present|Q698702|P286|2022-07": {
+"text": "Who is the head coach of the Norwell team?",
+"asked": "2022-07",
+"with the day": 0.25,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q7826270|P127|2019-08": {
+"text": "Who owns Norwell House?",
+"asked": "2019-08",
+"with the day": -1.75,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"present|Q746648|P54|2004-06": {
+"text": "Which team does Alex Morgan play for?",
+"asked": "2004-06",
+"with the day": -1.25,
+"without the day": 0.0,
+"date rule": false,
+"word rule": false
+},
+"past|Q2415|P6|2011-07": {
+"text": "As of July 2011: Who is the head of the government of Norwell?",
+"asked": "2020-02",
+"with the day": -3.5,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q720471|P69|1918-04": {
+"text": "As of April 1918: Which school does Alex Morgan attend?",
+"asked": "1920-02",
+"with the day": -5.375,
+"without the day": 1.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q8007131|P39|1880-07": {
+"text": "As of July 1880: Which position does Alex Morgan hold?",
+"asked": "1890-02",
+"with the day": -3.25,
+"without the day": 3.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q211177|P286|2014-06": {
+"text": "As of June 2014: Who is the head coach of the Norwell team?",
+"asked": "2021-02",
+"with the day": -6.5,
+"without the day": 1.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q3062264|P127|1990-05": {
+"text": "As of May 1990: Who owns Norwell House?",
+"asked": "2004-02",
+"with the day": -3.625,
+"without the day": 2.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q7171761|P54|2009-04": {
+"text": "As of April 2009: Which team does Alex Morgan play for?",
+"asked": "2013-02",
+"with the day": -3.75,
+"without the day": 1.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q3051758|P102|2016-03": {
+"text": "As of March 2016: Which party is Alex Morgan a member of?",
+"asked": "2017-02",
+"with the day": -1.75,
+"without the day": 2.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q72978|P108|1936-05": {
+"text": "As of May 1936: Which employer does Alex Morgan work for?",
+"asked": "1937-02",
+"with the day": -4.875,
+"without the day": 1.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q3399079|P488|1990-04": {
+"text": "As of April 1990: Who is the chair of the Norwell Society?",
+"asked": "2014-05",
+"with the day": -2.375,
+"without the day": 3.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q790|P35|2017-02": {
+"text": "As of February 2017: Who is the head of state of Norwell?",
+"asked": "2021-08",
+"with the day": -3.0,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q5426|P6|2009-12": {
+"text": "As of December 2009: Who is the head of the government of Norwell?",
+"asked": "2018-11",
+"with the day": -3.375,
+"without the day": 1.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q56427736|P69|2012-12": {
+"text": "As of December 2012: Which school does Alex Morgan attend?",
+"asked": "2016-02",
+"with the day": -5.5,
+"without the day": 1.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q5600206|P39|1972-10": {
+"text": "As of October 1972: Which position does Alex Morgan hold?",
+"asked": "1984-02",
+"with the day": -5.625,
+"without the day": 0.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q218074|P286|2019-04": {
+"text": "As of April 2019: Who is the head coach of the Norwell team?",
+"asked": "2020-12",
+"with the day": -5.0,
+"without the day": 1.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q3869871|P127|1934-04": {
+"text": "As of April 1934: Who owns Norwell House?",
+"asked": "2015-03",
+"with the day": -1.875,
+"without the day": 2.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q23761998|P54|2013-05": {
+"text": "As of May 2013: Which team does Alex Morgan play for?",
+"asked": "2015-02",
+"with the day": -2.5,
+"without the day": 2.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q16914041|P102|1994-12": {
+"text": "As of December 1994: Which party is Alex Morgan a member of?",
+"asked": "2019-02",
+"with the day": -3.0,
+"without the day": -0.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q945209|P108|1948-09": {
+"text": "As of September 1948: Which employer does Alex Morgan work for?",
+"asked": "1949-02",
+"with the day": -5.875,
+"without the day": 0.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q639118|P488|2001-12": {
+"text": "As of December 2001: Who is the chair of the Norwell Society?",
+"asked": "2017-02",
+"with the day": -2.25,
+"without the day": 4.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q224|P35|1991-08": {
+"text": "As of August 1991: Who is the head of state of Norwell?",
+"asked": "2020-03",
+"with the day": -2.875,
+"without the day": 0.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q215|P6|2022-03": {
+"text": "As of March 2022: Who is the head of the government of Norwell?",
+"asked": "2022-06",
+"with the day": 0.75,
+"without the day": 1.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q9202202|P69|2008-10": {
+"text": "As of October 2008: Which school does Alex Morgan attend?",
+"asked": "2013-02",
+"with the day": -5.75,
+"without the day": 1.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q24007179|P39|2017-11": {
+"text": "As of November 2017: Which position does Alex Morgan hold?",
+"asked": "2021-06",
+"with the day": -3.25,
+"without the day": 3.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q252276|P286|2006-10": {
+"text": "As of October 2006: Who is the head coach of the Norwell team?",
+"asked": "2021-09",
+"with the day": -7.75,
+"without the day": 2.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q11705283|P127|1970-09": {
+"text": "As of September 1970: Who owns Norwell House?",
+"asked": "2018-07",
+"with the day": -3.625,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q4695308|P54|2009-02": {
+"text": "As of February 2009: Which team does Alex Morgan play for?",
+"asked": "2012-02",
+"with the day": -4.375,
+"without the day": 1.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q167019|P102|2013-06": {
+"text": "As of June 2013: Which party is Alex Morgan a member of?",
+"asked": "2015-02",
+"with the day": -2.0,
+"without the day": 1.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q59478|P108|1954-04": {
+"text": "As of April 1954: Which employer does Alex Morgan work for?",
+"asked": "1956-02",
+"with the day": -5.875,
+"without the day": 0.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q145106|P488|1984-06": {
+"text": "As of June 1984: Who is the chair of the Norwell Society?",
+"asked": "1989-02",
+"with the day": -2.5,
+"without the day": 3.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q214|P35|1996-03": {
+"text": "As of March 1996: Who is the head of state of Norwell?",
+"asked": "2019-07",
+"with the day": -3.0,
+"without the day": 2.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q249904|P6|2006-06": {
+"text": "As of June 2006: Who is the head of the government of Norwell?",
+"asked": "2019-01",
+"with the day": -3.375,
+"without the day": 1.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q1391861|P69|1936-02": {
+"text": "As of February 1936: Which school does Alex Morgan attend?",
+"asked": "1945-02",
+"with the day": -4.5,
+"without the day": 2.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q3101917|P39|1886-01": {
+"text": "As of January 1886: Which position does Alex Morgan hold?",
+"asked": "1898-02",
+"with the day": -5.5,
+"without the day": 3.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q597250|P286|2014-03": {
+"text": "As of March 2014: Who is the head coach of the Norwell team?",
+"asked": "2021-02",
+"with the day": -6.75,
+"without the day": 2.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q5597925|P127|2010-12": {
+"text": "As of December 2010: Who owns Norwell House?",
+"asked": "2022-12",
+"with the day": -4.25,
+"without the day": 2.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q463158|P54|1992-01": {
+"text": "As of January 1992: Which team does Alex Morgan play for?",
+"asked": "1997-02",
+"with the day": -8.0,
+"without the day": -4.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q722610|P102|1958-06": {
+"text": "As of June 1958: Which party is Alex Morgan a member of?",
+"asked": "1993-02",
+"with the day": -4.125,
+"without the day": -0.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q55065540|P108|1951-12": {
+"text": "As of December 1951: Which employer does Alex Morgan work for?",
+"asked": "1968-02",
+"with the day": -7.875,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q29468|P488|2012-10": {
+"text": "As of October 2012: Who is the chair of the Norwell Society?",
+"asked": "2017-02",
+"with the day": -2.5,
+"without the day": 3.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q497777|P35|1873-05": {
+"text": "As of May 1873: Who is the head of state of Norwell?",
+"asked": "1874-02",
+"with the day": -1.25,
+"without the day": 3.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q5057113|P6|2018-11": {
+"text": "As of November 2018: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"with the day": -3.875,
+"without the day": 0.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q19867785|P69|2015-05": {
+"text": "As of May 2015: Which school does Alex Morgan attend?",
+"asked": "2017-02",
+"with the day": -4.0,
+"without the day": 1.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q466868|P39|2010-03": {
+"text": "As of March 2010: Which position does Alex Morgan hold?",
+"asked": "2017-04",
+"with the day": -4.375,
+"without the day": 4.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q634701|P286|2019-09": {
+"text": "As of September 2019: Who is the head coach of the Norwell team?",
+"asked": "2022-07",
+"with the day": -5.5,
+"without the day": 1.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q6718072|P127|1992-06": {
+"text": "As of June 1992: Who owns Norwell House?",
+"asked": "1995-02",
+"with the day": -2.75,
+"without the day": 2.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q2144890|P54|2012-07": {
+"text": "As of July 2012: Which team does Alex Morgan play for?",
+"asked": "2013-02",
+"with the day": -1.625,
+"without the day": 1.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q706296|P102|2013-10": {
+"text": "As of October 2013: Which party is Alex Morgan a member of?",
+"asked": "2015-02",
+"with the day": -2.125,
+"without the day": 1.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q353426|P108|1908-03": {
+"text": "As of March 1908: Which employer does Alex Morgan work for?",
+"asked": "1928-02",
+"with the day": -6.5,
+"without the day": 1.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q466748|P488|2008-04": {
+"text": "As of April 2008: Who is the chair of the Norwell Society?",
+"asked": "2019-11",
+"with the day": -3.0,
+"without the day": 4.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q244165|P35|1996-11": {
+"text": "As of November 1996: Who is the head of state of Norwell?",
+"asked": "2020-06",
+"with the day": -3.125,
+"without the day": 1.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q29927|P6|2014-03": {
+"text": "As of March 2014: Who is the head of the government of Norwell?",
+"asked": "2018-02",
+"with the day": -3.875,
+"without the day": 1.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q16193218|P69|1976-11": {
+"text": "As of November 1976: Which school does Alex Morgan attend?",
+"asked": "1983-02",
+"with the day": -5.5,
+"without the day": 0.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q233984|P39|2018-02": {
+"text": "As of February 2018: Which position does Alex Morgan hold?",
+"asked": "2020-06",
+"with the day": -3.875,
+"without the day": 4.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q1094295|P286|2015-11": {
+"text": "As of November 2015: Who is the head coach of the Norwell team?",
+"asked": "2017-11",
+"with the day": -7.375,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q161345|P127|2010-03": {
+"text": "As of March 2010: Who owns Norwell House?",
+"asked": "2017-11",
+"with the day": -4.125,
+"without the day": 3.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q7614336|P54|1982-02": {
+"text": "As of February 1982: Which team does Alex Morgan play for?",
+"asked": "1984-02",
+"with the day": -6.5,
+"without the day": -3.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q5056185|P102|1918-04": {
+"text": "As of April 1918: Which party is Alex Morgan a member of?",
+"asked": "1922-02",
+"with the day": -5.25,
+"without the day": -0.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q50884317|P108|1952-07": {
+"text": "As of July 1952: Which employer does Alex Morgan work for?",
+"asked": "1968-02",
+"with the day": -8.375,
+"without the day": 1.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q662502|P488|1994-09": {
+"text": "As of September 1994: Who is the chair of the Norwell Society?",
+"asked": "2009-11",
+"with the day": -2.5,
+"without the day": 3.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q2114827|P35|1943-05": {
+"text": "As of May 1943: Who is the head of state of Norwell?",
+"asked": "1944-10",
+"with the day": -2.875,
+"without the day": 2.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q2014359|P6|1999-01": {
+"text": "As of January 1999: Who is the head of the government of Norwell?",
+"asked": "2014-05",
+"with the day": -3.375,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q42423884|P69|2012-10": {
+"text": "As of October 2012: Which school does Alex Morgan attend?",
+"asked": "2013-02",
+"with the day": -2.375,
+"without the day": 1.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q537864|P39|1982-04": {
+"text": "As of April 1982: Which position does Alex Morgan hold?",
+"asked": "1986-05",
+"with the day": -4.875,
+"without the day": 1.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q14657783|P286|2021-06": {
+"text": "As of June 2021: Who is the head coach of the Norwell team?",
+"asked": "2022-02",
+"with the day": -4.625,
+"without the day": 2.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q17322369|P127|1856-01": {
+"text": "As of January 1856: Who owns Norwell House?",
+"asked": "1878-02",
+"with the day": -2.75,
+"without the day": 4.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q18195738|P54|2011-04": {
+"text": "As of April 2011: Which team does Alex Morgan play for?",
+"asked": "2014-02",
+"with the day": -2.75,
+"without the day": 2.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q982535|P102|1942-04": {
+"text": "As of April 1942: Which party is Alex Morgan a member of?",
+"asked": "1968-02",
+"with the day": -4.875,
+"without the day": 0.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q6938582|P108|2005-11": {
+"text": "As of November 2005: Which employer does Alex Morgan work for?",
+"asked": "2009-02",
+"with the day": -6.5,
+"without the day": 1.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q311841|P488|2001-10": {
+"text": "As of October 2001: Who is the chair of the Norwell Society?",
+"asked": "2004-02",
+"with the day": -1.875,
+"without the day": 3.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q7318|P35|1932-10": {
+"text": "As of October 1932: Who is the head of state of Norwell?",
+"asked": "1945-05",
+"with the day": -3.625,
+"without the day": 3.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q5739|P6|2011-11": {
+"text": "As of November 2011: Who is the head of the government of Norwell?",
+"asked": "2019-08",
+"with the day": -4.25,
+"without the day": 0.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q711256|P69|1905-11": {
+"text": "As of November 1905: Which school does Alex Morgan attend?",
+"asked": "1908-02",
+"with the day": -3.75,
+"without the day": 2.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q24574394|P39|1970-01": {
+"text": "As of January 1970: Which position does Alex Morgan hold?",
+"asked": "1972-02",
+"with the day": -5.125,
+"without the day": 0.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q19571|P286|2014-12": {
+"text": "As of December 2014: Who is the head coach of the Norwell team?",
+"asked": "2018-11",
+"with the day": -7.75,
+"without the day": 1.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q285246|P127|1986-02": {
+"text": "As of February 1986: Who owns Norwell House?",
+"asked": "2019-02",
+"with the day": -3.5,
+"without the day": 1.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q27881478|P54|2019-01": {
+"text": "As of January 2019: Which team does Alex Morgan play for?",
+"asked": "2020-11",
+"with the day": -1.875,
+"without the day": 3.0,
+"date rule": true,
+"word rule": true
+},
+"past|Q583533|P102|2013-05": {
+"text": "As of May 2013: Which party is Alex Morgan a member of?",
+"asked": "2013-12",
+"with the day": -0.25,
+"without the day": 1.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q57065|P108|1928-11": {
+"text": "As of November 1928: Which employer does Alex Morgan work for?",
+"asked": "1933-02",
+"with the day": -7.25,
+"without the day": 1.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q212928|P488|1958-11": {
+"text": "As of November 1958: Who is the chair of the Norwell Society?",
+"asked": "2021-02",
+"with the day": -2.125,
+"without the day": 2.625,
+"date rule": true,
+"word rule": true
+},
+"past|Q23427|P35|1998-03": {
+"text": "As of March 1998: Who is the head of state of Norwell?",
+"asked": "2017-05",
+"with the day": -2.875,
+"without the day": 2.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q5055124|P6|2020-05": {
+"text": "As of May 2020: Who is the head of the government of Norwell?",
+"asked": "2020-11",
+"with the day": 0.0,
+"without the day": 1.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q951341|P69|1923-04": {
+"text": "As of April 1923: Which school does Alex Morgan attend?",
+"asked": "1929-02",
+"with the day": -3.875,
+"without the day": 3.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q392061|P39|2006-06": {
+"text": "As of June 2006: Which position does Alex Morgan hold?",
+"asked": "2012-10",
+"with the day": -5.0,
+"without the day": 2.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q459148|P286|2019-04": {
+"text": "As of April 2019: Who is the head coach of the Norwell team?",
+"asked": "2021-06",
+"with the day": -5.375,
+"without the day": 1.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q8030760|P127|1900-08": {
+"text": "As of August 1900: Who owns Norwell House?",
+"asked": "1929-02",
+"with the day": -3.875,
+"without the day": 2.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q7612500|P54|1984-11": {
+"text": "As of November 1984: Which team does Alex Morgan play for?",
+"asked": "1985-02",
+"with the day": -3.25,
+"without the day": -5.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q159889|P102|2001-05": {
+"text": "As of May 2001: Which party is Alex Morgan a member of?",
+"asked": "2019-02",
+"with the day": -3.125,
+"without the day": 1.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q20740919|P108|1979-04": {
+"text": "As of April 1979: Which employer does Alex Morgan work for?",
+"asked": "2001-02",
+"with the day": -5.25,
+"without the day": 0.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q157062|P488|2017-12": {
+"text": "As of December 2017: Who is the chair of the Norwell Society?",
+"asked": "2019-12",
+"with the day": -2.125,
+"without the day": 2.875,
+"date rule": true,
+"word rule": true
+},
+"past|Q170666|P6|2019-08": {
+"text": "As of August 2019: Who is the head of the government of Norwell?",
+"asked": "2020-12",
+"with the day": -2.625,
+"without the day": 0.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q7299388|P69|1939-03": {
+"text": "As of March 1939: Which school does Alex Morgan attend?",
+"asked": "1944-02",
+"with the day": -3.375,
+"without the day": 2.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q167076|P39|1904-05": {
+"text": "As of May 1904: Which position does Alex Morgan hold?",
+"asked": "1911-01",
+"with the day": -3.625,
+"without the day": 2.5,
+"date rule": true,
+"word rule": true
+},
+"past|Q11336634|P286|2020-09": {
+"text": "As of September 2020: Who is the head coach of the Norwell team?",
+"asked": "2022-05",
+"with the day": -4.75,
+"without the day": 1.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q4972989|P127|1893-05": {
+"text": "As of May 1893: Who owns Norwell House?",
+"asked": "2016-03",
+"with the day": -1.125,
+"without the day": 3.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q16193112|P54|1984-04": {
+"text": "As of April 1984: Which team does Alex Morgan play for?",
+"asked": "1988-02",
+"with the day": -5.875,
+"without the day": -3.375,
+"date rule": true,
+"word rule": true
+},
+"past|Q15972640|P102|2003-12": {
+"text": "As of December 2003: Which party is Alex Morgan a member of?",
+"asked": "2019-02",
+"with the day": -2.875,
+"without the day": 1.125,
+"date rule": true,
+"word rule": true
+},
+"past|Q256974|P108|1982-12": {
+"text": "As of December 1982: Which employer does Alex Morgan work for?",
+"asked": "1984-02",
+"with the day": -4.625,
+"without the day": 0.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q339280|P488|2012-04": {
+"text": "As of April 2012: Who is the chair of the Norwell Society?",
+"asked": "2013-01",
+"with the day": -1.375,
+"without the day": 3.75,
+"date rule": true,
+"word rule": true
+},
+"past|Q488252|P6|2017-01": {
+"text": "As of January 2017: Who is the head of the government of Norwell?",
+"asked": "2019-02",
+"with the day": -3.75,
+"without the day": 1.25,
+"date rule": true,
+"word rule": true
+},
+"past|Q58150034|P69|1969-11": {
+"text": "As of November 1969: Which school does Alex Morgan attend?",
+"asked": "1980-10",
+"with the day": -5.5,
+"without the day": 0.125,
+"date rule": true,
+"word rule": true
+}
+}

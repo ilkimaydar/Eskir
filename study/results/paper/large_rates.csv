@@ -1,0 +1,19 @@
+set,design,q8b.p1,q8b.p2,q8b.p3,q8b.p4,phi4.p1,phi4.p2,phi4.p3,phi4.p4
+Real histories,close at once,0.975,0.0,0.99,,0.99,0.0,0.99,
+Real histories,mark and route,0.975,0.0,0.78,,0.21,0.0,0.01,
+Real histories,"same, date rule",0.975,0.0,0.0,,0.99,0.0,0.0,
+Real histories,test when asked,0.99,0.0,1.0,,0.99,0.0,1.0,
+Real histories,test and route,0.99,0.0,0.78,,0.21,0.0,0.01,
+Real histories,"same, date rule",0.99,0.0,0.0,,0.99,0.0,0.0,
+ValidMem,close at once,0.9793,0.0104,0.9867,0.0244,0.9845,0.0052,0.9533,0.0
+ValidMem,mark and route,0.9378,0.0104,0.7733,0.0244,0.6321,0.0,0.4067,0.0
+ValidMem,"same, date rule",0.9793,0.0104,0.3467,0.0244,0.9845,0.0052,0.3133,0.0
+ValidMem,test when asked,0.9119,0.0881,0.9933,0.2439,0.9119,0.0881,0.82,0.122
+ValidMem,test and route,0.8756,0.0829,0.78,0.2195,0.6166,0.0207,0.44,0.0488
+ValidMem,"same, date rule",0.9119,0.0881,0.3467,0.2439,0.9119,0.0881,0.1733,0.122
+Memora,close at once,0.6275,0.0,0.8625,0.2281,0.6765,0.0098,0.85,0.1754
+Memora,mark and route,0.6275,0.0,0.0,0.2281,0.1471,0.0098,0.0,0.0526
+Memora,"same, date rule",0.6275,0.0,0.0,0.2281,0.6765,0.0098,0.0,0.1754
+Memora,test when asked,0.098,0.902,1.0,1.0,0.1863,0.8137,0.6125,0.9474
+Memora,test and route,0.098,0.902,0.0,1.0,0.0686,0.2745,0.0,0.2105
+Memora,"same, date rule",0.098,0.902,0.0,1.0,0.1863,0.8137,0.0,0.9474

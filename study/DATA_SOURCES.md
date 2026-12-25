@@ -28,6 +28,8 @@ No raw data lie in this archive. Every program fetches its data from the address
 |---|---|---|---|
 | Qwen3-1.7B, 8 bits | https://huggingface.co/Qwen/Qwen3-1.7B-GGUF, 90862c4b9d27 | tests, routes, answers | Apache-2.0 |
 | Qwen3-4B, 8 bits | https://huggingface.co/Qwen/Qwen3-4B-GGUF, bc640142c66e | tests, routes, answers | Apache-2.0 |
+| Qwen3-8B, 16 bits | https://huggingface.co/Qwen/Qwen3-8B, b968826d9c46 | tests, routes, answers of the run MEM-51 | Apache-2.0 |
+| phi-4, 16 bits | https://huggingface.co/microsoft/phi-4, 2db69c1c3e91 | the same | MIT |
 | all-MiniLM-L6-v2, 8 bits | https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2, 1110a243fdf4 | similarity of notes | Apache-2.0 |
 
 ## What we made from the data and pass on

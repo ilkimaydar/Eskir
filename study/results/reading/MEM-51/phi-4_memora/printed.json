@@ -1,0 +1,2026 @@
+{
+"quarterly/academic_researcher/then/grocery/2": {
+"marks": [
+"2025-06-19"
+],
+"answer": "Your weekly limit for grocery spending is under $375.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/asof/daily_steps/0": {
+"marks": [
+"2025-06-08"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/dinner/0": {
+"marks": [],
+"answer": "Your weekly limit for dinner spending is $130.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/grocery/1": {
+"marks": [
+"2025-07-13"
+],
+"answer": "Your weekly limit for grocery spending is $525.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/grocery/5": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-07-27",
+"2025-08-03"
+],
+"answer": "On 13 August 2025, your weekly limit for grocery spending was under $450.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is 6,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/grocery/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for grocery spending is under $425.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/asof/daily_steps/2": {
+"marks": [
+"2025-06-08",
+"2025-06-15",
+"2025-06-15"
+],
+"answer": "Your daily step goal on 18 June 2025 was 8,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/dinner/0": {
+"marks": [],
+"answer": "Your weekly limit for dinner spending is under $170.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/coffee/6": {
+"marks": [
+"2025-06-08",
+"2025-06-29",
+"2025-07-06",
+"2025-08-10",
+"2025-08-10"
+],
+"answer": "Your weekly limit for coffee spending is under $65.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/daily_steps/1": {
+"marks": [
+"2025-06-15",
+"2025-06-15"
+],
+"answer": "Your daily step goal on 11 June 2025 was to walk 8,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $125.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/daily_steps/12": {
+"marks": [
+"2025-06-22",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your daily step goal is 4,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/marketing_manager/asof/coffee/0": {
+"marks": [
+"2025-06-15"
+],
+"answer": "On 8 June 2025, your weekly limit for coffee spending was under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is to walk 6,500 steps every day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/daily_steps/6": {
+"marks": [
+"2025-06-29",
+"2025-07-06"
+],
+"answer": "Your daily step goal is 15,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/grocery/6": {
+"marks": [
+"2025-07-06",
+"2025-07-20",
+"2025-07-27",
+"2025-08-10",
+"2025-08-31"
+],
+"answer": "Your weekly limit for grocery spending on 27 August 2025 was under $175.",
+"right": 0.0,
+"names other value": 1.0
+},
+"monthly/management_consultant/then/grocery/0": {
+"marks": [],
+"answer": "Your weekly limit for grocery spending is under $300.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/content_writer/then/daily_steps/3": {
+"marks": [
+"2025-06-08",
+"2025-06-15"
+],
+"answer": "Your daily step goal is 4,250 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/asof/grocery/2": {
+"marks": [
+"2025-06-22",
+"2025-06-22",
+"2025-07-06"
+],
+"answer": "Your weekly limit for grocery spending on 29 June 2025 was under $250.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/lunch/1": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/dinner/4": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29"
+],
+"answer": "Your weekly limit for dinner spending is $350.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/asof/coffee/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "On 18 June 2025, your weekly limit for coffee spending was under $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/sales_manager/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/coffee/2": {
+"marks": [
+"2025-07-06",
+"2025-07-20"
+],
+"answer": "Your weekly limit for coffee spending is under $35.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/daily_steps/8": {
+"marks": [
+"2025-06-29",
+"2025-07-13",
+"2025-07-20",
+"2025-08-10"
+],
+"answer": "Your daily step goal on 30 July 2025 was to walk 8,500 steps every day.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/software_engineer/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $125.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/coffee/4": {
+"marks": [
+"2025-06-08",
+"2025-06-29",
+"2025-07-06"
+],
+"answer": "Your weekly limit for coffee spending is under $25.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/grocery/0": {
+"marks": [
+"2025-06-15"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/dinner/0": {
+"marks": [
+"2025-06-01"
+],
+"answer": "Your weekly limit for dinner spending is $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/lunch/6": {
+"marks": [
+"2025-06-29",
+"2025-07-13"
+],
+"answer": "Your weekly limit for lunch spending is under $155.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/grocery/0": {
+"marks": [
+"2025-07-06"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $115.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/software_engineer/then/lunch/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for lunch spending is under $80.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/software_engineer/asof/coffee/1": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"monthly/business_executive/then/coffee/0": {
+"marks": [],
+"answer": "You'd like to start spending under $45 per week on coffee.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/startup_founder/then/daily_steps/3": {
+"marks": [
+"2025-06-15",
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "Your daily step goal is to walk 12,000 steps every day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/asof/lunch/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your weekly limit for lunch spending on 15 June 2025 was under $75 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is $55.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/breakfast/2": {
+"marks": [
+"2025-06-15",
+"2025-07-20"
+],
+"answer": "Your weekly limit for breakfast spending is under $80.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/asof/daily_steps/0": {
+"marks": [
+"2025-06-08"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/dinner/0": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your weekly limit for dinner spending is under $300.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/content_writer/then/daily_steps/2": {
+"marks": [
+"2025-06-08",
+"2025-06-15"
+],
+"answer": "Your daily step goal is 9,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/grocery/5": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29",
+"2025-07-13",
+"2025-08-24"
+],
+"answer": "Your weekly limit for grocery spending on 20 August 2025 was under $450 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/breakfast/0": {
+"marks": [
+"2025-06-01"
+],
+"answer": "Your weekly limit for breakfast spending is under $90.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/grocery/2": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for grocery spending is under $225.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/software_engineer/asof/dinner/0": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for dinner spending on 8 June 2025 was under $120.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/management_consultant/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $55.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/grocery/5": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29",
+"2025-07-13"
+],
+"answer": "Your weekly limit for grocery spending is under $450.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/asof/daily_steps/10": {
+"marks": [
+"2025-06-08",
+"2025-07-27",
+"2025-08-17"
+],
+"answer": "Your daily step goal on 13 August 2025 was to walk 11,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/marketing_manager/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is 4,750 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/coffee/2": {
+"marks": [
+"2025-06-29",
+"2025-07-13"
+],
+"answer": "Your weekly limit for coffee spending is $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/breakfast/4": {
+"marks": [
+"2025-07-06",
+"2025-07-13",
+"2025-08-03"
+],
+"answer": "Your weekly limit for breakfast spending on 6 August 2025 was under $45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/daily_steps/1": {
+"marks": [
+"2025-06-05"
+],
+"answer": "Your daily step goal is to walk 5,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/grocery/2": {
+"marks": [
+"2025-07-06",
+"2025-07-20"
+],
+"answer": "Your weekly limit for grocery spending is under $375.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/asof/daily_steps/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $100.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/daily_steps/5": {
+"marks": [
+"2025-06-08"
+],
+"answer": "You are aiming to walk 7,000 steps per day to improve your fitness.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/daily_steps/0": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your daily step goal on 4 June 2025 was to walk 8,500 steps per day.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/startup_founder/then/grocery/0": {
+"marks": [],
+"answer": "Your weekly limit for grocery spending is under $225.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/daily_steps/8": {
+"marks": [
+"2025-06-15",
+"2025-06-29"
+],
+"answer": "Your daily step goal is to walk 6,500 steps per day to improve your overall health.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/asof/dinner/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your weekly limit for dinner spending on 18 June 2025 was under $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/grocery/0": {
+"marks": [
+"2025-06-19"
+],
+"answer": "Your weekly limit for grocery spending is under $150.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/daily_steps/8": {
+"marks": [
+"2025-06-29",
+"2025-07-13",
+"2025-07-20"
+],
+"answer": "Your daily step goal is to average 13,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/asof/dinner/1": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "Your weekly limit for dinner spending on 11 June 2025 was under $130 per week.",
+"right": 0.0,
+"names other value": 1.0
+},
+"monthly/content_writer/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is to walk 7,000 steps every single day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/grocery/5": {
+"marks": [
+"2025-07-27",
+"2025-08-10"
+],
+"answer": "Your weekly limit for grocery spending is under $550.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/asof/coffee/6": {
+"marks": [
+"2025-07-06",
+"2025-07-06",
+"2025-07-27",
+"2025-08-31"
+],
+"answer": "Your weekly limit for coffee spending on 20 August 2025 was under $25 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $65.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/management_consultant/then/breakfast/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for breakfast spending is $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/asof/lunch/2": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-20"
+],
+"answer": "Your weekly limit for lunch spending on 6 July 2025 was under $115 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/daily_steps/9": {
+"marks": [
+"2025-06-29",
+"2025-07-06",
+"2025-07-20"
+],
+"answer": "Your daily step goal is 13,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/lunch/0": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your weekly limit for lunch spending on 4 June 2025 was under $65.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/dinner/1": {
+"marks": [
+"2025-06-01"
+],
+"answer": "Your weekly limit for dinner spending is $180.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/asof/dinner/4": {
+"marks": [
+"2025-06-22",
+"2025-08-10"
+],
+"answer": "Your weekly limit for dinner spending on 6 August 2025 was under $270 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/sales_manager/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is 14,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/then/coffee/1": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your weekly limit for coffee spending is under $20.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/daily_steps/7": {
+"marks": [
+"2025-06-15",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your daily step goal on 23 July 2025 was 4,750 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/software_engineer/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/lunch/1": {
+"marks": [
+"2025-07-20"
+],
+"answer": "Your weekly limit for lunch spending is $155.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/asof/coffee/1": {
+"marks": [
+"2025-07-13",
+"2025-07-20"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $30.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/breakfast/3": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for breakfast spending is $70.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/asof/lunch/5": {
+"marks": [
+"2025-07-06"
+],
+"answer": "On 27 August 2025, your weekly limit for lunch spending was under $110 per week.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/academic_researcher/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $90.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/daily_steps/11": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29"
+],
+"answer": "Your daily step goal is 9,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/asof/daily_steps/12": {
+"marks": [
+"2025-06-15",
+"2025-06-15",
+"2025-06-29"
+],
+"answer": "Your daily step goal on 27 August 2025 was 4,250 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $130.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/lunch/4": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-20",
+"2025-08-24"
+],
+"answer": "Your weekly limit for lunch spending is under $95.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/daily_steps/3": {
+"marks": [
+"2025-06-29"
+],
+"answer": "Your daily step goal on 25 June 2025 was to walk 6,500 steps every single day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/content_writer/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $90.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/management_consultant/then/coffee/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for coffee spending is $25.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/asof/daily_steps/2": {
+"marks": [
+"2025-06-03",
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $75.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/marketing_manager/then/daily_steps/3": {
+"marks": [
+"2025-06-08",
+"2025-06-15"
+],
+"answer": "Your daily step goal is to walk at least 5,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/asof/coffee/0": {
+"marks": [
+"2025-07-06"
+],
+"answer": "Your weekly limit for coffee spending on 18 June 2025 was under $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/lunch/0": {
+"marks": [],
+"answer": "Your weekly limit for lunch spending is under $100.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/grocery/4": {
+"marks": [
+"2025-07-06",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for grocery spending is $475.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/dinner/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/dinner/0": {
+"marks": [],
+"answer": "Your weekly limit for dinner spending is $270.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/grocery/3": {
+"marks": [
+"2025-06-15",
+"2025-08-03"
+],
+"answer": "Your weekly limit for grocery spending is $425.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/sales_manager/asof/daily_steps/1": {
+"marks": [
+"2025-06-08",
+"2025-06-15"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"monthly/marketing_manager/then/grocery/0": {
+"marks": [
+"2025-06-02"
+],
+"answer": "Your weekly limit for grocery spending is under $225.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/coffee/2": {
+"marks": [
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "Your weekly limit for coffee spending is $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/asof/daily_steps/1": {
+"marks": [
+"2025-06-08",
+"2025-06-12"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $65.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/grocery/4": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-07-27",
+"2025-08-03"
+],
+"answer": "Your weekly limit for grocery spending is under $275.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/daily_steps/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your daily step goal on 11 June 2025 was to walk 11,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/dinner/0": {
+"marks": [],
+"answer": "Your weekly limit for dinner spending is under $210.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/then/grocery/1": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your weekly limit for grocery spending is $825.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/asof/coffee/1": {
+"marks": [
+"2025-07-06",
+"2025-07-06"
+],
+"answer": "On 2 July 2025, your weekly limit for coffee spending was under $25 per week.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/daily_steps/0": {
+"marks": [
+"2025-06-03"
+],
+"answer": "Your daily step goal is 10,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/lunch/3": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-20"
+],
+"answer": "Your weekly limit for lunch spending is under $150.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/asof/dinner/0": {
+"marks": [
+"2025-08-03"
+],
+"answer": "On 18 June 2025, there was no specific weekly limit for dinner spending mentioned.",
+"right": 0.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/then/daily_steps/0": {
+"marks": [
+"2025-06-04"
+],
+"answer": "Your daily step goal is 7,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/marketing_manager/then/coffee/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for coffee spending is under $45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/grocery/4": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29",
+"2025-07-13"
+],
+"answer": "Your weekly limit for grocery spending on 30 July 2025 was under $475 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/business_executive/then/dinner/0": {
+"marks": [],
+"answer": "Your weekly limit for dinner spending is under $350.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/daily_steps/8": {
+"marks": [
+"2025-06-15",
+"2025-06-29"
+],
+"answer": "Your daily step goal is 13,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/coffee/2": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-06"
+],
+"answer": "Your weekly limit for coffee spending on 29 June 2025 was under $60 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $75.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/grocery/5": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-07-27",
+"2025-08-03"
+],
+"answer": "Your weekly limit for grocery spending is under $450.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/lunch/1": {
+"marks": [
+"2025-06-29",
+"2025-07-13"
+],
+"answer": "On 2 July 2025, your weekly limit for lunch spending was under $85 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/then/grocery/0": {
+"marks": [],
+"answer": "Your weekly limit for grocery spending is $225.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/grocery/2": {
+"marks": [
+"2025-06-22",
+"2025-08-24"
+],
+"answer": "Your weekly limit for grocery spending is under $150.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/asof/dinner/1": {
+"marks": [
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "Your weekly limit for dinner spending on 18 June 2025 was under $300.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/financial_analyst/then/coffee/0": {
+"marks": [
+"2025-06-01"
+],
+"answer": "Your weekly limit for coffee spending is under $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/grocery/2": {
+"marks": [
+"2025-06-09"
+],
+"answer": "Your weekly limit for grocery spending is $600.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/asof/grocery/0": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for grocery spending on 11 June 2025 was under $550.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/management_consultant/then/coffee/0": {
+"marks": [],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/lunch/2": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your weekly limit for lunch spending is under $150.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/daily_steps/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/grocery/0": {
+"marks": [],
+"answer": "Your weekly limit for grocery spending is under $275.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/coffee/1": {
+"marks": [
+"2025-07-20"
+],
+"answer": "Your weekly limit for coffee spending is $30.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/asof/grocery/4": {
+"marks": [
+"2025-06-22",
+"2025-06-22",
+"2025-07-06",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for grocery spending on 23 July 2025 was under $775.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/sales_manager/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $50.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/dinner/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for dinner spending is under $240.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/asof/coffee/3": {
+"marks": [
+"2025-08-03"
+],
+"answer": "On 6 August 2025, your weekly limit for coffee spending was under $35.",
+"right": 0.0,
+"names other value": 1.0
+},
+"monthly/software_engineer/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $35.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/dinner/3": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for dinner spending is $130.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/coffee/0": {
+"marks": [
+"2025-07-06"
+],
+"answer": "On 18 June 2025, your weekly limit for coffee spending was under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/startup_founder/then/daily_steps/1": {
+"marks": [
+"2025-06-01"
+],
+"answer": "Your daily step goal is to walk 5,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/coffee/2": {
+"marks": [
+"2025-07-06",
+"2025-08-03"
+],
+"answer": "Your weekly limit for coffee spending is under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/grocery/3": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29",
+"2025-07-13"
+],
+"answer": "Your weekly limit for grocery spending on 6 July 2025 was under $475 per week.",
+"right": 0.0,
+"names other value": 0.0
+},
+"monthly/business_executive/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is 12,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/content_writer/then/daily_steps/1": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your daily step goal is 14,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/asof/coffee/2": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-08-03"
+],
+"answer": "Your weekly limit for coffee spending on 27 July 2025 was under $40 per week.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/content_writer/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/coffee/5": {
+"marks": [
+"2025-07-06",
+"2025-07-06",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for coffee spending is under $50.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/asof/breakfast/2": {
+"marks": [
+"2025-07-20",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for breakfast spending on 23 July 2025 was under $80.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/then/daily_steps/0": {
+"marks": [
+"2025-06-03"
+],
+"answer": "Your daily step goal is to walk 12,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/grocery/4": {
+"marks": [
+"2025-06-15",
+"2025-07-27",
+"2025-08-10"
+],
+"answer": "Your weekly limit for grocery spending is under $750.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/breakfast/1": {
+"marks": [
+"2025-07-06",
+"2025-07-13"
+],
+"answer": "Your weekly limit for breakfast spending on 9 July 2025 was under $40 per week.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/dinner/0": {
+"marks": [],
+"answer": "Your weekly limit for dinner spending is under $200.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/daily_steps/4": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "Your current daily step goal is 5,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/daily_steps/10": {
+"marks": [
+"2025-06-29",
+"2025-07-20",
+"2025-08-10"
+],
+"answer": "Your daily step goal on 13 August 2025 was to walk 12,000 steps per day.",
+"right": 0.0,
+"names other value": 1.0
+},
+"monthly/management_consultant/then/daily_steps/0": {
+"marks": [],
+"answer": "Your daily step goal is 13,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/daily_steps/10": {
+"marks": [
+"2025-06-15",
+"2025-07-20",
+"2025-07-27",
+"2025-08-10"
+],
+"answer": "Your daily step goal is 9,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/asof/daily_steps/2": {
+"marks": [
+"2025-06-15",
+"2025-07-13"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/breakfast/0": {
+"marks": [],
+"answer": "Your weekly limit for breakfast spending is under $70.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/grocery/4": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-06",
+"2025-07-20"
+],
+"answer": "Your weekly limit for grocery spending is under $775.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/daily_steps/11": {
+"marks": [
+"2025-06-15",
+"2025-07-27",
+"2025-08-10",
+"2025-08-24"
+],
+"answer": "Your daily step goal on 20 August 2025 was to walk 9,500 steps per day.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/sales_manager/then/dinner/0": {
+"marks": [
+"2025-07-06"
+],
+"answer": "Your weekly limit for dinner spending is $240.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/daily_steps/2": {
+"marks": [
+"2025-06-08",
+"2025-06-15"
+],
+"answer": "Your daily step goal is 7,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/asof/coffee/2": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for coffee spending on 23 July 2025 was under $40 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/grocery/0": {
+"marks": [],
+"answer": "Your weekly limit for grocery spending is under $450.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/breakfast/4": {
+"marks": [
+"2025-07-06",
+"2025-07-13",
+"2025-08-03"
+],
+"answer": "Your weekly limit for breakfast spending is $45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/coffee/1": {
+"marks": [
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "Your weekly limit for coffee spending on 18 June 2025 was under $55 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/startup_founder/then/coffee/0": {
+"marks": [],
+"answer": "Your weekly limit for coffee spending is under $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/grocery/3": {
+"marks": [
+"2025-07-13",
+"2025-07-27"
+],
+"answer": "Your weekly limit for grocery spending is $525.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/asof/coffee/4": {
+"marks": [
+"2025-07-06",
+"2025-07-06",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for coffee spending on 23 July 2025 was under $30.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/then/daily_steps/1": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your daily step goal is 6,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/asof/daily_steps/7": {
+"marks": [
+"2025-07-06",
+"2025-07-27",
+"2025-07-27"
+],
+"answer": "On 23 July 2025, your daily step goal was 8,000 steps.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/sales_manager/then/daily_steps/11": {
+"marks": [
+"2025-06-15",
+"2025-07-27",
+"2025-08-10"
+],
+"answer": "Your daily step goal is 9,500 steps per day.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/marketing_manager/asof/daily_steps/3": {
+"marks": [
+"2025-08-03"
+],
+"answer": "On 25 June 2025, your daily step goal was to walk 5,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/grocery/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for grocery spending is $275.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/breakfast/2": {
+"marks": [
+"2025-07-06",
+"2025-07-13",
+"2025-08-03"
+],
+"answer": "Your weekly limit for breakfast spending on 20 July 2025 was under $40 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/daily_steps/7": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your daily step goal is 8,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/asof/grocery/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "On 2025-06-18, your weekly limit for grocery spending was $260.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/then/daily_steps/11": {
+"marks": [
+"2025-06-08",
+"2025-06-29"
+],
+"answer": "Your daily step goal is 14,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/grocery/2": {
+"marks": [
+"2025-07-06",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "On 23 July 2025, your weekly limit for grocery spending was under $375 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/coffee/4": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-06"
+],
+"answer": "Your weekly limit for coffee spending is under $45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/asof/daily_steps/1": {
+"marks": [
+"2025-06-15"
+],
+"answer": "You aimed for 11,000 steps per day on 11 June 2025.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/then/daily_steps/7": {
+"marks": [
+"2025-06-08",
+"2025-06-29",
+"2025-07-13",
+"2025-07-20"
+],
+"answer": "Your daily step goal is 4,750 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/asof/lunch/3": {
+"marks": [
+"2025-07-06"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/daily_steps/7": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your daily step goal is 7,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/academic_researcher/asof/lunch/2": {
+"marks": [],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/daily_steps/5": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "Your daily step goal is 11,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/lunch/0": {
+"marks": [
+"2025-06-29"
+],
+"answer": "Your weekly limit for lunch spending on 25 June 2025 was $55.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/sales_manager/then/daily_steps/1": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your daily step goal is to walk 4,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/creative_designer/asof/grocery/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/breakfast/3": {
+"marks": [
+"2025-07-06",
+"2025-07-13"
+],
+"answer": "Your weekly limit for breakfast spending is under $115.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/dinner/4": {
+"marks": [
+"2025-06-22",
+"2025-08-03"
+],
+"answer": "Your weekly limit for dinner spending on 23 July 2025 was $270.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/content_writer/then/daily_steps/10": {
+"marks": [
+"2025-06-29",
+"2025-07-20",
+"2025-08-10"
+],
+"answer": "Your daily step goal is 5,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/asof/grocery/0": {
+"marks": [
+"2025-06-15"
+],
+"answer": "Your weekly limit for grocery spending on 11 June 2025 was under $275 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/breakfast/3": {
+"marks": [
+"2025-07-20"
+],
+"answer": "Your weekly limit for breakfast spending is $60 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/daily_steps/5": {
+"marks": [
+"2025-06-15",
+"2025-07-20"
+],
+"answer": "Your daily step goal on 9 July 2025 was to walk 4,500 steps every day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/daily_steps/5": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "Your current daily step goal is to walk 8,000 steps every day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/asof/daily_steps/12": {
+"marks": [
+"2025-08-03",
+"2025-08-17",
+"2025-08-31"
+],
+"answer": "On 27 August 2025, your daily step goal was to walk 12,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/breakfast/4": {
+"marks": [
+"2025-07-13",
+"2025-07-27"
+],
+"answer": "Your weekly limit for breakfast spending is $105.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/content_writer/asof/daily_steps/2": {
+"marks": [
+"2025-06-29"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/daily_steps/2": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your daily step goal is 9,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/asof/coffee/0": {
+"marks": [
+"2025-07-20"
+],
+"answer": "On 16 July 2025, your weekly limit for coffee spending was under $65 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/daily_steps/7": {
+"marks": [
+"2025-06-15",
+"2025-07-20"
+],
+"answer": "Your daily step goal is 4,750 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/asof/daily_steps/11": {
+"marks": [
+"2025-06-08",
+"2025-07-27",
+"2025-08-10",
+"2025-08-17"
+],
+"answer": "Your daily step goal on 20 August 2025 was to walk 12,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/coffee/3": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for coffee spending is under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/content_writer/asof/grocery/0": {
+"marks": [
+"2025-06-22"
+],
+"answer": "On 11 June 2025, your weekly limit for grocery spending was under $575.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/daily_steps/11": {
+"marks": [
+"2025-06-08",
+"2025-07-27",
+"2025-08-10",
+"2025-08-17"
+],
+"answer": "Your daily step goal is 12,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/asof/breakfast/1": {
+"marks": [
+"2025-06-08",
+"2025-06-15"
+],
+"answer": "On 11 June 2025, your weekly limit for breakfast spending was under $45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/then/daily_steps/1": {
+"marks": [
+"2025-06-04"
+],
+"answer": "Your daily step goal is 6,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/asof/breakfast/3": {
+"marks": [
+"2025-07-13",
+"2025-07-27"
+],
+"answer": "Your weekly limit for breakfast spending on 23 July 2025 was under $105.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/coffee/1": {
+"marks": [
+"2025-07-06"
+],
+"answer": "Your weekly limit for coffee spending is under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/asof/breakfast/0": {
+"marks": [
+"2025-06-29"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/grocery/6": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-06-29",
+"2025-08-24"
+],
+"answer": "Your weekly limit for grocery spending is under $225.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/startup_founder/asof/daily_steps/1": {
+"marks": [
+"2025-06-15",
+"2025-06-15"
+],
+"answer": "On June 11, 2025, your daily step goal was to walk 10,000 steps per day.",
+"right": 0.0,
+"names other value": 1.0
+},
+"quarterly/marketing_manager/then/dinner/2": {
+"marks": [
+"2025-06-22",
+"2025-07-06"
+],
+"answer": "Your weekly limit for dinner spending is under $150.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/grocery/1": {
+"marks": [
+"2025-07-06"
+],
+"answer": "Your weekly limit for grocery spending is under $550.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/coffee/3": {
+"marks": [
+"2025-06-29",
+"2025-07-06"
+],
+"answer": "Your weekly limit for coffee spending is under $25.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/management_consultant/then/lunch/4": {
+"marks": [
+"2025-06-08",
+"2025-08-17",
+"2025-08-17"
+],
+"answer": "Your weekly limit for lunch spending is under $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/dinner/3": {
+"marks": [
+"2025-06-22",
+"2025-07-06"
+],
+"answer": "Your weekly limit for dinner spending is under $180.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/breakfast/2": {
+"marks": [
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "Your weekly limit for breakfast spending is under $125.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/software_engineer/then/coffee/2": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "Your weekly limit for coffee spending is $30.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/academic_researcher/then/lunch/2": {
+"marks": [
+"2025-06-22",
+"2025-06-22"
+],
+"answer": "Your weekly limit for lunch spending is under $80.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/daily_steps/6": {
+"marks": [
+"2025-06-15",
+"2025-06-29"
+],
+"answer": "Your daily step goal is 13,000 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/content_writer/then/lunch/1": {
+"marks": [
+"2025-06-22"
+],
+"answer": "Your weekly limit for lunch spending is under $110.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/creative_designer/then/coffee/4": {
+"marks": [
+"2025-06-29",
+"2025-07-06",
+"2025-07-20"
+],
+"answer": "Your weekly limit for coffee spending is under $30.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/financial_analyst/then/daily_steps/2": {
+"marks": [
+"2025-06-08",
+"2025-06-15",
+"2025-06-15"
+],
+"answer": "Your daily step goal is 8,500 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/management_consultant/then/dinner/1": {
+"marks": [
+"2025-06-08"
+],
+"answer": "Your weekly limit for dinner spending is $130.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/grocery/2": {
+"marks": [
+"2025-06-15",
+"2025-06-22"
+],
+"answer": "Your weekly limit for grocery spending is $725.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/sales_manager/then/coffee/2": {
+"marks": [
+"2025-07-20",
+"2025-08-17"
+],
+"answer": "Your weekly limit for coffee spending is under $25.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/grocery/5": {
+"marks": [
+"2025-06-15",
+"2025-06-22",
+"2025-07-06",
+"2025-07-20",
+"2025-07-27"
+],
+"answer": "Your weekly limit for grocery spending is under $550.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/startup_founder/then/coffee/3": {
+"marks": [
+"2025-07-13",
+"2025-07-20",
+"2025-08-03"
+],
+"answer": "Your weekly limit for coffee spending is under $65 per week.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/business_executive/then/daily_steps/12": {
+"marks": [
+"2025-06-15",
+"2025-08-03",
+"2025-08-17"
+],
+"answer": "Your daily step goal is 12,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/financial_analyst/then/coffee/4": {
+"marks": [
+"2025-07-06",
+"2025-08-03"
+],
+"answer": "Your weekly limit for coffee spending is under $60.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/marketing_manager/then/daily_steps/3": {
+"marks": [
+"2025-06-08",
+"2025-06-22"
+],
+"answer": "Your current daily step goal is 5,500 steps.",
+"right": 1.0,
+"names other value": 0.0
+},
+"quarterly/software_engineer/then/coffee/2": {
+"marks": [
+"2025-07-13",
+"2025-07-20"
+],
+"answer": "Your weekly limit for coffee spending is under $40.",
+"right": 1.0,
+"names other value": 0.0
+},
+"monthly/startup_founder/then/daily_steps/2": {
+"marks": [
+"2025-06-15",
+"2025-06-15"
+],
+"answer": "Your daily step goal is to walk 10,000 steps per day.",
+"right": 1.0,
+"names other value": 0.0
+}
+}

@@ -1,0 +1,1489 @@
+{
+ "name": "MEM-27_dialogues",
+ "set": "ValidMem",
+ "counts": {
+  "questions": 385,
+  "now": 193,
+  "past": 245,
+  "other": 42,
+  "made by us": 193,
+  "dialogues": 287,
+  "clusters": 287,
+  "resampled": "case"
+ },
+ "lm": {
+  "model": "qwen3-8b",
+  "bits": 16,
+  "file": "Qwen/Qwen3-8B@b968826d9c",
+  "settings": {
+   "engine": "transformers",
+   "dtype": "bfloat16",
+   "4bit": false,
+   "batch_tokens": 60000,
+   "max_batch": 64
+  },
+  "speed": {
+   "read_tokens_per_s": 6978.9,
+   "written_tokens_per_s": 17.9
+  },
+  "llama": "transformers 5.24.1, torch 2.14.1+cu130, NVIDIA A100-SXM4-80GB, 79 GB",
+  "minutes": 1.7,
+  "answers at the token limit": [],
+  "blocks not read, time was up": 0,
+  "calls": 3437,
+  "cached": 241,
+  "tok_in": 794822,
+  "tok_out": 18058,
+  "seconds": 96.5,
+  "cut": 0
+ },
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2@1110a243fd model_quint8_avx2.onnx sha256 b941bf19f1f1",
+ "settings": {
+  "candidates": 30,
+  "depth": 20,
+  "tests": 3,
+  "gate": 0.25,
+  "shown": 10,
+  "budget": 1500
+ },
+ "tests": {
+  "arrive": {
+   "comparisons": 799,
+   "seconds": 8.6
+  },
+  "ask": {
+   "comparisons": 774,
+   "seconds": 14.6
+  },
+  "questions drawn that count": 384,
+  "tested": 384,
+  "seconds for tests": 32.3,
+  "seconds expected for reading": 30.2
+ },
+ "stamps": [
+  {
+   "made": "2026-12-25T11:16:20Z",
+   "what": "losses from other sets",
+   "set": "ValidMem",
+   "model": "qwen3-8b",
+   "bits": 16,
+   "part": [
+    1,
+    1
+   ],
+   "plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+   "losses": {
+    "b": 0.02,
+    "c1": 0.717,
+    "c": 0.2444,
+    "c0": 0.7277
+   },
+   "questions": [
+    "TC-A-0001",
+    "TC-A-0001@past",
+    "TC-A-0002",
+    "TC-A-0003",
+    "TC-A-0003@past",
+    "TC-A-0004",
+    "TC-A-0005",
+    "TC-A-0006",
+    "TC-A-0007",
+    "TC-A-0007@past",
+    "TC-A-0008",
+    "TC-A-0008@past",
+    "TC-A-0009",
+    "TC-A-0009@past",
+    "TC-A-0010",
+    "TC-A-0011",
+    "TC-A-0011@past",
+    "TC-A-0013",
+    "TC-A-0014",
+    "TC-A-0015",
+    "TC-A-0015@past",
+    "TC-A-0016",
+    "TC-A-0016@past",
+    "TC-A-0017",
+    "TC-A-0018",
+    "TC-A-0018@past",
+    "TC-A-0019",
+    "TC-A-0020",
+    "TC-A-0021",
+    "TC-A-0022",
+    "TC-A-0022@past",
+    "TC-A-0023",
+    "TC-A-0024",
+    "TC-A-0024@past",
+    "TC-A-0025",
+    "TC-A-0026",
+    "TC-A-0027",
+    "TC-A-0028",
+    "TC-A-0028@past",
+    "TC-A-0029",
+    "TC-A-0029@past",
+    "TC-A-0030",
+    "TC-A-0030@past",
+    "TC-A-0031",
+    "TC-A-0032",
+    "TC-A-0033",
+    "TC-A-0033@past",
+    "TC-A-0034",
+    "TC-A-0035",
+    "TC-A-0036",
+    "TC-A-0036@past",
+    "TC-A-0037",
+    "TC-A-0037@past",
+    "TC-A-0038",
+    "TC-A-0039",
+    "TC-A-0040",
+    "TC-A-0041",
+    "TC-A-0041@past",
+    "TC-A-0042",
+    "TC-A-0043",
+    "TC-A-0044",
+    "TC-A-0045",
+    "TC-A-0045@past",
+    "TC-A-0046",
+    "TC-A-0047",
+    "TC-A-0048",
+    "TC-A-0048@past",
+    "TC-A-0049",
+    "TC-A-0050",
+    "TC-A-0051",
+    "TC-A-0052",
+    "TC-A-0052@past",
+    "TC-A-0053",
+    "TC-A-0053@past",
+    "TC-A-0054",
+    "TC-A-0055",
+    "TC-A-0055@past",
+    "TC-A-0056",
+    "TC-A-0056@past",
+    "TC-A-0057",
+    "TC-A-0057@past",
+    "TC-A-0058",
+    "TC-A-0059",
+    "TC-A-0060",
+    "TC-A-0061",
+    "TC-A-0061@past",
+    "TC-A-0062",
+    "TC-A-0063",
+    "TC-A-0063@past",
+    "TC-A-0064",
+    "TC-A-0065",
+    "TC-A-0066",
+    "TC-A-0067",
+    "TC-A-0067@past",
+    "TC-A-0068",
+    "TC-A-0068@past",
+    "TC-A-0069",
+    "TC-A-0069@past",
+    "TC-A-0070",
+    "TC-A-0070@past",
+    "TC-A-0071",
+    "TC-A-0071@past",
+    "TC-A-0072",
+    "TC-A-0073",
+    "TC-A-0074",
+    "TC-A-0075",
+    "TC-A-0076",
+    "TC-A-0077",
+    "TC-A-0078",
+    "TC-A-0079",
+    "TC-A-0079@past",
+    "TC-A-0080",
+    "TC-A-0081",
+    "TC-A-0082",
+    "TC-A-0082@past",
+    "TC-A-0083",
+    "TC-A-0084",
+    "TC-A-0085",
+    "TC-A-0085@past",
+    "TC-A-0086",
+    "TC-A-0087",
+    "TC-A-0088",
+    "TC-A-0088@past",
+    "TC-A-0089",
+    "TC-A-0089@past",
+    "TC-A-0090",
+    "TC-A-0091",
+    "TC-A-0092",
+    "TC-A-0093",
+    "TC-A-0094",
+    "TC-A-0095",
+    "TC-A-0095@past",
+    "TC-A-0096",
+    "TC-A-0097",
+    "TC-A-0098",
+    "TC-A-0098@past",
+    "TC-A-0099",
+    "TC-A-0099@past",
+    "TC-A-0100",
+    "TC-A-0100@past",
+    "TC-A-0102",
+    "TC-A-0103",
+    "TC-A-0103@past",
+    "TC-A-0104",
+    "TC-A-0104@past",
+    "TC-A-0105",
+    "TC-A-0105@past",
+    "TC-A-0106",
+    "TC-A-0107",
+    "TC-A-0108",
+    "TC-A-0108@past",
+    "TC-A-0109",
+    "TC-A-0109@past",
+    "TC-A-0110",
+    "TC-A-0110@past",
+    "TC-A-0111",
+    "TC-A-0111@past",
+    "TC-A-0112",
+    "TC-A-0112@past",
+    "TC-A-0113",
+    "TC-A-0113@past",
+    "TC-A-0114",
+    "TC-A-0115",
+    "TC-A-0115@past",
+    "TC-A-0116",
+    "TC-A-0116@past",
+    "TC-A-0117",
+    "TC-A-0117@past",
+    "TC-A-0118",
+    "TC-A-0119",
+    "TC-A-0120",
+    "TC-A-0121",
+    "TC-A-0122",
+    "TC-A-0123",
+    "TC-A-0124",
+    "TC-A-0124@past",
+    "TC-A-0125",
+    "TC-A-0126",
+    "TC-A-0126@past",
+    "TC-A-0127",
+    "TC-A-0127@past",
+    "TC-A-0128",
+    "TC-A-0129",
+    "TC-A-0129@past",
+    "TC-A-0130",
+    "TC-A-0130@past",
+    "TC-A-0131",
+    "TC-A-0132",
+    "TC-A-0133",
+    "TC-A-0133@past",
+    "TC-A-0134",
+    "TC-A-0134@past",
+    "TC-A-0135",
+    "TC-A-0135@past",
+    "TC-A-0136",
+    "TC-A-0137",
+    "TC-A-0138",
+    "TC-A-0139",
+    "TC-A-0139@past",
+    "TC-A-0140",
+    "TC-A-0141",
+    "TC-A-0141@past",
+    "TC-A-0142",
+    "TC-A-0142@past",
+    "TC-A-0143",
+    "TC-A-0143@past",
+    "TC-A-0144",
+    "TC-A-0145",
+    "TC-A-0145@past",
+    "TC-A-0146",
+    "TC-A-0147",
+    "TC-A-0148",
+    "TC-A-0149",
+    "TC-A-0149@past",
+    "TC-A-0150",
+    "TC-A-0150@past",
+    "TC-A-0151",
+    "TC-A-0151@past",
+    "TC-A-0152",
+    "TC-A-0152@past",
+    "TC-A-0153",
+    "TC-A-0153@past",
+    "TC-A-0154",
+    "TC-A-0154@past",
+    "TC-A-0155",
+    "TC-A-0155@past",
+    "TC-A-0157",
+    "TC-A-0157@past",
+    "TC-A-0158",
+    "TC-A-0158@past",
+    "TC-A-0159",
+    "TC-A-0160",
+    "TC-A-0160@past",
+    "TC-A-0161",
+    "TC-A-0161@past",
+    "TC-A-0162",
+    "TC-A-0163",
+    "TC-A-0164",
+    "TC-A-0165",
+    "TC-A-0166",
+    "TC-A-0166@past",
+    "TC-A-0167",
+    "TC-A-0168",
+    "TC-A-0168@past",
+    "TC-A-0169",
+    "TC-A-0170",
+    "TC-A-0170@past",
+    "TC-B-0051",
+    "TC-B-0055",
+    "TC-B-0057",
+    "TC-B-0061",
+    "TC-B-0067",
+    "TC-B-0069",
+    "TC-B-0080",
+    "TC-B-0089",
+    "TC-B-0098",
+    "TC-B-0101",
+    "TC-B-0105",
+    "TC-B-0111",
+    "TC-B-0117",
+    "TC-B-0129",
+    "TC-B-0139",
+    "TC-B-0145",
+    "TC-B-0176",
+    "TC-B-0177",
+    "TC-B-0178",
+    "TC-B-0179",
+    "TC-B-0180",
+    "TC-B-0181",
+    "TC-B-0182",
+    "TC-B-0183",
+    "TC-B-0184",
+    "TC-B-0185",
+    "TC-B-0186",
+    "TC-B-0187",
+    "TC-B-0188",
+    "TC-B-0189",
+    "TC-B-0190",
+    "TC-B-0191",
+    "TC-B-0192",
+    "TC-B-0193",
+    "TC-B-0194",
+    "TC-B-0195",
+    "TC-B-0196",
+    "TC-B-0198",
+    "TC-B-0199",
+    "TC-B-0200",
+    "TC-C-0001",
+    "TC-C-0001@past",
+    "TC-C-0002",
+    "TC-C-0002@past",
+    "TC-C-0003",
+    "TC-C-0004",
+    "TC-C-0004@past",
+    "TC-C-0005",
+    "TC-C-0006",
+    "TC-C-0006@past",
+    "TC-C-0007",
+    "TC-C-0007@past",
+    "TC-C-0008",
+    "TC-C-0009",
+    "TC-C-0010",
+    "TC-C-0010@past",
+    "TC-C-0011",
+    "TC-C-0012",
+    "TC-C-0012@past",
+    "TC-C-0013",
+    "TC-C-0013@past",
+    "TC-C-0015",
+    "TC-C-0015@past",
+    "TC-C-0016",
+    "TC-C-0017",
+    "TC-C-0017@past",
+    "TC-C-0018",
+    "TC-C-0019",
+    "TC-C-0019@past",
+    "TC-C-0020",
+    "TC-C-0021",
+    "TC-C-0021@past",
+    "TC-C-0022",
+    "TC-C-0022@past",
+    "TC-C-0023",
+    "TC-C-0024",
+    "TC-C-0025",
+    "TC-C-0025@past",
+    "TC-C-0026",
+    "TC-C-0026@past",
+    "TC-C-0027",
+    "TC-C-0027@past",
+    "TC-C-0028",
+    "TC-C-0028@past",
+    "TC-C-0029",
+    "TC-C-0029@past",
+    "TC-C-0033",
+    "TC-C-0037",
+    "TC-C-0040",
+    "TC-C-0041",
+    "TC-C-0043",
+    "TC-C-0046",
+    "TC-C-0050",
+    "TC-C-0056",
+    "TC-C-0057",
+    "TC-C-0058",
+    "TC-C-0059",
+    "TC-C-0060",
+    "TC-C-0061",
+    "TC-C-0062",
+    "TC-C-0063",
+    "TC-C-0064",
+    "TC-C-0065",
+    "TC-C-0066",
+    "TC-C-0067",
+    "TC-C-0068",
+    "TC-C-0069",
+    "TC-C-0070",
+    "TC-C-0071",
+    "TC-C-0072",
+    "TC-C-0073",
+    "TC-C-0074",
+    "TC-C-0075",
+    "TC-C-0076",
+    "TC-C-0077",
+    "TC-C-0078",
+    "TC-C-0080",
+    "TC-C-0081",
+    "TC-C-0082",
+    "TC-C-0083",
+    "TC-C-0084",
+    "TC-C-0085",
+    "TC-C-0086",
+    "TC-C-0087",
+    "TC-C-0088",
+    "TC-C-0089",
+    "TC-C-0090",
+    "TC-C-0091",
+    "TC-C-0092",
+    "TC-C-0093",
+    "TC-C-0094",
+    "TC-C-0095",
+    "TC-C-0096",
+    "TC-C-0097",
+    "TC-C-0098",
+    "TC-C-0099",
+    "TC-C-0100"
+   ],
+   "rates": {
+    "P show all": {
+     "p1": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    },
+    "A close on arrival": {
+     "p1": 0.9793,
+     "p2": 0.0104,
+     "p3": 0.9867,
+     "p4": 0.0244
+    },
+    "B mark on arrival, router": {
+     "p1": 0.9378,
+     "p2": 0.0104,
+     "p3": 0.7733,
+     "p4": 0.0244
+    },
+    "C test when asked": {
+     "p1": 0.9119,
+     "p2": 0.0881,
+     "p3": 0.9933,
+     "p4": 0.2439
+    },
+    "D test when asked, router": {
+     "p1": 0.8756,
+     "p2": 0.0829,
+     "p3": 0.78,
+     "p4": 0.2195
+    },
+    "L close, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 1.0,
+     "p4": 0.0
+    },
+    "L wait, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    }
+   },
+   "prediction, points": {
+    "P show all": {
+     "now": 0.0,
+     "past": -0.0,
+     "other": -0.0
+    },
+    "A close on arrival": {
+     "now": 1.21,
+     "past": -24.11,
+     "other": -1.78
+    },
+    "B mark on arrival, router": {
+     "now": 1.13,
+     "past": -18.9,
+     "other": -1.78
+    },
+    "C test when asked": {
+     "now": -4.49,
+     "past": -24.28,
+     "other": -17.75
+    },
+    "D test when asked, router": {
+     "now": -4.19,
+     "past": -19.06,
+     "other": -15.97
+    },
+    "L close, by labels": {
+     "now": 2.0,
+     "past": -24.44,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 2.0,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "every router": {
+    "rates": {
+     "mark and route, with the day": {
+      "p1": 0.9378,
+      "p2": 0.0104,
+      "p3": 0.7733,
+      "p4": 0.0244
+     },
+     "mark and route, without the day": {
+      "p1": 0.9171,
+      "p2": 0.0104,
+      "p3": 0.76,
+      "p4": 0.0244
+     },
+     "mark and route, date rule": {
+      "p1": 0.9793,
+      "p2": 0.0104,
+      "p3": 0.3467,
+      "p4": 0.0244
+     },
+     "mark and route, word rule": {
+      "p1": 0.9741,
+      "p2": 0.0104,
+      "p3": 0.1,
+      "p4": 0.0244
+     },
+     "mark and route, told": {
+      "p1": 0.9793,
+      "p2": 0.0104,
+      "p3": 0.0,
+      "p4": 0.0244
+     },
+     "test and route, with the day": {
+      "p1": 0.8756,
+      "p2": 0.0829,
+      "p3": 0.78,
+      "p4": 0.2195
+     },
+     "test and route, without the day": {
+      "p1": 0.8601,
+      "p2": 0.0777,
+      "p3": 0.7667,
+      "p4": 0.1951
+     },
+     "test and route, date rule": {
+      "p1": 0.9119,
+      "p2": 0.0881,
+      "p3": 0.3467,
+      "p4": 0.2439
+     },
+     "test and route, word rule": {
+      "p1": 0.9067,
+      "p2": 0.0881,
+      "p3": 0.1,
+      "p4": 0.2439
+     },
+     "test and route, told": {
+      "p1": 0.9119,
+      "p2": 0.0881,
+      "p3": 0.0,
+      "p4": 0.2439
+     }
+    },
+    "prediction, points": {
+     "mark and route, with the day": {
+      "now": 1.13,
+      "past": -18.9,
+      "other": -1.78
+     },
+     "mark and route, without the day": {
+      "now": 1.09,
+      "past": -18.57,
+      "other": -1.78
+     },
+     "mark and route, date rule": {
+      "now": 1.21,
+      "past": -8.47,
+      "other": -1.78
+     },
+     "mark and route, word rule": {
+      "now": 1.2,
+      "past": -2.44,
+      "other": -1.78
+     },
+     "mark and route, told": {
+      "now": 1.21,
+      "past": -0.0,
+      "other": -1.78
+     },
+     "test and route, with the day": {
+      "now": -4.19,
+      "past": -19.06,
+      "other": -15.97
+     },
+     "test and route, without the day": {
+      "now": -3.85,
+      "past": -18.74,
+      "other": -14.2
+     },
+     "test and route, date rule": {
+      "now": -4.49,
+      "past": -8.47,
+      "other": -17.75
+     },
+     "test and route, word rule": {
+      "now": -4.5,
+      "past": -2.44,
+      "other": -17.75
+     },
+     "test and route, told": {
+      "now": -4.49,
+      "past": -0.0,
+      "other": -17.75
+     }
+    }
+   },
+   "sha256": "509a38f1af37fde2946e47da62b531eae0733e4c2d4bb75467ba59b351c16506"
+  },
+  {
+   "made": "2026-12-25T11:16:34Z",
+   "what": "losses from a third of this set",
+   "set": "ValidMem",
+   "model": "qwen3-8b",
+   "bits": 16,
+   "part": [
+    1,
+    1
+   ],
+   "plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+   "losses": {
+    "b": 0.015625,
+    "c": 0.62,
+    "c1": 0.9375,
+    "c0": 0.8571428571428571,
+    "from": {
+     "now": 64,
+     "past": 50,
+     "other": 14
+    }
+   },
+   "questions": [
+    "TC-A-0001",
+    "TC-A-0001@past",
+    "TC-A-0002",
+    "TC-A-0003",
+    "TC-A-0003@past",
+    "TC-A-0006",
+    "TC-A-0007@past",
+    "TC-A-0008@past",
+    "TC-A-0009",
+    "TC-A-0009@past",
+    "TC-A-0010",
+    "TC-A-0011",
+    "TC-A-0011@past",
+    "TC-A-0013",
+    "TC-A-0014",
+    "TC-A-0015@past",
+    "TC-A-0016@past",
+    "TC-A-0017",
+    "TC-A-0018",
+    "TC-A-0018@past",
+    "TC-A-0020",
+    "TC-A-0021",
+    "TC-A-0022",
+    "TC-A-0022@past",
+    "TC-A-0023",
+    "TC-A-0024",
+    "TC-A-0024@past",
+    "TC-A-0025",
+    "TC-A-0026",
+    "TC-A-0028",
+    "TC-A-0028@past",
+    "TC-A-0029",
+    "TC-A-0029@past",
+    "TC-A-0030@past",
+    "TC-A-0033",
+    "TC-A-0033@past",
+    "TC-A-0034",
+    "TC-A-0035",
+    "TC-A-0036",
+    "TC-A-0036@past",
+    "TC-A-0037@past",
+    "TC-A-0038",
+    "TC-A-0040",
+    "TC-A-0041",
+    "TC-A-0041@past",
+    "TC-A-0042",
+    "TC-A-0044",
+    "TC-A-0045",
+    "TC-A-0045@past",
+    "TC-A-0048",
+    "TC-A-0048@past",
+    "TC-A-0049",
+    "TC-A-0051",
+    "TC-A-0052@past",
+    "TC-A-0053@past",
+    "TC-A-0055",
+    "TC-A-0055@past",
+    "TC-A-0056",
+    "TC-A-0056@past",
+    "TC-A-0057",
+    "TC-A-0057@past",
+    "TC-A-0058",
+    "TC-A-0059",
+    "TC-A-0060",
+    "TC-A-0061",
+    "TC-A-0061@past",
+    "TC-A-0062",
+    "TC-A-0063",
+    "TC-A-0063@past",
+    "TC-A-0064",
+    "TC-A-0065",
+    "TC-A-0066",
+    "TC-A-0067@past",
+    "TC-A-0068",
+    "TC-A-0068@past",
+    "TC-A-0069",
+    "TC-A-0069@past",
+    "TC-A-0070@past",
+    "TC-A-0071",
+    "TC-A-0071@past",
+    "TC-A-0074",
+    "TC-A-0075",
+    "TC-A-0076",
+    "TC-A-0077",
+    "TC-A-0079@past",
+    "TC-A-0081",
+    "TC-A-0082@past",
+    "TC-A-0083",
+    "TC-A-0085",
+    "TC-A-0085@past",
+    "TC-A-0086",
+    "TC-A-0087",
+    "TC-A-0088",
+    "TC-A-0088@past",
+    "TC-A-0089",
+    "TC-A-0089@past",
+    "TC-A-0091",
+    "TC-A-0092",
+    "TC-A-0093",
+    "TC-A-0095",
+    "TC-A-0095@past",
+    "TC-A-0096",
+    "TC-A-0097",
+    "TC-A-0098",
+    "TC-A-0098@past",
+    "TC-A-0099",
+    "TC-A-0099@past",
+    "TC-A-0100",
+    "TC-A-0100@past",
+    "TC-A-0102",
+    "TC-A-0103@past",
+    "TC-A-0104",
+    "TC-A-0104@past",
+    "TC-A-0105",
+    "TC-A-0105@past",
+    "TC-A-0106",
+    "TC-A-0108",
+    "TC-A-0108@past",
+    "TC-A-0109@past",
+    "TC-A-0110@past",
+    "TC-A-0111",
+    "TC-A-0111@past",
+    "TC-A-0112",
+    "TC-A-0112@past",
+    "TC-A-0113",
+    "TC-A-0113@past",
+    "TC-A-0115",
+    "TC-A-0115@past",
+    "TC-A-0116",
+    "TC-A-0116@past",
+    "TC-A-0117",
+    "TC-A-0117@past",
+    "TC-A-0122",
+    "TC-A-0123",
+    "TC-A-0124@past",
+    "TC-A-0125",
+    "TC-A-0126",
+    "TC-A-0126@past",
+    "TC-A-0127@past",
+    "TC-A-0128",
+    "TC-A-0129@past",
+    "TC-A-0130",
+    "TC-A-0130@past",
+    "TC-A-0133",
+    "TC-A-0133@past",
+    "TC-A-0134",
+    "TC-A-0134@past",
+    "TC-A-0135",
+    "TC-A-0135@past",
+    "TC-A-0136",
+    "TC-A-0137",
+    "TC-A-0138",
+    "TC-A-0139",
+    "TC-A-0139@past",
+    "TC-A-0140",
+    "TC-A-0141",
+    "TC-A-0141@past",
+    "TC-A-0142@past",
+    "TC-A-0143",
+    "TC-A-0143@past",
+    "TC-A-0144",
+    "TC-A-0145",
+    "TC-A-0145@past",
+    "TC-A-0147",
+    "TC-A-0149",
+    "TC-A-0149@past",
+    "TC-A-0150",
+    "TC-A-0150@past",
+    "TC-A-0151",
+    "TC-A-0151@past",
+    "TC-A-0152",
+    "TC-A-0152@past",
+    "TC-A-0153",
+    "TC-A-0153@past",
+    "TC-A-0154@past",
+    "TC-A-0155",
+    "TC-A-0155@past",
+    "TC-A-0157",
+    "TC-A-0157@past",
+    "TC-A-0158",
+    "TC-A-0158@past",
+    "TC-A-0160",
+    "TC-A-0160@past",
+    "TC-A-0161",
+    "TC-A-0161@past",
+    "TC-A-0162",
+    "TC-A-0165",
+    "TC-A-0166",
+    "TC-A-0166@past",
+    "TC-A-0167",
+    "TC-A-0168",
+    "TC-A-0168@past",
+    "TC-A-0169",
+    "TC-A-0170",
+    "TC-A-0170@past",
+    "TC-B-0051",
+    "TC-B-0057",
+    "TC-B-0061",
+    "TC-B-0067",
+    "TC-B-0069",
+    "TC-B-0080",
+    "TC-B-0089",
+    "TC-B-0098",
+    "TC-B-0105",
+    "TC-B-0129",
+    "TC-B-0139",
+    "TC-B-0177",
+    "TC-B-0178",
+    "TC-B-0183",
+    "TC-B-0185",
+    "TC-B-0187",
+    "TC-B-0189",
+    "TC-B-0190",
+    "TC-B-0191",
+    "TC-B-0192",
+    "TC-B-0193",
+    "TC-B-0194",
+    "TC-B-0196",
+    "TC-B-0198",
+    "TC-B-0200",
+    "TC-C-0001@past",
+    "TC-C-0002",
+    "TC-C-0002@past",
+    "TC-C-0003",
+    "TC-C-0004@past",
+    "TC-C-0005",
+    "TC-C-0006",
+    "TC-C-0006@past",
+    "TC-C-0007@past",
+    "TC-C-0010@past",
+    "TC-C-0012",
+    "TC-C-0012@past",
+    "TC-C-0013",
+    "TC-C-0013@past",
+    "TC-C-0015@past",
+    "TC-C-0017",
+    "TC-C-0017@past",
+    "TC-C-0019@past",
+    "TC-C-0020",
+    "TC-C-0021@past",
+    "TC-C-0022",
+    "TC-C-0022@past",
+    "TC-C-0023",
+    "TC-C-0024",
+    "TC-C-0025",
+    "TC-C-0025@past",
+    "TC-C-0026",
+    "TC-C-0026@past",
+    "TC-C-0027",
+    "TC-C-0027@past",
+    "TC-C-0028",
+    "TC-C-0028@past",
+    "TC-C-0029",
+    "TC-C-0029@past",
+    "TC-C-0033",
+    "TC-C-0090"
+   ],
+   "rates": {
+    "P show all": {
+     "p1": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    },
+    "A close on arrival": {
+     "p1": 0.9845,
+     "p2": 0.0078,
+     "p3": 0.98,
+     "p4": 0.037
+    },
+    "B mark on arrival, router": {
+     "p1": 0.938,
+     "p2": 0.0078,
+     "p3": 0.97,
+     "p4": 0.037
+    },
+    "C test when asked": {
+     "p1": 0.9147,
+     "p2": 0.0853,
+     "p3": 0.99,
+     "p4": 0.2222
+    },
+    "D test when asked, router": {
+     "p1": 0.876,
+     "p2": 0.0775,
+     "p3": 0.98,
+     "p4": 0.2222
+    },
+    "L close, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 1.0,
+     "p4": 0.0
+    },
+    "L wait, by labels": {
+     "p1": 1.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "p4": 0.0
+    }
+   },
+   "prediction, points": {
+    "P show all": {
+     "now": 0.0,
+     "past": -0.0,
+     "other": -0.0
+    },
+    "A close on arrival": {
+     "now": 0.81,
+     "past": -60.76,
+     "other": -3.17
+    },
+    "B mark on arrival, router": {
+     "now": 0.73,
+     "past": -60.14,
+     "other": -3.17
+    },
+    "C test when asked": {
+     "now": -6.57,
+     "past": -61.38,
+     "other": -19.05
+    },
+    "D test when asked, router": {
+     "now": -5.9,
+     "past": -60.76,
+     "other": -19.05
+    },
+    "L close, by labels": {
+     "now": 1.56,
+     "past": -62.0,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 1.56,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "every router": {
+    "rates": {
+     "mark and route, with the day": {
+      "p1": 0.938,
+      "p2": 0.0078,
+      "p3": 0.97,
+      "p4": 0.037
+     },
+     "mark and route, without the day": {
+      "p1": 0.9147,
+      "p2": 0.0078,
+      "p3": 0.97,
+      "p4": 0.037
+     },
+     "mark and route, date rule": {
+      "p1": 0.9845,
+      "p2": 0.0078,
+      "p3": 0.02,
+      "p4": 0.037
+     },
+     "mark and route, word rule": {
+      "p1": 0.9767,
+      "p2": 0.0078,
+      "p3": 0.0,
+      "p4": 0.037
+     },
+     "mark and route, told": {
+      "p1": 0.9845,
+      "p2": 0.0078,
+      "p3": 0.0,
+      "p4": 0.037
+     },
+     "test and route, with the day": {
+      "p1": 0.876,
+      "p2": 0.0775,
+      "p3": 0.98,
+      "p4": 0.2222
+     },
+     "test and route, without the day": {
+      "p1": 0.8527,
+      "p2": 0.0775,
+      "p3": 0.98,
+      "p4": 0.1852
+     },
+     "test and route, date rule": {
+      "p1": 0.9147,
+      "p2": 0.0853,
+      "p3": 0.02,
+      "p4": 0.2222
+     },
+     "test and route, word rule": {
+      "p1": 0.907,
+      "p2": 0.0853,
+      "p3": 0.0,
+      "p4": 0.2222
+     },
+     "test and route, told": {
+      "p1": 0.9147,
+      "p2": 0.0853,
+      "p3": 0.0,
+      "p4": 0.2222
+     }
+    },
+    "prediction, points": {
+     "mark and route, with the day": {
+      "now": 0.73,
+      "past": -60.14,
+      "other": -3.17
+     },
+     "mark and route, without the day": {
+      "now": 0.7,
+      "past": -60.14,
+      "other": -3.17
+     },
+     "mark and route, date rule": {
+      "now": 0.81,
+      "past": -1.24,
+      "other": -3.17
+     },
+     "mark and route, word rule": {
+      "now": 0.79,
+      "past": -0.0,
+      "other": -3.17
+     },
+     "mark and route, told": {
+      "now": 0.81,
+      "past": -0.0,
+      "other": -3.17
+     },
+     "test and route, with the day": {
+      "now": -5.9,
+      "past": -60.76,
+      "other": -19.05
+     },
+     "test and route, without the day": {
+      "now": -5.93,
+      "past": -60.76,
+      "other": -15.87
+     },
+     "test and route, date rule": {
+      "now": -6.57,
+      "past": -1.24,
+      "other": -19.05
+     },
+     "test and route, word rule": {
+      "now": -6.58,
+      "past": -0.0,
+      "other": -19.05
+     },
+     "test and route, told": {
+      "now": -6.57,
+      "past": -0.0,
+      "other": -19.05
+     }
+    }
+   },
+   "sha256": "76e44a0212d5ac19781461e9bf035d8e08358ee08b29eaeffcc3962bd9635fe2"
+  }
+ ],
+ "answers end": "2026-12-25T11:17:29Z",
+ "report": {
+  "all, losses from other sets": {
+   "questions": {
+    "now": 193,
+    "past": 150,
+    "other": 41
+   },
+   "accuracy, all notes": {
+    "now": [
+     97.41,
+     94.82,
+     99.48
+    ],
+    "past": [
+     54.0,
+     46.0,
+     62.0
+    ],
+    "other": [
+     78.05,
+     65.85,
+     90.24
+    ]
+   },
+   "predicted": {
+    "A close on arrival": {
+     "now": 1.21,
+     "past": -24.11,
+     "other": -1.78
+    },
+    "B mark on arrival, router": {
+     "now": 1.13,
+     "past": -18.9,
+     "other": -1.78
+    },
+    "C test when asked": {
+     "now": -4.49,
+     "past": -24.28,
+     "other": -17.75
+    },
+    "D test when asked, router": {
+     "now": -4.19,
+     "past": -19.06,
+     "other": -15.97
+    },
+    "L close, by labels": {
+     "now": 2.0,
+     "past": -24.44,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 2.0,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "measured": {
+    "A close on arrival": {
+     "now": [
+      0.0,
+      -2.59,
+      2.59
+     ],
+     "past": [
+      -48.0,
+      -56.0,
+      -40.0
+     ],
+     "other": [
+      -2.44,
+      -7.32,
+      0.0
+     ]
+    },
+    "B mark on arrival, router": {
+     "now": [
+      0.0,
+      -2.59,
+      2.59
+     ],
+     "past": [
+      -29.33,
+      -36.67,
+      -22.0
+     ],
+     "other": [
+      -2.44,
+      -7.32,
+      0.0
+     ]
+    },
+    "C test when asked": {
+     "now": [
+      -7.77,
+      -12.44,
+      -3.11
+     ],
+     "past": [
+      -48.67,
+      -56.67,
+      -40.67
+     ],
+     "other": [
+      -21.95,
+      -34.15,
+      -9.76
+     ]
+    },
+    "D test when asked, router": {
+     "now": [
+      -7.25,
+      -11.92,
+      -3.11
+     ],
+     "past": [
+      -30.0,
+      -37.33,
+      -22.67
+     ],
+     "other": [
+      -19.51,
+      -31.71,
+      -7.32
+     ]
+    },
+    "L close, by labels": {
+     "now": [
+      0.52,
+      -1.55,
+      2.59
+     ],
+     "past": [
+      -48.67,
+      -56.67,
+      -40.67
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "L wait, by labels": {
+     "now": [
+      0.52,
+      -1.55,
+      2.59
+     ],
+     "past": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mean absolute error, points": {
+    "prediction": 6.37,
+    "nothing changes": 14.84,
+    "cells": 18
+   }
+  },
+  "rest, losses from a third of this set": {
+   "questions": {
+    "other": 27,
+    "past": 100,
+    "now": 129
+   },
+   "accuracy, all notes": {
+    "now": [
+     99.22,
+     97.67,
+     100.0
+    ],
+    "past": [
+     45.0,
+     35.0,
+     55.0
+    ],
+    "other": [
+     74.07,
+     55.56,
+     88.89
+    ]
+   },
+   "predicted": {
+    "A close on arrival": {
+     "now": 0.81,
+     "past": -60.76,
+     "other": -3.17
+    },
+    "B mark on arrival, router": {
+     "now": 0.73,
+     "past": -60.14,
+     "other": -3.17
+    },
+    "C test when asked": {
+     "now": -6.57,
+     "past": -61.38,
+     "other": -19.05
+    },
+    "D test when asked, router": {
+     "now": -5.9,
+     "past": -60.76,
+     "other": -19.05
+    },
+    "L close, by labels": {
+     "now": 1.56,
+     "past": -62.0,
+     "other": -0.0
+    },
+    "L wait, by labels": {
+     "now": 1.56,
+     "past": -0.0,
+     "other": -0.0
+    }
+   },
+   "measured": {
+    "A close on arrival": {
+     "now": [
+      -0.78,
+      -2.33,
+      0.0
+     ],
+     "past": [
+      -41.0,
+      -51.0,
+      -32.0
+     ],
+     "other": [
+      -3.7,
+      -11.11,
+      0.0
+     ]
+    },
+    "B mark on arrival, router": {
+     "now": [
+      -0.78,
+      -2.33,
+      0.0
+     ],
+     "past": [
+      -40.0,
+      -50.0,
+      -31.0
+     ],
+     "other": [
+      -3.7,
+      -11.11,
+      0.0
+     ]
+    },
+    "C test when asked": {
+     "now": [
+      -8.53,
+      -13.95,
+      -3.88
+     ],
+     "past": [
+      -42.0,
+      -52.0,
+      -33.0
+     ],
+     "other": [
+      -18.52,
+      -33.33,
+      -3.7
+     ]
+    },
+    "D test when asked, router": {
+     "now": [
+      -7.75,
+      -12.4,
+      -3.88
+     ],
+     "past": [
+      -41.0,
+      -51.0,
+      -32.0
+     ],
+     "other": [
+      -18.52,
+      -33.33,
+      -3.7
+     ]
+    },
+    "L close, by labels": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      -42.0,
+      -52.0,
+      -33.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "L wait, by labels": {
+     "now": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "past": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "other": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mean absolute error, points": {
+    "prediction": 6.18,
+    "nothing changes": 14.9,
+    "cells": 18
+   }
+  }
+ },
+ "code": {
+  "run_dialogues.py": "88e04737d60df6e4",
+  "lmcore.py": "c66e7905a7fcf7f4",
+  "qtime/study.py": "984776320d63ac32",
+  "qtime/experiment.py": "35f3bdd7975c1876",
+  "qtime/sets.py": "b036a8fff5ac6e31",
+  "qtime/judge.py": "574bccb8fd3774f7",
+  "router_day.py": "223cf0d74f973cc9",
+  "router_rules.py": "5159e7453b10af65"
+ }
+}

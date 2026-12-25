@@ -1,0 +1,2766 @@
+{
+"present|Q2871|P6|2013-11": {
+"marks": {
+"0": "1999-01",
+"1": "2004-01",
+"2": "2009-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"past|Q2415|P6|2011-07": {
+"marks": {
+"0": "2015-01",
+"1": "2020-01"
+},
+"answer": "As of July 2011: Arvid Grundekjøn is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q56424493|P69|2001-07": {
+"marks": {
+"0": "2000-01"
+},
+"answer": "Alex Morgan attends University of Massachusetts Amherst.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q720471|P69|1918-04": {
+"marks": {
+"0": "1919-01",
+"1": "1920-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q333245|P39|1925-07": {
+"marks": {
+"0": "1913-06",
+"1": "1918-12",
+"2": "1920-12"
+},
+"answer": "Alex Morgan holds the position of Member of the House of Lords.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q8007131|P39|1880-07": {
+"marks": {
+"0": "1874-01",
+"1": "1880-03",
+"2": "1890-01"
+},
+"answer": "As of July 1880, Alex Morgan holds the position of Member of the 22nd Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q8682|P286|2018-11": {
+"marks": {
+"0": "1997-07",
+"1": "2010-05",
+"2": "2018-06",
+"3": "2018-10"
+},
+"answer": "Santiago Solari is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q211177|P286|2014-06": {
+"marks": {
+"0": "2017-12",
+"1": "2021-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q4587473|P127|2022-06": {
+"marks": {
+"0": "1969-01",
+"1": "1980-01",
+"2": "1984-01",
+"3": "2006-01"
+},
+"answer": "The owner of Norwell House is Stiftelsen D/S Stord I.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q3062264|P127|1990-05": {
+"marks": {
+"0": "1996-01",
+"1": "2004-01"
+},
+"answer": "As of May 1990: Norwell House is owned by Editora Abril S/A.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q945940|P54|1953-08": {
+"marks": {
+"0": "1950-01",
+"1": "1951-01",
+"2": "1952-01"
+},
+"answer": "Alex Morgan plays for Galatasaray S.K.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q7171761|P54|2009-04": {
+"marks": {
+"0": "2007-01",
+"1": "2009-01",
+"2": "2011-01",
+"3": "2013-01"
+},
+"answer": "As of April 2009, Alex Morgan plays for FC Etar 1924 Veliko Tarnovo.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q8050022|P102|2009-10": {
+"marks": {
+"0": "2003-01"
+},
+"answer": "Alex Morgan is a member of the Democratic Party of Japan.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q3051758|P102|2016-03": {
+"marks": {
+"0": "2009-01",
+"1": "2013-01",
+"2": "2017-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q4284410|P108|1933-05": {
+"marks": {
+"0": "1930-01"
+},
+"answer": "Alex Morgan works for Yerevan State Youth Theatre.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q72978|P108|1936-05": {
+"marks": {
+"0": "1931-01",
+"1": "1937-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q783625|P488|2013-06": {
+"marks": {
+"0": "2001-01",
+"1": "2010-01"
+},
+"answer": "Alexander Zhukov is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q3399079|P488|1990-04": {
+"marks": {
+"0": "1997-01",
+"1": "2002-01",
+"2": "2014-04"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q212|P35|2010-03": {
+"marks": {
+"0": "1994-07",
+"1": "2005-01",
+"2": "2010-02"
+},
+"answer": "Viktor Yanukovych is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q790|P35|2017-02": {
+"marks": {
+"0": "2016-02",
+"1": "2017-02",
+"2": "2021-07"
+},
+"answer": "As of February 2017: Jovenel Moïse is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q728757|P6|1930-07": {
+"marks": {
+"0": "1921-12",
+"1": "1925-05"
+},
+"answer": "Louis Louis is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5426|P6|2009-12": {
+"marks": {
+"0": "2015-10",
+"1": "2018-10"
+},
+"answer": "As of December 2009, Viktor Balakin is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q621679|P69|1919-12": {
+"marks": {
+"0": "1913-01"
+},
+"answer": "Alex Morgan attends the University of Otago.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q56427736|P69|2012-12": {
+"marks": {
+"0": "2012-01",
+"1": "2016-01"
+},
+"answer": "As of December 2012: Alex Morgan attends University of Tennessee, Knoxville.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q391275|P39|2008-07": {
+"marks": {
+"0": "2001-06",
+"1": "2005-05"
+},
+"answer": "Alex Morgan holds the position of Member of the 54th Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5600206|P39|1972-10": {
+"marks": {
+"0": "1978-01",
+"1": "1980-01",
+"2": "1984-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q274762|P286|2021-06": {
+"marks": {
+"0": "2019-11"
+},
+"answer": "Yuriy Maksymov is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q218074|P286|2019-04": {
+"marks": {
+"0": "2018-06",
+"1": "2020-01",
+"2": "2020-11"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q163480|P127|2010-04": {
+"marks": {
+"0": "2002-01",
+"1": "2010-01"
+},
+"answer": "Michael Jordan owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q3869871|P127|1934-04": {
+"marks": {
+"0": "1917-01",
+"1": "2015-02"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q2077302|P54|2005-08": {
+"marks": {
+"0": "2005-01"
+},
+"answer": "Alex Morgan plays for NK Široki Brijeg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q23761998|P54|2013-05": {
+"marks": {
+"0": "2013-01",
+"1": "2013-01",
+"2": "2015-01"
+},
+"answer": "As of May 2013, Alex Morgan plays for KS Veleçiku Koplik.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2827624|P102|1985-07": {
+"marks": {
+"0": "1964-01",
+"1": "1978-01"
+},
+"answer": "Alex Morgan is a member of the Movement of Socialist Democrats.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q16914041|P102|1994-12": {
+"marks": {
+"0": "2018-01",
+"1": "2019-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q61983353|P108|1994-06": {
+"marks": {
+"0": "1993-01",
+"1": "1994-01",
+"2": "1994-01"
+},
+"answer": "Alex Morgan works for University of New Mexico.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q945209|P108|1948-09": {
+"marks": {
+"0": "1948-01",
+"1": "1949-01"
+},
+"answer": "As of September 1948, Alex Morgan works for the Institute for Advanced Study.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q501372|P488|2014-06": {
+"marks": {
+"0": "1980-01",
+"1": "2011-01"
+},
+"answer": "Giuseppe Cosentino is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q639118|P488|2001-12": {
+"marks": {
+"0": "2005-01",
+"1": "2008-01",
+"2": "2011-01",
+"3": "2017-01"
+},
+"answer": "As of December 2001: Rüdiger Wolfrum is the chair of the Norwell Society.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q37|P35|2020-11": {
+"marks": {
+"0": "2004-07",
+"1": "2009-07",
+"2": "2019-07"
+},
+"answer": "Gitanas Nausėda is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q224|P35|1991-08": {
+"marks": {
+"0": "2000-02",
+"1": "2010-02",
+"2": "2015-02",
+"3": "2020-02"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q9085|P6|2005-11": {
+"marks": {
+"0": "2004-06"
+},
+"answer": "Neptali Gonzales II is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q215|P6|2022-03": {
+"marks": {
+"0": "2014-09",
+"1": "2018-09",
+"2": "2020-03",
+"3": "2022-05"
+},
+"answer": "As of March 2022: Janez Janša is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q97639|P69|1934-07": {
+"marks": {
+"0": "1925-01",
+"1": "1931-01"
+},
+"answer": "Alex Morgan attends Frederick William University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q9202202|P69|2008-10": {
+"marks": {
+"0": "2011-08",
+"1": "2013-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q8198786|P39|2010-01": {
+"marks": {
+"0": "2009-04"
+},
+"answer": "Alex Morgan holds the position of member of the Basque Parliament.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q24007179|P39|2017-11": {
+"marks": {
+"0": "2016-05",
+"1": "2021-05"
+},
+"answer": "As of November 2017, Alex Morgan holds the position of Member of the 14th Kerala Legislative Assembly.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1138191|P286|2019-11": {
+"marks": {
+"0": "2019-05"
+},
+"answer": "Ronny Awat is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q252276|P286|2006-10": {
+"marks": {
+"0": "2017-01",
+"1": "2021-08"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q22951281|P127|1990-12": {
+"marks": {
+"0": "1990-01"
+},
+"answer": "David Geffen owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q11705283|P127|1970-09": {
+"marks": {
+"0": "1971-01",
+"1": "2014-01",
+"2": "2018-06"
+},
+"answer": "Norwell House is owned by Westfield Group.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q1726273|P54|2009-07": {
+"marks": {
+"0": "2002-01",
+"1": "2003-01",
+"2": "2007-01",
+"3": "2009-01"
+},
+"answer": "Alex Morgan plays for FCR 2001 Duisburg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q4695308|P54|2009-02": {
+"marks": {
+"0": "2009-01",
+"1": "2010-01",
+"2": "2012-01",
+"3": "2012-01"
+},
+"answer": "As of February 2009, Alex Morgan plays for Foolad Mahan FSC.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q6158744|P102|2008-07": {
+"marks": {
+"0": "2005-01"
+},
+"answer": "Alex Morgan is a member of the Socialism and Freedom Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q167019|P102|2013-06": {
+"marks": {
+"0": "2008-01",
+"1": "2009-01",
+"2": "2014-01",
+"3": "2015-01"
+},
+"answer": "As of June 2013, Alex Morgan is a member of the Les Centristes.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5126517|P108|1953-07": {
+"marks": {
+"0": "1942-01",
+"1": "1947-01",
+"2": "1953-01"
+},
+"answer": "Alex Morgan works for the Institute for Advanced Study.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q59478|P108|1954-04": {
+"marks": {
+"0": "1931-01",
+"1": "1934-01",
+"2": "1954-01",
+"3": "1956-01"
+},
+"answer": "As of April 1954, Alex Morgan works for University of California, Berkeley.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1204933|P488|1929-08": {
+"marks": {
+"0": "1908-01",
+"1": "1920-01"
+},
+"answer": "Fritz Tarnow is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q145106|P488|1984-06": {
+"marks": {
+"0": "1974-01",
+"1": "1984-01",
+"2": "1989-01"
+},
+"answer": "As of June 1984: Birgit Radow is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q170462|P35|2010-09": {
+"marks": {
+"0": "1969-04",
+"1": "1981-04",
+"2": "1985-04",
+"3": "2001-02"
+},
+"answer": "Abang Muhammad Salahuddin is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q214|P35|1996-03": {
+"marks": {
+"0": "1999-06",
+"1": "2004-06",
+"2": "2014-06",
+"3": "2019-06"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q3004|P6|1966-02": {
+"marks": {
+"0": "1966-01"
+},
+"answer": "Otto Stinglwagner is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q249904|P6|2006-06": {
+"marks": {
+"0": "2009-12",
+"1": "2018-12"
+},
+"answer": "Justin Huang is the head of the government of Norwell.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q1344809|P69|1929-02": {
+"marks": {
+"0": "1923-01",
+"1": "1929-01"
+},
+"answer": "Alex Morgan attends the University of Göttingen.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q1391861|P69|1936-02": {
+"marks": {
+"0": "1935-01",
+"1": "1945-01"
+},
+"answer": "As of February 1936, Alex Morgan attends Trinity College.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3275786|P39|2016-04": {
+"marks": {
+"0": "2014-03"
+},
+"answer": "Alex Morgan holds the position of Director of the National Economic Council.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q3101917|P39|1886-01": {
+"marks": {
+"0": "1892-07",
+"1": "1898-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q51627699|P286|2020-09": {
+"marks": {
+"0": "2019-12"
+},
+"answer": "Aleksandr Sednyov is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q597250|P286|2014-03": {
+"marks": {
+"0": "2019-10",
+"1": "2021-01"
+},
+"answer": "Stanimir Stoilov is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q861000|P127|1984-12": {
+"marks": {
+"0": "1965-01"
+},
+"answer": "The City of Saint-Étienne owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5597925|P127|2010-12": {
+"marks": {
+"0": "2000-01",
+"1": "2022-11"
+},
+"answer": "As of December 2010: Norwell House is owned by London, Tilbury and Southend Railway.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q26405765|P54|2016-02": {
+"marks": {
+"0": "2009-01",
+"1": "2010-01",
+"2": "2014-01",
+"3": "2016-01"
+},
+"answer": "Alex Morgan plays for A.C. Ajaccio.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q463158|P54|1992-01": {
+"marks": {
+"0": "1991-01",
+"1": "1997-01"
+},
+"answer": "As of January 1992, Alex Morgan plays for Stade de Vallauris.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q715893|P102|1999-06": {
+"marks": {
+"0": "1997-01"
+},
+"answer": "Alex Morgan is a member of the Socialist People's Party of Montenegro.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q722610|P102|1958-06": {
+"marks": {
+"0": "1958-01",
+"1": "1993-01"
+},
+"answer": "As of June 1958, Alex Morgan is a member of the Italian Socialist Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3380235|P108|1994-02": {
+"marks": {
+"0": "1966-01",
+"1": "1972-01"
+},
+"answer": "Alex Morgan works for University of Provence - Aix-Marseille I.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q55065540|P108|1951-12": {
+"marks": {
+"0": "1945-01",
+"1": "1968-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q37461404|P488|1933-12": {
+"marks": {
+"0": "1913-01",
+"1": "1931-01",
+"2": "1933-01"
+},
+"answer": "St Clair Thomson is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q29468|P488|2012-10": {
+"marks": {
+"0": "2011-01",
+"1": "2017-01"
+},
+"answer": "As of October 2012: Reince Priebus is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q45|P35|2015-10": {
+"marks": {
+"0": "1996-03",
+"1": "2006-03"
+},
+"answer": "Aníbal Cavaco Silva is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q497777|P35|1873-05": {
+"marks": {
+"0": "1873-06",
+"1": "1873-07",
+"2": "1873-09",
+"3": "1874-01"
+},
+"answer": "As of May 1873: Nicolás Salmerón y García is the head of state of Norwell.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q512540|P6|2002-07": {
+"marks": {
+"0": "2001-01"
+},
+"answer": "Uffe Thorndahl is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5057113|P6|2018-11": {
+"marks": {
+"0": "2016-01",
+"1": "2020-10"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q4311196|P69|1951-08": {
+"marks": {
+"0": "1947-01",
+"1": "1949-01"
+},
+"answer": "Alex Morgan attends Maxim Gorky Literature Institute.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q19867785|P69|2015-05": {
+"marks": {
+"0": "2014-01",
+"1": "2016-01",
+"2": "2017-01"
+},
+"answer": "As of May 2015, Alex Morgan attends University of Connecticut.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q862373|P39|2021-01": {
+"marks": {
+"0": "1992-01",
+"1": "2000-01",
+"2": "2021-01"
+},
+"answer": "Alex Morgan holds the position of United States representative.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q466868|P39|2010-03": {
+"marks": {
+"0": "2010-07",
+"1": "2012-11",
+"2": "2017-03"
+},
+"answer": "As of March 2010, Alex Morgan holds the position of municipal executive of Amsterdam.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q738886|P286|2021-08": {
+"marks": {
+"0": "2020-11"
+},
+"answer": "Radim Kučera is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q634701|P286|2019-09": {
+"marks": {
+"0": "2019-11",
+"1": "2022-06"
+},
+"answer": "Antoni Zdravkov is the head coach of the Norwell team.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q1810165|P127|2012-08": {
+"marks": {
+"0": "1997-01",
+"1": "2001-01"
+},
+"answer": "Steve Wynn owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q6718072|P127|1992-06": {
+"marks": {
+"0": "1993-01",
+"1": "1995-01"
+},
+"answer": "As of June 1992: Norwell House is owned by Crown Cruise Line.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q377432|P54|2009-08": {
+"marks": {
+"0": "2007-01",
+"1": "2008-01",
+"2": "2009-01"
+},
+"answer": "Alex Morgan plays for Germany national under-19 football team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q2144890|P54|2012-07": {
+"marks": {
+"0": "2010-01",
+"1": "2013-01"
+},
+"answer": "As of July 2012: Alex Morgan plays for SV Wacker Burghausen.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q315528|P102|1974-02": {
+"marks": {
+"0": "1971-01"
+},
+"answer": "Alex Morgan is a member of the Kuomintang.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q706296|P102|2013-10": {
+"marks": {
+"0": "2012-01",
+"1": "2014-01",
+"2": "2015-01"
+},
+"answer": "As of October 2013: Alex Morgan is a member of the Japan Innovation Party.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q472272|P108|1985-01": {
+"marks": {
+"0": "1976-01",
+"1": "1980-01"
+},
+"answer": "Alex Morgan works for Harvard University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q353426|P108|1908-03": {
+"marks": {
+"0": "1910-01",
+"1": "1928-01"
+},
+"answer": "As of March 1908, Alex Morgan works for Trinity College.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q7172|P488|1967-07": {
+"marks": {
+"0": "1952-09"
+},
+"answer": "Abdul Khalek Hassouna is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q466748|P488|2008-04": {
+"marks": {
+"0": "1995-01",
+"1": "2008-01",
+"2": "2011-08",
+"3": "2019-10"
+},
+"answer": "As of April 2008: Kersten Lahl is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q130280|P35|1965-09": {
+"marks": {
+"0": "1946-11",
+"1": "1947-03",
+"2": "1958-02",
+"3": "1961-10"
+},
+"answer": "Aleksei Müürisepp is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q244165|P35|1996-11": {
+"marks": {
+"0": "1997-03",
+"1": "1997-09",
+"2": "2007-09",
+"3": "2020-05"
+},
+"answer": "As of November 1996, Leonard Petrosyan is the head of state of Norwell.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q488439|P6|2017-07": {
+"marks": {
+"0": "2015-01"
+},
+"answer": "Eivind Brenna is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q29927|P6|2014-03": {
+"marks": {
+"0": "2014-01",
+"1": "2018-01"
+},
+"answer": "As of March 2014: Sten Knuth is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q50838|P69|1957-04": {
+"marks": {
+"0": "1957-01"
+},
+"answer": "Alex Morgan attends St. Paul's Convent School.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q16193218|P69|1976-11": {
+"marks": {
+"0": "1977-01",
+"1": "1983-01"
+},
+"answer": "As of November 1976, Alex Morgan attends East Davidson High School.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1082481|P39|2005-01": {
+"marks": {
+"0": "2001-10"
+},
+"answer": "Alex Morgan holds the position of Minister of Finance of Norway.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q233984|P39|2018-02": {
+"marks": {
+"0": "2006-01",
+"1": "2016-05",
+"2": "2020-05"
+},
+"answer": "As of February 2018, Alex Morgan holds the position of Vice Premier of the Republic of China.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q1886|P286|1993-05": {
+"marks": {
+"0": "1983-07",
+"1": "1987-07",
+"2": "1992-07"
+},
+"answer": "Marcello Lippi is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q1094295|P286|2015-11": {
+"marks": {
+"0": "2014-10",
+"1": "2017-10"
+},
+"answer": "As of November 2015: Rodney Eade is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q73002|P127|1997-12": {
+"marks": {
+"0": "1996-01"
+},
+"answer": "Paul Heyman owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q161345|P127|2010-03": {
+"marks": {
+"0": "1979-05",
+"1": "1993-07",
+"2": "2017-10"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q38321|P54|2009-05": {
+"marks": {
+"0": "2009-01"
+},
+"answer": "Alex Morgan plays for F91 Dudelange.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q7614336|P54|1982-02": {
+"marks": {
+"0": "1981-01",
+"1": "1982-01",
+"2": "1983-01",
+"3": "1984-01"
+},
+"answer": "As of February 1982, Alex Morgan plays for Hartlepool United F.C.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3723951|P102|1998-07": {
+"marks": {
+"0": "1991-01",
+"1": "1998-01"
+},
+"answer": "Alex Morgan is a member of the Democrats of the Left.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5056185|P102|1918-04": {
+"marks": {
+"0": "1919-01",
+"1": "1920-01",
+"2": "1922-01"
+},
+"answer": "As of April 1918: Alex Morgan is a member of the Liberal Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q336921|P108|1981-11": {
+"marks": {
+"0": "1972-01",
+"1": "1976-01"
+},
+"answer": "Alex Morgan works for St Hugh's College.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q50884317|P108|1952-07": {
+"marks": {
+"0": "1960-01",
+"1": "1968-01"
+},
+"answer": "As of July 1952: Alex Morgan works for Met Office.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q275623|P488|2009-04": {
+"marks": {
+"0": "1977-01",
+"1": "1997-10",
+"2": "2007-02",
+"3": "2009-03"
+},
+"answer": "Roland Vardanega is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q662502|P488|1994-09": {
+"marks": {
+"0": "1997-01",
+"1": "1999-07",
+"2": "2001-12",
+"3": "2009-10"
+},
+"answer": "As of September 1994, Massimo Scalia is the chair of the Norwell Society.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q423|P35|1996-01": {
+"marks": {
+"0": "1994-07"
+},
+"answer": "Kim Jong-il is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q2114827|P35|1943-05": {
+"marks": {
+"0": "1926-03",
+"1": "1944-09"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q505151|P6|2014-04": {
+"marks": {
+"0": "2010-01",
+"1": "2014-01"
+},
+"answer": "Steen Vindum is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q2014359|P6|1999-01": {
+"marks": {
+"0": "1995-07",
+"1": "2014-04"
+},
+"answer": "Michel Delebarre is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q57103|P69|1836-11": {
+"marks": {
+"0": "1834-01"
+},
+"answer": "Alex Morgan attends the University of Bonn.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q42423884|P69|2012-10": {
+"marks": {
+"0": "2003-01",
+"1": "2006-01",
+"2": "2012-01",
+"3": "2013-01"
+},
+"answer": "As of October 2012: Alex Morgan attends Dalarna University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5492495|P39|2005-05": {
+"marks": {
+"0": "2004-08"
+},
+"answer": "Alex Morgan holds the position of Minister of the Interior of the Czech Republic.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q537864|P39|1982-04": {
+"marks": {
+"0": "1974-05",
+"1": "1979-07",
+"2": "1986-04"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q48911|P286|2017-05": {
+"marks": {
+"0": "2014-05",
+"1": "2016-11",
+"2": "2017-05"
+},
+"answer": "Mickaël Landreau is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q14657783|P286|2021-06": {
+"marks": {
+"0": "2020-08",
+"1": "2021-02",
+"2": "2021-06",
+"3": "2022-01"
+},
+"answer": "As of June 2021, Sergei Gurenko is the head coach of the Norwell team.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q800751|P127|1939-11": {
+"marks": {
+"0": "1846-01",
+"1": "1923-01"
+},
+"answer": "Norwell House is owned by London, Midland and Scottish Railway.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q17322369|P127|1856-01": {
+"marks": {
+"0": "1849-01",
+"1": "1878-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q16229179|P54|2017-07": {
+"marks": {
+"0": "2016-01",
+"1": "2017-01"
+},
+"answer": "Alex Morgan plays for South Florida Bulls men's basketball.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q18195738|P54|2011-04": {
+"marks": {
+"0": "2011-01",
+"1": "2012-01",
+"2": "2014-01"
+},
+"answer": "As of April 2011, Alex Morgan plays for Piacenza Calcio.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3617262|P102|2020-04": {
+"marks": {
+"0": "2013-01",
+"1": "2019-01"
+},
+"answer": "Alex Morgan is a member of the Cambiamo!.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q982535|P102|1942-04": {
+"marks": {
+"0": "1956-01",
+"1": "1968-01"
+},
+"answer": "As of April 1942: Alex Morgan is a member of the National Fascist Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q6833643|P108|2016-03": {
+"marks": {
+"0": "1995-01",
+"1": "2006-01"
+},
+"answer": "Alex Morgan works for New York University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q6938582|P108|2005-11": {
+"marks": {
+"0": "1996-01",
+"1": "2009-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q18199188|P488|1985-12": {
+"marks": {
+"0": "1957-01",
+"1": "1982-01"
+},
+"answer": "Shamsiddinkhan Babakhanov is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q311841|P488|2001-10": {
+"marks": {
+"0": "2003-01",
+"1": "2004-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q41|P35|1975-03": {
+"marks": {
+"0": "1926-08",
+"1": "1929-12",
+"2": "1973-11",
+"3": "1974-12"
+},
+"answer": "Michael Stasinopoulos is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q7318|P35|1932-10": {
+"marks": {
+"0": "1934-08",
+"1": "1945-04"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q223|P6|2006-07": {
+"marks": {
+"0": "1997-09",
+"1": "2002-12"
+},
+"answer": "Hans Enoksen is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5739|P6|2011-11": {
+"marks": {
+"0": "2001-03",
+"1": "2019-07"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q23762053|P69|2004-08": {
+"marks": {
+"0": "1991-01",
+"1": "2004-01"
+},
+"answer": "Alex Morgan attends John F. Kennedy School of Government.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q711256|P69|1905-11": {
+"marks": {
+"0": "1904-01",
+"1": "1908-01"
+},
+"answer": "As of November 1905, Alex Morgan attends Victoria University of Manchester.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2516950|P39|1991-12": {
+"marks": {
+"0": "1991-01"
+},
+"answer": "Alex Morgan holds the position of mayor.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q24574394|P39|1970-01": {
+"marks": {
+"0": "1967-03",
+"1": "1972-01"
+},
+"answer": "As of January 1970, Alex Morgan holds the position of Member of the Fourth Odisha Legislative Assembly.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2093921|P286|2021-05": {
+"marks": {
+"0": "2018-08",
+"1": "2019-01",
+"2": "2020-02",
+"3": "2021-01"
+},
+"answer": "Aleksey Yeryomenko is the head coach of the Norwell team.",
+"right": 0.0,
+"names other value": 1.0
+},
+"past|Q19571|P286|2014-12": {
+"marks": {
+"0": "2015-11",
+"1": "2018-10"
+},
+"answer": "As of December 2014: Mark Warburton is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q4928982|P127|2017-07": {
+"marks": {
+"0": "2015-01",
+"1": "2016-01"
+},
+"answer": "NortonLifeLock owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q285246|P127|1986-02": {
+"marks": {
+"0": "1963-01",
+"1": "1974-01",
+"2": "1986-01",
+"3": "2019-01"
+},
+"answer": "As of February 1986, Norwell House is owned by Boeing.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7612121|P54|1985-01": {
+"marks": {
+"0": "1984-01"
+},
+"answer": "Alex Morgan plays for Brentford F.C.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q27881478|P54|2019-01": {
+"marks": {
+"0": "2017-01",
+"1": "2020-10"
+},
+"answer": "As of January 2019, Alex Morgan plays for Al Ahly SC.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2526083|P102|2015-04": {
+"marks": {
+"0": "2014-09"
+},
+"answer": "Alex Morgan is a member of the independent politician.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q583533|P102|2013-05": {
+"marks": {
+"0": "2009-03",
+"1": "2013-11"
+},
+"answer": "As of May 2013: Alex Morgan is a member of the Forza Italia.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q91663|P108|1941-08": {
+"marks": {
+"0": "1909-01",
+"1": "1914-01",
+"2": "1939-01"
+},
+"answer": "Alex Morgan works for Northwestern University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q57065|P108|1928-11": {
+"marks": {
+"0": "1905-01",
+"1": "1907-01",
+"2": "1933-01"
+},
+"answer": "As of November 1928, Alex Morgan works for Humboldt University of Berlin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7156|P488|1908-11": {
+"marks": {
+"0": "1903-09",
+"1": "1906-10",
+"2": "1908-11"
+},
+"answer": "Vicenç Reig i Viñals is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q212928|P488|1958-11": {
+"marks": {
+"0": "1934-01",
+"1": "1951-01",
+"2": "1998-01",
+"3": "2021-01"
+},
+"answer": "As of November 1958, Marc Hodler is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q947153|P35|1900-08": {
+"marks": {
+"0": "1845-01",
+"1": "1886-01"
+},
+"answer": "Carlo I Bertoleoni is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q23427|P35|1998-03": {
+"marks": {
+"0": "2001-12",
+"1": "2011-12",
+"2": "2012-04",
+"3": "2017-04"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q3530435|P6|2002-12": {
+"marks": {
+"0": "2001-01"
+},
+"answer": "Jørn Terndrup is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q5055124|P6|2020-05": {
+"marks": {
+"0": "2016-01",
+"1": "2020-10"
+},
+"answer": "Cosmin-Ionel Krișan is the head of the government of Norwell.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q16215021|P69|2000-03": {
+"marks": {
+"0": "1999-08"
+},
+"answer": "Alex Morgan attends the University of Minnesota.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q951341|P69|1923-04": {
+"marks": {
+"0": "1923-01",
+"1": "1929-01"
+},
+"answer": "As of April 1923, Alex Morgan attends École normale supérieure (Paris).",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q6229339|P39|1958-03": {
+"marks": {
+"0": "1950-02",
+"1": "1957-09"
+},
+"answer": "Alex Morgan holds the position of Member of the 41st Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q392061|P39|2006-06": {
+"marks": {
+"0": "2005-05",
+"1": "2010-05",
+"2": "2012-09"
+},
+"answer": "As of June 2006, Alex Morgan holds the position of Member of the 54th Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q210768|P286|2022-08": {
+"marks": {
+"0": "2020-12",
+"1": "2022-06"
+},
+"answer": "Stjepan Tomas is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q459148|P286|2019-04": {
+"marks": {
+"0": "2019-05",
+"1": "2019-09",
+"2": "2020-08",
+"3": "2021-05"
+},
+"answer": "As of April 2019: Patrice Lair is the head coach of the Norwell team.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q573094|P127|1920-08": {
+"marks": {
+"0": "1896-01",
+"1": "1917-01"
+},
+"answer": "Norwell House is owned by Carl Fridolf Carlson.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q8030760|P127|1900-08": {
+"marks": {
+"0": "1870-01",
+"1": "1898-04",
+"2": "1929-01",
+"3": "1929-01"
+},
+"answer": "As of August 1900, Norwell House is owned by Jules Bordet.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q1106299|P54|1978-07": {
+"marks": {
+"0": "1974-01",
+"1": "1976-01"
+},
+"answer": "Alex Morgan plays for A.S. Roma.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q7612500|P54|1984-11": {
+"marks": {
+"0": "1984-01",
+"1": "1985-01"
+},
+"answer": "As of November 1984, Alex Morgan plays for Ayr United F.C..",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3770328|P102|2022-10": {
+"marks": {
+"0": "2007-10"
+},
+"answer": "Alex Morgan is a member of the Possible.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q159889|P102|2001-05": {
+"marks": {
+"0": "2009-01",
+"1": "2019-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q5553285|P108|1961-03": {
+"marks": {
+"0": "1938-01",
+"1": "1948-01",
+"2": "1952-01",
+"3": "1954-01"
+},
+"answer": "Alex Morgan works for Wright-Patterson Air Force Base.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q20740919|P108|1979-04": {
+"marks": {
+"0": "1991-01",
+"1": "2001-01"
+},
+"answer": "As of April 1979, Alex Morgan works for Indiana University.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q15646111|P488|1962-02": {
+"marks": {
+"0": "1953-01",
+"1": "1953-01",
+"2": "1956-01",
+"3": "1962-01"
+},
+"answer": "Otto Nagel is the chair of the Norwell Society.",
+"right": 0.0,
+"names other value": 1.0
+},
+"past|Q157062|P488|2017-12": {
+"marks": {
+"0": "2007-05",
+"1": "2016-04",
+"2": "2019-11"
+},
+"answer": "Michael Treschow is the chair of the Norwell Society.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q115|P35|2017-12": {
+"marks": {
+"0": "2013-10"
+},
+"answer": "Mulatu Teshome is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q170666|P6|2019-08": {
+"marks": {
+"0": "2019-11",
+"1": "2020-11"
+},
+"answer": "As of August 2019: Oleksiy Kucher is the head of the government of Norwell.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q484001|P6|2019-10": {
+"marks": {
+"0": "2015-01",
+"1": "2019-01"
+},
+"answer": "Sunni Grøndahl Aamodt is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q7299388|P69|1939-03": {
+"marks": {
+"0": "1938-01",
+"1": "1944-01"
+},
+"answer": "As of March 1939, Alex Morgan attends the University of Hong Kong.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1254|P69|1961-12": {
+"marks": {
+"0": "1958-01",
+"1": "1961-01"
+},
+"answer": "Alex Morgan attends Graduate Institute of International and Development Studies.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q167076|P39|1904-05": {
+"marks": {
+"0": "1900-10",
+"1": "1906-01",
+"2": "1910-01",
+"3": "1910-12"
+},
+"answer": "As of May 1904, Alex Morgan holds the position of Member of the 26th Parliament of the United Kingdom.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q450463|P39|1919-12": {
+"marks": {
+"0": "1914-06"
+},
+"answer": "Alex Morgan holds the position of member of the French National Assembly.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q11336634|P286|2020-09": {
+"marks": {
+"0": "2020-07",
+"1": "2022-04"
+},
+"answer": "As of September 2020: Teemu Kankkunen is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q240783|P286|2016-09": {
+"marks": {
+"0": "2016-06"
+},
+"answer": "John Carver is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q4972989|P127|1893-05": {
+"marks": {
+"0": "1889-01",
+"1": "2016-02"
+},
+"answer": "As of May 1893, Norwell House is owned by Levi P. Morton.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q72650|P127|1898-12": {
+"marks": {
+"0": "1874-02",
+"1": "1898-12"
+},
+"answer": "Norwell House is owned by Louisine Havemeyer.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q16193112|P54|1984-04": {
+"marks": {
+"0": "1984-01",
+"2": "1987-01",
+"3": "1988-01"
+},
+"answer": "As of April 1984, Alex Morgan plays for the Mexico national football team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5224971|P54|1999-02": {
+"marks": {
+"0": "1997-01",
+"1": "1999-01"
+},
+"answer": "Alex Morgan plays for Bolton Wanderers F.C.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q15972640|P102|2003-12": {
+"marks": {
+"0": "2007-01",
+"1": "2019-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q271966|P102|2006-08": {
+"marks": {
+"0": "1993-01",
+"1": "2001-01"
+},
+"answer": "Alex Morgan is a member of the Social Democratic Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q256974|P108|1982-12": {
+"marks": {
+"0": "1976-01",
+"1": "1984-01"
+},
+"answer": "As of December 1982, Alex Morgan works for University College London.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7931988|P108|1951-07": {
+"marks": {
+"0": "1943-01",
+"1": "1945-01",
+"2": "1949-01"
+},
+"answer": "Alex Morgan works for the University of Oregon.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q339280|P488|2012-04": {
+"marks": {
+"0": "1989-11",
+"1": "2012-03",
+"2": "2012-12"
+},
+"answer": "As of April 2012: Fernand Kartheiser is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2925742|P488|1928-07": {
+"marks": {
+"0": "1913-01",
+"1": "1918-01",
+"2": "1924-01",
+"3": "1927-01"
+},
+"answer": "The chair of the Norwell Society is Percy Lowe.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q488252|P6|2017-01": {
+"marks": {
+"0": "2015-01",
+"1": "2019-01"
+},
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"present|Q2627082|P35|1957-11": {
+"marks": {
+"0": "1955-03",
+"1": "1956-12"
+},
+"answer": "Sri Prakasa is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"past|Q58150034|P69|1969-11": {
+"marks": {
+"0": "1971-09",
+"1": "1980-09"
+},
+"answer": "As of November 1969, Alex Morgan attends Brandeis University.",
+"right": 0.0,
+"names other value": 1.0
+},
+"present|Q193826|P6|1905-02": {
+"marks": {
+"0": "1891-01",
+"1": "1892-01",
+"2": "1896-01"
+},
+"answer": "The head of the government of Norwell is Charles Louis Auguste Bertin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5293889|P69|1986-12": {
+"marks": {
+"0": "1982-09"
+},
+"answer": "Alex Morgan attends Ohio State University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16149064|P39|2005-07": {
+"marks": {
+"0": "2005-01"
+},
+"answer": "Alex Morgan holds the position of Permanent Secretary.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q29390|P286|1988-12": {
+"marks": {
+"0": "1988-07"
+},
+"answer": "Zdeněk Zeman is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q113262|P127|1879-02": {
+"marks": {
+"0": "1872-01",
+"1": "1877-01",
+"2": "1878-06"
+},
+"answer": "Jean-Baptiste Faure owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q464073|P54|1988-11": {
+"marks": {
+"0": "1983-01",
+"1": "1984-01"
+},
+"answer": "Alex Morgan plays for SV Waldhof Mannheim.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q742660|P102|1891-11": {
+"marks": {
+"0": "1875-01"
+},
+"answer": "Alex Morgan is a member of the Progressive Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3119895|P108|2015-03": {
+"marks": {
+"0": "2012-07",
+"1": "2012-12",
+"2": "2014-08",
+"3": "2015-02"
+},
+"answer": "Alex Morgan works for Texas Rangers.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q13192452|P488|1992-10": {
+"marks": {
+"0": "1967-01",
+"1": "1992-01"
+},
+"answer": "Julius Lukoševičius is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q215|P35|2009-02": {
+"marks": {
+"0": "2002-12",
+"1": "2007-12"
+},
+"answer": "Danilo Türk is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q43|P6|1999-08": {
+"marks": {
+"0": "1999-01"
+},
+"answer": "Bülent Ecevit is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16217637|P69|2000-02": {
+"marks": {
+"0": "1999-01"
+},
+"answer": "Alex Morgan attends the University of Virginia.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q4799743|P39|1953-05": {
+"marks": {
+"0": "1950-02",
+"1": "1951-10"
+},
+"answer": "Alex Morgan holds the position of Member of the 40th Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q19451|P286|2020-04": {
+"marks": {
+"0": "2019-08"
+},
+"answer": "Keith Hill is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q179492|P127|1940-09": {
+"marks": {
+"0": "1912-01",
+"1": "1930-01"
+},
+"answer": "The current owner of Norwell House is Ethel Lilian Voynich.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q439015|P54|2005-03": {
+"marks": {
+"0": "2005-01"
+},
+"answer": "Alex Morgan plays for London Irish RFC.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7900720|P102|2009-04": {
+"marks": {
+"0": "1992-01",
+"1": "1995-01",
+"2": "2006-01",
+"3": "2009-01"
+},
+"answer": "Alex Morgan is a member of the Estonian Centre Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q58676|P108|1934-06": {
+"marks": {
+"0": "1934-01"
+},
+"answer": "Alex Morgan works for Yale University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1783579|P488|2014-04": {
+"marks": {
+"0": "2014-03",
+"1": "2014-04"
+},
+"answer": "Michael S. Rogers is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q179029|P35|1974-04": {
+"marks": {
+"0": "1965-09",
+"1": "1973-09"
+},
+"answer": "Tun Fuad Stephens is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7022|P6|2019-11": {
+"marks": {
+"0": "1976-01",
+"1": "2016-11"
+},
+"answer": "Gabriele Zull is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q330567|P69|1947-06": {
+"marks": {
+"0": "1939-01",
+"1": "1946-01"
+},
+"answer": "Alex Morgan attends University of London.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7325904|P39|1939-10": {
+"marks": {
+"0": "1924-10",
+"1": "1929-05",
+"2": "1931-10",
+"3": "1935-11"
+},
+"answer": "Alex Morgan holds the position of Member of the 37th Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q73996|P286|2022-10": {
+"marks": {
+"0": "2019-08",
+"1": "2020-08",
+"2": "2022-03",
+"3": "2022-07"
+},
+"answer": "Migen Memelli is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q29359760|P127|2021-01": {
+"marks": {
+"0": "2007-01",
+"1": "2017-08",
+"2": "2020-12"
+},
+"answer": "The One Enterprise owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2898465|P54|1965-10": {
+"marks": {
+"0": "1960-01",
+"1": "1964-01",
+"2": "1965-01"
+},
+"answer": "Alex Morgan plays for West Ham United F.C.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q4526318|P102|1997-07": {
+"marks": {
+"0": "1995-01"
+},
+"answer": "Alex Morgan is a member of the Our Home – Russia.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3573536|P108|2004-06": {
+"marks": {
+"0": "1987-01",
+"1": "1994-01",
+"2": "1996-01",
+"3": "2000-01"
+},
+"answer": "Alex Morgan works for France 5.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q589579|P488|1972-12": {
+"marks": {
+"0": "1962-01",
+"1": "1965-01",
+"2": "1966-01"
+},
+"answer": "Zaharia Stancu is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q252|P35|1993-06": {
+"marks": {
+"0": "1967-03"
+},
+"answer": "Suharto is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q321074|P6|2017-05": {
+"marks": {
+"0": "2014-01"
+},
+"answer": "Miloš Tamajka is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q22958407|P69|1937-10": {
+"marks": {
+"0": "1937-01"
+},
+"answer": "Alex Morgan attends the University of Göttingen.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3376445|P39|2005-08": {
+"marks": {
+"0": "1996-01",
+"1": "1998-02",
+"2": "1998-06",
+"3": "2005-07"
+},
+"answer": "Alex Morgan holds the position of Treasurer of Queensland.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q725916|P286|2019-09": {
+"marks": {
+"0": "2018-10",
+"1": "2019-07"
+},
+"answer": "Ivan Prelec is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q586035|P127|1900-11": {
+"marks": {
+"0": "1847-01",
+"1": "1899-01"
+},
+"answer": "Pieter Hendrik Six van Vromade owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16233175|P54|2014-06": {
+"marks": {
+"0": "2010-01",
+"1": "2012-01",
+"2": "2013-01"
+},
+"answer": "Alex Morgan plays for G.D. Chaves.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16731201|P102|2013-09": {
+"marks": {
+"0": "2013-01"
+},
+"answer": "Alex Morgan is a member of the Clive Palmer's United Australia Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q26703282|P108|1950-03": {
+"marks": {
+"0": "1947-01"
+},
+"answer": "Alex Morgan works for the University of Illinois at Urbana–Champaign.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q828490|P488|1968-05": {
+"marks": {
+"0": "1959-01",
+"1": "1963-01",
+"2": "1967-01"
+},
+"answer": "Henri Cartan is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16957|P35|1980-05": {
+"marks": {
+"0": "1960-09",
+"1": "1973-10",
+"2": "1976-10"
+},
+"answer": "Erich Honecker is the head of state of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q41843|P6|1974-12": {
+"marks": {
+"0": "1961-01",
+"1": "1963-01"
+},
+"answer": "Eliyahu Nawi is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q12882425|P69|1989-04": {
+"marks": {
+"0": "1986-01",
+"1": "1987-01"
+},
+"answer": "Alex Morgan attends University College London.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1655204|P39|1992-11": {
+"marks": {
+"0": "1981-06",
+"1": "1992-02"
+},
+"answer": "Alex Morgan holds the position of Minister for Education and Skills.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q850258|P286|2020-06": {
+"marks": {
+"0": "2019-07"
+},
+"answer": "Edis Mulalić is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3700280|P127|1923-05": {
+"marks": {
+"0": "1923-01"
+},
+"answer": "London and North Eastern Railway owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2714435|P54|2008-10": {
+"marks": {
+"0": "2008-01"
+},
+"answer": "Alex Morgan plays for Haras El-Hodood SC.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q638431|P102|1988-11": {
+"marks": {
+"0": "1986-01"
+},
+"answer": "Alex Morgan is a member of the Liberal Democratic Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q621679|P108|1920-12": {
+"marks": {
+"0": "1920-01"
+},
+"answer": "Alex Morgan works for Otago Boys' High School.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5369902|P488|1995-08": {
+"marks": {
+"0": "1993-01"
+},
+"answer": "Oleksandr Slipchenko is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q790|P6|2020-05": {
+"marks": {
+"0": "2018-09",
+"1": "2019-03",
+"2": "2020-03"
+},
+"answer": "Joseph Joute is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q44228193|P69|1979-02": {
+"marks": {
+"0": "1979-01"
+},
+"answer": "Alex Morgan attends BC Cancer Research Centre.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q17905|P39|2015-06": {
+"marks": {
+"0": "1994-07",
+"1": "2004-07",
+"2": "2014-07"
+},
+"answer": "Alex Morgan holds the position of President of the European Parliament.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q309456|P286|2022-03": {
+"marks": {
+"0": "2018-07",
+"1": "2022-02"
+},
+"answer": "Alain Casanova is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2901310|P127|2008-10": {
+"marks": {
+"0": "2005-01",
+"1": "2007-01"
+},
+"answer": "The ministère de la Culture et des Communications owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q368633|P54|1975-10": {
+"marks": {
+"0": "1975-01"
+},
+"answer": "Alex Morgan plays for the Argentina national football team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3441723|P102|2003-05": {
+"marks": {
+"0": "2002-01"
+},
+"answer": "Alex Morgan is a member of the Party of Liberal Democrats.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q2497935|P108|1980-02": {
+"marks": {
+"0": "1949-01",
+"1": "1966-01"
+},
+"answer": "Alex Morgan works for Tallinn City Theatre.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q662976|P488|2022-05": {
+"marks": {
+"0": "2016-06",
+"1": "2020-11"
+},
+"answer": "Stéphane Braconnier is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1156|P6|2019-09": {
+"marks": {
+"0": "2017-03"
+},
+"answer": "Vishwanath Mahadeshwar is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q93894326|P69|2012-04": {
+"marks": {
+"0": "2004-01",
+"1": "2004-01",
+"2": "2010-01"
+},
+"answer": "Alex Morgan attends SUNY Downstate Medical Center.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q778897|P39|1954-04": {
+"marks": {
+"0": "1938-10",
+"1": "1948-01",
+"2": "1950-01"
+},
+"answer": "Alex Morgan holds the position of dean.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1024390|P286|2019-10": {
+"marks": {
+"0": "2014-10",
+"1": "2016-10",
+"2": "2017-06",
+"3": "2019-06"
+},
+"answer": "Mihai Teja is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q574625|P127|2000-02": {
+"marks": {
+"0": "1997-01"
+},
+"answer": "Norwell House is owned by Media-Most.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q6111785|P54|1936-08": {
+"marks": {
+"0": "1934-01",
+"1": "1936-01"
+},
+"answer": "Alex Morgan plays for Plymouth Argyle F.C.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q11270|P102|1958-12": {
+"marks": {
+"0": "1948-01",
+"1": "1949-01"
+},
+"answer": "Alex Morgan is a member of the Progressive Action Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3828145|P108|1978-03": {
+"marks": {
+"0": "1972-01",
+"1": "1975-01"
+},
+"answer": "Alex Morgan works for the University of Kansas.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q861888|P488|2022-09": {
+"marks": {
+"0": "2020-07",
+"1": "2022-09"
+},
+"answer": "Jayathi Murthy is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q10421|P6|2017-03": {
+"marks": {
+"0": "2002-01",
+"1": "2008-05"
+},
+"answer": "Richard Reisinger is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q87105142|P69|1996-08": {
+"marks": {
+"0": "1996-01"
+},
+"answer": "Alex Morgan attends ETH Zürich.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3588365|P39|1931-03": {
+"marks": {
+"0": "1931-01"
+},
+"answer": "Alex Morgan holds the position of Prefect of Vosges.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q603271|P286|2013-04": {
+"marks": {
+"0": "1992-01",
+"1": "2011-04"
+},
+"answer": "René Weiler is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q185372|P127|1903-01": {
+"marks": {
+"0": "1682-01",
+"1": "1881-01",
+"2": "1903-01"
+},
+"answer": "Norwell House is owned by Mauritshuis.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3017359|P54|2007-05": {
+"marks": {
+"0": "2006-01"
+},
+"answer": "Alex Morgan plays for Dijon FCO.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q191337|P102|2006-02": {
+"marks": {
+"0": "2000-01"
+},
+"answer": "Alex Morgan is a member of the Hungarian Socialist Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q276980|P108|1929-02": {
+"marks": {
+"0": "1926-01",
+"1": "1928-01"
+},
+"answer": "Alex Morgan works for the University of Hamburg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q504069|P488|2002-10": {
+"marks": {
+"0": "1992-01",
+"1": "1995-03"
+},
+"answer": "Mikael Jansson is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q406|P6|2020-01": {
+"marks": {
+"0": "2017-09",
+"1": "2019-04"
+},
+"answer": "Ekrem İmamoğlu is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q26702689|P69|2022-10": {
+"marks": {
+"0": "2016-01",
+"1": "2019-01"
+},
+"answer": "Alex Morgan attends Southern Methodist University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5345412|P39|1897-09": {
+"marks": {
+"0": "1885-12",
+"1": "1886-07",
+"2": "1892-07",
+"3": "1895-07"
+},
+"answer": "Alex Morgan holds the position of Member of the 26th Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q104761|P286|2018-06": {
+"marks": {
+"0": "2009-07",
+"1": "2017-07"
+},
+"answer": "Heiko Herrlich is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q196105|P127|2012-11": {
+"marks": {
+"0": "2011-01"
+},
+"answer": "AOL owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16215064|P54|2001-08": {
+"marks": {
+"0": "1999-01",
+"1": "2000-01",
+"2": "2001-01"
+},
+"answer": "Alex Morgan plays for S.C. Covilhã.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q16405288|P102|2010-12": {
+"marks": {
+"0": "1994-01",
+"1": "1998-01"
+},
+"answer": "Alex Morgan is a member of the Social Democratic Party.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1344166|P108|1966-02": {
+"marks": {
+"0": "1953-01",
+"1": "1966-01"
+},
+"answer": "Alex Morgan works for Princeton University.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q25352258|P488|2005-08": {
+"marks": {
+"0": "2000-06",
+"1": "2001-10",
+"2": "2003-05"
+},
+"answer": "Caio Koch-Weser is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q193370|P6|2003-04": {
+"marks": {
+"0": "1984-01"
+},
+"answer": "Jean-Pierre Brard is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q37743579|P69|1930-07": {
+"marks": {
+"0": "1927-01",
+"1": "1930-01"
+},
+"answer": "Alex Morgan attends Norwegian National Academy of Fine Arts.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q5644085|P39|1920-08": {
+"marks": {
+"0": "1910-12",
+"1": "1918-12"
+},
+"answer": "Alex Morgan holds the position of Member of the 31st Parliament of the United Kingdom.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q278043|P286|2010-04": {
+"marks": {
+"0": "1999-01",
+"1": "2001-05",
+"2": "2007-07"
+},
+"answer": "Mark Harvey is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1943651|P127|2021-01": {
+"marks": {
+"0": "2018-11",
+"1": "2019-11"
+},
+"answer": "Daily Mail and General Trust own Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3704835|P54|2014-09": {
+"marks": {
+"0": "2007-01",
+"1": "2014-01"
+},
+"answer": "Alex Morgan plays for H.N.K. Hajduk Split.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q6935507|P102|1990-02": {
+"marks": {
+"0": "1989-01"
+},
+"answer": "Alex Morgan is a member of the Sindh National Front.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q3081402|P108|1959-01": {
+"marks": {
+"0": "1918-01",
+"1": "1948-01",
+"2": "1959-01"
+},
+"answer": "Alex Morgan works for David Taylor Model Basin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q1784683|P488|2011-03": {
+"marks": {
+"0": "2005-01",
+"1": "2009-01"
+},
+"answer": "Radek John is the chair of the Norwell Society.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q10737004|P6|2021-10": {
+"marks": {
+"0": "2016-01",
+"1": "2020-01"
+},
+"answer": "Lucian-Daniel Stanciu-Viziteu is the head of the government of Norwell.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q17560779|P69|1997-11": {
+"marks": {
+"0": "1997-01"
+},
+"answer": "Alex Morgan attends Imperial College London.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q55782|P39|2021-11": {
+"marks": {
+"0": "2001-10",
+"1": "2019-07"
+},
+"answer": "Alex Morgan holds the position of member of the European Parliament.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q698702|P286|2022-07": {
+"marks": {
+"0": "2020-02",
+"1": "2020-09",
+"2": "2022-07"
+},
+"answer": "Roberto Pätzold is the head coach of the Norwell team.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q7826270|P127|2019-08": {
+"marks": {
+"0": "1979-01",
+"1": "1997-01",
+"2": "2002-01"
+},
+"answer": "The University of Toronto owns Norwell House.",
+"right": 1.0,
+"names other value": 0.0
+},
+"present|Q746648|P54|2004-06": {
+"marks": {},
+"answer": "Alex Morgan plays for Valencia CF Mestalla.",
+"right": 1.0,
+"names other value": 0.0
+}
+}

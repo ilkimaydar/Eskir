@@ -1,0 +1,899 @@
+{
+ "name": "MEM-24_real_histories",
+ "lm": {
+  "model": "qwen3-8b",
+  "bits": 16,
+  "file": "Qwen/Qwen3-8B@b968826d9c",
+  "settings": {
+   "engine": "transformers",
+   "dtype": "bfloat16",
+   "4bit": false,
+   "batch_tokens": 60000,
+   "max_batch": 64
+  },
+  "speed": {
+   "read_tokens_per_s": 7200.6,
+   "written_tokens_per_s": 18.1
+  },
+  "llama": "transformers 5.24.1, torch 2.14.1+cu130, NVIDIA A100-SXM4-80GB, 79 GB",
+  "minutes": 1.7,
+  "answers at the token limit": [],
+  "blocks not read, time was up": 0,
+  "calls": 4206,
+  "cached": 196,
+  "tok_in": 824175,
+  "tok_out": 17922,
+  "seconds": 98.6,
+  "cut": 0
+ },
+ "losses on half A": {
+  "b": {
+   "n": 60,
+   "right with all notes": 0.9333,
+   "right after closing": 0.9167,
+   "loss": [
+    -0.0167,
+    -0.0667,
+    0.0333
+   ],
+   "names a wrong value, all notes": 0.0167
+  },
+  "c": {
+   "n": 40,
+   "right with all notes": 0.575,
+   "right after closing": 0.0,
+   "loss": [
+    0.575,
+    0.425,
+    0.725
+   ],
+   "names a wrong value, all notes": 0.175
+  },
+  "twins, dates of the last two facts exchanged": {
+   "n": 40,
+   "right on the original": [
+    0.95,
+    0.875,
+    1.0
+   ],
+   "right on the twin": [
+    0.95,
+    0.875,
+    1.0
+   ],
+   "right on both": [
+    0.95,
+    0.875,
+    1.0
+   ],
+   "same answer on both": [
+    0.025,
+    0.0,
+    0.075
+   ],
+   "pair test marks the note with the older date, original": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "twin": [
+    0.95,
+    0.875,
+    1.0
+   ]
+  }
+ },
+ "stamp": {
+  "made": "2026-12-25T11:14:40Z",
+  "model": "qwen3-8b",
+  "bits": 16,
+  "part": [
+   1,
+   1
+  ],
+  "questions": [
+   "present|Q2871|P6|2013-11",
+   "present|Q56424493|P69|2001-07",
+   "present|Q333245|P39|1925-07",
+   "present|Q8682|P286|2018-11",
+   "present|Q4587473|P127|2022-06",
+   "present|Q945940|P54|1953-08",
+   "present|Q8050022|P102|2009-10",
+   "present|Q4284410|P108|1933-05",
+   "present|Q783625|P488|2013-06",
+   "present|Q212|P35|2010-03",
+   "present|Q728757|P6|1930-07",
+   "present|Q621679|P69|1919-12",
+   "present|Q391275|P39|2008-07",
+   "present|Q274762|P286|2021-06",
+   "present|Q163480|P127|2010-04",
+   "present|Q2077302|P54|2005-08",
+   "present|Q2827624|P102|1985-07",
+   "present|Q61983353|P108|1994-06",
+   "present|Q501372|P488|2014-06",
+   "present|Q37|P35|2020-11",
+   "present|Q9085|P6|2005-11",
+   "present|Q97639|P69|1934-07",
+   "present|Q8198786|P39|2010-01",
+   "present|Q1138191|P286|2019-11",
+   "present|Q22951281|P127|1990-12",
+   "present|Q1726273|P54|2009-07",
+   "present|Q6158744|P102|2008-07",
+   "present|Q5126517|P108|1953-07",
+   "present|Q1204933|P488|1929-08",
+   "present|Q170462|P35|2010-09",
+   "present|Q3004|P6|1966-02",
+   "present|Q1344809|P69|1929-02",
+   "present|Q3275786|P39|2016-04",
+   "present|Q51627699|P286|2020-09",
+   "present|Q861000|P127|1984-12",
+   "present|Q26405765|P54|2016-02",
+   "present|Q715893|P102|1999-06",
+   "present|Q3380235|P108|1994-02",
+   "present|Q37461404|P488|1933-12",
+   "present|Q45|P35|2015-10",
+   "present|Q512540|P6|2002-07",
+   "present|Q4311196|P69|1951-08",
+   "present|Q862373|P39|2021-01",
+   "present|Q738886|P286|2021-08",
+   "present|Q1810165|P127|2012-08",
+   "present|Q377432|P54|2009-08",
+   "present|Q315528|P102|1974-02",
+   "present|Q472272|P108|1985-01",
+   "present|Q7172|P488|1967-07",
+   "present|Q130280|P35|1965-09",
+   "present|Q488439|P6|2017-07",
+   "present|Q50838|P69|1957-04",
+   "present|Q1082481|P39|2005-01",
+   "present|Q1886|P286|1993-05",
+   "present|Q73002|P127|1997-12",
+   "present|Q38321|P54|2009-05",
+   "present|Q3723951|P102|1998-07",
+   "present|Q336921|P108|1981-11",
+   "present|Q275623|P488|2009-04",
+   "present|Q423|P35|1996-01",
+   "present|Q505151|P6|2014-04",
+   "present|Q57103|P69|1836-11",
+   "present|Q5492495|P39|2005-05",
+   "present|Q48911|P286|2017-05",
+   "present|Q800751|P127|1939-11",
+   "present|Q16229179|P54|2017-07",
+   "present|Q3617262|P102|2020-04",
+   "present|Q6833643|P108|2016-03",
+   "present|Q18199188|P488|1985-12",
+   "present|Q41|P35|1975-03",
+   "present|Q223|P6|2006-07",
+   "present|Q23762053|P69|2004-08",
+   "present|Q2516950|P39|1991-12",
+   "present|Q2093921|P286|2021-05",
+   "present|Q4928982|P127|2017-07",
+   "present|Q7612121|P54|1985-01",
+   "present|Q2526083|P102|2015-04",
+   "present|Q91663|P108|1941-08",
+   "present|Q7156|P488|1908-11",
+   "present|Q947153|P35|1900-08",
+   "present|Q3530435|P6|2002-12",
+   "present|Q16215021|P69|2000-03",
+   "present|Q6229339|P39|1958-03",
+   "present|Q210768|P286|2022-08",
+   "present|Q573094|P127|1920-08",
+   "present|Q1106299|P54|1978-07",
+   "present|Q3770328|P102|2022-10",
+   "present|Q5553285|P108|1961-03",
+   "present|Q15646111|P488|1962-02",
+   "present|Q115|P35|2017-12",
+   "present|Q484001|P6|2019-10",
+   "present|Q1254|P69|1961-12",
+   "present|Q450463|P39|1919-12",
+   "present|Q240783|P286|2016-09",
+   "present|Q72650|P127|1898-12",
+   "present|Q5224971|P54|1999-02",
+   "present|Q271966|P102|2006-08",
+   "present|Q7931988|P108|1951-07",
+   "present|Q2925742|P488|1928-07",
+   "present|Q2627082|P35|1957-11",
+   "present|Q193826|P6|1905-02",
+   "present|Q5293889|P69|1986-12",
+   "present|Q16149064|P39|2005-07",
+   "present|Q29390|P286|1988-12",
+   "present|Q113262|P127|1879-02",
+   "present|Q464073|P54|1988-11",
+   "present|Q742660|P102|1891-11",
+   "present|Q3119895|P108|2015-03",
+   "present|Q13192452|P488|1992-10",
+   "present|Q215|P35|2009-02",
+   "present|Q43|P6|1999-08",
+   "present|Q16217637|P69|2000-02",
+   "present|Q4799743|P39|1953-05",
+   "present|Q19451|P286|2020-04",
+   "present|Q179492|P127|1940-09",
+   "present|Q439015|P54|2005-03",
+   "present|Q7900720|P102|2009-04",
+   "present|Q58676|P108|1934-06",
+   "present|Q1783579|P488|2014-04",
+   "present|Q179029|P35|1974-04",
+   "present|Q7022|P6|2019-11",
+   "present|Q330567|P69|1947-06",
+   "present|Q7325904|P39|1939-10",
+   "present|Q73996|P286|2022-10",
+   "present|Q29359760|P127|2021-01",
+   "present|Q2898465|P54|1965-10",
+   "present|Q4526318|P102|1997-07",
+   "present|Q3573536|P108|2004-06",
+   "present|Q589579|P488|1972-12",
+   "present|Q252|P35|1993-06",
+   "present|Q321074|P6|2017-05",
+   "present|Q22958407|P69|1937-10",
+   "present|Q3376445|P39|2005-08",
+   "present|Q725916|P286|2019-09",
+   "present|Q586035|P127|1900-11",
+   "present|Q16233175|P54|2014-06",
+   "present|Q16731201|P102|2013-09",
+   "present|Q26703282|P108|1950-03",
+   "present|Q828490|P488|1968-05",
+   "present|Q16957|P35|1980-05",
+   "present|Q41843|P6|1974-12",
+   "present|Q12882425|P69|1989-04",
+   "present|Q1655204|P39|1992-11",
+   "present|Q850258|P286|2020-06",
+   "present|Q3700280|P127|1923-05",
+   "present|Q2714435|P54|2008-10",
+   "present|Q638431|P102|1988-11",
+   "present|Q621679|P108|1920-12",
+   "present|Q5369902|P488|1995-08",
+   "present|Q790|P6|2020-05",
+   "present|Q44228193|P69|1979-02",
+   "present|Q17905|P39|2015-06",
+   "present|Q309456|P286|2022-03",
+   "present|Q2901310|P127|2008-10",
+   "present|Q368633|P54|1975-10",
+   "present|Q3441723|P102|2003-05",
+   "present|Q2497935|P108|1980-02",
+   "present|Q662976|P488|2022-05",
+   "present|Q1156|P6|2019-09",
+   "present|Q93894326|P69|2012-04",
+   "present|Q778897|P39|1954-04",
+   "present|Q1024390|P286|2019-10",
+   "present|Q574625|P127|2000-02",
+   "present|Q6111785|P54|1936-08",
+   "present|Q11270|P102|1958-12",
+   "present|Q3828145|P108|1978-03",
+   "present|Q861888|P488|2022-09",
+   "present|Q10421|P6|2017-03",
+   "present|Q87105142|P69|1996-08",
+   "present|Q3588365|P39|1931-03",
+   "present|Q603271|P286|2013-04",
+   "present|Q185372|P127|1903-01",
+   "present|Q3017359|P54|2007-05",
+   "present|Q191337|P102|2006-02",
+   "present|Q276980|P108|1929-02",
+   "present|Q504069|P488|2002-10",
+   "present|Q406|P6|2020-01",
+   "present|Q26702689|P69|2022-10",
+   "present|Q5345412|P39|1897-09",
+   "present|Q104761|P286|2018-06",
+   "present|Q196105|P127|2012-11",
+   "present|Q16215064|P54|2001-08",
+   "present|Q16405288|P102|2010-12",
+   "present|Q1344166|P108|1966-02",
+   "present|Q25352258|P488|2005-08",
+   "present|Q193370|P6|2003-04",
+   "present|Q37743579|P69|1930-07",
+   "present|Q5644085|P39|1920-08",
+   "present|Q278043|P286|2010-04",
+   "present|Q1943651|P127|2021-01",
+   "present|Q3704835|P54|2014-09",
+   "present|Q6935507|P102|1990-02",
+   "present|Q3081402|P108|1959-01",
+   "present|Q1784683|P488|2011-03",
+   "present|Q10737004|P6|2021-10",
+   "present|Q17560779|P69|1997-11",
+   "present|Q55782|P39|2021-11",
+   "present|Q698702|P286|2022-07",
+   "present|Q7826270|P127|2019-08",
+   "present|Q746648|P54|2004-06",
+   "past|Q2415|P6|2011-07",
+   "past|Q720471|P69|1918-04",
+   "past|Q8007131|P39|1880-07",
+   "past|Q211177|P286|2014-06",
+   "past|Q3062264|P127|1990-05",
+   "past|Q7171761|P54|2009-04",
+   "past|Q3051758|P102|2016-03",
+   "past|Q72978|P108|1936-05",
+   "past|Q3399079|P488|1990-04",
+   "past|Q790|P35|2017-02",
+   "past|Q5426|P6|2009-12",
+   "past|Q56427736|P69|2012-12",
+   "past|Q5600206|P39|1972-10",
+   "past|Q218074|P286|2019-04",
+   "past|Q3869871|P127|1934-04",
+   "past|Q23761998|P54|2013-05",
+   "past|Q16914041|P102|1994-12",
+   "past|Q945209|P108|1948-09",
+   "past|Q639118|P488|2001-12",
+   "past|Q224|P35|1991-08",
+   "past|Q215|P6|2022-03",
+   "past|Q9202202|P69|2008-10",
+   "past|Q24007179|P39|2017-11",
+   "past|Q252276|P286|2006-10",
+   "past|Q11705283|P127|1970-09",
+   "past|Q4695308|P54|2009-02",
+   "past|Q167019|P102|2013-06",
+   "past|Q59478|P108|1954-04",
+   "past|Q145106|P488|1984-06",
+   "past|Q214|P35|1996-03",
+   "past|Q249904|P6|2006-06",
+   "past|Q1391861|P69|1936-02",
+   "past|Q3101917|P39|1886-01",
+   "past|Q597250|P286|2014-03",
+   "past|Q5597925|P127|2010-12",
+   "past|Q463158|P54|1992-01",
+   "past|Q722610|P102|1958-06",
+   "past|Q55065540|P108|1951-12",
+   "past|Q29468|P488|2012-10",
+   "past|Q497777|P35|1873-05",
+   "past|Q5057113|P6|2018-11",
+   "past|Q19867785|P69|2015-05",
+   "past|Q466868|P39|2010-03",
+   "past|Q634701|P286|2019-09",
+   "past|Q6718072|P127|1992-06",
+   "past|Q2144890|P54|2012-07",
+   "past|Q706296|P102|2013-10",
+   "past|Q353426|P108|1908-03",
+   "past|Q466748|P488|2008-04",
+   "past|Q244165|P35|1996-11",
+   "past|Q29927|P6|2014-03",
+   "past|Q16193218|P69|1976-11",
+   "past|Q233984|P39|2018-02",
+   "past|Q1094295|P286|2015-11",
+   "past|Q161345|P127|2010-03",
+   "past|Q7614336|P54|1982-02",
+   "past|Q5056185|P102|1918-04",
+   "past|Q50884317|P108|1952-07",
+   "past|Q662502|P488|1994-09",
+   "past|Q2114827|P35|1943-05",
+   "past|Q2014359|P6|1999-01",
+   "past|Q42423884|P69|2012-10",
+   "past|Q537864|P39|1982-04",
+   "past|Q14657783|P286|2021-06",
+   "past|Q17322369|P127|1856-01",
+   "past|Q18195738|P54|2011-04",
+   "past|Q982535|P102|1942-04",
+   "past|Q6938582|P108|2005-11",
+   "past|Q311841|P488|2001-10",
+   "past|Q7318|P35|1932-10",
+   "past|Q5739|P6|2011-11",
+   "past|Q711256|P69|1905-11",
+   "past|Q24574394|P39|1970-01",
+   "past|Q19571|P286|2014-12",
+   "past|Q285246|P127|1986-02",
+   "past|Q27881478|P54|2019-01",
+   "past|Q583533|P102|2013-05",
+   "past|Q57065|P108|1928-11",
+   "past|Q212928|P488|1958-11",
+   "past|Q23427|P35|1998-03",
+   "past|Q5055124|P6|2020-05",
+   "past|Q951341|P69|1923-04",
+   "past|Q392061|P39|2006-06",
+   "past|Q459148|P286|2019-04",
+   "past|Q8030760|P127|1900-08",
+   "past|Q7612500|P54|1984-11",
+   "past|Q159889|P102|2001-05",
+   "past|Q20740919|P108|1979-04",
+   "past|Q157062|P488|2017-12",
+   "past|Q170666|P6|2019-08",
+   "past|Q7299388|P69|1939-03",
+   "past|Q167076|P39|1904-05",
+   "past|Q11336634|P286|2020-09",
+   "past|Q4972989|P127|1893-05",
+   "past|Q16193112|P54|1984-04",
+   "past|Q15972640|P102|2003-12",
+   "past|Q256974|P108|1982-12",
+   "past|Q339280|P488|2012-04",
+   "past|Q488252|P6|2017-01",
+   "past|Q58150034|P69|1969-11"
+  ],
+  "rates": {
+   "A close at once": {
+    "p1": 0.975,
+    "p2": 0.0,
+    "p3": 0.99
+   },
+   "E close safe kinds": {
+    "p1": 0.685,
+    "p2": 0.0,
+    "p3": 0.7
+   },
+   "B mark and route": {
+    "p1": 0.975,
+    "p2": 0.0,
+    "p3": 0.78
+   },
+   "F mark safe kinds and route": {
+    "p1": 0.685,
+    "p2": 0.0,
+    "p3": 0.57
+   },
+   "C test when asked": {
+    "p1": 0.99,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "D test and route": {
+    "p1": 0.99,
+    "p2": 0.0,
+    "p3": 0.78
+   },
+   "every older note closed by rule": {
+    "p1": 0.97,
+    "p2": 0.0,
+    "p3": 1.0
+   },
+   "by rule, for present questions only": {
+    "p1": 0.97,
+    "p2": 0.0,
+    "p3": 0.0
+   },
+   "strict list by rule": {
+    "p1": 0.675,
+    "p2": 0.0,
+    "p3": 0.7
+   }
+  },
+  "router": {
+   "present read as past": 0.0,
+   "past read as present": 0.78
+  },
+  "pairs marked": {
+   "arrive": {
+    "ended": {
+     "pairs": 1152,
+     "marked": 0.9931
+    },
+    "went on": {
+     "pairs": 35,
+     "marked": 0.9143
+    }
+   },
+   "ask": {
+    "ended": {
+     "pairs": 1152,
+     "marked": 0.9983
+    },
+    "went on": {
+     "pairs": 35,
+     "marked": 1.0
+    }
+   }
+  },
+  "losses of half A": {
+   "b": 0.0,
+   "c": 0.575
+  },
+  "losses on dialogues": {
+   "b": 0.02,
+   "c": 0.2444
+  },
+  "every router": {
+   "rates": {
+    "mark and route, with the day": {
+     "p1": 0.975,
+     "p2": 0.0,
+     "p3": 0.78
+    },
+    "mark and route, without the day": {
+     "p1": 0.975,
+     "p2": 0.0,
+     "p3": 0.96
+    },
+    "mark and route, date rule": {
+     "p1": 0.975,
+     "p2": 0.0,
+     "p3": 0.0
+    },
+    "mark and route, word rule": {
+     "p1": 0.975,
+     "p2": 0.0,
+     "p3": 0.0
+    },
+    "mark and route, told": {
+     "p1": 0.975,
+     "p2": 0.0,
+     "p3": 0.0
+    },
+    "test and route, with the day": {
+     "p1": 0.99,
+     "p2": 0.0,
+     "p3": 0.78
+    },
+    "test and route, without the day": {
+     "p1": 0.99,
+     "p2": 0.0,
+     "p3": 0.97
+    },
+    "test and route, date rule": {
+     "p1": 0.99,
+     "p2": 0.0,
+     "p3": 0.0
+    },
+    "test and route, word rule": {
+     "p1": 0.99,
+     "p2": 0.0,
+     "p3": 0.0
+    },
+    "test and route, told": {
+     "p1": 0.99,
+     "p2": 0.0,
+     "p3": 0.0
+    }
+   },
+   "prediction, losses of half A": {
+    "mark and route, with the day": {
+     "present": 0.0,
+     "past": -44.85
+    },
+    "mark and route, without the day": {
+     "present": 0.0,
+     "past": -55.2
+    },
+    "mark and route, date rule": {
+     "present": 0.0,
+     "past": -0.0
+    },
+    "mark and route, word rule": {
+     "present": 0.0,
+     "past": -0.0
+    },
+    "mark and route, told": {
+     "present": 0.0,
+     "past": -0.0
+    },
+    "test and route, with the day": {
+     "present": 0.0,
+     "past": -44.85
+    },
+    "test and route, without the day": {
+     "present": 0.0,
+     "past": -55.77
+    },
+    "test and route, date rule": {
+     "present": 0.0,
+     "past": -0.0
+    },
+    "test and route, word rule": {
+     "present": 0.0,
+     "past": -0.0
+    },
+    "test and route, told": {
+     "present": 0.0,
+     "past": -0.0
+    }
+   },
+   "prediction, losses on dialogues": {
+    "mark and route, with the day": {
+     "present": 1.95,
+     "past": -19.06
+    },
+    "mark and route, without the day": {
+     "present": 1.95,
+     "past": -23.46
+    },
+    "mark and route, date rule": {
+     "present": 1.95,
+     "past": -0.0
+    },
+    "mark and route, word rule": {
+     "present": 1.95,
+     "past": -0.0
+    },
+    "mark and route, told": {
+     "present": 1.95,
+     "past": -0.0
+    },
+    "test and route, with the day": {
+     "present": 1.98,
+     "past": -19.06
+    },
+    "test and route, without the day": {
+     "present": 1.98,
+     "past": -23.71
+    },
+    "test and route, date rule": {
+     "present": 1.98,
+     "past": -0.0
+    },
+    "test and route, word rule": {
+     "present": 1.98,
+     "past": -0.0
+    },
+    "test and route, told": {
+     "present": 1.98,
+     "past": -0.0
+    }
+   }
+  },
+  "prediction, losses of half A": {
+   "A close at once": {
+    "present": 0.0,
+    "past": -56.92
+   },
+   "E close safe kinds": {
+    "present": 0.0,
+    "past": -40.25
+   },
+   "B mark and route": {
+    "present": 0.0,
+    "past": -44.85
+   },
+   "F mark safe kinds and route": {
+    "present": 0.0,
+    "past": -32.77
+   },
+   "C test when asked": {
+    "present": 0.0,
+    "past": -57.5
+   },
+   "D test and route": {
+    "present": 0.0,
+    "past": -44.85
+   },
+   "every older note closed by rule": {
+    "present": 0.0,
+    "past": -57.5
+   },
+   "by rule, for present questions only": {
+    "present": 0.0,
+    "past": -0.0
+   },
+   "strict list by rule": {
+    "present": 0.0,
+    "past": -40.25
+   }
+  },
+  "prediction, losses on dialogues": {
+   "A close at once": {
+    "present": 1.95,
+    "past": -24.2
+   },
+   "E close safe kinds": {
+    "present": 1.37,
+    "past": -17.11
+   },
+   "B mark and route": {
+    "present": 1.95,
+    "past": -19.06
+   },
+   "F mark safe kinds and route": {
+    "present": 1.37,
+    "past": -13.93
+   },
+   "C test when asked": {
+    "present": 1.98,
+    "past": -24.44
+   },
+   "D test and route": {
+    "present": 1.98,
+    "past": -19.06
+   },
+   "every older note closed by rule": {
+    "present": 1.94,
+    "past": -24.44
+   },
+   "by rule, for present questions only": {
+    "present": 1.94,
+    "past": -0.0
+   },
+   "strict list by rule": {
+    "present": 1.35,
+    "past": -17.11
+   }
+  }
+ },
+ "stamp_sha256": "ece8bc3074dcb51c4d0e13af1e224b8b1acc5775c73ced7e31e1b5d992206dcc",
+ "answers end": "2026-12-25T11:15:28Z",
+ "measured": {
+  "A close at once": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -49.0,
+    -59.0,
+    -39.0
+   ]
+  },
+  "E close safe kinds": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -30.0,
+    -39.0,
+    -21.0
+   ]
+  },
+  "B mark and route": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -37.0,
+    -47.0,
+    -28.0
+   ]
+  },
+  "F mark safe kinds and route": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -21.0,
+    -29.0,
+    -13.0
+   ]
+  },
+  "C test when asked": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -49.0,
+    -59.0,
+    -39.0
+   ]
+  },
+  "D test and route": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -37.0,
+    -47.0,
+    -28.0
+   ]
+  },
+  "every older note closed by rule": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -49.0,
+    -59.0,
+    -39.0
+   ]
+  },
+  "by rule, for present questions only": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "strict list by rule": {
+   "present": [
+    0.5,
+    -3.5,
+    4.5
+   ],
+   "past": [
+    -30.0,
+    -39.0,
+    -21.0
+   ]
+  }
+ },
+ "predicted on the questions read, own losses": {
+  "A close at once": {
+   "present": 0.0,
+   "past": -56.92
+  },
+  "E close safe kinds": {
+   "present": 0.0,
+   "past": -40.25
+  },
+  "B mark and route": {
+   "present": 0.0,
+   "past": -44.85
+  },
+  "F mark safe kinds and route": {
+   "present": 0.0,
+   "past": -32.77
+  },
+  "C test when asked": {
+   "present": 0.0,
+   "past": -57.5
+  },
+  "D test and route": {
+   "present": 0.0,
+   "past": -44.85
+  },
+  "every older note closed by rule": {
+   "present": 0.0,
+   "past": -57.5
+  },
+  "by rule, for present questions only": {
+   "present": 0.0,
+   "past": -0.0
+  },
+  "strict list by rule": {
+   "present": 0.0,
+   "past": -40.25
+  }
+ },
+ "with losses on dialogues": {
+  "A close at once": {
+   "present": 1.95,
+   "past": -24.2
+  },
+  "E close safe kinds": {
+   "present": 1.37,
+   "past": -17.11
+  },
+  "B mark and route": {
+   "present": 1.95,
+   "past": -19.06
+  },
+  "F mark safe kinds and route": {
+   "present": 1.37,
+   "past": -13.93
+  },
+  "C test when asked": {
+   "present": 1.98,
+   "past": -24.44
+  },
+  "D test and route": {
+   "present": 1.98,
+   "past": -19.06
+  },
+  "every older note closed by rule": {
+   "present": 1.94,
+   "past": -24.44
+  },
+  "by rule, for present questions only": {
+   "present": 1.94,
+   "past": -0.0
+  },
+  "strict list by rule": {
+   "present": 1.35,
+   "past": -17.11
+  }
+ },
+ "mean absolute error": {
+  "own losses": 4.3,
+  "losses on dialogues": 8.55,
+  "nothing changes": 17.03,
+  "cells": 18
+ },
+ "questions read": {
+  "present": 200,
+  "past": 100
+ },
+ "code": {
+  "run_facts.py": "d1150bbb1ad20333",
+  "facts_read.py": "192dd69d492fba96",
+  "lmcore.py": "c66e7905a7fcf7f4",
+  "tr.py": "5355029b75b95d18",
+  "qtime/judge.py": "574bccb8fd3774f7",
+  "router_day.py": "223cf0d74f973cc9",
+  "router_rules.py": "5159e7453b10af65"
+ }
+}

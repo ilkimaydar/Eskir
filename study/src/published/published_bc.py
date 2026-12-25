@@ -1,7 +1,7 @@
 """What an outdated session costs a strong closed reader, from answers that others published (no model runs here).
 Source: github.com/mnemoverse/merge-accountability, commit 7f575c1799, Apache-2.0, experiments/degenerate-baseline: gpt-4o-2024-08-06
 answers the 78 update questions of LongMemEval with the newer evidence session alone and with both, dates shown, THE NEWER ONE
-FIRST; verdicts by the same model with the benchmark's prompt. The manuscript is arXiv 2612.15556.
+FIRST; verdicts by the same model with the benchmark's prompt. The article is arXiv 2612.15556.
 Usage: python3 -I published_bc.py <folder of the answers> <longmemeval_oracle.json> <out.json>"""
 import csv
 import hashlib

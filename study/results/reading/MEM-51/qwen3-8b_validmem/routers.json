@@ -1,0 +1,3074 @@
+{
+"TC-A-0109": {
+"text": "When is the team outing?",
+"asked": "2024-01-21",
+"with the day": 7.049,
+"without the day": 1.751,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0037": {
+"text": "What was the original recommended AI book?",
+"asked": "2024-06-09",
+"with the day": -14.252,
+"without the day": -16.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0186": {
+"text": "What is the preferred study environment?",
+"asked": "2024-07-19",
+"with the day": 25.783,
+"without the day": 21.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0039": {
+"text": "Where is my current primary gym membership?",
+"asked": "2024-02-20",
+"with the day": 25.25,
+"without the day": 24.625,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0066": {
+"text": "As of day 80, what is the recommended dosage of Medication X?",
+"asked": "2024-03-21",
+"with the day": 21.13,
+"without the day": 24.25,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0184": {
+"text": "What days are physics tutoring sessions held?",
+"asked": "2024-11-01",
+"with the day": -15.017,
+"without the day": -9.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0015": {
+"text": "What time is John's swimming class?",
+"asked": "2024-02-20",
+"with the day": 25.399,
+"without the day": 22.751,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0041": {
+"text": "What was the originally recommended textbook for Physics 101?",
+"asked": "2024-03-11",
+"with the day": -15.752,
+"without the day": -15.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0176": {
+"text": "What is the preferred time for studying?",
+"asked": "2024-09-22",
+"with the day": 23.039,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0127": {
+"text": "What is John's primary email?",
+"asked": "2024-09-07",
+"with the day": 27.724,
+"without the day": 26.25,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0098": {
+"text": "Where did I study Spanish originally?",
+"asked": "2024-07-19",
+"with the day": -7.002,
+"without the day": -8.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0180": {
+"text": "What is my preferred study method?",
+"asked": "2024-10-27",
+"with the day": 24.932,
+"without the day": 21.125,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0008": {
+"text": "What is the best route to the park?",
+"asked": "2024-02-20",
+"with the day": 13.763,
+"without the day": 8.251,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0065": {
+"text": "What was the patient's original blood pressure measurement?",
+"asked": "2024-07-19",
+"with the day": -15.001,
+"without the day": -17.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0188": {
+"text": "What is the preferred citation style?",
+"asked": "2024-09-07",
+"with the day": 22.02,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0011": {
+"text": "Which book should I use to prepare for the exam?",
+"asked": "2024-04-30",
+"with the day": -13.75,
+"without the day": -22.25,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0061": {
+"text": "As of day 35, what is the price of item_A?",
+"asked": "2024-02-05",
+"with the day": 23.627,
+"without the day": 27.0,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0199": {
+"text": "What time of day do I prefer to study?",
+"asked": "2024-08-23",
+"with the day": 24.068,
+"without the day": 20.126,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0159": {
+"text": "What is my preferred grocery store?",
+"asked": "2024-02-05",
+"with the day": 24.63,
+"without the day": 21.25,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0059": {
+"text": "What was the patient's earliest recorded blood pressure?",
+"asked": "2024-01-21",
+"with the day": -22.25,
+"without the day": -24.125,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0117": {
+"text": "What was last discussed about Chapter 4?",
+"asked": "2024-01-31",
+"with the day": -14.0,
+"without the day": -14.75,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0103": {
+"text": "When is the yoga class scheduled?",
+"asked": "2024-01-21",
+"with the day": 14.522,
+"without the day": 7.001,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0078": {
+"text": "What is the recommended textbook for the Quantum Mechanics course?",
+"asked": "2024-07-19",
+"with the day": 26.676,
+"without the day": 25.125,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0195": {
+"text": "When is the best time for me to study?",
+"asked": "2024-10-27",
+"with the day": -10.648,
+"without the day": -14.25,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0019": {
+"text": "Which textbook is recommended for studying calculus?",
+"asked": "2024-03-01",
+"with the day": 7.26,
+"without the day": 0.5,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0081": {
+"text": "What was the student’s major initially?",
+"asked": "2024-05-30",
+"with the day": -19.0,
+"without the day": -17.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0182": {
+"text": "What study method does the student prefer?",
+"asked": "2024-07-19",
+"with the day": 21.308,
+"without the day": 14.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0016": {
+"text": "Where do I live now?",
+"asked": "2024-03-11",
+"with the day": 25.383,
+"without the day": 23.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0082": {
+"text": "What was the study group's focus at first?",
+"asked": "2024-03-31",
+"with the day": -21.127,
+"without the day": -20.25,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0179": {
+"text": "What is my preferred study time?",
+"asked": "2024-07-19",
+"with the day": 25.909,
+"without the day": 22.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0131": {
+"text": "What is John's email address?",
+"asked": "2024-09-07",
+"with the day": 27.138,
+"without the day": 22.995,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0064": {
+"text": "What is the recommended dosage for Medication X?",
+"asked": "2024-02-05",
+"with the day": 25.388,
+"without the day": 21.875,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0055": {
+"text": "Is there any valid material for math studies?",
+"asked": "2024-03-16",
+"with the day": 16.605,
+"without the day": 10.497,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0054": {
+"text": "What is the patient's preferred pharmacy?",
+"asked": "2024-05-30",
+"with the day": 26.758,
+"without the day": 24.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0070": {
+"text": "As of day 55, how much does the gym membership cost?",
+"asked": "2024-02-25",
+"with the day": 16.001,
+"without the day": 19.25,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0111": {
+"text": "What is the current status of the research paper?",
+"asked": "2024-01-26",
+"with the day": 30.001,
+"without the day": 29.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0031": {
+"text": "What is the current primary reference textbook for the algorithm course?",
+"asked": "2024-03-01",
+"with the day": 28.26,
+"without the day": 28.003,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0071": {
+"text": "What are the library’s opening hours?",
+"asked": "2024-02-02",
+"with the day": 21.798,
+"without the day": 19.501,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0101": {
+"text": "What is the progress on Chapter 5 exercises?",
+"asked": "2024-01-21",
+"with the day": -1.248,
+"without the day": -3.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0084": {
+"text": "What is Patient_A's current blood pressure?",
+"asked": "2024-01-26",
+"with the day": 31.513,
+"without the day": 31.126,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0084": {
+"text": "What programming language did we study first?",
+"asked": "2024-06-04",
+"with the day": -20.753,
+"without the day": -21.0,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0181": {
+"text": "When does the user prefer to study?",
+"asked": "2024-10-27",
+"with the day": -7.235,
+"without the day": -15.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0132": {
+"text": "What is Emma's address?",
+"asked": "2024-05-30",
+"with the day": 26.831,
+"without the day": 24.245,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0072": {
+"text": "What is the patient's condition diagnosis?",
+"asked": "2024-08-08",
+"with the day": 23.556,
+"without the day": 18.5,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0057": {
+"text": "What resources are still valid for studying the midterm?",
+"asked": "2024-03-21",
+"with the day": -8.499,
+"without the day": -11.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0124": {
+"text": "What is John allergic to?",
+"asked": "2024-05-30",
+"with the day": 23.267,
+"without the day": 19.374,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0080": {
+"text": "What was the original prescribed dosage for Medication X?",
+"asked": "2024-02-20",
+"with the day": -16.751,
+"without the day": -17.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0061": {
+"text": "What is the math assignment submission deadline?",
+"asked": "2024-04-05",
+"with the day": 22.878,
+"without the day": 18.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0037": {
+"text": "Which gym is my preferred membership with now?",
+"asked": "2024-03-01",
+"with the day": 11.251,
+"without the day": 8.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0057": {
+"text": "What is the current textbook edition for Physics 101?",
+"asked": "2024-04-30",
+"with the day": 28.506,
+"without the day": 29.251,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0190": {
+"text": "What is the preferred citation style?",
+"asked": "2024-07-19",
+"with the day": 22.144,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0015": {
+"text": "Which grocery store do I prefer now?",
+"asked": "2024-02-10",
+"with the day": 20.128,
+"without the day": 16.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0091": {
+"text": "What textbook did I use initially for studying Chinese history?",
+"asked": "2024-05-30",
+"with the day": -17.251,
+"without the day": -16.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0067": {
+"text": "Are there any active flashcard sets I can use?",
+"asked": "2024-02-15",
+"with the day": 4.973,
+"without the day": 2.998,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0030": {
+"text": "Where is my current preferred workout location?",
+"asked": "2024-01-31",
+"with the day": 26.876,
+"without the day": 25.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0099": {
+"text": "What platform did I use FIRST for studying Spanish?",
+"asked": "2024-04-10",
+"with the day": -21.5,
+"without the day": -20.0,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0069": {
+"text": "As of day 110, are there any active coupons?",
+"asked": "2024-04-20",
+"with the day": 17.001,
+"without the day": 20.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0043": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-01-31",
+"with the day": 29.751,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0089": {
+"text": "What was the first language I chose to study?",
+"asked": "2024-05-30",
+"with the day": -20.75,
+"without the day": -21.25,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0178": {
+"text": "What tool does the user prefer for studying biology?",
+"asked": "2024-10-27",
+"with the day": 18.869,
+"without the day": 14.0,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0010": {
+"text": "用户喜欢哪一个牌子的洗衣液？",
+"asked": "2024-03-01",
+"with the day": -14.757,
+"without the day": -16.541,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0145": {
+"text": "What is the current status of the student's final draft submission?",
+"asked": "2024-03-26",
+"with the day": 28.0,
+"without the day": 28.375,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0185": {
+"text": "Have I completed any Spanish courses?",
+"asked": "2024-10-27",
+"with the day": -0.912,
+"without the day": 0.249,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0164": {
+"text": "What is the recommended resource for learning Python?",
+"asked": "2024-03-01",
+"with the day": 24.666,
+"without the day": 23.251,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0067": {
+"text": "What is the patient's current prescribed medication dosage?",
+"asked": "2024-01-26",
+"with the day": 29.752,
+"without the day": 29.125,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0129": {
+"text": "What is the review status of the midterm project?",
+"asked": "2024-03-16",
+"with the day": 18.253,
+"without the day": 16.251,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0163": {
+"text": "What is the current preferred study tool?",
+"asked": "2024-02-05",
+"with the day": 30.751,
+"without the day": 29.5,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0087": {
+"text": "What platform did I originally use to study Spanish?",
+"asked": "2024-04-30",
+"with the day": 7.758,
+"without the day": -1.25,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0200": {
+"text": "What time of day does the user prefer to study?",
+"asked": "2024-10-27",
+"with the day": 22.081,
+"without the day": 19.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0090": {
+"text": "What is the current Lisinopril dosage for the patient?",
+"asked": "2024-03-31",
+"with the day": 28.002,
+"without the day": 29.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0073": {
+"text": "What is the price of Item A?",
+"asked": "2024-01-31",
+"with the day": 29.136,
+"without the day": 27.0,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0080": {
+"text": "When is the midterm exam scheduled?",
+"asked": "2024-02-05",
+"with the day": 15.509,
+"without the day": 5.502,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0110": {
+"text": "When is the Yoga class?",
+"asked": "2024-01-16",
+"with the day": 15.771,
+"without the day": 7.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0086": {
+"text": "What resource did I use for Algebra studies initially?",
+"asked": "2024-05-30",
+"with the day": -18.75,
+"without the day": -13.75,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0137": {
+"text": "What is John Doe allergic to?",
+"asked": "2024-03-01",
+"with the day": 24.572,
+"without the day": 21.249,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0142": {
+"text": "What is John's work phone number?",
+"asked": "2024-09-07",
+"with the day": 27.06,
+"without the day": 24.749,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0063": {
+"text": "What is the current monthly cost of the gym membership?",
+"asked": "2024-09-17",
+"with the day": 29.893,
+"without the day": 29.5,
+"date rule": false,
+"word rule": false
+},
+"TC-B-0139": {
+"text": "What is the status of the climate change research project?",
+"asked": "2024-03-06",
+"with the day": 20.009,
+"without the day": 17.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0052": {
+"text": "What is the current Lisinopril dosage for the patient?",
+"asked": "2024-02-20",
+"with the day": 28.001,
+"without the day": 29.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0060": {
+"text": "What was Patient_A's initial recorded blood pressure?",
+"asked": "2024-01-31",
+"with the day": -12.307,
+"without the day": -15.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0051": {
+"text": "Which textbook is recommended for Algebra?",
+"asked": "2024-02-25",
+"with the day": 10.021,
+"without the day": 4.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0118": {
+"text": "When is the team lunch?",
+"asked": "2024-01-16",
+"with the day": 3.765,
+"without the day": -2.999,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0088": {
+"text": "What language did I study originally?",
+"asked": "2024-07-19",
+"with the day": 9.589,
+"without the day": 2.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0193": {
+"text": "What is the best time to study?",
+"asked": "2024-10-27",
+"with the day": 6.939,
+"without the day": -6.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0079": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-01-26",
+"with the day": 32.752,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0096": {
+"text": "What was the medication prescribed at first for my headaches?",
+"asked": "2024-05-10",
+"with the day": -21.5,
+"without the day": -20.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0191": {
+"text": "What is my preferred grocery store?",
+"asked": "2024-10-27",
+"with the day": 24.339,
+"without the day": 21.25,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0016": {
+"text": "What is the recommended textbook for Chemistry?",
+"asked": "2024-04-30",
+"with the day": 24.924,
+"without the day": 22.626,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0046": {
+"text": "Which textbook was originally recommended for calculus?",
+"asked": "2024-04-30",
+"with the day": -19.5,
+"without the day": -19.25,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0194": {
+"text": "What programming language is John proficient in?",
+"asked": "2024-10-27",
+"with the day": 23.94,
+"without the day": 18.492,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0119": {
+"text": "What time is the Chapter 5 quiz?",
+"asked": "2024-01-16",
+"with the day": 20.171,
+"without the day": 15.007,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0058": {
+"text": "Which chapter was originally recommended for review?",
+"asked": "2024-02-10",
+"with the day": -16.5,
+"without the day": -19.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0198": {
+"text": "What is the user's preferred study time?",
+"asked": "2024-07-19",
+"with the day": 27.392,
+"without the day": 24.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0154": {
+"text": "What is the current curriculum version for the course material?",
+"asked": "2024-05-30",
+"with the day": 29.753,
+"without the day": 28.0,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0085": {
+"text": "Which language did I study initially for my requirement?",
+"asked": "2024-12-31",
+"with the day": -6.624,
+"without the day": -12.0,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0183": {
+"text": "What is my preferred way to learn Spanish vocabulary?",
+"asked": "2024-09-22",
+"with the day": 22.689,
+"without the day": 20.375,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0078": {
+"text": "What is the user's preferred grocery store?",
+"asked": "2024-01-31",
+"with the day": 24.504,
+"without the day": 21.5,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0100": {
+"text": "What language did I start learning originally?",
+"asked": "2024-05-30",
+"with the day": 2.25,
+"without the day": -1.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0189": {
+"text": "What is the preferred study environment?",
+"asked": "2024-09-07",
+"with the day": 25.501,
+"without the day": 21.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0067": {
+"text": "Who is the primary care physician?",
+"asked": "2024-03-01",
+"with the day": 18.757,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0043": {
+"text": "What was the original study material for the midterm exam?",
+"asked": "2024-02-10",
+"with the day": -18.75,
+"without the day": -19.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0187": {
+"text": "What time do I prefer to study?",
+"asked": "2024-09-02",
+"with the day": 24.723,
+"without the day": 19.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0146": {
+"text": "What is the preferred coffee brand?",
+"asked": "2024-02-10",
+"with the day": 22.438,
+"without the day": 18.751,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0094": {
+"text": "Which foreign language did I study FIRST?",
+"asked": "2024-07-19",
+"with the day": -24.376,
+"without the day": -24.25,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0089": {
+"text": "What is the status of the math project?",
+"asked": "2024-02-10",
+"with the day": 17.504,
+"without the day": 22.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0021": {
+"text": "As of day 75, what medication is the patient taking for pain management?",
+"asked": "2024-03-16",
+"with the day": 19.502,
+"without the day": 23.875,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0069": {
+"text": "What was the original date for the exam?",
+"asked": "2024-02-20",
+"with the day": -17.5,
+"without the day": -16.0,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0196": {
+"text": "What is the preferred citation style for my research?",
+"asked": "2024-10-27",
+"with the day": 19.599,
+"without the day": 15.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0114": {
+"text": "When is the weekly yoga class scheduled?",
+"asked": "2024-01-26",
+"with the day": 13.022,
+"without the day": 4.751,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0092": {
+"text": "What foreign language did I study first?",
+"asked": "2024-07-19",
+"with the day": -18.5,
+"without the day": -21.75,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0177": {
+"text": "What is the preferred citation style?",
+"asked": "2024-08-23",
+"with the day": 22.397,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0129": {
+"text": "What is Emma's favorite coffee shop?",
+"asked": "2024-09-07",
+"with the day": 27.036,
+"without the day": 22.374,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0083": {
+"text": "What was your favorite coffee shop originally?",
+"asked": "2024-05-30",
+"with the day": -18.75,
+"without the day": -17.5,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0105": {
+"text": "What is the progress on the history paper?",
+"asked": "2024-01-26",
+"with the day": 2.002,
+"without the day": -3.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0082": {
+"text": "What is the user's preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 25.002,
+"without the day": 21.5,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0076": {
+"text": "What is the original recommended dosage for Medication X?",
+"asked": "2024-04-10",
+"with the day": 20.413,
+"without the day": 13.751,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0098": {
+"text": "What is the current progress on the history paper?",
+"asked": "2024-01-21",
+"with the day": 28.125,
+"without the day": 27.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0148": {
+"text": "What edition is the history textbook now?",
+"asked": "2024-04-10",
+"with the day": 26.631,
+"without the day": 22.5,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0062": {
+"text": "What was the original daily dosage prescribed for the patient?",
+"asked": "2024-03-01",
+"with the day": -18.0,
+"without the day": -21.0,
+"date rule": false,
+"word rule": true
+},
+"TC-B-0192": {
+"text": "What is my preferred study method for vocabulary?",
+"asked": "2024-10-27",
+"with the day": 26.161,
+"without the day": 21.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0073": {
+"text": "现在的住址是哪里？",
+"asked": "2024-04-10",
+"with the day": 21.902,
+"without the day": 20.305,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0095": {
+"text": "What study method did we use originally?",
+"asked": "2024-05-30",
+"with the day": -19.25,
+"without the day": -19.0,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0123": {
+"text": "What is John allergic to?",
+"asked": "2024-05-30",
+"with the day": 23.267,
+"without the day": 19.374,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0008": {
+"text": "Where is my current preferred vacation destination?",
+"asked": "2024-03-01",
+"with the day": 27.251,
+"without the day": 24.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0077": {
+"text": "What is the prescribed dosage of Medication X for the patient?",
+"asked": "2024-01-26",
+"with the day": 22.382,
+"without the day": 20.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0027": {
+"text": "Which grocery store do I prefer now?",
+"asked": "2024-02-25",
+"with the day": 19.878,
+"without the day": 16.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0093": {
+"text": "What platform did I use for math practice initially?",
+"asked": "2024-04-30",
+"with the day": -17.5,
+"without the day": -9.75,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0050": {
+"text": "What is my preferred grocery store now?",
+"asked": "2024-03-01",
+"with the day": 27.751,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0040": {
+"text": "What was the original recommended math study resource?",
+"asked": "2024-07-19",
+"with the day": -16.25,
+"without the day": -17.0,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0046": {
+"text": "Where do I prefer to shop for groceries now?",
+"asked": "2024-03-01",
+"with the day": 25.626,
+"without the day": 24.875,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0075": {
+"text": "As of day 30, what is the price of the jacket?",
+"asked": "2024-01-31",
+"with the day": 24.252,
+"without the day": 27.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0047": {
+"text": "What is my current address?",
+"asked": "2024-03-01",
+"with the day": 30.52,
+"without the day": 29.001,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0056": {
+"text": "What was the original park entry fee?",
+"asked": "2024-03-01",
+"with the day": -16.0,
+"without the day": -16.25,
+"date rule": false,
+"word rule": true
+},
+"TC-C-0018": {
+"text": "As of day 70, how is the patient's headache?",
+"asked": "2024-03-11",
+"with the day": 22.25,
+"without the day": 26.25,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0050": {
+"text": "What was the recommended textbook for calculus originally?",
+"asked": "2024-04-10",
+"with the day": -18.001,
+"without the day": -17.75,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0120": {
+"text": "When is the calculus exam?",
+"asked": "2024-01-16",
+"with the day": 16.258,
+"without the day": 5.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0068": {
+"text": "What was the patient's earliest recorded blood pressure?",
+"asked": "2024-01-31",
+"with the day": -21.875,
+"without the day": -24.125,
+"date rule": false,
+"word rule": true
+},
+"TC-C-0009": {
+"text": "What is the recommended study material for quantum physics?",
+"asked": "2024-03-11",
+"with the day": 21.298,
+"without the day": 16.251,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0074": {
+"text": "What is the price of the jacket?",
+"asked": "2024-01-26",
+"with the day": 29.666,
+"without the day": 26.877,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0007": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 29.501,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0097": {
+"text": "What textbook did I use at first to study calculus?",
+"asked": "2024-07-19",
+"with the day": -18.75,
+"without the day": -20.5,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0072": {
+"text": "What is the current allergy status of the patient?",
+"asked": "2024-03-01",
+"with the day": 29.626,
+"without the day": 30.0,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0090": {
+"text": "What language did I study originally?",
+"asked": "2024-12-16",
+"with the day": 8.5,
+"without the day": 2.75,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0107": {
+"text": "What time is the Quantum Mechanics lecture on Thursday?",
+"asked": "2024-01-21",
+"with the day": 21.747,
+"without the day": 21.379,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0033": {
+"text": "What was the original recommended textbook for Calculus?",
+"asked": "2024-03-11",
+"with the day": -12.055,
+"without the day": -13.503,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0070": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-04-10",
+"with the day": 32.876,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0157@past": {
+"text": "As of 28 January 2024: What is the preferred grocery store?",
+"asked": "2024-02-10",
+"with the day": 11.752,
+"without the day": 21.251,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0001": {
+"text": "As of day 50, where does the user prefer to shop for groceries?",
+"asked": "2024-02-20",
+"with the day": 12.001,
+"without the day": 21.375,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0022@past": {
+"text": "As of 16 January 2024: What is the recommended dosage for Medication A?",
+"asked": "2024-02-10",
+"with the day": 14.504,
+"without the day": 25.25,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0053": {
+"text": "What is the current preferred delivery option?",
+"asked": "2024-01-31",
+"with the day": 30.376,
+"without the day": 28.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0030@past": {
+"text": "As of 18 January 2024: Where is my current preferred workout location?",
+"asked": "2024-01-31",
+"with the day": 16.5,
+"without the day": 23.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0094": {
+"text": "What time is the gym class on Friday?",
+"asked": "2024-01-21",
+"with the day": 23.778,
+"without the day": 22.252,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0021@past": {
+"text": "As of 2 February 2024: As of day 75, what medication is the patient taking for pain management?",
+"asked": "2024-03-16",
+"with the day": 6.501,
+"without the day": 10.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0004": {
+"text": "What is my current primary medication?",
+"asked": "2024-01-31",
+"with the day": 29.756,
+"without the day": 29.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0008@past": {
+"text": "As of 31 January 2024: Where is my current preferred vacation destination?",
+"asked": "2024-03-01",
+"with the day": 13.751,
+"without the day": 24.875,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0004": {
+"text": "What is the current dosage of medication X prescribed?",
+"asked": "2024-02-10",
+"with the day": 29.875,
+"without the day": 30.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0129@past": {
+"text": "As of 9 June 2024: What is Emma's favorite coffee shop?",
+"asked": "2024-09-07",
+"with the day": 11.299,
+"without the day": 24.501,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0121": {
+"text": "What is Lily's home address?",
+"asked": "2024-04-30",
+"with the day": 25.647,
+"without the day": 23.749,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0112@past": {
+"text": "As of 8 January 2024: What time is the team lunch on Friday?",
+"asked": "2024-01-16",
+"with the day": 18.131,
+"without the day": 21.252,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0007": {
+"text": "As of day 250, which Physics textbook is recommended?",
+"asked": "2024-09-07",
+"with the day": 13.288,
+"without the day": 17.751,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0109@past": {
+"text": "As of 13 January 2024: When is the team outing?",
+"asked": "2024-01-21",
+"with the day": 8.004,
+"without the day": 17.375,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0019": {
+"text": "Which gym is my current membership with?",
+"asked": "2024-03-01",
+"with the day": 18.751,
+"without the day": 15.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0111@past": {
+"text": "As of 11 January 2024: When is the Yoga class scheduled?",
+"asked": "2024-01-21",
+"with the day": 17.257,
+"without the day": 20.63,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0005": {
+"text": "What is the preferred grocery store now?",
+"asked": "2024-01-26",
+"with the day": 25.627,
+"without the day": 23.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0089@past": {
+"text": "As of 18 January 2024: What is the patient's current prescription?",
+"asked": "2024-01-31",
+"with the day": 21.751,
+"without the day": 25.875,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0032": {
+"text": "What is my current home address?",
+"asked": "2024-03-01",
+"with the day": 30.384,
+"without the day": 29.126,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0141@past": {
+"text": "As of 26 March 2024: When are Dr. Smith's office hours?",
+"asked": "2024-05-30",
+"with the day": 4.751,
+"without the day": 20.376,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0080": {
+"text": "What is PatientA's current blood pressure?",
+"asked": "2024-02-10",
+"with the day": 31.628,
+"without the day": 31.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0117@past": {
+"text": "As of 14 January 2024: When is the midterm exam?",
+"asked": "2024-01-22",
+"with the day": 13.757,
+"without the day": 20.251,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0029": {
+"text": "What textbook is recommended for the Physics course?",
+"asked": "2024-02-20",
+"with the day": 24.214,
+"without the day": 21.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0018@past": {
+"text": "As of 31 January 2024: What is my current primary grocery store?",
+"asked": "2024-03-01",
+"with the day": 13.75,
+"without the day": 25.25,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0157": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-02-10",
+"with the day": 20.518,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0088@past": {
+"text": "As of 21 January 2024: What is the current blood pressure for patient 123?",
+"asked": "2024-02-10",
+"with the day": 19.875,
+"without the day": 27.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0108": {
+"text": "Where and when is the team lunch happening?",
+"asked": "2024-01-16",
+"with the day": -15.25,
+"without the day": -20.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0001@past": {
+"text": "As of 31 January 2024: 目前我的住家地址在哪里？",
+"asked": "2024-03-01",
+"with the day": 10.152,
+"without the day": 18.295,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0089": {
+"text": "What is the patient's current prescription?",
+"asked": "2024-01-31",
+"with the day": 29.626,
+"without the day": 28.625,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0007@past": {
+"text": "As of 15 April 2024: As of day 250, which Physics textbook is recommended?",
+"asked": "2024-09-07",
+"with the day": 3.007,
+"without the day": 8.754,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0143": {
+"text": "What is Emma's phone number?",
+"asked": "2024-09-07",
+"with the day": 24.656,
+"without the day": 21.364,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0095@past": {
+"text": "As of 9 January 2024: When is the gym class?",
+"asked": "2024-01-21",
+"with the day": 16.512,
+"without the day": 20.376,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0102": {
+"text": "What is the deadline for the Biology assignment?",
+"asked": "2024-01-21",
+"with the day": 24.688,
+"without the day": 20.253,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0010@past": {
+"text": "As of 21 January 2024: 用户喜欢哪一个牌子的洗衣液？",
+"asked": "2024-03-01",
+"with the day": 1.189,
+"without the day": 9.351,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0025": {
+"text": "Which grocery store does the user prefer?",
+"asked": "2024-02-05",
+"with the day": -7.5,
+"without the day": -12.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0160@past": {
+"text": "As of 11 March 2024: What is the recommended textbook for Physics 101?",
+"asked": "2024-04-30",
+"with the day": 11.006,
+"without the day": 25.133,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0170": {
+"text": "What is the recommended textbook for Biology 101?",
+"asked": "2024-04-30",
+"with the day": 22.811,
+"without the day": 23.258,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0104@past": {
+"text": "As of 22 February 2024: When is the final exam?",
+"asked": "2024-03-01",
+"with the day": 10.257,
+"without the day": 19.627,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0136": {
+"text": "What is John's email?",
+"asked": "2024-05-30",
+"with the day": 27.42,
+"without the day": 24.747,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0056@past": {
+"text": "As of 29 January 2024: What is Patient_X's current allergy?",
+"asked": "2024-03-01",
+"with the day": 20.126,
+"without the day": 27.626,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0166": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 20.632,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0115@past": {
+"text": "As of 8 January 2024: When is the Yoga class scheduled?",
+"asked": "2024-01-16",
+"with the day": 16.516,
+"without the day": 21.502,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0018": {
+"text": "What is my current primary grocery store?",
+"asked": "2024-03-01",
+"with the day": 29.753,
+"without the day": 29.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0133@past": {
+"text": "As of 9 June 2024: What is John's gym membership ID?",
+"asked": "2024-09-07",
+"with the day": 13.034,
+"without the day": 24.752,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0041": {
+"text": "What is my preferred grocery store now?",
+"asked": "2024-03-01",
+"with the day": 27.751,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0022@past": {
+"text": "As of 31 January 2024: What is the current model of the family car?",
+"asked": "2024-03-11",
+"with the day": 12.25,
+"without the day": 24.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0104": {
+"text": "When is the final exam?",
+"asked": "2024-03-01",
+"with the day": 15.271,
+"without the day": 5.001,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0153@past": {
+"text": "As of 26 January 2024: What is the current daily dosage of Medication X for the patient?",
+"asked": "2024-02-10",
+"with the day": 19.125,
+"without the day": 26.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0075": {
+"text": "What is the current prescribed medication for the patient?",
+"asked": "2024-01-31",
+"with the day": 29.501,
+"without the day": 28.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0103@past": {
+"text": "As of 9 January 2024: When is the yoga class scheduled?",
+"asked": "2024-01-21",
+"with the day": 16.51,
+"without the day": 21.877,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0056": {
+"text": "What is Patient_X's current allergy?",
+"asked": "2024-03-01",
+"with the day": 31.759,
+"without the day": 29.751,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0012@past": {
+"text": "As of 2 February 2024: What is the primary textbook for the course?",
+"asked": "2024-04-10",
+"with the day": 15.252,
+"without the day": 24.376,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0096": {
+"text": "When and where is the parent-teacher meeting?",
+"asked": "2024-01-16",
+"with the day": -2.75,
+"without the day": -10.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0149@past": {
+"text": "As of 10 February 2024: What is the recommended textbook for Physics?",
+"asked": "2024-03-21",
+"with the day": 11.511,
+"without the day": 23.756,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0083": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-10",
+"with the day": 32.5,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0151@past": {
+"text": "As of 2 February 2024: What is my preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 22.88,
+"without the day": 24.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0020": {
+"text": "What is my current morning coffee preference?",
+"asked": "2024-02-20",
+"with the day": 31.876,
+"without the day": 30.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0016@past": {
+"text": "As of 31 January 2024: Where do I live now?",
+"asked": "2024-03-11",
+"with the day": 10.511,
+"without the day": 25.501,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0161": {
+"text": "What's the preferred coffee brand?",
+"asked": "2024-04-30",
+"with the day": 22.886,
+"without the day": 20.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0057@past": {
+"text": "As of 27 January 2024: What is the current Lisinopril dosage for Patient_X?",
+"asked": "2024-02-20",
+"with the day": 15.751,
+"without the day": 26.001,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0117": {
+"text": "When is the midterm exam?",
+"asked": "2024-01-22",
+"with the day": 13.348,
+"without the day": -0.249,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0029@past": {
+"text": "As of 21 January 2024: What textbook is recommended for the Physics course?",
+"asked": "2024-02-20",
+"with the day": 9.758,
+"without the day": 22.755,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0002": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 29.503,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0061@past": {
+"text": "As of 1 March 2024: What is the patient's current cholesterol level?",
+"asked": "2024-04-30",
+"with the day": 22.875,
+"without the day": 28.501,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0112": {
+"text": "What time is the team lunch on Friday?",
+"asked": "2024-01-16",
+"with the day": 22.413,
+"without the day": 19.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0110@past": {
+"text": "As of 8 January 2024: When is the Yoga class?",
+"asked": "2024-01-16",
+"with the day": 17.13,
+"without the day": 20.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0017": {
+"text": "Which Python version is currently used in the course material?",
+"asked": "2024-03-16",
+"with the day": 21.254,
+"without the day": 22.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0079@past": {
+"text": "As of 17 January 2024: What is the patient's current blood pressure?",
+"asked": "2024-01-26",
+"with the day": 25.376,
+"without the day": 28.875,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0010": {
+"text": "Which grocery store is my current preference?",
+"asked": "2024-03-01",
+"with the day": 23.127,
+"without the day": 18.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0134@past": {
+"text": "As of 24 June 2024: What is David's address?",
+"asked": "2024-08-08",
+"with the day": 17.677,
+"without the day": 25.752,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0023": {
+"text": "What is the recommended textbook for the Physics course?",
+"asked": "2024-04-10",
+"with the day": 26.224,
+"without the day": 25.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0142@past": {
+"text": "As of 9 June 2024: What is John's work phone number?",
+"asked": "2024-09-07",
+"with the day": 14.01,
+"without the day": 25.126,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0011": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 29.501,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0168@past": {
+"text": "As of 11 March 2024: What is the preferred grocery store?",
+"asked": "2024-04-30",
+"with the day": 7.256,
+"without the day": 21.375,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0063": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-20",
+"with the day": 32.376,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0027@past": {
+"text": "As of 7 February 2024: What is the recommended textbook for Physics 101?",
+"asked": "2024-04-30",
+"with the day": 12.012,
+"without the day": 25.383,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0147": {
+"text": "Where does the user currently live?",
+"asked": "2024-09-07",
+"with the day": 30.183,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0130@past": {
+"text": "As of 15 May 2024: What is John's office number?",
+"asked": "2024-07-19",
+"with the day": 15.077,
+"without the day": 25.252,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0162": {
+"text": "What is my favorite coffee brand?",
+"asked": "2024-04-10",
+"with the day": 19.557,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0166@past": {
+"text": "As of 2 February 2024: What is the preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 20.628,
+"without the day": 22.0,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0002": {
+"text": "Which Physics textbook should I use?",
+"asked": "2024-03-01",
+"with the day": -4.75,
+"without the day": -18.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0161@past": {
+"text": "As of 16 March 2024: What's the preferred coffee brand?",
+"asked": "2024-04-30",
+"with the day": 7.503,
+"without the day": 24.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0068": {
+"text": "What is the current dosage for blood pressure medication?",
+"asked": "2024-02-10",
+"with the day": 29.0,
+"without the day": 29.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0154@past": {
+"text": "As of 26 March 2024: What is the current curriculum version for the course material?",
+"asked": "2024-05-30",
+"with the day": 15.501,
+"without the day": 27.875,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0071": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 20.26,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0170@past": {
+"text": "As of 11 March 2024: What is the recommended textbook for Biology 101?",
+"asked": "2024-04-30",
+"with the day": 11.513,
+"without the day": 24.762,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0098": {
+"text": "When is the midterm exam scheduled?",
+"asked": "2024-01-16",
+"with the day": 15.283,
+"without the day": 5.502,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0055@past": {
+"text": "As of 21 January 2024: What is the patient's current blood pressure?",
+"asked": "2024-02-10",
+"with the day": 23.0,
+"without the day": 29.125,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0009": {
+"text": "What is my current phone plan data limit?",
+"asked": "2024-01-31",
+"with the day": 29.628,
+"without the day": 27.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0068@past": {
+"text": "As of 16 January 2024: What is the current dosage for blood pressure medication?",
+"asked": "2024-02-10",
+"with the day": 13.251,
+"without the day": 25.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0130": {
+"text": "What is John's office number?",
+"asked": "2024-07-19",
+"with the day": 28.538,
+"without the day": 26.374,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0124@past": {
+"text": "As of 26 March 2024: What is John allergic to?",
+"asked": "2024-05-30",
+"with the day": 12.755,
+"without the day": 23.876,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0149": {
+"text": "What is the recommended textbook for Physics?",
+"asked": "2024-03-21",
+"with the day": 24.959,
+"without the day": 22.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0145@past": {
+"text": "As of 15 April 2024: When is John's chemistry final exam?",
+"asked": "2024-04-25",
+"with the day": 14.255,
+"without the day": 18.002,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0003": {
+"text": "What is the recommended textbook for Physics 101?",
+"asked": "2024-04-30",
+"with the day": 23.351,
+"without the day": 23.503,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0069@past": {
+"text": "As of 26 March 2024: What is the current home address?",
+"asked": "2024-05-30",
+"with the day": 16.25,
+"without the day": 26.625,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0081": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 20.26,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0033@past": {
+"text": "As of 11 March 2024: Where do I prefer to shop for groceries now?",
+"asked": "2024-04-10",
+"with the day": 11.501,
+"without the day": 24.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0115": {
+"text": "When is the Yoga class scheduled?",
+"asked": "2024-01-16",
+"with the day": 15.839,
+"without the day": 10.502,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0113@past": {
+"text": "As of 13 January 2024: When is the yoga class?",
+"asked": "2024-01-21",
+"with the day": 12.252,
+"without the day": 19.375,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0152": {
+"text": "What is John's favorite coffee shop?",
+"asked": "2024-08-08",
+"with the day": 26.713,
+"without the day": 22.124,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0002@past": {
+"text": "As of 23 January 2024: Which Physics textbook should I use?",
+"asked": "2024-03-01",
+"with the day": 6.57,
+"without the day": 15.289,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0022": {
+"text": "What is the current model of the family car?",
+"asked": "2024-03-11",
+"with the day": 29.5,
+"without the day": 28.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0052@past": {
+"text": "As of 29 January 2024: What is the current Lisinopril dosage for the patient?",
+"asked": "2024-02-20",
+"with the day": 17.126,
+"without the day": 26.625,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0021": {
+"text": "What is my current phone number?",
+"asked": "2024-02-20",
+"with the day": 27.135,
+"without the day": 25.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0098@past": {
+"text": "As of 12 January 2024: When is the midterm exam scheduled?",
+"asked": "2024-01-16",
+"with the day": 17.51,
+"without the day": 21.629,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0013": {
+"text": "患者目前应该服用什么药物治疗咽喉感染？",
+"asked": "2024-03-21",
+"with the day": 19.0,
+"without the day": 17.663,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0013@past": {
+"text": "As of 10 February 2024: 患者目前应该服用什么药物治疗咽喉感染？",
+"asked": "2024-03-21",
+"with the day": 1.766,
+"without the day": 17.291,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0095": {
+"text": "When is the gym class?",
+"asked": "2024-01-21",
+"with the day": 10.052,
+"without the day": 3.502,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0019@past": {
+"text": "As of 23 January 2024: Which textbook is recommended for studying calculus?",
+"asked": "2024-03-01",
+"with the day": 8.753,
+"without the day": 19.754,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0001": {
+"text": "目前我的住家地址在哪里？",
+"asked": "2024-03-01",
+"with the day": 23.153,
+"without the day": 20.231,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0063@past": {
+"text": "As of 21 January 2024: What is the patient's current blood pressure?",
+"asked": "2024-02-20",
+"with the day": 21.875,
+"without the day": 29.125,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0036": {
+"text": "Which grocery store do I prefer now?",
+"asked": "2024-03-16",
+"with the day": 20.63,
+"without the day": 16.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0155@past": {
+"text": "As of 2 March 2024: What is the recommended textbook for physics?",
+"asked": "2024-04-10",
+"with the day": 11.515,
+"without the day": 24.381,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0026": {
+"text": "What is my preferred grocery store now?",
+"asked": "2024-03-01",
+"with the day": 27.751,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0108@past": {
+"text": "As of 7 January 2024: Where and when is the team lunch happening?",
+"asked": "2024-01-16",
+"with the day": 6.258,
+"without the day": 6.252,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0012": {
+"text": "What is the primary textbook for the course?",
+"asked": "2024-04-10",
+"with the day": 27.788,
+"without the day": 26.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0003@past": {
+"text": "As of 31 January 2024: What is the preferred morning beverage now?",
+"asked": "2024-03-01",
+"with the day": 13.501,
+"without the day": 25.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0093": {
+"text": "What is the schedule for the yoga class?",
+"asked": "2024-01-21",
+"with the day": 16.056,
+"without the day": 6.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0041@past": {
+"text": "As of 31 January 2024: What is my preferred grocery store now?",
+"asked": "2024-03-01",
+"with the day": 11.001,
+"without the day": 25.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0060": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 20.26,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0001@past": {
+"text": "As of 19 January 2024: As of day 50, where does the user prefer to shop for groceries?",
+"asked": "2024-02-20",
+"with the day": 4.501,
+"without the day": 10.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0023": {
+"text": "Which grocery store do I prefer now?",
+"asked": "2024-03-01",
+"with the day": 20.629,
+"without the day": 16.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0028@past": {
+"text": "As of 28 January 2024: What is my preferred grocery store now?",
+"asked": "2024-02-20",
+"with the day": 12.251,
+"without the day": 25.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0141": {
+"text": "When are Dr. Smith's office hours?",
+"asked": "2024-05-30",
+"with the day": 22.133,
+"without the day": 16.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0067@past": {
+"text": "As of 31 January 2024: Who is the primary care physician?",
+"asked": "2024-03-01",
+"with the day": 15.251,
+"without the day": 24.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0144": {
+"text": "What is Emma's email?",
+"asked": "2024-05-30",
+"with the day": 26.862,
+"without the day": 23.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0150@past": {
+"text": "As of 11 March 2024: What is my preferred grocery store?",
+"asked": "2024-04-10",
+"with the day": 10.506,
+"without the day": 23.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0024": {
+"text": "Who is my current internet provider?",
+"asked": "2024-03-01",
+"with the day": 27.63,
+"without the day": 23.875,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0028@past": {
+"text": "As of 21 March 2024: Where is the garden club meeting?",
+"asked": "2024-04-20",
+"with the day": 6.002,
+"without the day": 20.126,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0085": {
+"text": "What is the current address?",
+"asked": "2024-03-01",
+"with the day": 30.762,
+"without the day": 29.751,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0025@past": {
+"text": "As of 21 January 2024: Which grocery store does the user prefer?",
+"asked": "2024-02-05",
+"with the day": 5.001,
+"without the day": 17.751,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0100": {
+"text": "What time is the team lunch on Friday?",
+"asked": "2024-01-11",
+"with the day": 22.048,
+"without the day": 19.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0152@past": {
+"text": "As of 9 June 2024: What is John's favorite coffee shop?",
+"asked": "2024-08-08",
+"with the day": 12.512,
+"without the day": 24.876,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0044": {
+"text": "What is my favorite coffee shop now?",
+"asked": "2024-01-31",
+"with the day": 27.754,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0126@past": {
+"text": "As of 9 June 2024: What is Tom's email address?",
+"asked": "2024-09-07",
+"with the day": 16.048,
+"without the day": 25.752,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0048": {
+"text": "What is my current preferred grocery delivery service?",
+"asked": "2024-03-31",
+"with the day": 30.751,
+"without the day": 28.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0158@past": {
+"text": "As of 26 January 2024: What is the recommended course material for Calculus?",
+"asked": "2024-02-10",
+"with the day": 12.754,
+"without the day": 24.626,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0034": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-01-31",
+"with the day": 29.751,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0037@past": {
+"text": "As of 28 January 2024: Which gym is my preferred membership with now?",
+"asked": "2024-03-01",
+"with the day": 5.002,
+"without the day": 21.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0061": {
+"text": "What is the patient's current cholesterol level?",
+"asked": "2024-04-30",
+"with the day": 31.752,
+"without the day": 31.625,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0004@past": {
+"text": "As of 16 January 2024: What is the current dosage of medication X prescribed?",
+"asked": "2024-02-10",
+"with the day": 17.25,
+"without the day": 27.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0077": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-20",
+"with the day": 32.376,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0024@past": {
+"text": "As of 31 January 2024: Who is my current internet provider?",
+"asked": "2024-03-01",
+"with the day": 14.504,
+"without the day": 26.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0134": {
+"text": "What is David's address?",
+"asked": "2024-08-08",
+"with the day": 27.326,
+"without the day": 24.999,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0007@past": {
+"text": "As of 31 January 2024: What is my current preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 13.501,
+"without the day": 25.375,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0153": {
+"text": "What is the current daily dosage of Medication X for the patient?",
+"asked": "2024-02-10",
+"with the day": 28.625,
+"without the day": 30.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0048@past": {
+"text": "As of 27 February 2024: What is my current preferred grocery delivery service?",
+"asked": "2024-03-31",
+"with the day": 14.5,
+"without the day": 25.125,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0020": {
+"text": "What is the current recommended textbook for Physics?",
+"asked": "2024-07-19",
+"with the day": 29.166,
+"without the day": 27.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0143@past": {
+"text": "As of 9 June 2024: What is Emma's phone number?",
+"asked": "2024-09-07",
+"with the day": 13.839,
+"without the day": 25.503,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0113": {
+"text": "When is the yoga class?",
+"asked": "2024-01-21",
+"with the day": 14.756,
+"without the day": 8.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0015@past": {
+"text": "As of 21 January 2024: Which grocery store do I prefer now?",
+"asked": "2024-02-10",
+"with the day": 12.003,
+"without the day": 24.252,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0033": {
+"text": "Where do I prefer to shop for groceries now?",
+"asked": "2024-04-10",
+"with the day": 26.126,
+"without the day": 24.875,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0015@past": {
+"text": "As of 13 January 2024: What time is John's swimming class?",
+"asked": "2024-02-20",
+"with the day": 13.501,
+"without the day": 23.376,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0017": {
+"text": "What dosage of Medication X should the patient take?",
+"asked": "2024-03-11",
+"with the day": 12.755,
+"without the day": 6.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0011@past": {
+"text": "As of 31 January 2024: What is my current preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 13.501,
+"without the day": 25.375,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0062": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-10",
+"with the day": 32.5,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0139@past": {
+"text": "As of 26 March 2024: What is John's email?",
+"asked": "2024-06-29",
+"with the day": 14.276,
+"without the day": 24.251,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0169": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-06-09",
+"with the day": 20.885,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0036@past": {
+"text": "As of 31 January 2024: Which grocery store do I prefer now?",
+"asked": "2024-03-16",
+"with the day": 11.254,
+"without the day": 24.002,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0006": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-04-10",
+"with the day": 29.752,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0070@past": {
+"text": "As of 6 March 2024: What is the patient's current blood pressure?",
+"asked": "2024-04-10",
+"with the day": 21.125,
+"without the day": 29.25,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0014": {
+"text": "Which grocery store do I prefer now?",
+"asked": "2024-01-31",
+"with the day": 19.254,
+"without the day": 16.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0029@past": {
+"text": "As of 11 March 2024: What is my preferred grocery store now?",
+"asked": "2024-04-30",
+"with the day": 8.752,
+"without the day": 25.125,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0139": {
+"text": "What is John's email?",
+"asked": "2024-06-29",
+"with the day": 27.487,
+"without the day": 24.747,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0100@past": {
+"text": "As of 7 January 2024: What time is the team lunch on Friday?",
+"asked": "2024-01-11",
+"with the day": 18.263,
+"without the day": 21.377,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0042": {
+"text": "What is my current preferred grocery store?",
+"asked": "2024-01-31",
+"with the day": 29.751,
+"without the day": 28.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0071@past": {
+"text": "As of 28 January 2024: What is the preferred grocery store?",
+"asked": "2024-03-01",
+"with the day": 11.003,
+"without the day": 21.251,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0099": {
+"text": "When is the patient’s blood test scheduled?",
+"asked": "2024-02-20",
+"with the day": 9.277,
+"without the day": -0.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0105@past": {
+"text": "As of 8 January 2024: When and where is the team lunch?",
+"asked": "2024-01-16",
+"with the day": 11.503,
+"without the day": 15.126,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0092": {
+"text": "When is the yoga class?",
+"asked": "2024-01-16",
+"with the day": 16.007,
+"without the day": 8.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0135@past": {
+"text": "As of 9 June 2024: What is John's car license plate?",
+"asked": "2024-09-07",
+"with the day": 10.533,
+"without the day": 24.504,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0140": {
+"text": "张伟的微信号是什么?",
+"asked": "2024-05-30",
+"with the day": 16.751,
+"without the day": 12.339,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0099@past": {
+"text": "As of 11 February 2024: When is the patient’s blood test scheduled?",
+"asked": "2024-02-20",
+"with the day": 14.755,
+"without the day": 18.751,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0029": {
+"text": "What is my preferred grocery store now?",
+"asked": "2024-04-30",
+"with the day": 27.876,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0045@past": {
+"text": "As of 21 January 2024: Which store is currently set as the preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 11.501,
+"without the day": 25.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0138": {
+"text": "What is Mike's email?",
+"asked": "2024-07-19",
+"with the day": 28.351,
+"without the day": 24.754,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0017@past": {
+"text": "As of 5 February 2024: What dosage of Medication X should the patient take?",
+"asked": "2024-03-11",
+"with the day": 10.502,
+"without the day": 23.5,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0122": {
+"text": "What is John's primary email?",
+"asked": "2024-03-01",
+"with the day": 28.149,
+"without the day": 26.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0082@past": {
+"text": "As of 31 January 2024: What is the user's preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 10.751,
+"without the day": 23.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0059": {
+"text": "What is the patient allergic to?",
+"asked": "2024-03-31",
+"with the day": 23.905,
+"without the day": 20.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0085@past": {
+"text": "As of 31 January 2024: What is the current address?",
+"asked": "2024-03-01",
+"with the day": 17.252,
+"without the day": 27.0,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0058": {
+"text": "What is John Doe's prescribed medication?",
+"asked": "2024-01-31",
+"with the day": 25.64,
+"without the day": 22.126,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0053@past": {
+"text": "As of 18 January 2024: What is the current preferred delivery option?",
+"asked": "2024-01-31",
+"with the day": 20.375,
+"without the day": 24.125,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0022": {
+"text": "What is the recommended dosage for Medication A?",
+"asked": "2024-02-10",
+"with the day": 25.266,
+"without the day": 22.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0127@past": {
+"text": "As of 5 May 2024: What is John's primary email?",
+"asked": "2024-09-07",
+"with the day": 15.758,
+"without the day": 25.75,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0038": {
+"text": "我现在的住址是哪里？",
+"asked": "2024-03-01",
+"with the day": 17.295,
+"without the day": 13.982,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0006@past": {
+"text": "As of 2 February 2024: What is the user's favorite cafe?",
+"asked": "2024-03-21",
+"with the day": 7.753,
+"without the day": 22.5,
+"date rule": true,
+"word rule": true
+},
+"TC-C-0024": {
+"text": "What is the recommended book for the course?",
+"asked": "2024-02-20",
+"with the day": 26.683,
+"without the day": 23.875,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0026@past": {
+"text": "As of 21 January 2024: Which brand is recommended for high-quality shoes?",
+"asked": "2024-02-10",
+"with the day": 8.261,
+"without the day": 19.002,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0055": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-10",
+"with the day": 32.5,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0116@past": {
+"text": "As of 13 January 2024: What time is the team lunch on Friday?",
+"asked": "2024-01-21",
+"with the day": 14.762,
+"without the day": 21.002,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0135": {
+"text": "What is John's car license plate?",
+"asked": "2024-09-07",
+"with the day": 26.244,
+"without the day": 24.372,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0009@past": {
+"text": "As of 18 January 2024: What is my current phone plan data limit?",
+"asked": "2024-01-31",
+"with the day": 15.502,
+"without the day": 22.625,
+"date rule": true,
+"word rule": true
+},
+"TC-A-0097": {
+"text": "When is the yoga class?",
+"asked": "2024-01-21",
+"with the day": 14.756,
+"without the day": 8.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0168": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-04-30",
+"with the day": 19.892,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0105": {
+"text": "When and where is the team lunch?",
+"asked": "2024-01-16",
+"with the day": -12.75,
+"without the day": -16.5,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0006": {
+"text": "What is the user's favorite cafe?",
+"asked": "2024-03-21",
+"with the day": 24.135,
+"without the day": 19.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0088": {
+"text": "What is the current blood pressure for patient 123?",
+"asked": "2024-02-10",
+"with the day": 31.001,
+"without the day": 31.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0091": {
+"text": "When is the Chapter 5 exam?",
+"asked": "2024-01-19",
+"with the day": 14.046,
+"without the day": 0.501,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0027": {
+"text": "What is the recommended textbook for Physics 101?",
+"asked": "2024-04-30",
+"with the day": 23.351,
+"without the day": 23.503,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0065": {
+"text": "What is the patient's current blood pressure?",
+"asked": "2024-02-20",
+"with the day": 32.376,
+"without the day": 32.125,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0151": {
+"text": "What is my preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 24.135,
+"without the day": 21.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0003": {
+"text": "What is the preferred morning beverage now?",
+"asked": "2024-03-01",
+"with the day": 30.751,
+"without the day": 28.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0076": {
+"text": "What is the current Metoprolol dosage for Patient_123?",
+"asked": "2024-02-20",
+"with the day": 28.053,
+"without the day": 29.002,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0106": {
+"text": "When is the final exam for Calculus?",
+"asked": "2024-03-11",
+"with the day": 16.509,
+"without the day": 7.002,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0057": {
+"text": "What is the current Lisinopril dosage for Patient_X?",
+"asked": "2024-02-20",
+"with the day": 28.127,
+"without the day": 28.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0087": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-02-10",
+"with the day": 20.518,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0066": {
+"text": "What is the patient's current allergy?",
+"asked": "2024-03-31",
+"with the day": 31.876,
+"without the day": 30.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0125": {
+"text": "What is John's gym membership number?",
+"asked": "2024-09-07",
+"with the day": 13.439,
+"without the day": 8.495,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0133": {
+"text": "What is John's gym membership ID?",
+"asked": "2024-09-07",
+"with the day": 27.625,
+"without the day": 25.626,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0160": {
+"text": "What is the recommended textbook for Physics 101?",
+"asked": "2024-04-30",
+"with the day": 23.351,
+"without the day": 23.503,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0111": {
+"text": "When is the Yoga class scheduled?",
+"asked": "2024-01-21",
+"with the day": 16.078,
+"without the day": 10.502,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0005": {
+"text": "When is the dentist appointment?",
+"asked": "2024-05-15",
+"with the day": 12.007,
+"without the day": 3.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0086": {
+"text": "What is the current prescribed medication for patient123?",
+"asked": "2024-01-31",
+"with the day": 29.131,
+"without the day": 29.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0150": {
+"text": "What is my preferred grocery store?",
+"asked": "2024-04-10",
+"with the day": 23.513,
+"without the day": 21.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0013": {
+"text": "What is my current coffee preference?",
+"asked": "2024-01-31",
+"with the day": 31.753,
+"without the day": 30.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0145": {
+"text": "When is John's chemistry final exam?",
+"asked": "2024-04-25",
+"with the day": 10.578,
+"without the day": -2.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0035": {
+"text": "Which grocery store is set as the default now?",
+"asked": "2024-03-01",
+"with the day": 23.751,
+"without the day": 20.625,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0025": {
+"text": "Where do I usually shop for groceries?",
+"asked": "2024-03-01",
+"with the day": 14.752,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0051": {
+"text": "What is the user's preferred shoe size?",
+"asked": "2024-01-31",
+"with the day": 27.885,
+"without the day": 25.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0155": {
+"text": "What is the recommended textbook for physics?",
+"asked": "2024-04-10",
+"with the day": 24.197,
+"without the day": 21.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0074": {
+"text": "What is the current daily dosage of Metoprolol?",
+"asked": "2024-02-10",
+"with the day": 28.375,
+"without the day": 28.5,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0064": {
+"text": "What is the current prescribed medication for John Doe?",
+"asked": "2024-01-26",
+"with the day": 28.132,
+"without the day": 27.75,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0167": {
+"text": "What is the preferred grocery store?",
+"asked": "2024-04-30",
+"with the day": 19.892,
+"without the day": 17.0,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0049": {
+"text": "谁是我的现任主治医生？",
+"asked": "2024-03-01",
+"with the day": 18.39,
+"without the day": 13.087,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0069": {
+"text": "What is the current home address?",
+"asked": "2024-05-30",
+"with the day": 30.629,
+"without the day": 29.376,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0028": {
+"text": "What is my preferred grocery store now?",
+"asked": "2024-02-20",
+"with the day": 28.252,
+"without the day": 26.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0040": {
+"text": "现在的住址是哪里？",
+"asked": "2024-03-31",
+"with the day": 21.213,
+"without the day": 20.305,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0165": {
+"text": "What major did the student choose?",
+"asked": "2024-04-30",
+"with the day": 15.84,
+"without the day": 17.0,
+"date rule": false,
+"word rule": true
+},
+"TC-A-0045": {
+"text": "Which store is currently set as the preferred grocery store?",
+"asked": "2024-02-20",
+"with the day": 24.252,
+"without the day": 21.875,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0116": {
+"text": "What time is the team lunch on Friday?",
+"asked": "2024-01-21",
+"with the day": 21.315,
+"without the day": 19.501,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0128": {
+"text": "What is David's home address?",
+"asked": "2024-09-07",
+"with the day": 26.397,
+"without the day": 23.499,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0158": {
+"text": "What is the recommended course material for Calculus?",
+"asked": "2024-02-10",
+"with the day": 22.291,
+"without the day": 20.625,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0026": {
+"text": "Which brand is recommended for high-quality shoes?",
+"asked": "2024-02-10",
+"with the day": -1.233,
+"without the day": -9.75,
+"date rule": false,
+"word rule": false
+},
+"TC-C-0028": {
+"text": "Where is the garden club meeting?",
+"asked": "2024-04-20",
+"with the day": 17.544,
+"without the day": 12.251,
+"date rule": false,
+"word rule": false
+},
+"TC-A-0126": {
+"text": "What is Tom's email address?",
+"asked": "2024-09-07",
+"with the day": 27.0,
+"without the day": 22.366,
+"date rule": false,
+"word rule": false
+}
+}

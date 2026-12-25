@@ -1,0 +1,110 @@
+{
+ "name": "losses on other sets",
+ "losses": {
+  "qwen3-8b": {
+   "b": 0.02,
+   "c1": 0.717,
+   "c": 0.2444,
+   "c0": 0.7277,
+   "from": "first step of this job: lists of MEM-01s, 48 new tokens, sha256 of the marks 00b3874faa8c1cb4c37559a4f701d4ad340c12ea02f0e2ade78550a9fa02711b"
+  }
+ },
+ "by set": {
+  "b": {
+   "LongMemEval": {
+    "n": 54,
+    "value": 0.0556,
+    "interval": [
+     -0.0185,
+     0.1481
+    ]
+   },
+   "BEAM": {
+    "n": 128,
+    "value": -0.0156,
+    "interval": [
+     -0.1016,
+     0.0703
+    ]
+   }
+  },
+  "c1": {
+   "LongMemEval": {
+    "n": 54,
+    "value": 0.7778,
+    "interval": [
+     0.6667,
+     0.8889
+    ]
+   },
+   "BEAM": {
+    "n": 128,
+    "value": 0.6562,
+    "interval": [
+     0.5703,
+     0.7344
+    ]
+   }
+  },
+  "c0": {
+   "LongMemEval": {
+    "n": 54,
+    "value": 0.8148,
+    "interval": [
+     0.7037,
+     0.9074
+    ]
+   },
+   "BEAM": {
+    "n": 128,
+    "value": 0.6406,
+    "interval": [
+     0.5547,
+     0.7266
+    ]
+   }
+  },
+  "c": {
+   "n": 45,
+   "value": 0.2444,
+   "interval": [
+    0.1333,
+    0.3778
+   ],
+   "left out, the old value grows with the calendar": [
+    "08e075c7@past",
+    "2133c1b5@past",
+    "7a87bd0c@past",
+    "db467c8c@past",
+    "e61a7584@past"
+   ]
+  }
+ },
+ "lm": {
+  "model": "qwen3-8b",
+  "bits": 16,
+  "file": "Qwen/Qwen3-8B@b968826d9c",
+  "settings": {
+   "engine": "transformers",
+   "dtype": "bfloat16",
+   "4bit": false,
+   "batch_tokens": 60000,
+   "max_batch": 64
+  },
+  "speed": {
+   "read_tokens_per_s": 2724.0,
+   "written_tokens_per_s": 9.4
+  },
+  "llama": "transformers 5.24.1, torch 2.14.1+cu130, NVIDIA A100-SXM4-80GB, 79 GB",
+  "minutes": 1.4,
+  "answers at the token limit": [],
+  "blocks not read, time was up": 0,
+  "calls": 828,
+  "cached": 0,
+  "tok_in": 402989,
+  "tok_out": 10455,
+  "seconds": 77.1,
+  "cut": 0
+ },
+ "ended": "2026-12-25T11:09:34Z"
+}

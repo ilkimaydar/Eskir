@@ -1,0 +1,235 @@
+{
+ "name": "MEM-51_gpu_main",
+ "plan": "c1c4a1a12a685cefdb4e311178fa2e0d30fc73f64c45672ec2c7d8ceecea5bed",
+ "amendment 3": "df8c085664afac4300934c581d9fb6b65a683581333ac3168b7aed3ddafa6706",
+ "models": [
+  "qwen3-8b",
+  "phi-4"
+ ],
+ "status": {
+  "prep_items": {
+   "return code": 0,
+   "seconds": 341.2,
+   "ended by the clock": false
+  },
+  "qwen3-8b_losses": {
+   "return code": 0,
+   "seconds": 144.1,
+   "ended by the clock": false
+  },
+  "qwen3-8b_histories": {
+   "return code": 0,
+   "seconds": 350.1,
+   "ended by the clock": false
+  },
+  "prep_validmem": {
+   "return code": 0,
+   "seconds": 835.4,
+   "ended by the clock": false
+  },
+  "qwen3-8b_validmem": {
+   "return code": 0,
+   "seconds": 120.0,
+   "ended by the clock": false
+  },
+  "prep_memora": {
+   "return code": 0,
+   "seconds": 955.5,
+   "ended by the clock": false
+  },
+  "qwen3-8b_memora": {
+   "return code": 0,
+   "seconds": 195.1,
+   "ended by the clock": false
+  },
+  "phi-4_losses": {
+   "return code": 0,
+   "seconds": 105.0,
+   "ended by the clock": false
+  },
+  "phi-4_histories": {
+   "return code": 0,
+   "seconds": 307.1,
+   "ended by the clock": false
+  },
+  "phi-4_validmem": {
+   "return code": 0,
+   "seconds": 155.0,
+   "ended by the clock": false
+  },
+  "phi-4_memora": {
+   "return code": 0,
+   "seconds": 256.1,
+   "ended by the clock": false
+  }
+ },
+ "runs": {
+  "qwen3-8b_losses": {
+   "minutes": 1.4,
+   "file": "Qwen/Qwen3-8B@b968826d9c",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {}
+  },
+  "qwen3-8b_histories": {
+   "minutes": 1.7,
+   "file": "Qwen/Qwen3-8B@b968826d9c",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {
+    "own losses": 4.3,
+    "losses on dialogues": 8.55,
+    "nothing changes": 17.03,
+    "cells": 18
+   }
+  },
+  "qwen3-8b_validmem": {
+   "minutes": 1.7,
+   "file": "Qwen/Qwen3-8B@b968826d9c",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {
+    "all, losses from other sets": {
+     "prediction": 6.37,
+     "nothing changes": 14.84,
+     "cells": 18
+    },
+    "rest, losses from a third of this set": {
+     "prediction": 6.18,
+     "nothing changes": 14.9,
+     "cells": 18
+    }
+   }
+  },
+  "qwen3-8b_memora": {
+   "minutes": 2.2,
+   "file": "Qwen/Qwen3-8B@b968826d9c",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {
+    "all, losses from other sets": {
+     "prediction": 6.36,
+     "nothing changes": 15.84,
+     "cells": 18
+    },
+    "rest, losses from a third of this set": {
+     "prediction": 4.41,
+     "nothing changes": 16.52,
+     "cells": 18
+    }
+   }
+  },
+  "phi-4_losses": {
+   "minutes": 1.4,
+   "file": "microsoft/phi-4@2db69c1c3e",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 1,
+   "blocks not read": 0,
+   "error": {}
+  },
+  "phi-4_histories": {
+   "minutes": 2.4,
+   "file": "microsoft/phi-4@2db69c1c3e",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {
+    "own losses": 1.68,
+    "losses on dialogues": 1.85,
+    "nothing changes": 15.33,
+    "cells": 18
+   }
+  },
+  "phi-4_validmem": {
+   "minutes": 2.2,
+   "file": "microsoft/phi-4@2db69c1c3e",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {
+    "all, losses from other sets": {
+     "prediction": 3.7,
+     "nothing changes": 15.17,
+     "cells": 18
+    },
+    "rest, losses from a third of this set": {
+     "prediction": 3.45,
+     "nothing changes": 17.8,
+     "cells": 18
+    }
+   }
+  },
+  "phi-4_memora": {
+   "minutes": 3.1,
+   "file": "microsoft/phi-4@2db69c1c3e",
+   "settings": {
+    "engine": "transformers",
+    "dtype": "bfloat16",
+    "4bit": false,
+    "batch_tokens": 60000,
+    "max_batch": 64
+   },
+   "answers at the limit": 0,
+   "blocks not read": 0,
+   "error": {
+    "all, losses from other sets": {
+     "prediction": 2.91,
+     "nothing changes": 20.09,
+     "cells": 18
+    },
+    "rest, losses from a third of this set": {
+     "prediction": 3.32,
+     "nothing changes": 19.63,
+     "cells": 18
+    }
+   }
+  }
+ },
+ "minutes": 32.9
+}

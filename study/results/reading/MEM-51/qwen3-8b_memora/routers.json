@@ -1,0 +1,1914 @@
+{
+"quarterly/academic_researcher/then/grocery/2": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-03",
+"with the day": 20.38,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/academic_researcher/asof/daily_steps/0": {
+"text": "What was my daily step goal on 4 June 2025?",
+"asked": "2025-06-28",
+"with the day": -15.5,
+"without the day": -10.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/academic_researcher/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-04",
+"with the day": 18.005,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/then/grocery/1": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-16",
+"with the day": 20.01,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/grocery/5": {
+"text": "What was my weekly limit for grocery spending on 13 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -14.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/business_executive/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/grocery/1": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-29",
+"with the day": 19.264,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/financial_analyst/asof/daily_steps/2": {
+"text": "What was my daily step goal on 18 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.0,
+"without the day": -7.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/content_writer/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-29",
+"with the day": 17.766,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/then/coffee/6": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-28",
+"with the day": 16.777,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/creative_designer/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-07-02",
+"with the day": 18.01,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/daily_steps/12": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-27",
+"with the day": 18.017,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/marketing_manager/asof/coffee/0": {
+"text": "What was my weekly limit for coffee spending on 8 June 2025?",
+"asked": "2025-06-28",
+"with the day": -15.25,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/then/daily_steps/6": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-16",
+"with the day": 19.012,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/grocery/6": {
+"text": "What was my weekly limit for grocery spending on 27 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.75,
+"without the day": -14.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/management_consultant/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-15",
+"with the day": 19.881,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/content_writer/then/daily_steps/3": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-25",
+"with the day": 18.019,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/asof/grocery/2": {
+"text": "What was my weekly limit for grocery spending on 29 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.0,
+"without the day": -14.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/lunch/1": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-15",
+"with the day": 18.136,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/then/dinner/4": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-07-23",
+"with the day": 17.891,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"monthly/academic_researcher/asof/coffee/0": {
+"text": "What was my weekly limit for coffee spending on 18 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.25,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/sales_manager/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-11",
+"with the day": 17.258,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-23",
+"with the day": 16.527,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/daily_steps/8": {
+"text": "What was my daily step goal on 30 July 2025?",
+"asked": "2025-08-31",
+"with the day": -12.25,
+"without the day": -7.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/software_engineer/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-08",
+"with the day": 18.006,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/then/coffee/4": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-27",
+"with the day": 16.762,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.25,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/startup_founder/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-04",
+"with the day": 18.005,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/lunch/6": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-08-10",
+"with the day": 17.258,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 29 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.0,
+"without the day": -14.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/academic_researcher/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-08",
+"with the day": 18.006,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/software_engineer/then/lunch/1": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-22",
+"with the day": 17.011,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/software_engineer/asof/coffee/1": {
+"text": "What was my weekly limit for coffee spending on 15 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.75,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/business_executive/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-04",
+"with the day": 17.758,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/startup_founder/then/daily_steps/3": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-25",
+"with the day": 18.019,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/creative_designer/asof/lunch/0": {
+"text": "What was my weekly limit for lunch spending on 15 June 2025?",
+"asked": "2025-06-28",
+"with the day": -15.0,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/content_writer/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-25",
+"with the day": 17.017,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/then/breakfast/2": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-07-23",
+"with the day": 16.521,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"monthly/financial_analyst/asof/daily_steps/0": {
+"text": "What was my daily step goal on 4 June 2025?",
+"asked": "2025-06-28",
+"with the day": -15.5,
+"without the day": -10.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/creative_designer/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-08",
+"with the day": 18.258,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"monthly/content_writer/then/daily_steps/2": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-18",
+"with the day": 18.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/grocery/5": {
+"text": "What was my weekly limit for grocery spending on 20 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -14.75,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-04",
+"with the day": 17.505,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/grocery/2": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-20",
+"with the day": 20.132,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/software_engineer/asof/dinner/0": {
+"text": "What was my weekly limit for dinner spending on 8 June 2025?",
+"asked": "2025-06-28",
+"with the day": -16.25,
+"without the day": -13.75,
+"date rule": true,
+"word rule": true
+},
+"monthly/management_consultant/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-11",
+"with the day": 16.51,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/then/grocery/5": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-20",
+"with the day": 19.885,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/asof/daily_steps/10": {
+"text": "What was my daily step goal on 13 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.75,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/marketing_manager/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-16",
+"with the day": 16.764,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/breakfast/4": {
+"text": "What was my weekly limit for breakfast spending on 6 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.5,
+"without the day": -13.75,
+"date rule": true,
+"word rule": true
+},
+"quarterly/sales_manager/then/daily_steps/1": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"with the day": 18.511,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/grocery/2": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-23",
+"with the day": 20.01,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/creative_designer/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.75,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/software_engineer/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-25",
+"with the day": 16.514,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/then/daily_steps/5": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-09",
+"with the day": 18.262,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/daily_steps/0": {
+"text": "What was my daily step goal on 4 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -10.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/startup_founder/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-08",
+"with the day": 20.13,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/then/daily_steps/8": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-30",
+"with the day": 17.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/asof/dinner/0": {
+"text": "What was my weekly limit for dinner spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.0,
+"without the day": -12.75,
+"date rule": true,
+"word rule": true
+},
+"quarterly/academic_researcher/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-29",
+"with the day": 19.264,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/then/daily_steps/8": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-30",
+"with the day": 17.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/asof/dinner/1": {
+"text": "What was my weekly limit for dinner spending on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.5,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/content_writer/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/grocery/5": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-28",
+"with the day": 19.763,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/asof/coffee/6": {
+"text": "What was my weekly limit for coffee spending on 20 August 2025?",
+"asked": "2025-08-31",
+"with the day": -14.0,
+"without the day": -12.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/financial_analyst/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-04",
+"with the day": 17.505,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"monthly/management_consultant/then/breakfast/1": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-22",
+"with the day": 16.759,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/asof/lunch/2": {
+"text": "What was my weekly limit for lunch spending on 6 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -12.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/management_consultant/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-04",
+"with the day": 17.758,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/then/daily_steps/9": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-06",
+"with the day": 18.631,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/lunch/0": {
+"text": "What was my weekly limit for lunch spending on 4 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.25,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-04",
+"with the day": 17.758,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/then/dinner/1": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-11",
+"with the day": 17.759,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/asof/dinner/4": {
+"text": "What was my weekly limit for dinner spending on 6 August 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -13.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/sales_manager/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/academic_researcher/then/coffee/1": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-25",
+"with the day": 16.507,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/daily_steps/7": {
+"text": "What was my daily step goal on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -12.75,
+"without the day": -7.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/software_engineer/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-04",
+"with the day": 17.758,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/then/lunch/1": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-08-10",
+"with the day": 17.258,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/asof/coffee/1": {
+"text": "What was my weekly limit for coffee spending on 16 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -14.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/startup_founder/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-09",
+"with the day": 18.009,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/then/breakfast/3": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-08-21",
+"with the day": 17.016,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/asof/lunch/5": {
+"text": "What was my weekly limit for lunch spending on 27 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.0,
+"without the day": -12.75,
+"date rule": true,
+"word rule": true
+},
+"quarterly/academic_researcher/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-11",
+"with the day": 16.51,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/then/daily_steps/11": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-20",
+"with the day": 17.908,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/asof/daily_steps/12": {
+"text": "What was my daily step goal on 27 August 2025?",
+"asked": "2025-08-31",
+"with the day": -14.5,
+"without the day": -8.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/business_executive/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-07-09",
+"with the day": 18.258,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/lunch/4": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-08-28",
+"with the day": 17.268,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/daily_steps/3": {
+"text": "What was my daily step goal on 25 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.0,
+"without the day": -8.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/content_writer/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-18",
+"with the day": 17.756,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/management_consultant/then/coffee/1": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-22",
+"with the day": 16.526,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/creative_designer/asof/daily_steps/2": {
+"text": "What was my daily step goal on 18 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.0,
+"without the day": -7.25,
+"date rule": true,
+"word rule": true
+},
+"monthly/creative_designer/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-15",
+"with the day": 18.136,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/marketing_manager/then/daily_steps/3": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-25",
+"with the day": 18.019,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/asof/coffee/0": {
+"text": "What was my weekly limit for coffee spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.0,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/lunch/0": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-11",
+"with the day": 17.258,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/grocery/4": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-06",
+"with the day": 20.005,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/dinner/0": {
+"text": "What was my weekly limit for dinner spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.0,
+"without the day": -12.75,
+"date rule": true,
+"word rule": true
+},
+"quarterly/management_consultant/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-18",
+"with the day": 18.141,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/then/grocery/3": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-21",
+"with the day": 19.262,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/sales_manager/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.75,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/marketing_manager/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-04",
+"with the day": 19.755,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-29",
+"with the day": 16.52,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/academic_researcher/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.75,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/sales_manager/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-16",
+"with the day": 16.764,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/then/grocery/4": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-06",
+"with the day": 20.005,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/software_engineer/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-11",
+"with the day": 17.759,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"monthly/creative_designer/then/grocery/1": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-25",
+"with the day": 19.508,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/asof/coffee/1": {
+"text": "What was my weekly limit for coffee spending on 2 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.75,
+"without the day": -14.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/startup_founder/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/lunch/3": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-08-06",
+"with the day": 17.757,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/asof/dinner/0": {
+"text": "What was my weekly limit for dinner spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.0,
+"without the day": -12.75,
+"date rule": true,
+"word rule": true
+},
+"monthly/academic_researcher/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/marketing_manager/then/coffee/1": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-22",
+"with the day": 16.526,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/grocery/4": {
+"text": "What was my weekly limit for grocery spending on 30 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -12.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/business_executive/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-11",
+"with the day": 17.759,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/then/daily_steps/8": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-30",
+"with the day": 17.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/coffee/2": {
+"text": "What was my weekly limit for coffee spending on 29 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.75,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/content_writer/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-08",
+"with the day": 17.261,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/then/grocery/5": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-13",
+"with the day": 20.133,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/lunch/1": {
+"text": "What was my weekly limit for lunch spending on 2 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -13.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/creative_designer/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-11",
+"with the day": 19.508,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/then/grocery/2": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-27",
+"with the day": 19.882,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/asof/dinner/1": {
+"text": "What was my weekly limit for dinner spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.0,
+"without the day": -12.75,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-18",
+"with the day": 17.017,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/then/grocery/2": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-25",
+"with the day": 19.508,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.25,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"monthly/management_consultant/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-08",
+"with the day": 17.637,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/lunch/2": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-25",
+"with the day": 17.017,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-11",
+"with the day": 19.508,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/coffee/1": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-03",
+"with the day": 18.385,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/asof/grocery/4": {
+"text": "What was my weekly limit for grocery spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.5,
+"without the day": -14.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/sales_manager/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-11",
+"with the day": 17.266,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/then/dinner/1": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-18",
+"with the day": 18.141,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/asof/coffee/3": {
+"text": "What was my weekly limit for coffee spending on 6 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -14.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/software_engineer/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-08",
+"with the day": 17.261,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/then/dinner/3": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-08-13",
+"with the day": 18.384,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/coffee/0": {
+"text": "What was my weekly limit for coffee spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.0,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/startup_founder/then/daily_steps/1": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"with the day": 18.511,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-17",
+"with the day": 16.512,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/grocery/3": {
+"text": "What was my weekly limit for grocery spending on 6 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.0,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"monthly/business_executive/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/content_writer/then/daily_steps/1": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"with the day": 18.511,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/asof/coffee/2": {
+"text": "What was my weekly limit for coffee spending on 27 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.75,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/content_writer/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-18",
+"with the day": 17.017,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/then/coffee/5": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-03",
+"with the day": 18.385,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/asof/breakfast/2": {
+"text": "What was my weekly limit for breakfast spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/creative_designer/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/grocery/4": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-17",
+"with the day": 19.882,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/breakfast/1": {
+"text": "What was my weekly limit for breakfast spending on 9 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.75,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-18",
+"with the day": 18.141,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/daily_steps/4": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-02",
+"with the day": 18.263,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/daily_steps/10": {
+"text": "What was my daily step goal on 13 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.75,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"monthly/management_consultant/then/daily_steps/0": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-04",
+"with the day": 18.886,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/daily_steps/10": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-13",
+"with the day": 18.89,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/asof/daily_steps/2": {
+"text": "What was my daily step goal on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -7.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/breakfast/0": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-06-18",
+"with the day": 16.764,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/then/grocery/4": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-23",
+"with the day": 20.01,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/daily_steps/11": {
+"text": "What was my daily step goal on 20 August 2025?",
+"asked": "2025-08-31",
+"with the day": -12.75,
+"without the day": -8.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/sales_manager/then/dinner/0": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-07-23",
+"with the day": 17.891,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/then/daily_steps/2": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-18",
+"with the day": 18.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/asof/coffee/2": {
+"text": "What was my weekly limit for coffee spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.75,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/software_engineer/then/grocery/0": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-11",
+"with the day": 19.508,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/then/breakfast/4": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-08-06",
+"with the day": 17.007,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/coffee/1": {
+"text": "What was my weekly limit for coffee spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.0,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/startup_founder/then/coffee/0": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-04",
+"with the day": 17.758,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/then/grocery/3": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-30",
+"with the day": 20.006,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/asof/coffee/4": {
+"text": "What was my weekly limit for coffee spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.75,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"monthly/financial_analyst/then/daily_steps/1": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"with the day": 18.511,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/asof/daily_steps/7": {
+"text": "What was my daily step goal on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -12.75,
+"without the day": -7.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/sales_manager/then/daily_steps/11": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-20",
+"with the day": 17.908,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/asof/daily_steps/3": {
+"text": "What was my daily step goal on 25 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.0,
+"without the day": -8.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/software_engineer/then/grocery/1": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-18",
+"with the day": 19.756,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/breakfast/2": {
+"text": "What was my weekly limit for breakfast spending on 20 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.5,
+"without the day": -12.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/startup_founder/then/daily_steps/7": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-23",
+"with the day": 18.294,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/financial_analyst/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 18 June 2025?",
+"asked": "2025-06-28",
+"with the day": -15.75,
+"without the day": -13.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/academic_researcher/then/daily_steps/11": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-20",
+"with the day": 17.908,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/grocery/2": {
+"text": "What was my weekly limit for grocery spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.5,
+"without the day": -14.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/business_executive/then/coffee/4": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-20",
+"with the day": 17.261,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/content_writer/then/daily_steps/7": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-23",
+"with the day": 18.294,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/asof/lunch/3": {
+"text": "What was my weekly limit for lunch spending on 10 August 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/daily_steps/7": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-23",
+"with the day": 18.294,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/academic_researcher/asof/lunch/2": {
+"text": "What was my weekly limit for lunch spending on 3 August 2025?",
+"asked": "2025-08-31",
+"with the day": -16.25,
+"without the day": -14.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/daily_steps/5": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-09",
+"with the day": 18.262,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/lunch/0": {
+"text": "What was my weekly limit for lunch spending on 25 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.0,
+"without the day": -12.0,
+"date rule": true,
+"word rule": true
+},
+"monthly/sales_manager/then/daily_steps/1": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"with the day": 18.511,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/creative_designer/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -16.5,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/business_executive/then/breakfast/3": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-07-30",
+"with the day": 16.504,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/dinner/4": {
+"text": "What was my weekly limit for dinner spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -16.0,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/content_writer/then/daily_steps/10": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-13",
+"with the day": 18.89,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 11 June 2025?",
+"asked": "2025-08-31",
+"with the day": -17.25,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/creative_designer/then/breakfast/3": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-08-28",
+"with the day": 17.011,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/daily_steps/5": {
+"text": "What was my daily step goal on 9 July 2025?",
+"asked": "2025-08-31",
+"with the day": -14.0,
+"without the day": -9.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/daily_steps/5": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-09",
+"with the day": 18.262,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/asof/daily_steps/12": {
+"text": "What was my daily step goal on 27 August 2025?",
+"asked": "2025-08-31",
+"with the day": -14.5,
+"without the day": -8.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/management_consultant/then/breakfast/4": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-07-30",
+"with the day": 16.504,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"quarterly/content_writer/asof/daily_steps/2": {
+"text": "What was my daily step goal on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -7.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/daily_steps/2": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-18",
+"with the day": 18.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/asof/coffee/0": {
+"text": "What was my weekly limit for coffee spending on 16 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -14.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/sales_manager/then/daily_steps/7": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-23",
+"with the day": 18.294,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/asof/daily_steps/11": {
+"text": "What was my daily step goal on 20 August 2025?",
+"asked": "2025-08-31",
+"with the day": -12.75,
+"without the day": -8.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/software_engineer/then/coffee/3": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-10",
+"with the day": 17.011,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/content_writer/asof/grocery/0": {
+"text": "What was my weekly limit for grocery spending on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -16.5,
+"without the day": -13.25,
+"date rule": true,
+"word rule": true
+},
+"quarterly/startup_founder/then/daily_steps/11": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-20",
+"with the day": 17.908,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/financial_analyst/asof/breakfast/1": {
+"text": "What was my weekly limit for breakfast spending on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.5,
+"without the day": -13.75,
+"date rule": true,
+"word rule": true
+},
+"monthly/academic_researcher/then/daily_steps/1": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-11",
+"with the day": 18.511,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/asof/breakfast/3": {
+"text": "What was my weekly limit for breakfast spending on 23 July 2025?",
+"asked": "2025-08-31",
+"with the day": -15.25,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/financial_analyst/then/coffee/1": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-13",
+"with the day": 17.51,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/asof/breakfast/0": {
+"text": "What was my weekly limit for breakfast spending on 18 June 2025?",
+"asked": "2025-08-31",
+"with the day": -16.0,
+"without the day": -13.0,
+"date rule": true,
+"word rule": true
+},
+"quarterly/management_consultant/then/grocery/6": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-08-28",
+"with the day": 19.763,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"monthly/startup_founder/asof/daily_steps/1": {
+"text": "What was my daily step goal on 11 June 2025?",
+"asked": "2025-06-28",
+"with the day": -14.75,
+"without the day": -8.5,
+"date rule": true,
+"word rule": true
+},
+"quarterly/marketing_manager/then/dinner/2": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-07-09",
+"with the day": 18.142,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/grocery/1": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-13",
+"with the day": 20.26,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/then/coffee/3": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-16",
+"with the day": 16.764,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/management_consultant/then/lunch/4": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-08-27",
+"with the day": 17.521,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/dinner/3": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-07-23",
+"with the day": 17.891,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/breakfast/2": {
+"text": "What is my weekly limit for breakfast spending?",
+"asked": "2025-07-09",
+"with the day": 17.261,
+"without the day": 9.0,
+"date rule": false,
+"word rule": false
+},
+"monthly/software_engineer/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-06-25",
+"with the day": 16.507,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/academic_researcher/then/lunch/2": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-25",
+"with the day": 17.017,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/then/daily_steps/6": {
+"text": "What is my daily step goal?",
+"asked": "2025-07-16",
+"with the day": 19.012,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/content_writer/then/lunch/1": {
+"text": "What is my weekly limit for lunch spending?",
+"asked": "2025-06-25",
+"with the day": 17.017,
+"without the day": 10.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/creative_designer/then/coffee/4": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-23",
+"with the day": 16.527,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/financial_analyst/then/daily_steps/2": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-18",
+"with the day": 18.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"monthly/management_consultant/then/dinner/1": {
+"text": "What is my weekly limit for dinner spending?",
+"asked": "2025-06-22",
+"with the day": 18.012,
+"without the day": 11.751,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/grocery/2": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-06-29",
+"with the day": 19.264,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/sales_manager/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-24",
+"with the day": 16.283,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/then/grocery/5": {
+"text": "What is my weekly limit for grocery spending?",
+"asked": "2025-07-30",
+"with the day": 20.006,
+"without the day": 13.5,
+"date rule": false,
+"word rule": false
+},
+"quarterly/startup_founder/then/coffee/3": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-06",
+"with the day": 17.506,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/business_executive/then/daily_steps/12": {
+"text": "What is my daily step goal?",
+"asked": "2025-08-27",
+"with the day": 18.017,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/financial_analyst/then/coffee/4": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-08-17",
+"with the day": 16.512,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"quarterly/marketing_manager/then/daily_steps/3": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-25",
+"with the day": 18.019,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+},
+"quarterly/software_engineer/then/coffee/2": {
+"text": "What is my weekly limit for coffee spending?",
+"asked": "2025-07-23",
+"with the day": 16.527,
+"without the day": 9.25,
+"date rule": false,
+"word rule": false
+},
+"monthly/startup_founder/then/daily_steps/2": {
+"text": "What is my daily step goal?",
+"asked": "2025-06-18",
+"with the day": 18.386,
+"without the day": 14.75,
+"date rule": false,
+"word rule": false
+}
+}

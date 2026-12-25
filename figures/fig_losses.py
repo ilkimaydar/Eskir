@@ -10,7 +10,7 @@ import figstyle as fs                                       # noqa: E402
 
 R = list(csv.DictReader(open(os.path.join(HERE, "..", "results_eskir", "tables", "losses.csv"), encoding="utf-8")))
 GROUPS = [("turns of dialogues", "Dialogue turns"), ("whole sessions", "Whole sessions"), ("short facts", "Short facts"), ("one-line facts", "One-line facts")]
-fig, axs = fs.new("column", 2.75, 1, 2, sharey=True)
+fig, axs = fs.new("column", 3.35, 1, 2, sharey=True)
 BLUE = fs.SLOTS[0]["color"]
 y, ticks, heads = 0.0, [], []
 for g, name in GROUPS:                                      # from top to bottom: the head of a group, then its rows
@@ -39,8 +39,8 @@ for y0, name in heads:
     axs[0].text(-0.055, y0 - 0.1, name, transform=axs[0].get_yaxis_transform(), ha="right", va="center", fontsize=8, fontweight="bold")
 fig.supxlabel("Accuracy lost (points, lower is better)", fontsize=8.5)
 fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "losses"), status="trial" if any(r["status"] == "trial" for r in R) else "final", data=R,
-        alt="Two panels of dots with 95 percent intervals, rows in four groups by the form of the notes. Left, the accuracy that an outdated note beside the current one costs: 12 points for Qwen3-1.7B on turns of dialogues, 18 for gpt-4o on whole sessions, 34 for Qwen3-1.7B but 6 and 7 for gpt-4o-mini and gpt-4o on short facts, "
-            "and for GLM-4.6 and Qwen2.5-14B on one-line facts 37 and 41 without dates but 3 and under 1 with the year. Right, the accuracy that a missing note costs: 33 points for Qwen3-1.7B on dialogues and 32 on short facts, 53 for gpt-4o on sessions, 57 and 60 for the two GPT models on short facts, and 58 to 96 on one-line facts.")
+        alt="Two panels of dots with 95 percent intervals, rows in four groups by the form of the notes, all from lists of dated notes but where the row says no date. Left, the accuracy that an outdated note beside the current one costs: on turns of dialogues 12 points for Qwen3-1.7B, 2 for Qwen3-8B and 5 for phi-4, 18 for gpt-4o on whole sessions, on short facts 34 for Qwen3-1.7B, under 1 for Qwen3-8B and phi-4, and 6 and 7 for gpt-4o-mini and gpt-4o, "
+            "and for GLM-4.6 and Qwen2.5-14B on one-line facts 37 and 41 without dates but 3 and under 1 with the year. Right, the accuracy that a missing note costs: on dialogues 33, 24 and 60 points for the three models, 53 for gpt-4o on sessions, on short facts 32, 49 and 62 for the three models and 57 and 60 for the two GPT models, and 58 to 96 on one-line facts.")
 sys.path.insert(0, HERE)
 from series import put                                     # noqa: E402
 put(os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "losses"), [(f"{k} note, {w}", *zip(*[(str((r["model"], r["list"])), 100 * float(r["value"])) for r in R if r["loss"] == k and (r["dates"] != "no") == (w == "dates")])) for k in ("outdated", "missing") for w in ("dates", "no dates")])

@@ -1,0 +1,1 @@
+{"name": "Qwen/Qwen3-8B@b968826d9c", "settings": {"engine": "transformers", "dtype": "bfloat16", "4bit": false, "batch_tokens": 60000, "max_batch": 64}}

@@ -18,3 +18,4 @@
 | MEM-S3b | Memora: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | 18.9 | `` cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md \| sha256sum \| cut -c1-64) `` |
 | MEM-25a | exchanged dates: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | 71.0 | `` cd src/reading; python3 run_twins.py qwen3-1.7b 8 70 1/1 `` |
 | MEM-R1 | the router once more, with the day of asking in its prompt: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | 5.7 | `` cd src/reading; python3 router_date.py 18.5 `` |
+| MEM-51 | two larger models, Qwen3-8B and phi-4 (16 bits, transformers, on a graphics processor NVIDIA A100 with 80 GB): losses, then tests, routes and answers for the real histories, ValidMem and Memora | 33.0 | `` bash src/reading_large/run.sh out/large_run `` |

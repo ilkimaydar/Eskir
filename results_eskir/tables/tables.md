@@ -36,21 +36,31 @@ Written by `export_eskir_tables.py` from the files in this folder.
 
 | Model | Revision | Used for | Licence |
 |---|---|---|---|
-| Qwen/Qwen3-1.7B-GGUF, 8 bits | 90862c4b9d27 | test, router, answers | Apache-2.0 |
-| Qwen/Qwen3-4B-GGUF, 8 bits | bc640142c66e | larger model of the check | Apache-2.0 |
+| Qwen/Qwen3-8B, 16 bits | b968826d9c46 | test, router, answers | Apache-2.0 |
+| microsoft/phi-4, 16 bits | 2db69c1c3e91 | test, router, answers | MIT |
+| Qwen/Qwen3-1.7B-GGUF, 8 bits | 90862c4b9d27 | small check: test, router, answers | Apache-2.0 |
+| Qwen/Qwen3-4B-GGUF, 8 bits | bc640142c66e | small check, part of the real histories | Apache-2.0 |
 | sentence-transformers/all-MiniLM-L6-v2, 8 bits | 1110a243fdf4 | similarity of notes | Apache-2.0 |
 
 **the losses behind the predictions, in points, with the number of questions** (`losses_used.csv`)
 
 | Losses | b | c1 | c | c0 |
 |---|---|---|---|---|
-| Development sets, for ValidMem and Memora | 12.0 (182) | 60.6 (182) | 33.3 (45) | 72.6 (182) |
+| Qwen3-1.7B, development sets, for ValidMem and Memora | 12.0 (182) | 60.6 (182) | 33.3 (45) | 72.6 (182) |
 | The same, earlier state, for the real histories | 12.9 | not needed | 28.2 | not needed |
-| The larger model on development dialogues, for the real histories | 15.3 | not needed | 34.8 | not needed |
-| Own, real histories | 6.7 (15) | not needed | 30.0 (10) | not needed |
-| Own, ValidMem | 33.3 (6) | 66.7 (6) | 80.0 (5) | 50.0 (2) |
-| Own, Memora | 16.7 (6) | 83.3 (6) | 20.0 (5) | 75.0 (4) |
+| Qwen3-4B on development dialogues, for the real histories | 15.3 | not needed | 34.8 | not needed |
+| Qwen3-1.7B, own, real histories | 6.7 (15) | not needed | 30.0 (10) | not needed |
+| Qwen3-1.7B, own, ValidMem | 33.3 (6) | 66.7 (6) | 80.0 (5) | 50.0 (2) |
+| Qwen3-1.7B, own, Memora | 16.7 (6) | 83.3 (6) | 20.0 (5) | 75.0 (4) |
 | StaleBench, Qwen2.5-14B, no dates | 40.3 (318) | 58.5 (318) | none | none |
+| Qwen3-8B, development sets | 2.0 (182) | 71.7 (182) | 24.4 (45) | 72.8 (182) |
+| Qwen3-8B, own, real histories | 0.0 (60) | not needed | 57.5 (40) | not needed |
+| Qwen3-8B, own, ValidMem | 1.6 (64) | 93.8 (64) | 62.0 (50) | 85.7 (14) |
+| Qwen3-8B, own, Memora | 2.9 (34) | 73.5 (34) | 3.7 (27) | 57.9 (19) |
+| phi-4, development sets | 4.8 (182) | 81.3 (182) | 60.0 (45) | 86.1 (182) |
+| phi-4, own, real histories | 0.0 (60) | not needed | 67.5 (40) | not needed |
+| phi-4, own, ValidMem | 0.0 (64) | 98.4 (64) | 62.0 (50) | 78.6 (14) |
+| phi-4, own, Memora | 0.0 (34) | 100.0 (34) | 55.6 (27) | 100.0 (19) |
 
 **what each design hid or showed in the lists that were read, percent** (`rates_used.csv`)
 
@@ -58,7 +68,7 @@ Written by `export_eskir_tables.py` from the files in this folder.
 |---|---|---|---|---|---|
 | Real histories | The four designs without a list | 98 | 0 | 100 | – |
 |  | The two designs with a list | 76 | 0 | 80 | – |
-| Real histories, larger model | The four designs without a list | 100 | 0 | 100 | – |
+| Real histories, Qwen3-4B | The four designs without a list | 100 | 0 | 100 | – |
 |  | The two designs with a list | 80 | 0 | 77 | – |
 | ValidMem | Close at once | 76 | 24 | 100 | 57 |
 |  | Mark and route | 71 | 18 | 94 | 43 |
@@ -88,7 +98,85 @@ Written by `export_eskir_tables.py` from the files in this folder.
 | ERASE, rebuilt, Q | 85 | 13 | 26.6 | 28.8 | 78 | 12 | 24.5 | 36.0 |
 | ERASE, rebuilt, G | 93 | 1 | 36.7 | 40.4 | 74 | 3 | 28.1 | 38.8 |
 
-**our small check: predicted and measured change against a list with all notes, in points** (`check_table.csv`)
+**Qwen3-8B and phi-4: predicted and measured change against a list with all notes, in points** (`large_table.csv`)
+
+| Set | Design | Qwen3-8B: Pred., dev. sets | Qwen3-8B: Pred., own | Qwen3-8B: Measured | phi-4: Pred., dev. sets | phi-4: Pred., own | phi-4: Measured |
+|---|---|---|---|---|---|---|---|
+| Real histories | close at once | -3.7 | -12.4 | -10.3 [-14.0, -6.4] | -9.2 | -14.6 | -13.1 [-15.3, -10.9] |
+|  | close listed kinds | -2.7 | -8.8 | -6.1 [-9.9, -2.3] | -6.5 | -10.3 | -8.8 [-11.0, -6.5] |
+|  | mark and route | -2.6 | -9.8 | -7.7 [-11.4, -4.0] | 0.7 | -0.1 | -0.2 [-0.7, 0.0] |
+|  | same, date rule | 1.5 | 0.0 | 0.4 [-2.9, 3.6] | 3.7 | 0.0 | 0.4 [0.0, 1.2] |
+|  | same, word rule | 1.5 | 0.0 | 0.4 [-2.9, 3.6] | 3.7 | 0.0 | 0.4 [0.0, 1.2] |
+|  | mark listed kinds and route | -2.0 | -7.1 | -4.2 [-7.8, -0.6] | 0.6 | -0.1 | -0.2 [-0.7, 0.0] |
+|  | test when asked | -3.8 | -12.5 | -10.3 [-14.0, -6.4] | -9.3 | -14.7 | -13.1 [-15.3, -10.9] |
+|  | test and route | -2.6 | -9.8 | -7.7 [-11.4, -4.0] | 0.7 | -0.1 | -0.2 [-0.7, 0.0] |
+|  | same, date rule | 1.5 | 0.0 | 0.4 [-2.9, 3.6] | 3.7 | 0.0 | 0.4 [0.0, 1.2] |
+|  | marks printed, nothing hidden | – | – | 3.7 [0.5, 7.2] | – | – | 4.5 [2.1, 6.8] |
+|  | by labels | 1.5 | 0.0 | 0.4 [-2.9, 3.6] | 3.7 | 0.0 | 0.4 [0.0, 1.2] |
+| ValidMem | close at once | -4.4 | -13.0 | -10.0 [-12.7, -7.4] | -8.9 | -13.1 | -16.5 [-19.2, -14.0] |
+|  | mark and route | -4.5 | -12.9 | -9.8 [-12.4, -7.2] | -4.7 | -7.3 | -10.1 [-13.0, -7.7] |
+|  | same, date rule | 0.7 | 0.0 | -1.5 [-3.3, -0.2] | 3.6 | -0.1 | -1.4 [-3.4, 0.0] |
+|  | same, word rule | 0.8 | 0.3 | -1.0 [-2.7, 0.0] | 3.7 | 0.0 | -1.2 [-3.1, 0.0] |
+|  | test when asked | -10.5 | -20.8 | -18.0 [-22.9, -13.8] | -14.3 | -19.0 | -22.0 [-26.2, -18.1] |
+|  | test and route | -10.1 | -20.1 | -17.2 [-21.9, -12.9] | -6.6 | -9.3 | -12.0 [-15.5, -9.1] |
+|  | same, date rule | -5.4 | -7.7 | -9.3 [-13.7, -5.6] | -1.7 | -5.9 | -6.7 [-10.7, -3.2] |
+|  | marks printed, nothing hidden | – | – | 0.7 [-1.3, 2.6] | – | – | 0.9 [-0.7, 2.4] |
+|  | by labels | 1.6 | 1.2 | 0.0 [0.0, 0.0] | 3.8 | 0.0 | -1.2 [-3.1, 0.0] |
+| Memora | close at once | -8.4 | -3.0 | -3.5 [-12.0, 4.5] | -14.3 | -17.2 | -14.4 [-21.4, -8.3] |
+|  | mark and route | -3.8 | -2.3 | -0.2 [-7.9, 6.8] | -2.4 | -3.6 | -4.8 [-7.9, -1.8] |
+|  | same, date rule | -3.8 | -2.3 | -0.2 [-7.9, 6.8] | -3.2 | -6.9 | -5.8 [-11.2, -0.3] |
+|  | same, word rule | -3.8 | -2.3 | -0.2 [-7.9, 6.8] | -3.2 | -6.9 | -5.8 [-11.2, -0.3] |
+|  | test when asked | -77.5 | -69.5 | -64.6 [-75.9, -53.4] | -82.0 | -97.6 | -85.7 [-99.0, -72.2] |
+|  | test and route | -72.1 | -68.6 | -61.7 [-72.3, -50.8] | -23.2 | -28.5 | -23.9 [-33.3, -14.2] |
+|  | same, date rule | -72.1 | -68.6 | -61.7 [-72.3, -50.8] | -73.6 | -89.9 | -78.7 [-90.6, -66.4] |
+|  | marks printed, nothing hidden | – | – | 12.2 [4.2, 20.9] | – | – | 4.3 [-2.6, 12.2] |
+|  | by labels | 1.6 | 2.3 | 5.8 [-4.7, 15.6] | 3.8 | 0.0 | 4.6 [0.0, 12.0] |
+
+**Qwen3-8B and phi-4: one design minus another, in points with 95 percent intervals** (`large_differences.csv`)
+
+| Compared | Router | Questions | Real histories: 8B | Real histories: phi-4 | ValidMem: 8B | ValidMem: phi-4 | Memora: 8B | Memora: phi-4 |
+|---|---|---|---|---|---|---|---|---|
+| Marks − closing | model | all | 2.6 [1.3, 4.0] | 12.9 [10.7, 15.1] | 0.2 [0.0, 0.7] | 6.3 [4.4, 8.3] | 3.3 [1.3, 5.3] | 9.6 [4.4, 15.3] |
+|  | model | new | 1.7 [0.6, 3.1] | 12.6 [9.9, 15.1] | 0.2 [0.0, 0.8] | 6.6 [4.6, 8.6] | 3.1 [1.1, 5.1] | 10.1 [4.1, 17.3] |
+|  | date rule | all | 10.7 [8.5, 12.8] | 13.5 [11.4, 15.6] | 8.5 [6.4, 10.6] | 15.0 [13.1, 17.0] | 3.3 [1.3, 5.3] | 8.6 [5.2, 12.2] |
+|  | date rule | new | 10.5 [8.0, 12.8] | 13.1 [10.6, 15.5] | 8.7 [6.6, 10.9] | 14.5 [12.5, 16.6] | 3.1 [1.1, 5.1] | 9.9 [6.1, 14.0] |
+|  | word rule | all | 10.7 [8.5, 12.8] | 13.5 [11.4, 15.6] | 8.9 [6.8, 11.1] | 15.3 [13.3, 17.2] | 3.3 [1.3, 5.3] | 8.6 [5.2, 12.2] |
+|  | word rule | new | 10.5 [8.0, 12.8] | 13.1 [10.6, 15.5] | 9.1 [7.0, 11.5] | 14.8 [12.7, 16.8] | 3.1 [1.1, 5.1] | 9.9 [6.1, 14.0] |
+| Marks − show all | date rule | all | 0.4 [-2.9, 3.6] | 0.4 [0.0, 1.2] | -1.5 [-3.3, -0.2] | -1.4 [-3.4, 0.0] | -0.2 [-7.9, 6.8] | -5.8 [-11.2, -0.3] |
+|  | date rule | new | 0.0 [-3.5, 3.6] | 0.5 [0.0, 1.6] | -1.6 [-3.4, -0.2] | -1.5 [-3.6, 0.0] | -3.4 [-10.7, 2.7] | -7.5 [-14.2, -0.8] |
+| Asked − marks | date rule | all | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] | -7.8 [-11.8, -4.4] | -5.3 [-8.6, -2.3] | -61.5 [-70.3, -51.4] | -72.9 [-83.1, -62.8] |
+|  | date rule | new | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] | -7.1 [-11.1, -3.3] | -4.9 [-8.3, -1.8] | -61.8 [-70.9, -52.7] | -74.8 [-85.9, -62.8] |
+| Printed − show all | none | all | 3.7 [0.5, 7.2] | 4.5 [2.1, 6.8] | 0.7 [-1.3, 2.6] | 0.9 [-0.7, 2.4] | 12.2 [4.2, 20.9] | 4.3 [-2.6, 12.2] |
+|  | none | new | 4.2 [0.9, 7.8] | 4.9 [2.0, 7.6] | 1.0 [-1.1, 3.2] | 0.9 [-0.7, 2.7] | 12.6 [4.3, 19.6] | 3.3 [-4.0, 10.9] |
+| Printed − marks | date rule | all | 3.3 [0.1, 6.7] | 4.1 [1.9, 6.3] | 2.2 [-0.3, 4.8] | 2.3 [0.2, 4.9] | 12.4 [4.8, 20.1] | 10.1 [3.4, 16.3] |
+|  | date rule | new | 4.2 [1.0, 7.9] | 4.4 [1.8, 7.0] | 2.6 [-0.0, 5.5] | 2.4 [0.0, 5.1] | 16.0 [8.1, 23.4] | 10.8 [3.1, 18.9] |
+| Printed − closing | none | all | 14.0 [10.4, 17.7] | 17.7 [15.9, 19.3] | 10.7 [7.9, 13.5] | 17.3 [15.0, 20.0] | 15.7 [7.0, 24.0] | 18.7 [11.8, 24.6] |
+|  | none | new | 14.7 [11.1, 18.7] | 17.4 [15.3, 19.3] | 11.2 [8.3, 14.4] | 17.0 [14.5, 19.8] | 19.1 [10.5, 27.1] | 20.7 [12.6, 28.2] |
+
+**Qwen3-8B and phi-4: what each design hid, percent of the questions** (`large_rates.csv`)
+
+| Set | Design | Qwen3-8B: p1 | Qwen3-8B: p2 | Qwen3-8B: p3 | Qwen3-8B: p4 | phi-4: p1 | phi-4: p2 | phi-4: p3 | phi-4: p4 |
+|---|---|---|---|---|---|---|---|---|---|
+| Real histories | close at once | 98 | 0 | 99 | – | 99 | 0 | 99 | – |
+|  | mark and route | 98 | 0 | 78 | – | 21 | 0 | 1 | – |
+|  | same, date rule | 98 | 0 | 0 | – | 99 | 0 | 0 | – |
+|  | test when asked | 99 | 0 | 100 | – | 99 | 0 | 100 | – |
+|  | test and route | 99 | 0 | 78 | – | 21 | 0 | 1 | – |
+|  | same, date rule | 99 | 0 | 0 | – | 99 | 0 | 0 | – |
+| ValidMem | close at once | 98 | 1 | 99 | 2 | 98 | 1 | 95 | 0 |
+|  | mark and route | 94 | 1 | 77 | 2 | 63 | 0 | 41 | 0 |
+|  | same, date rule | 98 | 1 | 35 | 2 | 98 | 1 | 31 | 0 |
+|  | test when asked | 91 | 9 | 99 | 24 | 91 | 9 | 82 | 12 |
+|  | test and route | 88 | 8 | 78 | 22 | 62 | 2 | 44 | 5 |
+|  | same, date rule | 91 | 9 | 35 | 24 | 91 | 9 | 17 | 12 |
+| Memora | close at once | 63 | 0 | 86 | 23 | 68 | 1 | 85 | 18 |
+|  | mark and route | 63 | 0 | 0 | 23 | 15 | 1 | 0 | 5 |
+|  | same, date rule | 63 | 0 | 0 | 23 | 68 | 1 | 0 | 18 |
+|  | test when asked | 10 | 90 | 100 | 100 | 19 | 81 | 61 | 95 |
+|  | test and route | 10 | 90 | 0 | 100 | 7 | 27 | 0 | 21 |
+|  | same, date rule | 10 | 90 | 0 | 100 | 19 | 81 | 0 | 95 |
+
+**the small models, Qwen3 with 1.7 and 4 billion parameters: predicted and measured change against a list with all notes, in points** (`check_table.csv`)
 
 | Set and designs | Predicted, losses: dev. sets | Predicted, losses: own | Measured |
 |---|---|---|---|
@@ -96,7 +184,7 @@ Written by `export_eskir_tables.py` from the files in this folder.
 | Four designs without a list | 3.8 | -1.4 | 19.6 [8.7, 30.6] |
 | Two designs with a list | 2.8 | -1.3 | 19.6 [8.7, 30.6] |
 | Date rule, told, and by labels | 9.9 | 5.1 | 26.6 [16.0, 36.8] |
-| **Same, larger model**, 60 questions, all notes shown, 87 percent right on present and 43 on past ones | – | – | – |
+| **Same, Qwen3-4B**, 60 questions, all notes shown, 87 percent right on present and 43 on past ones | – | – | – |
 | Four designs without a list | 4.4 | – | -4.2 [-11.2, 4.7] |
 | Two designs with a list | 3.8 | – | -2.1 [-9.0, 6.9] |
 | Date rule, told, and by labels | 12.0 | – | 5.2 [0.0, 13.8] |
@@ -115,9 +203,9 @@ Written by `export_eskir_tables.py` from the files in this folder.
 | Test when asked, told | -61.2 | -77.6 | -74.3 [-96.8, -48.6] |
 | By labels | 9.4 | 13.0 | 0.0 [-22.3, 22.3] |
 
-**our small check: one design minus another, in points with 95 percent intervals** (`contrast_table.csv`)
+**the small models: one design minus another, in points with 95 percent intervals** (`contrast_table.csv`)
 
-| Compared | Router | Real histories | Same, larger model | ValidMem | Memora |
+| Compared | Router | Real histories | Same, Qwen3-4B | ValidMem | Memora |
 |---|---|---|---|---|---|
 | Marks set on arrival against closing at once | language model | 0.0 | 0.0 | 7.1 [0.0, 23.5] | 14.1 [4.7, 23.4] |
 |  | language model, with the day | -1.6 [-5.0, 0.0] | 0.0 | 7.1 [0.0, 23.5] | 8.7 [0.0, 19.6] |

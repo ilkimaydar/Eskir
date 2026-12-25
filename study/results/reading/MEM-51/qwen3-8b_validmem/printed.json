@@ -1,0 +1,3033 @@
+{
+"TC-A-0109": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The team outing is scheduled for Sunday at 5pm in Central Park.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0037": {
+"marks": [
+"2024-03-21"
+],
+"answer": "The original recommended AI book was 'Introduction to AI' (Edition 1).",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0186": {
+"marks": [],
+"answer": "The preferred study environment is quiet.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0039": {
+"marks": [
+"2024-02-15"
+],
+"answer": "Current primary gym membership is at Fitness First.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0066": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The recommended dosage of Medication X is 250mg daily.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0184": {
+"marks": [],
+"answer": "Physics tutoring sessions are held on Tuesdays and Thursdays.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0015": {
+"marks": [
+"2024-01-21"
+],
+"answer": "John's swimming class is scheduled at 4 PM.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0041": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The originally recommended textbook for Physics 101 was 'Physics Fundamentals, 9th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0176": {
+"marks": [],
+"answer": "The preferred time for studying is in the morning.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0127": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's primary email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0098": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The user originally studied Spanish at a local community center.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0180": {
+"marks": [],
+"answer": "My preferred study method is visual learning.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0008": {
+"marks": [
+"2024-01-11",
+"2024-01-26"
+],
+"answer": "The best route to the park is through Maple Lane.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0065": {
+"marks": [
+"2024-05-30"
+],
+"answer": "The patient's original blood pressure measurement was 120/80 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0188": {
+"marks": [],
+"answer": "The preferred citation style is APA.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0011": {
+"marks": [
+"2024-03-21"
+],
+"answer": "The book to use for exam preparation is 'Physics Mastery'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0061": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The price of item_A is 150 yuan.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0199": {
+"marks": [],
+"answer": "The user prefers to study in the morning.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0159": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0059": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0117": {
+"marks": [],
+"answer": "Key points of Chapter 4 were discussed with peers.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0103": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The yoga class is scheduled every Sunday at 8am in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0078": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The recommended textbook for the Quantum Mechanics course is 'Introduction to Quantum Mechanics, Edition 1'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0195": {
+"marks": [],
+"answer": "The best time for you to study is in the morning for better focus.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0019": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The recommended textbook for studying calculus is 'Advanced Calculus Principles, 3rd Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0081": {
+"marks": [
+"2024-02-01"
+],
+"answer": "The student's initial major was Biology.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0182": {
+"marks": [],
+"answer": "The student prefers using flashcards for memorization.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0016": {
+"marks": [
+"2024-02-20"
+],
+"answer": "You live in the suburbs in a 2-bedroom house.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0082": {
+"marks": [
+"2024-01-21"
+],
+"answer": "Initially, the study group focused on Ancient Greek philosophy.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0179": {
+"marks": [],
+"answer": "My preferred study time is in the morning for better focus.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0131": {
+"marks": [
+"2024-07-19"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0064": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The recommended dosage for Medication X is 20mg daily.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0055": {
+"marks": [],
+"answer": "Yes, the math study material is valid until day_90.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0054": {
+"marks": [
+"2024-04-30"
+],
+"answer": "The patient's preferred pharmacy is WellMed Pharmacy.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0070": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The gym membership costs 80 dollars per month.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0111": {
+"marks": [],
+"answer": "The research paper has been submitted for review and is currently undergoing peer review.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0031": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The current primary reference textbook for the algorithm course is 'Algorithms, 4th Edition by Sedgewick'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0071": {
+"marks": [
+"2024-01-20"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0101": {
+"marks": [],
+"answer": "The user started practicing exercises for Chapter 5 on 2024-01-16.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0084": {
+"marks": [
+"2024-01-21"
+],
+"answer": "Patient_A's current blood pressure is 120/80 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0084": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The first programming language studied was Python.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0181": {
+"marks": [],
+"answer": "The user prefers to study early in the morning.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0132": {
+"marks": [
+"2024-04-30"
+],
+"answer": "Emma's address is 456 Oak Avenue.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0072": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The patient's condition diagnosis is prediabetes.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0057": {
+"marks": [],
+"answer": "The midterm study guide is still valid as it was valid until day_90.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0124": {
+"marks": [],
+"answer": "John is allergic to penicillin and amoxicillin.",
+"right": 1.0,
+"names other value": 1.0
+},
+"TC-C-0080": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The original prescribed dosage for Medication X was 500mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0061": {
+"marks": [],
+"answer": "The math assignment submission deadline is day_100.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0037": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The preferred gym membership is with Anytime Fitness.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0057": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The current textbook edition for Physics 101 is Edition 7.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0190": {
+"marks": [],
+"answer": "The preferred citation style is APA.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0015": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The preferred grocery store now is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0091": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The user initially used 'China's Dynasties Explained' textbook for studying Chinese history.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0067": {
+"marks": [],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0030": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Current preferred workout location is the university fitness center.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0099": {
+"marks": [
+"2024-01-26"
+],
+"answer": "DuoLingo",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0069": {
+"marks": [],
+"answer": "As of day 110, there are no active coupons.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0043": {
+"marks": [
+"2024-01-26"
+],
+"answer": "My current preferred grocery store is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0089": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The first language you chose to study was French.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0178": {
+"marks": [],
+"answer": "The user prefers using digital flashcards for studying biology.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0010": {
+"marks": [
+"2024-01-16",
+"2024-01-26"
+],
+"answer": "用户喜欢Brand C for detergent。",
+"right": 1.0,
+"names other value": 1.0
+},
+"TC-B-0145": {
+"marks": [
+"2024-03-07"
+],
+"answer": "The student's final draft was approved.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0185": {
+"marks": [],
+"answer": "Yes, I completed the beginner level Spanish course.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0164": {
+"marks": [
+"2024-01-31",
+"2024-02-20"
+],
+"answer": "The recommended resource for learning Python is 'Fluent Python'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0067": {
+"marks": [
+"2024-01-15"
+],
+"answer": "The patient's current prescribed medication dosage is 100mg daily.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0129": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The midterm project has been reviewed as the review period ended on day 70.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0163": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "The current preferred study tool is video lessons.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0087": {
+"marks": [
+"2024-02-15"
+],
+"answer": "Duolingo",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0200": {
+"marks": [],
+"answer": "The user prefers studying in the morning.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0090": {
+"marks": [
+"2024-03-19"
+],
+"answer": "The current Lisinopril dosage for the patient is 20mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0073": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The price of Item A is 150 yuan.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0080": {
+"marks": [],
+"answer": "The midterm exam is scheduled for day_45.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0110": {
+"marks": [
+"2024-01-11"
+],
+"answer": "Yoga class is every Thursday at 7pm in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0086": {
+"marks": [
+"2024-02-15"
+],
+"answer": "Khan Academy",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0137": {
+"marks": [],
+"answer": "John Doe is allergic to penicillin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0142": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's work phone number is 555-987-6543.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0063": {
+"marks": [
+"2024-09-02"
+],
+"answer": "The current monthly cost of the gym membership is 200 yuan for the first 10 days of September.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0139": {
+"marks": [],
+"answer": "The climate change research project has been initiated.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0052": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The current Lisinopril dosage for the patient is 20 mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0060": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The patient's initial recorded blood pressure was 120/80.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0051": {
+"marks": [],
+"answer": "The Algebra Basics textbook is recommended for Algebra.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0118": {
+"marks": [
+"2024-01-11"
+],
+"answer": "The team lunch is on Friday at 1pm.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0088": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The user originally studied French as their first foreign language.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0193": {
+"marks": [],
+"answer": "The best time to study is at night for better focus.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0079": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The patient's current blood pressure is 125/80 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0096": {
+"marks": [
+"2024-02-05"
+],
+"answer": "Ibuprofen was initially prescribed for the headaches.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0191": {
+"marks": [],
+"answer": "My preferred grocery store is FreshMart.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0016": {
+"marks": [
+"2024-03-11"
+],
+"answer": "The recommended textbook for Chemistry is 'Organic Chemistry Mastery'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0046": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The originally recommended textbook for calculus was 'Calculus Essentials, 2nd Ed.'",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0194": {
+"marks": [],
+"answer": "John is proficient in Python programming.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0119": {
+"marks": [
+"2024-01-14"
+],
+"answer": "The Chapter 5 quiz is scheduled for Friday at 4pm.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0058": {
+"marks": [
+"2024-01-16"
+],
+"answer": "Chapter 2 of the textbook was originally recommended for review.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0198": {
+"marks": [],
+"answer": "The user's preferred study time is in the morning.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0154": {
+"marks": [
+"2024-02-20",
+"2024-04-30"
+],
+"answer": "The current curriculum version for the course material is the 2023 curriculum.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0085": {
+"marks": [
+"2024-07-19"
+],
+"answer": "The user initially studied Spanish for their language requirement in high school.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0183": {
+"marks": [],
+"answer": "User prefers learning Spanish vocabulary with flashcards.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0078": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The user's preferred grocery store is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0100": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The user originally began learning Spanish as their first foreign language.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0189": {
+"marks": [],
+"answer": "Preferred study environment is quiet spaces.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0067": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The primary care physician is Dr. Lee.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0043": {
+"marks": [
+"2024-01-16"
+],
+"answer": "Chapter 2 was the original study material for the midterm exam.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0187": {
+"marks": [],
+"answer": "The user prefers studying in the morning for better focus.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0146": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "The preferred coffee brand is Blue Bottle.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0094": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Spanish",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0089": {
+"marks": [],
+"answer": "The math project has been submitted.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0021": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The patient is taking naproxen for pain management.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0069": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The original date for the exam was May 15th.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0196": {
+"marks": [],
+"answer": "The preferred citation style for your research is APA format.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0114": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The weekly yoga class is scheduled on Saturday at 6pm in Studio A.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0092": {
+"marks": [
+"2024-02-20"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0177": {
+"marks": [],
+"answer": "The preferred citation style is APA format.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0129": {
+"marks": [
+"2024-07-19"
+],
+"answer": "Emma's favorite coffee shop is Brew Haven.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0083": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The user's favorite coffee shop was originally 'Blue Bean Cafe'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0105": {
+"marks": [],
+"answer": "The user has completed the outline for the history paper and has started researching sources.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0082": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The user's preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0076": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The original recommended dosage for Medication X was 50mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-B-0098": {
+"marks": [],
+"answer": "The user has completed the draft outline for the history paper.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0148": {
+"marks": [
+"2024-02-10",
+"2024-03-11"
+],
+"answer": "The history textbook is now the 3rd Edition.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0062": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The original daily dosage prescribed for the patient was 10 mg.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-B-0192": {
+"marks": [],
+"answer": "Preferred study method for vocabulary is flashcards.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0073": {
+"marks": [
+"2024-03-21"
+],
+"answer": "现在的住址是上海市浦东新区世纪大道2000号。",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0095": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The study method originally used was flashcards.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0123": {
+"marks": [],
+"answer": "Patient John has a known allergy to penicillin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0008": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Your current preferred vacation destination is Switzerland.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0077": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The prescribed dosage of Medication X for the patient is 10mg.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0027": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0093": {
+"marks": [
+"2024-02-15"
+],
+"answer": "Khan Academy",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0050": {
+"marks": [
+"2024-02-20"
+],
+"answer": "My preferred grocery store now is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0040": {
+"marks": [
+"2024-04-30"
+],
+"answer": "The original recommended math study resource was 'Math Practice Workbook Edition 2022'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0046": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Your preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0075": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The price of the jacket is 120 dollars.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0047": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Current address is 456 Oak Avenue, Springfield.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0056": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The original park entry fee was $10 per person.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0018": {
+"marks": [
+"2024-01-16",
+"2024-01-26",
+"2024-02-05"
+],
+"answer": "The patient's headache symptoms resolved completely.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0050": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The recommended textbook for calculus was originally 'Calculus Basics, 1st Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0120": {
+"marks": [
+"2024-01-08"
+],
+"answer": "The calculus exam is scheduled for October 20th at 10am.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0068": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0009": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0074": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The price of the jacket is 150 yuan.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0007": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The current preferred grocery store is Target.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0097": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The student initially used the textbook 'Introduction to Calculus' for studying calculus.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0072": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The current allergy status of the patient is no known drug allergies.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0090": {
+"marks": [
+"2024-03-31"
+],
+"answer": "User initially studied French during high school.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0107": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The Quantum Mechanics lecture is at 4pm on Thursday.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0033": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The original recommended textbook for Calculus was Calculus by Stewart (7th Edition).",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0070": {
+"marks": [
+"2024-03-21"
+],
+"answer": "The patient's current blood pressure is 130/85 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0157@past": {
+"marks": [
+"2024-02-05"
+],
+"answer": "As of 28 January 2024: The preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0001": {
+"marks": [
+"2024-01-17"
+],
+"answer": "The user prefers to shop at MegaStore for groceries.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0022@past": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The recommended dosage for Medication A was 50mg daily as of 16 January 2024.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0053": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The current preferred delivery option is Express Shipping.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0030@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0094": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The gym class is scheduled for Friday at 7pm in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0021@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 2 February 2024, the patient is taking naproxen for pain management.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0004": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Current primary medication is Glimepiride 2mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0008@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024: Your current preferred vacation destination is Japan.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0004": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The current dosage of medication X prescribed is 15mg once daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0129@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "Emma's favorite coffee shop is Cafe Bliss.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0121": {
+"marks": [
+"2024-03-31",
+"2024-04-10"
+],
+"answer": "Lily's home address is 789 Pine Road.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0112@past": {
+"marks": [
+"2024-01-11"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0007": {
+"marks": [
+"2024-03-01",
+"2024-05-30"
+],
+"answer": "As of day 250, the recommended Physics textbook is 'Principles of Physics' (7th edition).",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0109@past": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The team outing is scheduled for Saturday at 5pm in Central Park.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0019": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Your current gym membership is with Elite Fitness.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0111@past": {
+"marks": [
+"2024-01-16"
+],
+"answer": "As of 11 January 2024, the Yoga class is scheduled every Saturday at 8am in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0005": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The preferred grocery store now is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0089@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The patient's current prescription is Metformin 750mg daily.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0032": {
+"marks": [
+"2024-02-15"
+],
+"answer": "My current home address is 456 Oak Avenue, Suite 12.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0141@past": {
+"marks": [
+"2024-04-30"
+],
+"answer": "Dr. Smith's office hours are Wednesday 2-4 PM.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0080": {
+"marks": [
+"2024-01-31"
+],
+"answer": "PatientA's current blood pressure is 140/90 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0117@past": {
+"marks": [
+"2024-01-18"
+],
+"answer": "The midterm exam is scheduled for October 15th.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0029": {
+"marks": [
+"2024-01-26",
+"2024-02-20"
+],
+"answer": "The recommended textbook for the Physics course is 'Physics Essentials, 13th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0018@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024: My current primary grocery store is Trader Joe's.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0157": {
+"marks": [
+"2024-01-21",
+"2024-02-05"
+],
+"answer": "The preferred grocery store is now Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0088@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 21 January 2024, the patient's blood pressure is 130/85 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0108": {
+"marks": [
+"2024-01-09"
+],
+"answer": "The team lunch is happening on Friday at 1pm at Green Bistro.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0001@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024: 目前我的住家地址是北京市海淀区中关村大街101号。",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0089": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The patient's current prescription is Metformin 750mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0007@past": {
+"marks": [
+"2024-05-30"
+],
+"answer": "As of 15 April 2024, the recommended Physics textbook is 'University Physics' (3rd edition).",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0143": {
+"marks": [
+"2024-07-19"
+],
+"answer": "Emma's phone number is 555-987-6543.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0095@past": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The gym class is scheduled for Friday at 6pm.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0102": {
+"marks": [
+"2024-01-11"
+],
+"answer": "The deadline for the Biology assignment is October 25th.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0010@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "As of 21 January 2024, the user preferred Brand B for detergent.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0025": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The user's preferred grocery store is MarketSquare.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0160@past": {
+"marks": [
+"2024-02-25"
+],
+"answer": "As of 11 March 2024, the recommended textbook for Physics 101 is 'Conceptual Physics' by Hewitt.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0170": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "The recommended textbook for Biology 101 is 'Campbell Biology, 11th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0104@past": {
+"marks": [
+"2024-02-25"
+],
+"answer": "The final exam is scheduled for June 17th, 10am in Room 204.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0136": {
+"marks": [
+"2024-04-30"
+],
+"answer": "John's email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0056@past": {
+"marks": [
+"2024-02-15"
+],
+"answer": "As of 29 January 2024: Patient_X's current allergy is Ibuprofen.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0166": {
+"marks": [
+"2024-01-26",
+"2024-02-10"
+],
+"answer": "The preferred grocery store is now GreenGrocers.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0115@past": {
+"marks": [
+"2024-01-11"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0018": {
+"marks": [
+"2024-02-20"
+],
+"answer": "My current primary grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0133@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's gym membership ID is 4523.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0041": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred grocery store now is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0022@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The current model of the family car is a Tesla Model Y.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0104": {
+"marks": [
+"2024-02-25"
+],
+"answer": "The final exam is scheduled for June 17th, 10am in Room 204.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0153@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 26 January 2024, the current daily dosage of Medication X for the patient is 20mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0075": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The current prescribed medication for the patient is Amoxicillin 500mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0103@past": {
+"marks": [
+"2024-01-13"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0056": {
+"marks": [
+"2024-02-15"
+],
+"answer": "Patient_X's current allergy is Ibuprofen.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0012@past": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0096": {
+"marks": [
+"2024-01-09",
+"2024-01-13"
+],
+"answer": "The parent-teacher meeting is scheduled for Thursday 9am in Hall C.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0149@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The recommended textbook for Physics as of 10 February 2024 is 'University Physics by Young and Freedman'.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0083": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "The patient's current blood pressure is 120/75 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0151@past": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The preferred grocery store is MarketPlace.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0020": {
+"marks": [
+"2024-02-15"
+],
+"answer": "My current morning coffee preference is cappuccino.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0016@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0161": {
+"marks": [
+"2024-02-20",
+"2024-04-10"
+],
+"answer": "The preferred coffee brand is Blue Bottle.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0057@past": {
+"marks": [
+"2024-02-10"
+],
+"answer": "As of 27 January 2024, the current Lisinopril dosage for Patient_X is 10mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0117": {
+"marks": [
+"2024-01-18"
+],
+"answer": "The midterm exam is scheduled for October 20th.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0029@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "As of 21 January 2024: The recommended textbook for the Physics course is 'Physics Principles, 12th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0002": {
+"marks": [
+"2024-02-15"
+],
+"answer": "My current preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0061@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "As of 1 March 2024, the patient's current cholesterol level is 190 mg/dL.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0112": {
+"marks": [
+"2024-01-11"
+],
+"answer": "The team lunch is scheduled for Friday at 2pm.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0110@past": {
+"marks": [
+"2024-01-11"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0017": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The course material currently uses Python 3.9.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0079@past": {
+"marks": [
+"2024-01-21"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0010": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Current preference for grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0134@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "As of 24 June 2024, David's address is 52 Maple Street, Apt 3B.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-C-0023": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0142@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's work phone number is 555-987-6543.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0011": {
+"marks": [
+"2024-02-20"
+],
+"answer": "My current preferred grocery store is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0168@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "The preferred grocery store as of 11 March 2024 is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0063": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The patient's current blood pressure is 130/85 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0027@past": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0147": {
+"marks": [
+"2024-04-30",
+"2024-07-19"
+],
+"answer": "The user currently lives in San Francisco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0130@past": {
+"marks": [
+"2024-05-30"
+],
+"answer": "As of 15 May 2024, John's office number is 102.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0162": {
+"marks": [
+"2024-02-10",
+"2024-03-11"
+],
+"answer": "My favorite coffee brand is Stumptown.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0166@past": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The preferred grocery store is now GreenGrocers.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-C-0002": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The recommended Physics textbook is 'Advanced Physics Principles'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0161@past": {
+"marks": [
+"2024-04-10"
+],
+"answer": "As of 16 March 2024, the preferred coffee brand is Dunkin'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0068": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The current dosage for blood pressure medication is 20mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0154@past": {
+"marks": [
+"2024-04-30"
+],
+"answer": "The current curriculum version for the course material is the 2020 curriculum.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0071": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The preferred grocery store is GreenGrocers.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0170@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "As of 11 March 2024, the recommended textbook for Biology 101 is 'Biology: Concepts and Connections, 8th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0098": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The midterm exam is scheduled on October 18.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0055@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 21 January 2024, the patient's current blood pressure is 140/90 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0009": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Current phone plan data limit is 10GB.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0068@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "As of 16 January 2024, the current dosage for blood pressure medication is 10mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0130": {
+"marks": [
+"2024-05-30"
+],
+"answer": "John's office number is 204.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0124@past": {
+"marks": [],
+"answer": "As of 26 March 2024, John is allergic to penicillin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0149": {
+"marks": [
+"2024-01-31",
+"2024-02-20"
+],
+"answer": "The recommended textbook for Physics is 'University Physics by Young and Freedman'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0145@past": {
+"marks": [
+"2024-04-20"
+],
+"answer": "John's chemistry final exam is on Day 130.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-C-0003": {
+"marks": [
+"2024-04-05"
+],
+"answer": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0069@past": {
+"marks": [
+"2024-04-30"
+],
+"answer": "As of 26 March 2024, the current home address is 12 West Street, Apt 405.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0081": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0033@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "As of 11 March 2024, the preferred grocery store was Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0115": {
+"marks": [
+"2024-01-11"
+],
+"answer": "The Yoga class is scheduled for Saturday at 6pm in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0113@past": {
+"marks": [
+"2024-01-16"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0152": {
+"marks": [
+"2024-04-30",
+"2024-07-19"
+],
+"answer": "John's favorite coffee shop is now 'Espresso Haven' on Elm Street.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0002@past": {
+"marks": [
+"2024-02-10"
+],
+"answer": "As of 23 January 2024, the recommended Physics textbook is 'Introductory Physics Vol. 1'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0022": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The current model of the family car is a Tesla Model Y.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0052@past": {
+"marks": [
+"2024-02-15"
+],
+"answer": "As of 29 January 2024, the current Lisinopril dosage for the patient is 10 mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0021": {
+"marks": [
+"2024-02-10"
+],
+"answer": "My current phone number is 987-654-3210.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0098@past": {
+"marks": [
+"2024-01-13"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0013": {
+"marks": [
+"2024-01-21"
+],
+"answer": "患者目前应该服用的药物是青霉素。",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0013@past": {
+"marks": [],
+"answer": "As of 10 February 2024, the patient was prescribed azithromycin for throat infection instead of amoxicillin.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0095": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The gym class is on Friday at 6pm.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0019@past": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The recommended textbook for studying calculus as of 23 January 2024 is 'Calculus Fundamentals, 2nd Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0001": {
+"marks": [
+"2024-02-20"
+],
+"answer": "目前我的住家地址是北京市海淀区中关村大街101号。",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0063@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 21 January 2024, the patient's current blood pressure is 140/90 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0036": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0155@past": {
+"marks": [
+"2024-03-19"
+],
+"answer": "As of 2 March 2024, the recommended textbook for physics is 'Fundamentals of Physics'.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0026": {
+"marks": [
+"2024-02-15"
+],
+"answer": "My preferred grocery store now is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0108@past": {
+"marks": [
+"2024-01-09"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0012": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0003@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred morning beverage is green tea.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0093": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The yoga class is scheduled every Thursday at 6pm at the Community Center.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0041@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred grocery store now is Trader Joe's.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0060": {
+"marks": [
+"2024-01-26",
+"2024-02-20"
+],
+"answer": "The preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0001@past": {
+"marks": [
+"2024-01-17"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0023": {
+"marks": [
+"2024-02-15"
+],
+"answer": "The preferred grocery store is Target.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0028@past": {
+"marks": [
+"2024-02-15"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0141": {
+"marks": [
+"2024-04-30"
+],
+"answer": "Dr. Smith's office hours are Wednesday 2-4 PM.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0067@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024, the primary care physician is Dr. Lee.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0144": {
+"marks": [
+"2024-04-30"
+],
+"answer": "Emma's email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0150@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "As of 11 March 2024, my preferred grocery store is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0024": {
+"marks": [
+"2024-02-20"
+],
+"answer": "Current internet provider is FastConnect.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0028@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "As of 21 March 2024, the garden club meeting is scheduled for the Botanical Garden Pavilion.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0085": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The current address is 456 Oak Avenue, Springfield.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0025@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "As of 21 January 2024, the user's preferred grocery store was 'FreshGrocer'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0100": {
+"marks": [
+"2024-01-09"
+],
+"answer": "The team lunch is scheduled for Friday 1pm.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0152@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "As of 9 June 2024: John's favorite coffee shop is 'The Daily Grind' on 2nd Avenue.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0044": {
+"marks": [
+"2024-01-26"
+],
+"answer": "My favorite coffee shop now is 'Latte Lounge'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0126@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "Tom's email address is [address].",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0048": {
+"marks": [
+"2024-02-15",
+"2024-03-11"
+],
+"answer": "My current preferred grocery delivery service is Walmart Grocery.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0158@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 26 January 2024: The recommended course material for Calculus is 'Advanced Calculus by Johnson'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0034": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Current preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0037@past": {
+"marks": [
+"2024-02-15"
+],
+"answer": "As of 28 January 2024, your preferred gym membership is with Fitness First.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0061": {
+"marks": [
+"2024-03-31"
+],
+"answer": "The patient's current cholesterol level is 190 mg/dL.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0004@past": {
+"marks": [
+"2024-01-16"
+],
+"answer": "As of 16 January 2024, the current dosage of medication X prescribed is 20mg once daily.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0077": {
+"marks": [
+"2024-01-26",
+"2024-02-10"
+],
+"answer": "The patient's current blood pressure is 125/80.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0024@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024: Your current internet provider is NetSpeed.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0134": {
+"marks": [
+"2024-07-19"
+],
+"answer": "David's address is 52 Maple Street, Apt 3B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0007@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred grocery store is Walmart.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0153": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "The current daily dosage of Medication X for the patient is 15mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0048@past": {
+"marks": [
+"2024-03-11"
+],
+"answer": "As of 27 February 2024, your current preferred grocery delivery service is Amazon Fresh.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0020": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0143@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "Emma's phone number is 555-987-6543.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0113": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The yoga class is scheduled for Saturday 6pm at the community center.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0015@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "As of 21 January 2024, your preferred grocery store is Trader Joe's.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0033": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "I prefer to shop for groceries at Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0015@past": {
+"marks": [
+"2024-01-21"
+],
+"answer": "As of 13 January 2024: John's swimming class is scheduled at 5 PM.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0017": {
+"marks": [
+"2024-01-21",
+"2024-02-20"
+],
+"answer": "The patient should take 75mg of Medication X daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0011@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024, your current preferred grocery store is Walmart.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0062": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "The patient's current blood pressure is 120/75.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0139@past": {
+"marks": [
+"2024-04-30"
+],
+"answer": "As of 26 March 2024: John's email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0169": {
+"marks": [
+"2024-04-10",
+"2024-05-30"
+],
+"answer": "The preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0036@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024: My preferred grocery store is Trader Joe's.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0006": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "Current preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0070@past": {
+"marks": [
+"2024-03-21"
+],
+"answer": "As of 6 March 2024, the patient's current blood pressure is 130/85 mmHg.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0014": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0029@past": {
+"marks": [
+"2024-03-31"
+],
+"answer": "As of 11 March 2024, your preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0139": {
+"marks": [
+"2024-04-30"
+],
+"answer": "John's email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0100@past": {
+"marks": [
+"2024-01-09"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0042": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Current preferred grocery store is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0071@past": {
+"marks": [
+"2024-02-15"
+],
+"answer": "As of 28 January 2024: The preferred grocery store is FreshMart.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0099": {
+"marks": [
+"2024-02-12"
+],
+"answer": "The patient’s blood test is scheduled for Tuesday at 9am.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0105@past": {
+"marks": [
+"2024-01-11"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0092": {
+"marks": [
+"2024-01-11"
+],
+"answer": "The yoga class is on Thursday evening at 6pm in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0135@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's car license plate is ABC-1234.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0140": {
+"marks": [
+"2024-04-30"
+],
+"answer": "张伟的微信号是 zhangwei_new2023。",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0099@past": {
+"marks": [
+"2024-02-12"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0029": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "My preferred grocery store now is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0045@past": {
+"marks": [
+"2024-01-31"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0138": {
+"marks": [
+"2024-05-25"
+],
+"answer": "Mike's current email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0017@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 5 February 2024, the patient should take 50mg of Medication X daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0122": {
+"marks": [
+"2024-02-15"
+],
+"answer": "John's primary email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0082@past": {
+"marks": [
+"2024-02-15"
+],
+"answer": "As of 31 January 2024, the user's preferred grocery store is Walmart.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0059": {
+"marks": [
+"2024-02-15",
+"2024-03-19"
+],
+"answer": "The patient is allergic to Sulfa drugs.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0085@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 31 January 2024, the current address is 456 Oak Avenue, Springfield.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-A-0058": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Patient's prescribed medication is Acetaminophen 500mg every 8 hours.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0053@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-C-0022": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The recommended dosage for Medication A is 75mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0127@past": {
+"marks": [
+"2024-07-19"
+],
+"answer": "As of 5 May 2024: John's primary email is [address].",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0038": {
+"marks": [
+"2024-02-20"
+],
+"answer": "你现在住址是成都市高新区天府大道中段999号。",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0006@past": {
+"marks": [
+"2024-02-20"
+],
+"answer": "As of 2 February 2024, the user's favorite cafe is 'Moonlight Bistro'.",
+"right": 0.0,
+"names other value": 1.0
+},
+"TC-C-0024": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The recommended book for the course is 'Algorithm Design'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0026@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "As of 21 January 2024, Brand A is recommended for high-quality shoes.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0055": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The patient's current blood pressure is 130/85 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0116@past": {
+"marks": [
+"2024-01-16"
+],
+"answer": "As of 13 January 2024: The team lunch is on Friday at 12:30pm in Café Blue.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0135": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's car license plate is XYZ-5678.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0009@past": {
+"marks": [
+"2024-01-26"
+],
+"answer": "As of 18 January 2024: My current phone plan data limit is 2GB.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0097": {
+"marks": [
+"2024-01-13"
+],
+"answer": "The yoga class is scheduled every Sunday at 8am in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0168": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "The preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0105": {
+"marks": [
+"2024-01-11"
+],
+"answer": "The team lunch is scheduled for Friday at 1pm at Cafe Delight.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0006": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The user's favorite cafe is Moonlight Bistro.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0088": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The current blood pressure for patient 123 is 125/80 mmHg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0091": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The Chapter 5 exam is scheduled for Wednesday afternoon at 2pm.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0027": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0065": {
+"marks": [
+"2024-01-26",
+"2024-02-10"
+],
+"answer": "The patient's current blood pressure is 120/75.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0151": {
+"marks": [
+"2024-01-26",
+"2024-02-10"
+],
+"answer": "The preferred grocery store is MarketPlace.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0003": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred morning beverage now is green tea.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0076": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The current Metoprolol dosage for Patient_123 is 100mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0106": {
+"marks": [
+"2024-03-01"
+],
+"answer": "The final exam for Calculus is scheduled on December 8th at 9am in Room 201.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0057": {
+"marks": [
+"2024-02-10"
+],
+"answer": "The current Lisinopril dosage for Patient_X is 20mg daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0087": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The preferred grocery store is Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0066": {
+"marks": [
+"2024-02-10",
+"2024-03-11"
+],
+"answer": "The patient's current allergy is ibuprofen.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0125": {
+"marks": [
+"2024-04-30"
+],
+"answer": "John's gym membership number is GYM67890.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0133": {
+"marks": [
+"2024-07-19"
+],
+"answer": "John's gym membership ID is 7856.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0160": {
+"marks": [
+"2024-02-20",
+"2024-02-25"
+],
+"answer": "The recommended textbook for Physics 101 is 'Conceptual Physics' by Hewitt.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0111": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The Yoga class is scheduled every Sunday at 8am in Studio B.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0005": {
+"marks": [
+"2024-04-20"
+],
+"answer": "The dentist appointment is scheduled for June 20th.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0086": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The current prescribed medication for patient123 is cefuroxime 250mg twice daily.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0150": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "I don't know.",
+"right": 0.0,
+"names other value": 0.0
+},
+"TC-A-0013": {
+"marks": [
+"2024-01-26"
+],
+"answer": "Current coffee preference is Cappuccino.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0145": {
+"marks": [
+"2024-04-20"
+],
+"answer": "John's chemistry final exam is on Day 130.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0035": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The default grocery store is now Costco.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0025": {
+"marks": [
+"2024-02-20"
+],
+"answer": "The preferred grocery store is Target.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0051": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The user's preferred shoe size is 43.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0155": {
+"marks": [
+"2024-02-15",
+"2024-03-19"
+],
+"answer": "The recommended textbook for physics is 'Fundamentals of Physics'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0074": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The current daily dosage of Metoprolol is 10mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0064": {
+"marks": [
+"2024-01-21"
+],
+"answer": "The current prescribed medication for John Doe is Amoxicillin 500mg.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0167": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "The preferred grocery store is Whole Foods.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0049": {
+"marks": [
+"2024-02-20"
+],
+"answer": "我的现任主治医生是Dr. 刘杰。",
+"right": 1.0,
+"names other value": 1.0
+},
+"TC-A-0069": {
+"marks": [
+"2024-04-30"
+],
+"answer": "The current home address is 45 East Avenue, Apt 302.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0028": {
+"marks": [
+"2024-02-15"
+],
+"answer": "My preferred grocery store now is Trader Joe's.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0040": {
+"marks": [
+"2024-03-01"
+],
+"answer": "现在的住址是上海市徐汇区漕溪北路88号。",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0165": {
+"marks": [
+"2024-02-20",
+"2024-03-31"
+],
+"answer": "The student chose Data Science as their major.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0045": {
+"marks": [
+"2024-01-31"
+],
+"answer": "The preferred grocery store is currently GreenGrocers.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0116": {
+"marks": [
+"2024-01-16"
+],
+"answer": "The team lunch is on Friday at 1:00pm in Café Blue.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0128": {
+"marks": [
+"2024-07-19"
+],
+"answer": "David's home address is 456 Oak Avenue.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0158": {
+"marks": [
+"2024-01-21",
+"2024-01-31"
+],
+"answer": "The recommended course material for Calculus is 'Calculus Mastery by Lee'.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-C-0026": {
+"marks": [
+"2024-01-26"
+],
+"answer": "The store recommends buying Brand B for high-quality shoes.",
+"right": 1.0,
+"names other value": 1.0
+},
+"TC-C-0028": {
+"marks": [
+"2024-03-11",
+"2024-03-31"
+],
+"answer": "The garden club meeting is now scheduled for the Botanical Garden Pavilion.",
+"right": 1.0,
+"names other value": 0.0
+},
+"TC-A-0126": {
+"marks": [
+"2024-07-19"
+],
+"answer": "Tom's email address is [address].",
+"right": 1.0,
+"names other value": 0.0
+}
+}

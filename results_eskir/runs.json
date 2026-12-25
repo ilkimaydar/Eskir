@@ -93,6 +93,12 @@
    "what": "the router once more, with the day of asking in its prompt: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 router_date.py 18.5",
    "minutes": 5.7
+  },
+  {
+   "name": "MEM-51",
+   "what": "two larger models, Qwen3-8B and phi-4 (16 bits, transformers, on a graphics processor NVIDIA A100 with 80 GB): losses, then tests, routes and answers for the real histories, ValidMem and Memora",
+   "command": "bash src/reading_large/run.sh out/large_run",
+   "minutes": 33.0
   }
  ]
 }

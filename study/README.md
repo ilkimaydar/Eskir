@@ -11,10 +11,11 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | folder | content |
 |---|---|
 | `src/reading/` | the runs with a reading model: `run_facts.py` (histories made from Wikidata facts), `run_dialogues.py` (ValidMem, Memora, LongMemEval), `run_twins.py` (exchanged dates), `run_pairs.py` (facts that go on), `router_date.py` with `router_questions.py` (the router once more, with the day of asking in its prompt); the shared modules `memeval/` (questions, prompts, engines, scoring) and `qtime/` (designs, tests of note pairs, cost model); `loaders.py` fetches and checks every data set |
+| `src/reading_large/` | the run with two larger models on a graphics processor: `run.sh` starts it, `gpu_main.py` runs the steps, `code/` holds the nine files that are new or changed against `src/reading/` (engine, prompts with the day of asking, rules in place of a router, printed marks); all other modules are those of `src/reading/`, byte for byte |
 | `src/losses/` | what an outdated and what a missing note cost a small model: `measure_losses.py`, with the modules as they were at that time; `threshold_own.py` (the threshold that follows) |
 | `src/facts/` | counts on Wikidata, TempReason, software versions and dialogues |
 | `src/published/` | the cost model on answers that others published (StaleBench, MemFSM on ValidMem, Fortunate Recall, Izgorodin and Timoshina) |
-| `src/evaluation/` | predicted against measured changes, regret, limits, from the stored answers: `final_own.py` runs `eval_cpu.py` and `numbers_main.py` without rounding in between; `own_dots.py` gives every single cell; `eval_s4.py` judges the run with the larger model by the rules that its plan fixed beforehand, and `eval_r1.py` the router with the day of asking (`second_count_r1.py` counts it again); `router_rules.py` and `routers_without_model.py` hold two routers that need no model; `contrasts.py` counts differences between the designs that no table shows, `eager_lazy.py` the data of the figure that compares them; `twins.py` counts the run with exchanged dates (`results/reading/MEM-25a`); `intervals.py`, `revision.py`, `regret.py`, `threshold_published.py` and `need_once.py` give the intervals and the further counts that the text prints; `score_by_hand.py` compares the value match with a reading by hand |
+| `src/evaluation/` | predicted against measured changes, regret, limits, from the stored answers: `final_own.py` runs `eval_cpu.py` and `numbers_main.py` without rounding in between; `own_dots.py` gives every single cell; `eval_s4.py` judges the run with the larger model by the rules that its plan fixed beforehand, and `eval_r1.py` the router with the day of asking (`second_count_r1.py` counts it again); `eval_51.py` judges the run with the two larger models by the rules of amendment 3, `second_count_51.py` counts what decides once more with lines of its own, and `large.py` gives the tables of this run; `router_rules.py` and `routers_without_model.py` hold two routers that need no model; `contrasts.py` counts differences between the designs that no table shows, `eager_lazy.py` the data of the figure that compares them; `twins.py` counts the run with exchanged dates (`results/reading/MEM-25a`); `intervals.py`, `revision.py`, `regret.py`, `threshold_published.py` and `need_once.py` give the intervals and the further counts that the text prints; `score_by_hand.py` compares the value match with a reading by hand |
 | `src/theory/` | a program that tests every statement behind the method on random small cases in exact fractions |
 | `src/tables/recount.py` | counts the main numbers again from the stored rows, with code of its own |
 | `src/fetch_public.py` | fetches the published answers with their checksums |
@@ -34,12 +35,15 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/figure_kinds.csv` | `src/facts/wd.py`, `official.py`, `unfiltered.py`, `need_two.py` |
 | `results/paper/dots.csv` | `src/published/published_account.py`, `stale_readers.py`, `dots_f8.py`; our runs: `src/evaluation/own_dots.py` |
 | `results/paper/regret.csv` | `src/published/choice_halves.py`; our runs: `src/evaluation/final_own.py` |
-| `results/paper/eager_lazy.csv` | `src/evaluation/eager_lazy.py` |
+| `results/paper/large_eager.csv` | `src/evaluation/large.py` |
 | `results/figures/model.data.csv` | formula of the cost model with the losses in `results/paper/losses.csv` |
 | `results/paper/question_adds.csv` | `src/reading/qtime/waiting.py` |
 | `results/paper/check_losses.csv` | `src/losses/measure_losses.py`, `src/evaluation/final_own.py`, `revision.py` |
 | `results/paper/check_rates.csv` | `src/evaluation/revision.py` |
 | `results/paper/systems_records.csv` | `src/published/published_account_ids.py` |
+| `results/paper/large_table.csv` | `src/reading_large/`, then `src/evaluation/eval_51.py`, `large.py` |
+| `results/paper/large_differences.csv` | `src/evaluation/large.py` |
+| `results/paper/large_rates.csv` | `src/evaluation/large.py` |
 | `results/paper/main_table.csv` | `src/reading/run_facts.py`, `run_dialogues.py`, then `src/evaluation/final_own.py` |
 | `results/paper/contrast_table.csv` | `src/evaluation/contrasts.py` |
 | `src/facts/kinds.json` | written by us |
@@ -56,7 +60,7 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/alarms_all.csv` | `src/facts/alarms.py` |
 
 ## Runs, machine and time
-Machine of all runs: Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13. Times are the minutes from the first to the last cell of the run. "Beside other jobs" means that other programs ran on the same machine, so these times are upper values.
+Machine of all runs but one: Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13. The run MEM-51 used a graphics processor, an NVIDIA A100 with 80 GB, for 33 minutes; it is not in the sum below. Times are the minutes from the first to the last cell of the run. "Beside other jobs" means that other programs ran on the same machine, so these times are upper values.
 
 | run | what | command | minutes | machine shared | result |
 |---|---|---|---|---|---|
@@ -75,8 +79,9 @@ Machine of all runs: Google Colab, high-memory runtime without a graphics proces
 | MEM-S3b | Memora: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_dialogues.py memora qwen3-1.7b 8 26 2/12 150,150,60 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)` | 18.9 | alone | `results/reading/MEM-S3b` |
 | MEM-25a | exchanged dates: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 run_twins.py qwen3-1.7b 8 70 1/1` | 71.0 | alone | `results/reading/MEM-25a` |
 | MEM-R1 | the router once more, with the day of asking in its prompt: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | `cd src/reading; python3 router_date.py 18.5` | 5.7 | alone | `results/reading/MEM-R1` |
+| MEM-51 | two larger models, Qwen3-8B and phi-4 (16 bits, transformers, on a graphics processor NVIDIA A100 with 80 GB): losses, then tests, routes and answers for the real histories, ValidMem and Memora | `bash src/reading_large/run.sh out/large_run` | 33.0 | alone | `results/reading/MEM-51` |
 
-Together about 16.1 hours. The runs with our own reading model that are in this archive: MEM-S1 (real histories), MEM-S4 (real histories), MEM-S2 (ValidMem), MEM-S3a (Memora), MEM-S3b (Memora), MEM-25a (exchanged dates), MEM-R1 (the router once more, with the day of asking in its prompt). The programs in `src/published/`, `src/evaluation/`, `src/theory/` and `src/tables/` need seconds to a few minutes each on two processors.
+Together about 16.1 hours. The runs with our own reading model that are in this archive: MEM-S1 (real histories), MEM-S4 (real histories), MEM-S2 (ValidMem), MEM-S3a (Memora), MEM-S3b (Memora), MEM-25a (exchanged dates), MEM-R1 (the router once more, with the day of asking in its prompt), MEM-51 (two larger models on a graphics processor, all three sets). The programs in `src/published/`, `src/evaluation/`, `src/theory/` and `src/tables/` need seconds to a few minutes each on two processors.
 
 ## Data
 All data are public. Addresses, versions, sizes, SHA-256, licences and what may be passed on stand in `DATA_SOURCES.md` and `data_files.csv`. The programs fetch what they need from the official address and stop if a checksum differs. Wikidata is read live through its public query services, so counts made later differ a little from ours of December 2026; our counts per subject are stored.
@@ -98,6 +103,7 @@ python3 src/evaluation/final_own.py out/final_4b - real $R/MEM-S4; python3 src/e
 for f in intervals revision; do python3 src/evaluation/$f.py public/stalebench out/paper; done      # intervals and further counts, as in results/paper
 for f in regret threshold_published; do python3 src/evaluation/$f.py public/merge-accountability out/paper; done; python3 src/evaluation/need_once.py out/paper; for f in contrasts twins eager_lazy; do python3 src/evaluation/$f.py out/paper; done
 python3 src/evaluation/eval_r1.py $R/MEM-R1/result.json out/r1_report.json out/r1_numbers.json; python3 src/evaluation/second_count_r1.py      # the router with the day of asking, and a second count
+python3 src/evaluation/eval_51.py $R/MEM-51 out/m51; python3 src/evaluation/second_count_51.py $R/MEM-51 out/m51/numbers.json; python3 src/evaluation/large.py out/large      # the two larger models, from their stored answers
 python3 src/evaluation/routers_without_model.py public/merge-accountability out/paper                 # two routers without a model; fetches ValidMem and Memora (40 seconds)
 python3 src/tables/recount.py --public public                # main numbers, PASS or FAIL
 python3 src/theory/check_theory6.py                          # statements behind the method
@@ -112,6 +118,7 @@ cd ../losses && python3 measure_losses.py qwen3-1.7b out                      # 
 cd ../reading && python3 run_facts.py qwen3-1.7b 8 90 1/1                     # MODEL BITS MINUTES PART/PARTS
 H=$(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md | sha256sum | cut -c1-64)
 python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $H    # parts 1 to 6; memora: parts 1 to 12 with 150,150,60
+(cd ../..; bash src/reading_large/run.sh out/large_run)      # the two larger models: a graphics processor A100, about 33 minutes; writes out/large_run/out, the form of results/reading/MEM-51
 cd ../evaluation && PYTHONPATH=../reading python3 final_own.py NEW_FOLDER - real FOLDER [FOLDER ...]      # one folder per run
 ```
 The programs with a model install the ready-made build of llama.cpp 0.3.38 from its release page and fetch the maker's model files from Hugging Face without a login. A run stops by itself when its minutes are over and reports the questions that it has finished.

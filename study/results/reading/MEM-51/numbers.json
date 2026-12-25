@@ -1,0 +1,5299 @@
+{
+ "decisions": {
+  "D1, the model as router, prompt with the day": {
+   "by set and model": {
+    "real": {
+     "q8b": "above",
+     "phi4": "above"
+    },
+    "validmem": {
+     "q8b": "open",
+     "phi4": "above"
+    },
+    "memora": {
+     "q8b": "above",
+     "phi4": "above"
+    }
+   },
+   "sets that count": [
+    "real",
+    "memora"
+   ],
+   "verdict": "holds"
+  },
+  "D1, the model as router, prompt with the day, fresh questions": {
+   "by set and model": {
+    "real": {
+     "q8b": "above",
+     "phi4": "above"
+    },
+    "validmem": {
+     "q8b": "open",
+     "phi4": "above"
+    },
+    "memora": {
+     "q8b": "above",
+     "phi4": "above"
+    }
+   },
+   "sets that count": [
+    "real",
+    "memora"
+   ],
+   "verdict": "holds"
+  },
+  "D2, date rule as router": {
+   "by set and model": {
+    "real": {
+     "q8b": "above",
+     "phi4": "above"
+    },
+    "validmem": {
+     "q8b": "above",
+     "phi4": "above"
+    },
+    "memora": {
+     "q8b": "above",
+     "phi4": "above"
+    }
+   },
+   "sets that count": [
+    "real",
+    "validmem",
+    "memora"
+   ],
+   "verdict": "holds"
+  },
+  "D2, date rule as router, fresh questions": {
+   "by set and model": {
+    "real": {
+     "q8b": "above",
+     "phi4": "above"
+    },
+    "validmem": {
+     "q8b": "above",
+     "phi4": "above"
+    },
+    "memora": {
+     "q8b": "above",
+     "phi4": "above"
+    }
+   },
+   "sets that count": [
+    "real",
+    "validmem",
+    "memora"
+   ],
+   "verdict": "holds"
+  }
+ },
+ "said in any case": "Both sets had been opened by small models, and the prompt of the router and the rules were chosen after their answers were known.",
+ "numbers": {
+  "m51.h2.other.error": {
+   "value": 5.532148464119815,
+   "unit": "points"
+  },
+  "m51.h2.other.nothing": {
+   "value": 19.22885379114195,
+   "unit": "points"
+  },
+  "m51.h2.other.ratio": {
+   "value": 0.2877003759146725,
+   "unit": "ratio"
+  },
+  "m51.h2.own.error": {
+   "value": 4.265858442290798,
+   "unit": "points"
+  },
+  "m51.h2.own.nothing": {
+   "value": 19.916689870184744,
+   "unit": "points"
+  },
+  "m51.h2.own.ratio": {
+   "value": 0.21418511158708067,
+   "unit": "ratio"
+  },
+  "m51.memora.phi4.all.now": {
+   "value": 94.11764705882352,
+   "unit": "percent"
+  },
+  "m51.memora.phi4.all.other": {
+   "value": 97.36842105263158,
+   "unit": "percent"
+  },
+  "m51.memora.phi4.all.past": {
+   "value": 45.28301886792453,
+   "unit": "percent"
+  },
+  "m51.memora.phi4.ask.minus.show": {
+   "value": -85.69329973830024,
+   "lo": -98.97932804555681,
+   "hi": -72.18925697299763,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.ask.minus.show.fresh": {
+   "value": -91.10522414093842,
+   "lo": -103.83836743799371,
+   "hi": -78.1643246524199,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.daterule.minus.ask": {
+   "value": 6.9908079342041605,
+   "lo": 4.523463957426222,
+   "hi": 9.641203703703697,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.daterule.minus.ask.fresh": {
+   "value": 8.821733821733822,
+   "lo": 6.378986866791744,
+   "hi": 11.888111888111888,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.daterule.minus.mark.daterule": {
+   "value": -72.91736783715393,
+   "lo": -83.12370358035845,
+   "hi": -62.83242279925977,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.daterule.minus.mark.daterule.fresh": {
+   "value": -74.76452119309262,
+   "lo": -85.85155595320431,
+   "hi": -62.83036291439653,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.daterule.minus.show": {
+   "value": -78.70249180409607,
+   "lo": -90.60355964852013,
+   "hi": -66.37455335857325,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.daterule.minus.show.fresh": {
+   "value": -82.28349031920459,
+   "lo": -94.62990208432825,
+   "hi": -69.7214504849559,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.day.minus.ask": {
+   "value": 61.830598268646895,
+   "lo": 48.28011756080101,
+   "hi": 77.50869349633783,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.day.minus.ask.fresh": {
+   "value": 68.60064538635967,
+   "lo": 55.596410192803006,
+   "hi": 82.59035152992857,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.day.minus.mark.day": {
+   "value": -19.08321179711554,
+   "lo": -27.632073699017862,
+   "hi": -10.501436103353722,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.day.minus.mark.day.fresh": {
+   "value": -15.253793825222395,
+   "lo": -23.150721827192417,
+   "hi": -7.326508287034604,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.day.minus.show": {
+   "value": -23.86270146965334,
+   "lo": -33.28101062342175,
+   "hi": -14.235736555400589,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.day.minus.show.fresh": {
+   "value": -22.504578754578755,
+   "lo": -30.97430660646631,
+   "hi": -13.796872674176827,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.noday.minus.ask": {
+   "value": 61.830598268646895,
+   "lo": 48.28011756080101,
+   "hi": 77.50869349633783,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.noday.minus.ask.fresh": {
+   "value": 68.60064538635967,
+   "lo": 55.596410192803006,
+   "hi": 82.59035152992857,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.noday.minus.mark.noday": {
+   "value": -19.08321179711554,
+   "lo": -27.632073699017862,
+   "hi": -10.501436103353722,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.noday.minus.mark.noday.fresh": {
+   "value": -15.253793825222395,
+   "lo": -23.150721827192417,
+   "hi": -7.326508287034604,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.noday.minus.show": {
+   "value": -23.86270146965334,
+   "lo": -33.28101062342175,
+   "hi": -14.235736555400589,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.noday.minus.show.fresh": {
+   "value": -22.504578754578755,
+   "lo": -30.97430660646631,
+   "hi": -13.796872674176827,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.told.minus.ask": {
+   "value": 6.9908079342041605,
+   "lo": 4.523463957426222,
+   "hi": 9.641203703703697,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.told.minus.ask.fresh": {
+   "value": 8.821733821733822,
+   "lo": 6.378986866791744,
+   "hi": 11.888111888111888,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.told.minus.mark.told": {
+   "value": -72.91736783715393,
+   "lo": -83.12370358035845,
+   "hi": -62.83242279925977,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.told.minus.mark.told.fresh": {
+   "value": -74.76452119309262,
+   "lo": -85.85155595320431,
+   "hi": -62.83036291439653,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.told.minus.show": {
+   "value": -78.70249180409607,
+   "lo": -90.60355964852013,
+   "hi": -66.37455335857325,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.told.minus.show.fresh": {
+   "value": -82.28349031920459,
+   "lo": -94.62990208432825,
+   "hi": -69.7214504849559,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.wordrule.minus.ask": {
+   "value": 6.9908079342041605,
+   "lo": 4.523463957426222,
+   "hi": 9.641203703703697,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.wordrule.minus.ask.fresh": {
+   "value": 8.821733821733822,
+   "lo": 6.378986866791744,
+   "hi": 11.888111888111888,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.wordrule.minus.mark.wordrule": {
+   "value": -72.91736783715393,
+   "lo": -83.12370358035845,
+   "hi": -62.83242279925977,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.wordrule.minus.mark.wordrule.fresh": {
+   "value": -74.76452119309262,
+   "lo": -85.85155595320431,
+   "hi": -62.83036291439653,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.askroute.wordrule.minus.show": {
+   "value": -78.70249180409607,
+   "lo": -90.60355964852013,
+   "hi": -66.37455335857325,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.askroute.wordrule.minus.show.fresh": {
+   "value": -82.28349031920459,
+   "lo": -94.62990208432825,
+   "hi": -69.7214504849559,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.close.minus.show": {
+   "value": -14.420827885664936,
+   "lo": -21.381787084912087,
+   "hi": -8.26345242018368,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.close.minus.show.fresh": {
+   "value": -17.378553985696843,
+   "lo": -26.258963724519823,
+   "hi": -10.107115226809844,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.drawn": {
+   "value": 239,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.h2.other.error": {
+   "value": 3.1788673890608883,
+   "unit": "points"
+  },
+  "m51.memora.phi4.h2.other.nothing": {
+   "value": 25.51911334709322,
+   "unit": "points"
+  },
+  "m51.memora.phi4.h2.own.error": {
+   "value": 2.9834594656576083,
+   "unit": "points"
+  },
+  "m51.memora.phi4.h2.own.nothing": {
+   "value": 24.85384173530385,
+   "unit": "points"
+  },
+  "m51.memora.phi4.labels.minus.show": {
+   "value": 4.600301659125188,
+   "lo": 0.0,
+   "hi": 12.03155818540434,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.labels.minus.show.fresh": {
+   "value": 4.189560439560439,
+   "lo": 0.0,
+   "hi": 10.256410256410257,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.loss.b.other": {
+   "value": 4.83,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.b.own": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.c.other": {
+   "value": 60.0,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.c.own": {
+   "value": 55.55555555555556,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.c0.other": {
+   "value": 86.1,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.c0.own": {
+   "value": 100.0,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.c1.other": {
+   "value": 81.26,
+   "unit": "points"
+  },
+  "m51.memora.phi4.loss.c1.own": {
+   "value": 100.0,
+   "unit": "points"
+  },
+  "m51.memora.phi4.mark.daterule.minus.close": {
+   "value": 8.635703918722786,
+   "lo": 5.150932400932401,
+   "hi": 12.15483234714004,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.daterule.minus.close.fresh": {
+   "value": 9.85958485958486,
+   "lo": 6.1456469886702445,
+   "hi": 13.971071663379355,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.daterule.minus.show": {
+   "value": -5.785123966942149,
+   "lo": -11.207933921002104,
+   "hi": -0.34917834830893246,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.daterule.minus.show.fresh": {
+   "value": -7.518969126111982,
+   "lo": -14.238935561046418,
+   "hi": -0.8020823369325735,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.day.minus.close": {
+   "value": 9.641338213127135,
+   "lo": 4.4180655321601074,
+   "hi": 15.309409116169792,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.day.minus.close.fresh": {
+   "value": 10.127769056340485,
+   "lo": 4.102531542920198,
+   "hi": 17.262159823268753,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.day.minus.show": {
+   "value": -4.779489672537801,
+   "lo": -7.916743148017156,
+   "hi": -1.793322838777391,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.day.minus.show.fresh": {
+   "value": -7.2507849293563575,
+   "lo": -10.964294346206788,
+   "hi": -3.4582058851683835,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.noday.minus.close": {
+   "value": 9.641338213127135,
+   "lo": 4.4180655321601074,
+   "hi": 15.309409116169792,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.noday.minus.close.fresh": {
+   "value": 10.127769056340485,
+   "lo": 4.102531542920198,
+   "hi": 17.262159823268753,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.noday.minus.show": {
+   "value": -4.779489672537801,
+   "lo": -7.916743148017156,
+   "hi": -1.793322838777391,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.noday.minus.show.fresh": {
+   "value": -7.2507849293563575,
+   "lo": -10.964294346206788,
+   "hi": -3.4582058851683835,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.told.minus.close": {
+   "value": 8.635703918722786,
+   "lo": 5.150932400932401,
+   "hi": 12.15483234714004,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.told.minus.close.fresh": {
+   "value": 9.85958485958486,
+   "lo": 6.1456469886702445,
+   "hi": 13.971071663379355,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.told.minus.show": {
+   "value": -5.785123966942149,
+   "lo": -11.207933921002104,
+   "hi": -0.34917834830893246,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.told.minus.show.fresh": {
+   "value": -7.518969126111982,
+   "lo": -14.238935561046418,
+   "hi": -0.8020823369325735,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.wordrule.minus.close": {
+   "value": 8.635703918722786,
+   "lo": 5.150932400932401,
+   "hi": 12.15483234714004,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.wordrule.minus.close.fresh": {
+   "value": 9.85958485958486,
+   "lo": 6.1456469886702445,
+   "hi": 13.971071663379355,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.mark.wordrule.minus.show": {
+   "value": -5.785123966942149,
+   "lo": -11.207933921002104,
+   "hi": -0.34917834830893246,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.mark.wordrule.minus.show.fresh": {
+   "value": -7.518969126111982,
+   "lo": -14.238935561046418,
+   "hi": -0.8020823369325735,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.pred.A": {
+   "value": -14.296707428926302,
+   "unit": "points",
+   "how": "close at once, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.B.daterule": {
+   "value": -3.193659533425576,
+   "unit": "points",
+   "how": "mark and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.B.told": {
+   "value": -3.193659533425576,
+   "unit": "points",
+   "how": "mark and route, told, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.B.withouttheday": {
+   "value": -2.4026783154456948,
+   "unit": "points",
+   "how": "mark and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.B.withtheday": {
+   "value": -2.4026783154456948,
+   "unit": "points",
+   "how": "mark and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.B.wordrule": {
+   "value": -3.193659533425576,
+   "unit": "points",
+   "how": "mark and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.C": {
+   "value": -81.99191650943985,
+   "unit": "points",
+   "how": "test when asked, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.D.daterule": {
+   "value": -73.60294698839485,
+   "unit": "points",
+   "how": "test and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.D.told": {
+   "value": -73.60294698839485,
+   "unit": "points",
+   "how": "test and route, told, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.D.withouttheday": {
+   "value": -23.17129312977575,
+   "unit": "points",
+   "how": "test and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.D.withtheday": {
+   "value": -23.17129312977575,
+   "unit": "points",
+   "how": "test and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.D.wordrule": {
+   "value": -73.60294698839485,
+   "unit": "points",
+   "how": "test and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.pred.L1": {
+   "value": 3.7773076923076925,
+   "unit": "points",
+   "how": "by labels, predicted with the losses of other sets"
+  },
+  "m51.memora.phi4.printed.minus.close": {
+   "value": 18.69350212226814,
+   "lo": 11.767524996855496,
+   "hi": 24.562101123615186,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions"
+  },
+  "m51.memora.phi4.printed.minus.close.fresh": {
+   "value": 20.690519797662652,
+   "lo": 12.571314795401364,
+   "hi": 28.23791362985668,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.printed.minus.mark.daterule": {
+   "value": 10.057798203545353,
+   "lo": 3.3609681419769584,
+   "hi": 16.343608823224802,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.memora.phi4.printed.minus.mark.daterule.fresh": {
+   "value": 10.830934938077794,
+   "lo": 3.096898876852793,
+   "hi": 18.85592798985656,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.printed.minus.mark.day": {
+   "value": 9.052163909141006,
+   "lo": 1.755665262767535,
+   "hi": 16.035134956838128,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.memora.phi4.printed.minus.mark.day.fresh": {
+   "value": 10.56275074132217,
+   "lo": 2.020565149136578,
+   "hi": 19.09189411957961,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.printed.minus.show": {
+   "value": 4.272674236603205,
+   "lo": -2.565384615384615,
+   "hi": 12.2347119986571,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.phi4.printed.minus.show.fresh": {
+   "value": 3.311965811965812,
+   "lo": -3.9801603921386133,
+   "hi": 10.876428448054913,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.phi4.read": {
+   "value": 239,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.sign.day": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.phi4.sign.day.fresh": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.phi4.sign.noday": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.phi4.sign.noday.fresh": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.phi4.wrong.now.daterule": {
+   "value": 0,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.daterule.fresh": {
+   "value": 0,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.day": {
+   "value": 67,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.day.fresh": {
+   "value": 57,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.noday": {
+   "value": 67,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.noday.fresh": {
+   "value": 57,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.wordrule": {
+   "value": 0,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.now.wordrule.fresh": {
+   "value": 0,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.daterule": {
+   "value": 0,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.daterule.fresh": {
+   "value": 0,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.day": {
+   "value": 45,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.day.fresh": {
+   "value": 37,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.noday": {
+   "value": 45,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.noday.fresh": {
+   "value": 37,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.wordrule": {
+   "value": 0,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.other.wordrule.fresh": {
+   "value": 0,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.daterule": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.daterule.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.day": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.day.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.noday": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.noday.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.wordrule": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrong.past.wordrule.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.phi4.wrongshare.now.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.629446269825417,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.323948446669139,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.day": {
+   "value": 65.68627450980392,
+   "lo": 56.05440576500688,
+   "hi": 74.17949344445967,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.day.fresh": {
+   "value": 67.05882352941177,
+   "lo": 56.52019113974757,
+   "hi": 76.12222644903589,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.noday": {
+   "value": 65.68627450980392,
+   "lo": 56.05440576500688,
+   "hi": 74.17949344445967,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.noday.fresh": {
+   "value": 67.05882352941177,
+   "lo": 56.52019113974757,
+   "hi": 76.12222644903589,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.629446269825417,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.now.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.323948446669139,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 6.31388357861509,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.555760526591085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.day": {
+   "value": 78.94736842105263,
+   "lo": 66.71387881052719,
+   "hi": 87.52545174922197,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.day.fresh": {
+   "value": 78.72340425531915,
+   "lo": 65.09597317260886,
+   "hi": 88.01029205679626,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.noday": {
+   "value": 78.94736842105263,
+   "lo": 66.71387881052719,
+   "hi": 87.52545174922197,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.noday.fresh": {
+   "value": 78.72340425531915,
+   "lo": 65.09597317260886,
+   "hi": 88.01029205679626,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 6.31388357861509,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.other.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.555760526591085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.phi4.wrongshare.past.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.all.now": {
+   "value": 70.58823529411765,
+   "unit": "percent"
+  },
+  "m51.memora.q8b.all.other": {
+   "value": 50.0,
+   "unit": "percent"
+  },
+  "m51.memora.q8b.all.past": {
+   "value": 15.09433962264151,
+   "unit": "percent"
+  },
+  "m51.memora.q8b.ask.minus.show": {
+   "value": -64.58406390300246,
+   "lo": -75.94765521080112,
+   "hi": -53.36404297101557,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.ask.minus.show.fresh": {
+   "value": -68.31828885400313,
+   "lo": -77.55738048899792,
+   "hi": -59.45877594661248,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.daterule.minus.ask": {
+   "value": 2.8785679729075953,
+   "lo": 0.4036087369420702,
+   "hi": 5.246913580246913,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.daterule.minus.ask.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.daterule.minus.mark.daterule": {
+   "value": -61.526307916682256,
+   "lo": -70.25471718937628,
+   "hi": -51.41296129889368,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.daterule.minus.mark.daterule.fresh": {
+   "value": -61.76739926739927,
+   "lo": -70.91907255232002,
+   "hi": -52.6837817433404,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.daterule.minus.show": {
+   "value": -61.70549593009487,
+   "lo": -72.32637102623734,
+   "hi": -50.78319323146325,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.daterule.minus.show.fresh": {
+   "value": -65.20473574045002,
+   "lo": -73.86547190455546,
+   "hi": -56.401361132622526,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.day.minus.ask": {
+   "value": 2.8785679729075953,
+   "lo": 0.4036087369420702,
+   "hi": 5.246913580246913,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.day.minus.ask.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.day.minus.mark.day": {
+   "value": -61.526307916682256,
+   "lo": -70.25471718937628,
+   "hi": -51.41296129889368,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.day.minus.mark.day.fresh": {
+   "value": -61.76739926739927,
+   "lo": -70.91907255232002,
+   "hi": -52.6837817433404,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.day.minus.show": {
+   "value": -61.70549593009487,
+   "lo": -72.32637102623734,
+   "hi": -50.78319323146325,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.day.minus.show.fresh": {
+   "value": -65.20473574045002,
+   "lo": -73.86547190455546,
+   "hi": -56.401361132622526,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.noday.minus.ask": {
+   "value": 2.8785679729075953,
+   "lo": 0.4036087369420702,
+   "hi": 5.246913580246913,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.noday.minus.ask.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.noday.minus.mark.noday": {
+   "value": -61.526307916682256,
+   "lo": -70.25471718937628,
+   "hi": -51.41296129889368,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.noday.minus.mark.noday.fresh": {
+   "value": -61.76739926739927,
+   "lo": -70.91907255232002,
+   "hi": -52.6837817433404,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.noday.minus.show": {
+   "value": -61.70549593009487,
+   "lo": -72.32637102623734,
+   "hi": -50.78319323146325,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.noday.minus.show.fresh": {
+   "value": -65.20473574045002,
+   "lo": -73.86547190455546,
+   "hi": -56.401361132622526,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.told.minus.ask": {
+   "value": 2.8785679729075953,
+   "lo": 0.4036087369420702,
+   "hi": 5.246913580246913,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.told.minus.ask.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.told.minus.mark.told": {
+   "value": -61.526307916682256,
+   "lo": -70.25471718937628,
+   "hi": -51.41296129889368,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.told.minus.mark.told.fresh": {
+   "value": -61.76739926739927,
+   "lo": -70.91907255232002,
+   "hi": -52.6837817433404,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.told.minus.show": {
+   "value": -61.70549593009487,
+   "lo": -72.32637102623734,
+   "hi": -50.78319323146325,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.told.minus.show.fresh": {
+   "value": -65.20473574045002,
+   "lo": -73.86547190455546,
+   "hi": -56.401361132622526,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.wordrule.minus.ask": {
+   "value": 2.8785679729075953,
+   "lo": 0.4036087369420702,
+   "hi": 5.246913580246913,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.wordrule.minus.ask.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.wordrule.minus.mark.wordrule": {
+   "value": -61.526307916682256,
+   "lo": -70.25471718937628,
+   "hi": -51.41296129889368,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.wordrule.minus.mark.wordrule.fresh": {
+   "value": -61.76739926739927,
+   "lo": -70.91907255232002,
+   "hi": -52.6837817433404,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.askroute.wordrule.minus.show": {
+   "value": -61.70549593009487,
+   "lo": -72.32637102623734,
+   "hi": -50.78319323146325,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.askroute.wordrule.minus.show.fresh": {
+   "value": -65.20473574045002,
+   "lo": -73.86547190455546,
+   "hi": -56.401361132622526,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.close.minus.show": {
+   "value": -3.468979982449864,
+   "lo": -12.015944358319725,
+   "hi": 4.501264086337261,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.close.minus.show.fresh": {
+   "value": -6.550889586603873,
+   "lo": -15.249703291349903,
+   "hi": 0.46858626321043384,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.drawn": {
+   "value": 239,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.h2.other.error": {
+   "value": 7.799565316477469,
+   "unit": "points"
+  },
+  "m51.memora.q8b.h2.other.nothing": {
+   "value": 21.84307275541796,
+   "unit": "points"
+  },
+  "m51.memora.q8b.h2.own.error": {
+   "value": 4.92351486738664,
+   "unit": "points"
+  },
+  "m51.memora.q8b.h2.own.nothing": {
+   "value": 22.301731020114104,
+   "unit": "points"
+  },
+  "m51.memora.q8b.labels.minus.show": {
+   "value": 5.750377073906486,
+   "lo": -4.670731424462767,
+   "hi": 15.64102564102564,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.labels.minus.show.fresh": {
+   "value": 1.3965201465201464,
+   "lo": -7.109557109557111,
+   "hi": 9.278574532811822,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.loss.b.other": {
+   "value": 2.0,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.b.own": {
+   "value": 2.941176470588235,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.c.other": {
+   "value": 24.44,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.c.own": {
+   "value": 3.7037037037037033,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.c0.other": {
+   "value": 72.77,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.c0.own": {
+   "value": 57.89473684210527,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.c1.other": {
+   "value": 71.7,
+   "unit": "points"
+  },
+  "m51.memora.q8b.loss.c1.own": {
+   "value": 73.52941176470588,
+   "unit": "points"
+  },
+  "m51.memora.q8b.mark.daterule.minus.close": {
+   "value": 3.289791969037252,
+   "lo": 1.2814349112426036,
+   "hi": 5.345911949685535,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.daterule.minus.close.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.daterule.minus.show": {
+   "value": -0.1791880134126126,
+   "lo": -7.927552200832736,
+   "hi": 6.791799459341195,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.daterule.minus.show.fresh": {
+   "value": -3.4373364730507587,
+   "lo": -10.729657797184808,
+   "hi": 2.696728558797524,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.day.minus.close": {
+   "value": 3.289791969037252,
+   "lo": 1.2814349112426036,
+   "hi": 5.345911949685535,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.day.minus.close.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.day.minus.show": {
+   "value": -0.1791880134126126,
+   "lo": -7.927552200832736,
+   "hi": 6.791799459341195,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.day.minus.show.fresh": {
+   "value": -3.4373364730507587,
+   "lo": -10.729657797184808,
+   "hi": 2.696728558797524,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.noday.minus.close": {
+   "value": 3.289791969037252,
+   "lo": 1.2814349112426036,
+   "hi": 5.345911949685535,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.noday.minus.close.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.noday.minus.show": {
+   "value": -0.1791880134126126,
+   "lo": -7.927552200832736,
+   "hi": 6.791799459341195,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.noday.minus.show.fresh": {
+   "value": -3.4373364730507587,
+   "lo": -10.729657797184808,
+   "hi": 2.696728558797524,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.told.minus.close": {
+   "value": 3.289791969037252,
+   "lo": 1.2814349112426036,
+   "hi": 5.345911949685535,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.told.minus.close.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.told.minus.show": {
+   "value": -0.1791880134126126,
+   "lo": -7.927552200832736,
+   "hi": 6.791799459341195,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.told.minus.show.fresh": {
+   "value": -3.4373364730507587,
+   "lo": -10.729657797184808,
+   "hi": 2.696728558797524,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.wordrule.minus.close": {
+   "value": 3.289791969037252,
+   "lo": 1.2814349112426036,
+   "hi": 5.345911949685535,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.wordrule.minus.close.fresh": {
+   "value": 3.1135531135531136,
+   "lo": 1.147098515519568,
+   "hi": 5.0693836511500985,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.mark.wordrule.minus.show": {
+   "value": -0.1791880134126126,
+   "lo": -7.927552200832736,
+   "hi": 6.791799459341195,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.mark.wordrule.minus.show.fresh": {
+   "value": -3.4373364730507587,
+   "lo": -10.729657797184808,
+   "hi": 2.696728558797524,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.pred.A": {
+   "value": -8.376314941910746,
+   "unit": "points",
+   "how": "close at once, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.B.daterule": {
+   "value": -3.7531702878226945,
+   "unit": "points",
+   "how": "mark and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.B.told": {
+   "value": -3.7531702878226945,
+   "unit": "points",
+   "how": "mark and route, told, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.B.withouttheday": {
+   "value": -3.7531702878226945,
+   "unit": "points",
+   "how": "mark and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.B.withtheday": {
+   "value": -3.7531702878226945,
+   "unit": "points",
+   "how": "mark and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.B.wordrule": {
+   "value": -3.7531702878226945,
+   "unit": "points",
+   "how": "mark and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.C": {
+   "value": -77.47228737394512,
+   "unit": "points",
+   "how": "test when asked, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.D.daterule": {
+   "value": -72.14562070727845,
+   "unit": "points",
+   "how": "test and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.D.told": {
+   "value": -72.14562070727845,
+   "unit": "points",
+   "how": "test and route, told, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.D.withouttheday": {
+   "value": -72.14562070727845,
+   "unit": "points",
+   "how": "test and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.D.withtheday": {
+   "value": -72.14562070727845,
+   "unit": "points",
+   "how": "test and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.D.wordrule": {
+   "value": -72.14562070727845,
+   "unit": "points",
+   "how": "test and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.pred.L1": {
+   "value": 1.564102564102564,
+   "unit": "points",
+   "how": "by labels, predicted with the losses of other sets"
+  },
+  "m51.memora.q8b.printed.minus.close": {
+   "value": 15.708585548914478,
+   "lo": 7.038943155354616,
+   "hi": 23.97962221371312,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions"
+  },
+  "m51.memora.q8b.printed.minus.close.fresh": {
+   "value": 19.11957090528519,
+   "lo": 10.501737591072862,
+   "hi": 27.07841059489779,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.printed.minus.mark.daterule": {
+   "value": 12.418793579877226,
+   "lo": 4.794313920843641,
+   "hi": 20.11104757503616,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.memora.q8b.printed.minus.mark.daterule.fresh": {
+   "value": 16.006017791732077,
+   "lo": 8.145442266321387,
+   "hi": 23.393333647616025,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.printed.minus.mark.day": {
+   "value": 12.418793579877226,
+   "lo": 4.794313920843641,
+   "hi": 20.11104757503616,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.memora.q8b.printed.minus.mark.day.fresh": {
+   "value": 16.006017791732077,
+   "lo": 8.145442266321387,
+   "hi": 23.393333647616025,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.printed.minus.show": {
+   "value": 12.239605566464611,
+   "lo": 4.159464734065983,
+   "hi": 20.941248583506038,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions"
+  },
+  "m51.memora.q8b.printed.minus.show.fresh": {
+   "value": 12.568681318681318,
+   "lo": 4.322705119109801,
+   "hi": 19.595974690574607,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.memora.q8b.read": {
+   "value": 239,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.sign.day": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.q8b.sign.day.fresh": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.q8b.sign.noday": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.q8b.sign.noday.fresh": {
+   "value": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.memora.q8b.wrong.now.daterule": {
+   "value": 0,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.daterule.fresh": {
+   "value": 0,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.day": {
+   "value": 0,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.day.fresh": {
+   "value": 0,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.noday": {
+   "value": 0,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.noday.fresh": {
+   "value": 0,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.wordrule": {
+   "value": 0,
+   "n": 102,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.now.wordrule.fresh": {
+   "value": 0,
+   "n": 85,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.daterule": {
+   "value": 0,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.daterule.fresh": {
+   "value": 0,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.day": {
+   "value": 0,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.day.fresh": {
+   "value": 0,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.noday": {
+   "value": 0,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.noday.fresh": {
+   "value": 0,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.wordrule": {
+   "value": 0,
+   "n": 57,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.other.wordrule.fresh": {
+   "value": 0,
+   "n": 47,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.daterule": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.daterule.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.day": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.day.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.noday": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.noday.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.wordrule": {
+   "value": 0,
+   "n": 80,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrong.past.wordrule.fresh": {
+   "value": 0,
+   "n": 64,
+   "unit": "questions"
+  },
+  "m51.memora.q8b.wrongshare.now.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.629446269825417,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.323948446669139,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.629446269825417,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.323948446669139,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.629446269825417,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.323948446669139,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.629446269825417,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.now.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.323948446669139,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 6.31388357861509,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.555760526591085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 6.31388357861509,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.555760526591085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 6.31388357861509,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.555760526591085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 6.31388357861509,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.other.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 7.555760526591085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.581813022522419,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.memora.q8b.wrongshare.past.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 5.662406063551054,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.all.now": {
+   "value": 99.5,
+   "unit": "percent"
+  },
+  "m51.real.phi4.all.past": {
+   "value": 62.0,
+   "unit": "percent"
+  },
+  "m51.real.phi4.ask.minus.show": {
+   "value": -13.121794871794872,
+   "lo": -15.321325348933879,
+   "hi": -10.8805960254686,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.ask.minus.show.fresh": {
+   "value": -12.555555555555555,
+   "lo": -15.116097018456479,
+   "hi": -9.916282806136278,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.daterule.minus.ask": {
+   "value": 13.512820512820515,
+   "lo": 11.416118927801172,
+   "hi": 15.567765567765568,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.daterule.minus.ask.fresh": {
+   "value": 13.076923076923078,
+   "lo": 10.643698096193841,
+   "hi": 15.493436449761743,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.daterule.minus.mark.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.daterule.minus.mark.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.daterule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.daterule.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.day.minus.ask": {
+   "value": 12.903846153846155,
+   "lo": 10.677144784095216,
+   "hi": 15.081553105765513,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.day.minus.ask.fresh": {
+   "value": 12.555555555555555,
+   "lo": 9.916282806136278,
+   "hi": 15.116097018456475,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.day.minus.mark.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.day.minus.mark.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.day.minus.show": {
+   "value": -0.21794871794871795,
+   "lo": -0.6957679988736953,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.day.minus.show.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.noday.minus.ask": {
+   "value": 1.0897435897435899,
+   "lo": 0.2246320812226556,
+   "hi": 2.0757020757020754,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.noday.minus.ask.fresh": {
+   "value": 0.8717948717948718,
+   "lo": 0.0,
+   "hi": 1.9232797792924365,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.noday.minus.mark.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.noday.minus.mark.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.noday.minus.show": {
+   "value": -12.032051282051281,
+   "lo": -14.273122935733554,
+   "hi": -9.76979686769494,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.noday.minus.show.fresh": {
+   "value": -11.683760683760685,
+   "lo": -14.41697858606691,
+   "hi": -9.066974659173242,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.told.minus.ask": {
+   "value": 13.512820512820515,
+   "lo": 11.416118927801172,
+   "hi": 15.567765567765568,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.told.minus.ask.fresh": {
+   "value": 13.076923076923078,
+   "lo": 10.643698096193841,
+   "hi": 15.493436449761743,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.told.minus.mark.told": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.told.minus.mark.told.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.told.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.told.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.wordrule.minus.ask": {
+   "value": 13.512820512820515,
+   "lo": 11.416118927801172,
+   "hi": 15.567765567765568,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.wordrule.minus.ask.fresh": {
+   "value": 13.076923076923078,
+   "lo": 10.643698096193841,
+   "hi": 15.493436449761743,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.wordrule.minus.mark.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.wordrule.minus.mark.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.askroute.wordrule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.askroute.wordrule.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.close.minus.show": {
+   "value": -13.121794871794872,
+   "lo": -15.321325348933879,
+   "hi": -10.8805960254686,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.close.minus.show.fresh": {
+   "value": -12.555555555555555,
+   "lo": -15.116097018456479,
+   "hi": -9.916282806136278,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.drawn": {
+   "value": 300,
+   "unit": "questions"
+  },
+  "m51.real.phi4.h2.other.error": {
+   "value": 1.6825583333333334,
+   "unit": "points"
+  },
+  "m51.real.phi4.h2.other.nothing": {
+   "value": 14.208333333333334,
+   "unit": "points"
+  },
+  "m51.real.phi4.h2.own.error": {
+   "value": 1.504166666666667,
+   "unit": "points"
+  },
+  "m51.real.phi4.h2.own.nothing": {
+   "value": 14.208333333333334,
+   "unit": "points"
+  },
+  "m51.real.phi4.labels.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.labels.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.loss.b.other": {
+   "value": 4.83,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.b.own": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.c.other": {
+   "value": 60.0,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.c.own": {
+   "value": 67.5,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.c0.other": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.c0.own": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.c1.other": {
+   "value": 100.0,
+   "unit": "points"
+  },
+  "m51.real.phi4.loss.c1.own": {
+   "value": 100.0,
+   "unit": "points"
+  },
+  "m51.real.phi4.mark.daterule.minus.close": {
+   "value": 13.512820512820515,
+   "lo": 11.416118927801172,
+   "hi": 15.567765567765568,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.daterule.minus.close.fresh": {
+   "value": 13.076923076923078,
+   "lo": 10.643698096193841,
+   "hi": 15.493436449761743,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.daterule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.daterule.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.day.minus.close": {
+   "value": 12.903846153846155,
+   "lo": 10.677144784095216,
+   "hi": 15.081553105765513,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.day.minus.close.fresh": {
+   "value": 12.555555555555555,
+   "lo": 9.916282806136278,
+   "hi": 15.116097018456475,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.day.minus.show": {
+   "value": -0.21794871794871795,
+   "lo": -0.6957679988736953,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.day.minus.show.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.noday.minus.close": {
+   "value": 1.0897435897435899,
+   "lo": 0.2246320812226556,
+   "hi": 2.0757020757020754,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.noday.minus.close.fresh": {
+   "value": 0.8717948717948718,
+   "lo": 0.0,
+   "hi": 1.9232797792924365,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.noday.minus.show": {
+   "value": -12.032051282051281,
+   "lo": -14.273122935733554,
+   "hi": -9.76979686769494,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.noday.minus.show.fresh": {
+   "value": -11.683760683760685,
+   "lo": -14.41697858606691,
+   "hi": -9.066974659173242,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.told.minus.close": {
+   "value": 13.512820512820515,
+   "lo": 11.416118927801172,
+   "hi": 15.567765567765568,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.told.minus.close.fresh": {
+   "value": 13.076923076923078,
+   "lo": 10.643698096193841,
+   "hi": 15.493436449761743,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.told.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.told.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.wordrule.minus.close": {
+   "value": 13.512820512820515,
+   "lo": 11.416118927801172,
+   "hi": 15.567765567765568,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.wordrule.minus.close.fresh": {
+   "value": 13.076923076923078,
+   "lo": 10.643698096193841,
+   "hi": 15.493436449761743,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.mark.wordrule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": 0.0,
+   "hi": 1.2413512413512413,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.mark.wordrule.minus.show.fresh": {
+   "value": 0.5213675213675214,
+   "lo": 0.0,
+   "hi": 1.629273504273504,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.pred.A": {
+   "value": -9.206619230769231,
+   "unit": "points",
+   "how": "close at once, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.B.daterule": {
+   "value": 3.739534615384616,
+   "unit": "points",
+   "how": "mark and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.B.told": {
+   "value": 3.739534615384616,
+   "unit": "points",
+   "how": "mark and route, told, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.B.withouttheday": {
+   "value": -11.369740384615385,
+   "unit": "points",
+   "how": "mark and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.B.withtheday": {
+   "value": 0.6624653846153848,
+   "unit": "points",
+   "how": "mark and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.B.wordrule": {
+   "value": 3.739534615384616,
+   "unit": "points",
+   "how": "mark and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.C": {
+   "value": -9.33738846153846,
+   "unit": "points",
+   "how": "test when asked, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.D.daterule": {
+   "value": 3.739534615384616,
+   "unit": "points",
+   "how": "test and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.D.told": {
+   "value": 3.739534615384616,
+   "unit": "points",
+   "how": "test and route, told, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.D.withouttheday": {
+   "value": -11.500509615384617,
+   "unit": "points",
+   "how": "test and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.D.withtheday": {
+   "value": 0.6624653846153848,
+   "unit": "points",
+   "how": "test and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.D.wordrule": {
+   "value": 3.739534615384616,
+   "unit": "points",
+   "how": "test and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.pred.L1": {
+   "value": 3.663988461538462,
+   "unit": "points",
+   "how": "by labels, predicted with the losses of other sets"
+  },
+  "m51.real.phi4.printed.minus.close": {
+   "value": 17.653846153846157,
+   "lo": 15.850815850815852,
+   "hi": 19.271255060728745,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions"
+  },
+  "m51.real.phi4.printed.minus.close.fresh": {
+   "value": 17.435897435897438,
+   "lo": 15.34850126399422,
+   "hi": 19.28007889546351,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.printed.minus.mark.daterule": {
+   "value": 4.141025641025641,
+   "lo": 1.8548827059465356,
+   "hi": 6.263604419043448,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.real.phi4.printed.minus.mark.daterule.fresh": {
+   "value": 4.3589743589743595,
+   "lo": 1.8150121275121274,
+   "hi": 7.041666666666665,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.printed.minus.mark.day": {
+   "value": 4.750000000000001,
+   "lo": 2.2695565240833937,
+   "hi": 7.075018871201665,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.real.phi4.printed.minus.mark.day.fresh": {
+   "value": 4.880341880341881,
+   "lo": 2.0424833579881656,
+   "hi": 7.595490687595949,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.printed.minus.show": {
+   "value": 4.532051282051283,
+   "lo": 2.137721129000199,
+   "hi": 6.8027378323430945,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.phi4.printed.minus.show.fresh": {
+   "value": 4.880341880341881,
+   "lo": 2.0424833579881656,
+   "hi": 7.595490687595949,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.phi4.read": {
+   "value": 300,
+   "unit": "questions"
+  },
+  "m51.real.phi4.sign.day": {
+   "value": 94.6225,
+   "lo": 91.1998125,
+   "hi": 97.47749999999999,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.phi4.sign.day.fresh": {
+   "value": 96.33333333333334,
+   "lo": 93.84844444444444,
+   "hi": 98.33344444444444,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.phi4.sign.noday": {
+   "value": 6.65,
+   "lo": 2.82,
+   "hi": 11.245687500000003,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.phi4.sign.noday.fresh": {
+   "value": 6.462222222222222,
+   "lo": 1.9644444444444444,
+   "hi": 12.129555555555559,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.phi4.wrong.now.daterule": {
+   "value": 0,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.daterule.fresh": {
+   "value": 0,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.day": {
+   "value": 158,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.day.fresh": {
+   "value": 116,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.noday": {
+   "value": 165,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.noday.fresh": {
+   "value": 117,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.wordrule": {
+   "value": 0,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.now.wordrule.fresh": {
+   "value": 0,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.daterule": {
+   "value": 0,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.daterule.fresh": {
+   "value": 0,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.day": {
+   "value": 1,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.day.fresh": {
+   "value": 0,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.noday": {
+   "value": 93,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.noday.fresh": {
+   "value": 71,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.wordrule": {
+   "value": 0,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrong.past.wordrule.fresh": {
+   "value": 0,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.phi4.wrongshare.now.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.8845326668962936,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.497024475216442,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.day": {
+   "value": 79.0,
+   "lo": 72.83538308774716,
+   "hi": 84.071587965453,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.day.fresh": {
+   "value": 77.33333333333333,
+   "lo": 69.99980600587085,
+   "hi": 83.30182061434415,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.noday": {
+   "value": 82.5,
+   "lo": 76.63556880107201,
+   "hi": 87.13948496544538,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.noday.fresh": {
+   "value": 78.0,
+   "lo": 70.71768995518572,
+   "hi": 83.88397633869307,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.8845326668962936,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.now.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.497024475216442,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.699349876899627,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.8723843214008955,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.day": {
+   "value": 1.0,
+   "lo": 0.17674320446096461,
+   "hi": 5.4486196749006695,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.8723843214008955,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.noday": {
+   "value": 93.0,
+   "lo": 86.25048519384761,
+   "hi": 96.56807391201875,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.noday.fresh": {
+   "value": 94.66666666666667,
+   "lo": 87.07401276633779,
+   "hi": 97.90665723987742,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.699349876899627,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.phi4.wrongshare.past.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.8723843214008955,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.all.now": {
+   "value": 94.0,
+   "unit": "percent"
+  },
+  "m51.real.q8b.all.past": {
+   "value": 49.0,
+   "unit": "percent"
+  },
+  "m51.real.q8b.ask.minus.show": {
+   "value": -10.288461538461538,
+   "lo": -14.027859450529517,
+   "hi": -6.408825214139789,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.ask.minus.show.fresh": {
+   "value": -10.461538461538462,
+   "lo": -14.611451848149215,
+   "hi": -5.8928833152274676,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.daterule.minus.ask": {
+   "value": 10.679487179487179,
+   "lo": 8.488478258273322,
+   "hi": 12.820812365204889,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.daterule.minus.ask.fresh": {
+   "value": 10.461538461538462,
+   "lo": 7.952096327096328,
+   "hi": 12.786670736670736,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.daterule.minus.mark.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.daterule.minus.mark.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.daterule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.daterule.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.day.minus.ask": {
+   "value": 2.6153846153846154,
+   "lo": 1.282051282051282,
+   "hi": 4.04479469556789,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.day.minus.ask.fresh": {
+   "value": 1.7435897435897436,
+   "lo": 0.5588428665351742,
+   "hi": 3.1135531135531136,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.day.minus.mark.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.day.minus.mark.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.day.minus.show": {
+   "value": -7.6730769230769225,
+   "lo": -11.405130012562559,
+   "hi": -3.971569995514114,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.day.minus.show.fresh": {
+   "value": -8.717948717948719,
+   "lo": -12.973266654206315,
+   "hi": -4.293987697049136,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.noday.minus.ask": {
+   "value": 0.6538461538461539,
+   "lo": 0.0,
+   "hi": 1.486441001527206,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.noday.minus.ask.fresh": {
+   "value": 0.2905982905982906,
+   "lo": 0.0,
+   "hi": 1.002159423246956,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.noday.minus.mark.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.noday.minus.mark.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.noday.minus.show": {
+   "value": -9.634615384615385,
+   "lo": -13.334419584631505,
+   "hi": -5.834280687892422,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.noday.minus.show.fresh": {
+   "value": -10.17094017094017,
+   "lo": -14.36086731726455,
+   "hi": -5.7036355306002084,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.told.minus.ask": {
+   "value": 10.679487179487179,
+   "lo": 8.488478258273322,
+   "hi": 12.820812365204889,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.told.minus.ask.fresh": {
+   "value": 10.461538461538462,
+   "lo": 7.952096327096328,
+   "hi": 12.786670736670736,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.told.minus.mark.told": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.told.minus.mark.told.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.told.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.told.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.wordrule.minus.ask": {
+   "value": 10.679487179487179,
+   "lo": 8.488478258273322,
+   "hi": 12.820812365204889,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.wordrule.minus.ask.fresh": {
+   "value": 10.461538461538462,
+   "lo": 7.952096327096328,
+   "hi": 12.786670736670736,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.wordrule.minus.mark.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.wordrule.minus.mark.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.askroute.wordrule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.askroute.wordrule.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.close.minus.show": {
+   "value": -10.288461538461538,
+   "lo": -14.027859450529517,
+   "hi": -6.408825214139789,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.close.minus.show.fresh": {
+   "value": -10.461538461538462,
+   "lo": -14.611451848149215,
+   "hi": -5.8928833152274676,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.drawn": {
+   "value": 300,
+   "unit": "questions"
+  },
+  "m51.real.q8b.h2.other.error": {
+   "value": 9.399933333333335,
+   "unit": "points"
+  },
+  "m51.real.q8b.h2.other.nothing": {
+   "value": 18.833333333333332,
+   "unit": "points"
+  },
+  "m51.real.q8b.h2.own.error": {
+   "value": 4.762499999999998,
+   "unit": "points"
+  },
+  "m51.real.q8b.h2.own.nothing": {
+   "value": 18.833333333333332,
+   "unit": "points"
+  },
+  "m51.real.q8b.labels.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.labels.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.loss.b.other": {
+   "value": 2.0,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.b.own": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.c.other": {
+   "value": 24.44,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.c.own": {
+   "value": 57.49999999999999,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.c0.other": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.c0.own": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.c1.other": {
+   "value": 93.33,
+   "unit": "points"
+  },
+  "m51.real.q8b.loss.c1.own": {
+   "value": 93.33,
+   "unit": "points"
+  },
+  "m51.real.q8b.mark.daterule.minus.close": {
+   "value": 10.679487179487179,
+   "lo": 8.488478258273322,
+   "hi": 12.820812365204889,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.daterule.minus.close.fresh": {
+   "value": 10.461538461538462,
+   "lo": 7.952096327096328,
+   "hi": 12.786670736670736,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.daterule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.daterule.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.day.minus.close": {
+   "value": 2.6153846153846154,
+   "lo": 1.282051282051282,
+   "hi": 4.04479469556789,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.day.minus.close.fresh": {
+   "value": 1.7435897435897436,
+   "lo": 0.5588428665351742,
+   "hi": 3.1135531135531136,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.day.minus.show": {
+   "value": -7.6730769230769225,
+   "lo": -11.405130012562559,
+   "hi": -3.971569995514114,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.day.minus.show.fresh": {
+   "value": -8.717948717948719,
+   "lo": -12.973266654206315,
+   "hi": -4.293987697049136,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.noday.minus.close": {
+   "value": 0.6538461538461539,
+   "lo": 0.0,
+   "hi": 1.486441001527206,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.noday.minus.close.fresh": {
+   "value": 0.2905982905982906,
+   "lo": 0.0,
+   "hi": 1.002159423246956,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.noday.minus.show": {
+   "value": -9.634615384615385,
+   "lo": -13.334419584631505,
+   "hi": -5.834280687892422,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.noday.minus.show.fresh": {
+   "value": -10.17094017094017,
+   "lo": -14.36086731726455,
+   "hi": -5.7036355306002084,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.told.minus.close": {
+   "value": 10.679487179487179,
+   "lo": 8.488478258273322,
+   "hi": 12.820812365204889,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.told.minus.close.fresh": {
+   "value": 10.461538461538462,
+   "lo": 7.952096327096328,
+   "hi": 12.786670736670736,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.told.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.told.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.wordrule.minus.close": {
+   "value": 10.679487179487179,
+   "lo": 8.488478258273322,
+   "hi": 12.820812365204889,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.wordrule.minus.close.fresh": {
+   "value": 10.461538461538462,
+   "lo": 7.952096327096328,
+   "hi": 12.786670736670736,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.mark.wordrule.minus.show": {
+   "value": 0.391025641025641,
+   "lo": -2.8516018299436166,
+   "hi": 3.555229668808347,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.mark.wordrule.minus.show.fresh": {
+   "value": 0.0,
+   "lo": -3.4879776411520806,
+   "hi": 3.6027524741340464,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.pred.A": {
+   "value": -3.7483999999999997,
+   "unit": "points",
+   "how": "close at once, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.B.daterule": {
+   "value": 1.525,
+   "unit": "points",
+   "how": "mark and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.B.told": {
+   "value": 1.525,
+   "unit": "points",
+   "how": "mark and route, told, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.B.withouttheday": {
+   "value": -3.5886,
+   "unit": "points",
+   "how": "mark and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.B.withtheday": {
+   "value": -2.629800000000001,
+   "unit": "points",
+   "how": "mark and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.B.wordrule": {
+   "value": 1.525,
+   "unit": "points",
+   "how": "mark and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.C": {
+   "value": -3.7782051282051285,
+   "unit": "points",
+   "how": "test when asked, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.D.daterule": {
+   "value": 1.5484615384615386,
+   "unit": "points",
+   "how": "test and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.D.told": {
+   "value": 1.5484615384615386,
+   "unit": "points",
+   "how": "test and route, told, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.D.withouttheday": {
+   "value": -3.618405128205129,
+   "unit": "points",
+   "how": "test and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.D.withtheday": {
+   "value": -2.606338461538462,
+   "unit": "points",
+   "how": "test and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.D.wordrule": {
+   "value": 1.5484615384615386,
+   "unit": "points",
+   "how": "test and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.pred.L1": {
+   "value": 1.517179487179487,
+   "unit": "points",
+   "how": "by labels, predicted with the losses of other sets"
+  },
+  "m51.real.q8b.printed.minus.close": {
+   "value": 14.025641025641026,
+   "lo": 10.441237331554246,
+   "hi": 17.72676282051281,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions"
+  },
+  "m51.real.q8b.printed.minus.close.fresh": {
+   "value": 14.692307692307693,
+   "lo": 11.07955820829471,
+   "hi": 18.68785916778211,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.printed.minus.mark.daterule": {
+   "value": 3.346153846153846,
+   "lo": 0.13988677209956657,
+   "hi": 6.74870599157423,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.real.q8b.printed.minus.mark.daterule.fresh": {
+   "value": 4.230769230769231,
+   "lo": 1.0016043018645493,
+   "hi": 7.917359492359489,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.printed.minus.mark.day": {
+   "value": 11.41025641025641,
+   "lo": 7.887093191957187,
+   "hi": 15.122578092994404,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.real.q8b.printed.minus.mark.day.fresh": {
+   "value": 12.94871794871795,
+   "lo": 9.388416551861564,
+   "hi": 17.07848540334537,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.printed.minus.show": {
+   "value": 3.7371794871794872,
+   "lo": 0.4510641621260604,
+   "hi": 7.171358111630139,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions"
+  },
+  "m51.real.q8b.printed.minus.show.fresh": {
+   "value": 4.230769230769231,
+   "lo": 0.9397889151334949,
+   "hi": 7.76482970775208,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.real.q8b.read": {
+   "value": 300,
+   "unit": "questions"
+  },
+  "m51.real.q8b.sign.day": {
+   "value": 99.88749999999999,
+   "lo": 99.6275,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.q8b.sign.day.fresh": {
+   "value": 99.99111111111111,
+   "lo": 99.94666666666666,
+   "hi": 100.0,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.q8b.sign.noday": {
+   "value": 53.26,
+   "lo": 46.307500000000005,
+   "hi": 59.947624999999995,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.q8b.sign.noday.fresh": {
+   "value": 51.73777777777778,
+   "lo": 43.648777777777774,
+   "hi": 59.440000000000005,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.real.q8b.wrong.now.daterule": {
+   "value": 0,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.daterule.fresh": {
+   "value": 0,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.day": {
+   "value": 0,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.day.fresh": {
+   "value": 0,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.noday": {
+   "value": 0,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.noday.fresh": {
+   "value": 0,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.wordrule": {
+   "value": 0,
+   "n": 200,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.now.wordrule.fresh": {
+   "value": 0,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.daterule": {
+   "value": 0,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.daterule.fresh": {
+   "value": 0,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.day": {
+   "value": 78,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.day.fresh": {
+   "value": 62,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.noday": {
+   "value": 97,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.noday.fresh": {
+   "value": 74,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.wordrule": {
+   "value": 0,
+   "n": 100,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrong.past.wordrule.fresh": {
+   "value": 0,
+   "n": 75,
+   "unit": "questions"
+  },
+  "m51.real.q8b.wrongshare.now.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.8845326668962936,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.497024475216442,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.day": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.8845326668962936,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.day.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.497024475216442,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.noday": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.8845326668962936,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.noday.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.497024475216442,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.8845326668962936,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.now.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.497024475216442,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.699349876899627,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.8723843214008955,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.day": {
+   "value": 78.0,
+   "lo": 68.92964640723262,
+   "hi": 84.9987176617036,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.day.fresh": {
+   "value": 82.66666666666667,
+   "lo": 72.56918846953593,
+   "hi": 89.58085377381548,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.noday": {
+   "value": 97.0,
+   "lo": 91.54806351014251,
+   "hi": 98.97454760557186,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.noday.fresh": {
+   "value": 98.66666666666667,
+   "lo": 92.82663437180211,
+   "hi": 99.76424488870104,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.wordrule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 3.699349876899627,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.real.q8b.wrongshare.past.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 4.8723843214008955,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.all.now": {
+   "value": 99.2248062015504,
+   "unit": "percent"
+  },
+  "m51.validmem.phi4.all.other": {
+   "value": 77.77777777777779,
+   "unit": "percent"
+  },
+  "m51.validmem.phi4.all.past": {
+   "value": 76.0,
+   "unit": "percent"
+  },
+  "m51.validmem.phi4.ask.minus.show": {
+   "value": -21.973453236223623,
+   "lo": -26.22014168064571,
+   "hi": -18.05300040565915,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.ask.minus.show.fresh": {
+   "value": -21.18391086723109,
+   "lo": -25.510623935521338,
+   "hi": -16.986587634906357,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.daterule.minus.ask": {
+   "value": 15.256410256410255,
+   "lo": 13.294612332112333,
+   "hi": 17.271966565701184,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.daterule.minus.ask.fresh": {
+   "value": 14.764267990074442,
+   "lo": 12.751802082826941,
+   "hi": 16.765705128205127,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.daterule.minus.mark.daterule": {
+   "value": -5.286611654033203,
+   "lo": -8.64373411491497,
+   "hi": -2.3171889838556505,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.daterule.minus.mark.daterule.fresh": {
+   "value": -4.91366131610034,
+   "lo": -8.338227610029936,
+   "hi": -1.7773748242498246,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.daterule.minus.show": {
+   "value": -6.717042979813366,
+   "lo": -10.69917610495315,
+   "hi": -3.218529243123695,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.daterule.minus.show.fresh": {
+   "value": -6.419642877156645,
+   "lo": -10.3568578205855,
+   "hi": -2.89832192753155,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.day.minus.ask": {
+   "value": 9.957960644007155,
+   "lo": 6.519979657717139,
+   "hi": 13.743916740960257,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.day.minus.ask.fresh": {
+   "value": 9.740967136718515,
+   "lo": 6.232033317559633,
+   "hi": 13.529712880860972,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.day.minus.mark.day": {
+   "value": -1.8671125484875866,
+   "lo": -3.9491977157261786,
+   "hi": -0.20175808306542276,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.day.minus.mark.day.fresh": {
+   "value": -1.9689445240192684,
+   "lo": -4.088005666131828,
+   "hi": -0.24216524216524216,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.day.minus.show": {
+   "value": -12.015492592216468,
+   "lo": -15.492016752353486,
+   "hi": -9.082071113184965,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.day.minus.show.fresh": {
+   "value": -11.442943730512575,
+   "lo": -14.966939948241095,
+   "hi": -8.153940769845237,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.noday.minus.ask": {
+   "value": 5.381037567084078,
+   "lo": 2.4368115969678468,
+   "hi": 8.559698114161629,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.noday.minus.ask.fresh": {
+   "value": 5.053897933520279,
+   "lo": 2.056988316355637,
+   "hi": 8.393511928746348,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.noday.minus.mark.noday": {
+   "value": -1.8671125484875866,
+   "lo": -3.9491977157261786,
+   "hi": -0.20175808306542276,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.noday.minus.mark.noday.fresh": {
+   "value": -1.9689445240192684,
+   "lo": -4.088005666131828,
+   "hi": -0.24216524216524216,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.noday.minus.show": {
+   "value": -16.592415669139545,
+   "lo": -19.973479324963094,
+   "hi": -13.667126174904803,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.noday.minus.show.fresh": {
+   "value": -16.13001293371081,
+   "lo": -19.488577359124967,
+   "hi": -13.102835829493975,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.told.minus.ask": {
+   "value": 15.474358974358973,
+   "lo": 13.534952033092768,
+   "hi": 17.47361432098117,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.told.minus.ask.fresh": {
+   "value": 14.998621450234356,
+   "lo": 12.972973756201606,
+   "hi": 17.065857770705463,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.told.minus.mark.told": {
+   "value": -5.286611654033203,
+   "lo": -8.64373411491497,
+   "hi": -2.3171889838556505,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.told.minus.mark.told.fresh": {
+   "value": -4.91366131610034,
+   "lo": -8.338227610029936,
+   "hi": -1.7773748242498246,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.told.minus.show": {
+   "value": -6.4990942618646494,
+   "lo": -10.3531849896868,
+   "hi": -3.078476360466701,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.told.minus.show.fresh": {
+   "value": -6.185289416996734,
+   "lo": -10.091176554609683,
+   "hi": -2.5852934943844037,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.wordrule.minus.ask": {
+   "value": 15.474358974358973,
+   "lo": 13.534952033092768,
+   "hi": 17.47361432098117,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.wordrule.minus.ask.fresh": {
+   "value": 14.998621450234356,
+   "lo": 12.972973756201606,
+   "hi": 17.065857770705463,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.wordrule.minus.mark.wordrule": {
+   "value": -5.286611654033203,
+   "lo": -8.64373411491497,
+   "hi": -2.3171889838556505,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.wordrule.minus.mark.wordrule.fresh": {
+   "value": -4.91366131610034,
+   "lo": -8.338227610029936,
+   "hi": -1.7773748242498246,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.askroute.wordrule.minus.show": {
+   "value": -6.4990942618646494,
+   "lo": -10.3531849896868,
+   "hi": -3.078476360466701,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.askroute.wordrule.minus.show.fresh": {
+   "value": -6.185289416996734,
+   "lo": -10.091176554609683,
+   "hi": -2.5852934943844037,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.close.minus.show": {
+   "value": -16.4688928642417,
+   "lo": -19.225747669951602,
+   "hi": -14.040477279291425,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.close.minus.show.fresh": {
+   "value": -16.035896090970837,
+   "lo": -18.92666437984164,
+   "hi": -13.4779093918691,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.drawn": {
+   "value": 384,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.h2.other.error": {
+   "value": 3.8483001600741407,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.h2.other.nothing": {
+   "value": 16.85532246514175,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.h2.own.error": {
+   "value": 4.082127630121815,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.h2.own.nothing": {
+   "value": 20.44674131495837,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.labels.minus.show": {
+   "value": -1.212482607831445,
+   "lo": -3.149305613380629,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.labels.minus.show.fresh": {
+   "value": -1.2716281008963937,
+   "lo": -3.3420994959456496,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.loss.b.other": {
+   "value": 4.83,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.b.own": {
+   "value": 0.0,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.c.other": {
+   "value": 60.0,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.c.own": {
+   "value": 62.0,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.c0.other": {
+   "value": 86.1,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.c0.own": {
+   "value": 78.57142857142857,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.c1.other": {
+   "value": 81.26,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.loss.c1.own": {
+   "value": 98.4375,
+   "unit": "points"
+  },
+  "m51.validmem.phi4.mark.daterule.minus.close": {
+   "value": 15.038461538461537,
+   "lo": 13.118185212845408,
+   "hi": 17.00011975204283,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.daterule.minus.close.fresh": {
+   "value": 14.529914529914528,
+   "lo": 12.454212454212454,
+   "hi": 16.564102564102566,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.daterule.minus.show": {
+   "value": -1.430431325780163,
+   "lo": -3.434543872499744,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.daterule.minus.show.fresh": {
+   "value": -1.5059815610563057,
+   "lo": -3.6332380248556513,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.day.minus.close": {
+   "value": 6.32051282051282,
+   "lo": 4.405346426623022,
+   "hi": 8.28228818283166,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.day.minus.close.fresh": {
+   "value": 6.56189688447753,
+   "lo": 4.615384615384616,
+   "hi": 8.562271062271062,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.day.minus.show": {
+   "value": -10.14838004372888,
+   "lo": -13.047756482156348,
+   "hi": -7.680038711288711,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.day.minus.show.fresh": {
+   "value": -9.473999206493305,
+   "lo": -12.387871803818136,
+   "hi": -6.809144898456809,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.noday.minus.close": {
+   "value": 1.7435897435897436,
+   "lo": 0.6538461538461539,
+   "hi": 2.9626502138638044,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.noday.minus.close.fresh": {
+   "value": 1.8748276812792946,
+   "lo": 0.710511292120689,
+   "hi": 3.2368621477532367,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.noday.minus.show": {
+   "value": -14.725303120651958,
+   "lo": -17.40304806193691,
+   "hi": -12.220973952251901,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.noday.minus.show.fresh": {
+   "value": -14.161068409691541,
+   "lo": -17.079378674485508,
+   "hi": -11.551282051282053,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.told.minus.close": {
+   "value": 15.256410256410255,
+   "lo": 13.256674596880783,
+   "hi": 17.2285631035631,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.told.minus.close.fresh": {
+   "value": 14.764267990074442,
+   "lo": 12.734082397003746,
+   "hi": 16.785441413908426,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.told.minus.show": {
+   "value": -1.212482607831445,
+   "lo": -3.149305613380629,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.told.minus.show.fresh": {
+   "value": -1.2716281008963937,
+   "lo": -3.3420994959456496,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.wordrule.minus.close": {
+   "value": 15.256410256410255,
+   "lo": 13.256674596880783,
+   "hi": 17.2285631035631,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.wordrule.minus.close.fresh": {
+   "value": 14.764267990074442,
+   "lo": 12.734082397003746,
+   "hi": 16.785441413908426,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.mark.wordrule.minus.show": {
+   "value": -1.212482607831445,
+   "lo": -3.149305613380629,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.mark.wordrule.minus.show.fresh": {
+   "value": -1.2716281008963937,
+   "lo": -3.3420994959456496,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.pred.A": {
+   "value": -8.93658914728682,
+   "unit": "points",
+   "how": "close at once, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.B.daterule": {
+   "value": 3.617257006559332,
+   "unit": "points",
+   "how": "mark and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.B.told": {
+   "value": 3.748026237328563,
+   "unit": "points",
+   "how": "mark and route, told, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.B.withouttheday": {
+   "value": -8.802149672033392,
+   "unit": "points",
+   "how": "mark and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.B.withtheday": {
+   "value": -4.6897406082289805,
+   "unit": "points",
+   "how": "mark and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.B.wordrule": {
+   "value": 3.7187447823494333,
+   "unit": "points",
+   "how": "mark and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.C": {
+   "value": -14.34132962965856,
+   "unit": "points",
+   "how": "test when asked, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.D.daterule": {
+   "value": -1.656714245043177,
+   "unit": "points",
+   "how": "test and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.D.told": {
+   "value": -1.5259450142739464,
+   "unit": "points",
+   "how": "test and route, told, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.D.withouttheday": {
+   "value": -10.7287102453869,
+   "unit": "points",
+   "how": "test and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.D.withtheday": {
+   "value": -6.616301181582486,
+   "unit": "points",
+   "how": "test and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.D.wordrule": {
+   "value": -1.555226469253076,
+   "unit": "points",
+   "how": "test and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.pred.L1": {
+   "value": 3.7773076923076925,
+   "unit": "points",
+   "how": "by labels, predicted with the losses of other sets"
+  },
+  "m51.validmem.phi4.printed.minus.close": {
+   "value": 17.34068773603657,
+   "lo": 14.96989121989122,
+   "hi": 19.966043983924035,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.phi4.printed.minus.close.fresh": {
+   "value": 16.973309931610483,
+   "lo": 14.450706371748403,
+   "hi": 19.822029544179205,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.printed.minus.mark.daterule": {
+   "value": 2.302226197575035,
+   "lo": 0.2035068857498764,
+   "hi": 4.904398362832785,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.validmem.phi4.printed.minus.mark.daterule.fresh": {
+   "value": 2.4433954016959527,
+   "lo": 0.0,
+   "hi": 5.083820286965662,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.printed.minus.mark.day": {
+   "value": 11.020174915523754,
+   "lo": 8.11954446262957,
+   "hi": 14.019449495348777,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.validmem.phi4.printed.minus.mark.day.fresh": {
+   "value": 10.411413047132953,
+   "lo": 7.507022868744014,
+   "hi": 13.626633326075934,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.printed.minus.show": {
+   "value": 0.8717948717948718,
+   "lo": -0.660619142762,
+   "hi": 2.4216524216524213,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.phi4.printed.minus.show.fresh": {
+   "value": 0.9374138406396473,
+   "lo": -0.7432205007636041,
+   "hi": 2.663817663817664,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.phi4.read": {
+   "value": 384,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.sign.day": {
+   "value": 66.49913644214163,
+   "lo": 60.581649395509494,
+   "hi": 72.09166666666668,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.phi4.sign.day.fresh": {
+   "value": 66.35430800542741,
+   "lo": 60.334495844640436,
+   "hi": 72.19338322591588,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.phi4.sign.noday": {
+   "value": 46.66839378238342,
+   "lo": 39.80133851468048,
+   "hi": 53.44447322970639,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.phi4.sign.noday.fresh": {
+   "value": 45.488466757123476,
+   "lo": 38.79733081750339,
+   "hi": 52.41275864993216,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.phi4.wrong.now.daterule": {
+   "value": 0,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.daterule.fresh": {
+   "value": 0,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.day": {
+   "value": 70,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.day.fresh": {
+   "value": 62,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.noday": {
+   "value": 74,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.noday.fresh": {
+   "value": 66,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.wordrule": {
+   "value": 1,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.now.wordrule.fresh": {
+   "value": 1,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.daterule": {
+   "value": 0,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.daterule.fresh": {
+   "value": 0,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.day": {
+   "value": 27,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.day.fresh": {
+   "value": 22,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.noday": {
+   "value": 28,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.noday.fresh": {
+   "value": 23,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.wordrule": {
+   "value": 1,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.other.wordrule.fresh": {
+   "value": 0,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.daterule": {
+   "value": 52,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.daterule.fresh": {
+   "value": 43,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.day": {
+   "value": 66,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.day.fresh": {
+   "value": 59,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.noday": {
+   "value": 98,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.noday.fresh": {
+   "value": 90,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.wordrule": {
+   "value": 15,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrong.past.wordrule.fresh": {
+   "value": 13,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.phi4.wrongshare.now.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.9515496903589644,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.136025199746376,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.day": {
+   "value": 36.26943005181347,
+   "lo": 29.815684113281026,
+   "hi": 43.25909378096264,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.day.fresh": {
+   "value": 35.22727272727273,
+   "lo": 28.55435430849788,
+   "hi": 42.531289500518085,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.noday": {
+   "value": 38.3419689119171,
+   "lo": 31.773294090225395,
+   "hi": 45.36566827281167,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.noday.fresh": {
+   "value": 37.5,
+   "lo": 30.68643952119207,
+   "hi": 44.847566778744515,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.wordrule": {
+   "value": 0.5181347150259067,
+   "lo": 0.09152212773281083,
+   "hi": 2.8760736798245063,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.now.wordrule.fresh": {
+   "value": 0.5681818181818182,
+   "lo": 0.10036855213231134,
+   "hi": 3.1477472703442193,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 8.566757142012449,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 10.15145555922192,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.day": {
+   "value": 65.85365853658537,
+   "lo": 50.549836398707384,
+   "hi": 78.441191824557,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.day.fresh": {
+   "value": 64.70588235294117,
+   "lo": 47.91396298916257,
+   "hi": 78.51207949341922,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.noday": {
+   "value": 68.29268292682927,
+   "lo": 53.015800232882796,
+   "hi": 80.4353861785761,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.noday.fresh": {
+   "value": 67.6470588235294,
+   "lo": 50.84289446060362,
+   "hi": 80.86835651849454,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.wordrule": {
+   "value": 2.4390243902439024,
+   "lo": 0.4318531521135866,
+   "hi": 12.595062178093375,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.other.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 10.15145555922192,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.daterule": {
+   "value": 34.666666666666664,
+   "lo": 27.519508908647655,
+   "hi": 42.57957859708538,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.daterule.fresh": {
+   "value": 32.08955223880597,
+   "lo": 24.779659414979292,
+   "hi": 40.397725974320856,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.day": {
+   "value": 44.0,
+   "lo": 36.30449613798905,
+   "hi": 51.99514679903692,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.day.fresh": {
+   "value": 44.02985074626866,
+   "lo": 35.90731923001718,
+   "hi": 52.4851425664162,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.noday": {
+   "value": 65.33333333333333,
+   "lo": 57.42042140291462,
+   "hi": 72.48049109135233,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.noday.fresh": {
+   "value": 67.16417910447761,
+   "lo": 58.831529275735825,
+   "hi": 74.54014305951819,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.wordrule": {
+   "value": 10.0,
+   "lo": 6.1541383591512675,
+   "hi": 15.843481221021886,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.phi4.wrongshare.past.wordrule.fresh": {
+   "value": 9.701492537313433,
+   "lo": 5.7575001154517444,
+   "hi": 15.891617010473603,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.all.now": {
+   "value": 99.2248062015504,
+   "unit": "percent"
+  },
+  "m51.validmem.q8b.all.other": {
+   "value": 74.07407407407408,
+   "unit": "percent"
+  },
+  "m51.validmem.q8b.all.past": {
+   "value": 45.0,
+   "unit": "percent"
+  },
+  "m51.validmem.q8b.ask.minus.show": {
+   "value": -18.00590661045622,
+   "lo": -22.895981810691936,
+   "hi": -13.829021273596306,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.ask.minus.show.fresh": {
+   "value": -17.58413076273029,
+   "lo": -22.372802252410416,
+   "hi": -12.969614281608175,
+   "unit": "points",
+   "how": "test when asked minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.daterule.minus.ask": {
+   "value": 8.717948717948719,
+   "lo": 6.56189688447753,
+   "hi": 10.78954049251079,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.daterule.minus.ask.fresh": {
+   "value": 8.905431486076647,
+   "lo": 6.824656824656825,
+   "hi": 11.139601139601139,
+   "unit": "points",
+   "how": "test and route, date rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.daterule.minus.mark.daterule": {
+   "value": -7.80913792998692,
+   "lo": -11.825387774837827,
+   "hi": -4.446001623662603,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.daterule.minus.mark.daterule.fresh": {
+   "value": -7.11121534292266,
+   "lo": -11.081270951076519,
+   "hi": -3.3429392017058928,
+   "unit": "points",
+   "how": "test and route, date rule minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.daterule.minus.show": {
+   "value": -9.287957892507501,
+   "lo": -13.654632178849088,
+   "hi": -5.5879141550740075,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.daterule.minus.show.fresh": {
+   "value": -8.678699276653644,
+   "lo": -12.939699181227013,
+   "hi": -4.434805186783443,
+   "unit": "points",
+   "how": "test and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.day.minus.ask": {
+   "value": 0.8241900218644405,
+   "lo": 0.0,
+   "hi": 2.3004187730251386,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.day.minus.ask.fresh": {
+   "value": 0.8701675106081087,
+   "lo": 0.0,
+   "hi": 2.4267666235227705,
+   "unit": "points",
+   "how": "test and route, with the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.day.minus.mark.day": {
+   "value": -7.420845344019915,
+   "lo": -11.495381300173499,
+   "hi": -4.102211680321989,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.day.minus.mark.day.fresh": {
+   "value": -6.7097547526343755,
+   "lo": -10.55073895418447,
+   "hi": -3.055057813362969,
+   "unit": "points",
+   "how": "test and route, with the day minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.day.minus.show": {
+   "value": -17.181716588591776,
+   "lo": -21.853634419442848,
+   "hi": -12.927871926651987,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.day.minus.show.fresh": {
+   "value": -16.713963252122184,
+   "lo": -21.527821371168056,
+   "hi": -12.1065795295061,
+   "unit": "points",
+   "how": "test and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.noday.minus.ask": {
+   "value": 1.260871244571864,
+   "lo": 0.0,
+   "hi": 3.0026227209627865,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.noday.minus.ask.fresh": {
+   "value": 1.3331304735710716,
+   "lo": 0.0,
+   "hi": 3.2002270061595075,
+   "unit": "points",
+   "how": "test and route, without the day minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.noday.minus.mark.noday": {
+   "value": -6.984164121312491,
+   "lo": -10.878840539794911,
+   "hi": -3.6957038102754227,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.noday.minus.mark.noday.fresh": {
+   "value": -6.246791789671413,
+   "lo": -9.78915414011153,
+   "hi": -2.6940193849969503,
+   "unit": "points",
+   "how": "test and route, without the day minus mark and route, without the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.noday.minus.show": {
+   "value": -16.745035365884352,
+   "lo": -21.301634765431558,
+   "hi": -12.494914235890903,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.noday.minus.show.fresh": {
+   "value": -16.25100028915922,
+   "lo": -20.85797695692816,
+   "hi": -11.717976913150846,
+   "unit": "points",
+   "how": "test and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.told.minus.ask": {
+   "value": 9.153846153846153,
+   "lo": 6.9743589743589745,
+   "hi": 11.31656804733728,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.told.minus.ask.fresh": {
+   "value": 9.37413840639647,
+   "lo": 7.264957264957264,
+   "hi": 11.717673007995588,
+   "unit": "points",
+   "how": "test and route, told minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.told.minus.mark.told": {
+   "value": -7.80913792998692,
+   "lo": -11.825387774837827,
+   "hi": -4.446001623662603,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.told.minus.mark.told.fresh": {
+   "value": -7.11121534292266,
+   "lo": -11.081270951076519,
+   "hi": -3.3429392017058928,
+   "unit": "points",
+   "how": "test and route, told minus mark and route, told, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.told.minus.show": {
+   "value": -8.852060456610065,
+   "lo": -13.18950351482816,
+   "hi": -5.1598371815696735,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.told.minus.show.fresh": {
+   "value": -8.20999235633382,
+   "lo": -12.59441736096148,
+   "hi": -4.137153458843873,
+   "unit": "points",
+   "how": "test and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.wordrule.minus.ask": {
+   "value": 9.153846153846153,
+   "lo": 6.9743589743589745,
+   "hi": 11.31656804733728,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.wordrule.minus.ask.fresh": {
+   "value": 9.37413840639647,
+   "lo": 7.264957264957264,
+   "hi": 11.717673007995588,
+   "unit": "points",
+   "how": "test and route, word rule minus test when asked, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.wordrule.minus.mark.wordrule": {
+   "value": -7.80913792998692,
+   "lo": -11.825387774837827,
+   "hi": -4.446001623662603,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.wordrule.minus.mark.wordrule.fresh": {
+   "value": -7.11121534292266,
+   "lo": -11.081270951076519,
+   "hi": -3.3429392017058928,
+   "unit": "points",
+   "how": "test and route, word rule minus mark and route, word rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.askroute.wordrule.minus.show": {
+   "value": -8.852060456610065,
+   "lo": -13.18950351482816,
+   "hi": -5.1598371815696735,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.askroute.wordrule.minus.show.fresh": {
+   "value": -8.20999235633382,
+   "lo": -12.59441736096148,
+   "hi": -4.137153458843873,
+   "unit": "points",
+   "how": "test and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.close.minus.show": {
+   "value": -9.978819962520582,
+   "lo": -12.66772640239264,
+   "hi": -7.4102281912615915,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.close.minus.show.fresh": {
+   "value": -10.238561959647718,
+   "lo": -13.30616112376783,
+   "hi": -7.639143346154595,
+   "unit": "points",
+   "how": "close at once minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.drawn": {
+   "value": 384,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.h2.other.error": {
+   "value": 7.283666252439727,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.h2.other.nothing": {
+   "value": 18.113947512532118,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.h2.own.error": {
+   "value": 7.339382023912063,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.h2.own.nothing": {
+   "value": 18.85615848406546,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.labels.minus.show": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.labels.minus.show.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "by labels minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.loss.b.other": {
+   "value": 2.0,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.b.own": {
+   "value": 1.5625,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.c.other": {
+   "value": 24.44,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.c.own": {
+   "value": 62.0,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.c0.other": {
+   "value": 72.77,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.c0.own": {
+   "value": 85.71428571428571,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.c1.other": {
+   "value": 71.7,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.loss.c1.own": {
+   "value": 93.75,
+   "unit": "points"
+  },
+  "m51.validmem.q8b.mark.daterule.minus.close": {
+   "value": 8.5,
+   "lo": 6.366786108710267,
+   "hi": 10.560572016757583,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.daterule.minus.close.fresh": {
+   "value": 8.671078025916735,
+   "lo": 6.583867521367521,
+   "hi": 10.897435897435898,
+   "unit": "points",
+   "how": "mark and route, date rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.daterule.minus.show": {
+   "value": -1.478819962520582,
+   "lo": -3.325279991009363,
+   "hi": -0.20757020757020758,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.daterule.minus.show.fresh": {
+   "value": -1.5674839337309836,
+   "lo": -3.437548327093781,
+   "hi": -0.21573791994584104,
+   "unit": "points",
+   "how": "mark and route, date rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.day.minus.close": {
+   "value": 0.21794871794871795,
+   "lo": 0.0,
+   "hi": 0.688259109311741,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.day.minus.close.fresh": {
+   "value": 0.23435346015991182,
+   "lo": 0.0,
+   "hi": 0.7517657763247165,
+   "unit": "points",
+   "how": "mark and route, with the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.day.minus.show": {
+   "value": -9.760871244571865,
+   "lo": -12.3907558255462,
+   "hi": -7.196662088619833,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.day.minus.show.fresh": {
+   "value": -10.004208499487808,
+   "lo": -12.94353185238227,
+   "hi": -7.412307984461451,
+   "unit": "points",
+   "how": "mark and route, with the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.noday.minus.close": {
+   "value": 0.21794871794871795,
+   "lo": 0.0,
+   "hi": 0.688259109311741,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.noday.minus.close.fresh": {
+   "value": 0.23435346015991182,
+   "lo": 0.0,
+   "hi": 0.7517657763247165,
+   "unit": "points",
+   "how": "mark and route, without the day minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.noday.minus.show": {
+   "value": -9.760871244571865,
+   "lo": -12.3907558255462,
+   "hi": -7.196662088619833,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.noday.minus.show.fresh": {
+   "value": -10.004208499487808,
+   "lo": -12.94353185238227,
+   "hi": -7.412307984461451,
+   "unit": "points",
+   "how": "mark and route, without the day minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.told.minus.close": {
+   "value": 8.935897435897436,
+   "lo": 6.795973984424989,
+   "hi": 11.085670661820085,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.told.minus.close.fresh": {
+   "value": 9.13978494623656,
+   "lo": 7.03792735042735,
+   "hi": 11.470985155195681,
+   "unit": "points",
+   "how": "mark and route, told minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.told.minus.show": {
+   "value": -1.042922526623146,
+   "lo": -2.692218090179871,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.told.minus.show.fresh": {
+   "value": -1.0987770134111599,
+   "lo": -2.8426846822600638,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, told minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.wordrule.minus.close": {
+   "value": 8.935897435897436,
+   "lo": 6.795973984424989,
+   "hi": 11.085670661820085,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.wordrule.minus.close.fresh": {
+   "value": 9.13978494623656,
+   "lo": 7.03792735042735,
+   "hi": 11.470985155195681,
+   "unit": "points",
+   "how": "mark and route, word rule minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.mark.wordrule.minus.show": {
+   "value": -1.042922526623146,
+   "lo": -2.692218090179871,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.mark.wordrule.minus.show.fresh": {
+   "value": -1.0987770134111599,
+   "lo": -2.8426846822600638,
+   "hi": 0.0,
+   "unit": "points",
+   "how": "mark and route, word rule minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.pred.A": {
+   "value": -4.432728362059163,
+   "unit": "points",
+   "how": "close at once, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.B.daterule": {
+   "value": 0.6808716379408366,
+   "unit": "points",
+   "how": "mark and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.B.told": {
+   "value": 0.78740497127417,
+   "unit": "points",
+   "how": "mark and route, told, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.B.withouttheday": {
+   "value": -4.488585130097327,
+   "unit": "points",
+   "how": "mark and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.B.withtheday": {
+   "value": -4.452210651862384,
+   "unit": "points",
+   "how": "mark and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.B.wordrule": {
+   "value": 0.7752801451958555,
+   "unit": "points",
+   "how": "mark and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.C": {
+   "value": -10.53073324132735,
+   "unit": "points",
+   "how": "test when asked, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.D.daterule": {
+   "value": -5.363866574660684,
+   "unit": "points",
+   "how": "test and route, date rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.D.told": {
+   "value": -5.257333241327351,
+   "unit": "points",
+   "how": "test and route, told, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.D.withouttheday": {
+   "value": -9.822017242615434,
+   "unit": "points",
+   "how": "test and route, without the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.D.withtheday": {
+   "value": -10.103415690144683,
+   "unit": "points",
+   "how": "test and route, with the day, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.D.wordrule": {
+   "value": -5.269458067405665,
+   "unit": "points",
+   "how": "test and route, word rule, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.pred.L1": {
+   "value": 1.564102564102564,
+   "unit": "points",
+   "how": "by labels, predicted with the losses of other sets"
+  },
+  "m51.validmem.q8b.printed.minus.close": {
+   "value": 10.680270966297165,
+   "lo": 7.9306243737344655,
+   "hi": 13.509067204590561,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions"
+  },
+  "m51.validmem.q8b.printed.minus.close.fresh": {
+   "value": 11.243222130318905,
+   "lo": 8.328303387321473,
+   "hi": 14.443248928718436,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus close at once, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.printed.minus.mark.daterule": {
+   "value": 2.180270966297167,
+   "lo": -0.26964553523491597,
+   "hi": 4.780584259407794,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions"
+  },
+  "m51.validmem.q8b.printed.minus.mark.daterule.fresh": {
+   "value": 2.572144104402169,
+   "lo": -0.005340391191472752,
+   "hi": 5.507144545485572,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, date rule, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.printed.minus.mark.day": {
+   "value": 10.46232224834845,
+   "lo": 7.647073831685323,
+   "hi": 13.285394924118263,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions"
+  },
+  "m51.validmem.q8b.printed.minus.mark.day.fresh": {
+   "value": 11.008868670158995,
+   "lo": 8.106950870496737,
+   "hi": 14.222763360604972,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus mark and route, with the day, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.printed.minus.show": {
+   "value": 0.7014510037765851,
+   "lo": -1.3267331669764642,
+   "hi": 2.6423801138475023,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions"
+  },
+  "m51.validmem.q8b.printed.minus.show.fresh": {
+   "value": 1.0046601706711857,
+   "lo": -1.0764313811188813,
+   "hi": 3.1836699201045593,
+   "unit": "points",
+   "how": "mark printed, nothing hidden minus showing all notes, 17/78 past questions, questions that no model of ours had read before"
+  },
+  "m51.validmem.q8b.read": {
+   "value": 384,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.sign.day": {
+   "value": 85.09671848013816,
+   "lo": 80.83229706390328,
+   "hi": 89.0022884283247,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.q8b.sign.day.fresh": {
+   "value": 85.70853120759837,
+   "lo": 81.31142935888738,
+   "hi": 89.85980961668928,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.q8b.sign.noday": {
+   "value": 57.60621761658031,
+   "lo": 51.230138169257344,
+   "hi": 63.69430051813472,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.q8b.sign.noday.fresh": {
+   "value": 57.04927069199457,
+   "lo": 50.83918122455903,
+   "hi": 63.6197209972863,
+   "unit": "percent",
+   "how": "pairs in which a present question scores higher than a past one; 50 is chance"
+  },
+  "m51.validmem.q8b.wrong.now.daterule": {
+   "value": 0,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.daterule.fresh": {
+   "value": 0,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.day": {
+   "value": 8,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.day.fresh": {
+   "value": 7,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.noday": {
+   "value": 12,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.noday.fresh": {
+   "value": 11,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.wordrule": {
+   "value": 1,
+   "n": 193,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.now.wordrule.fresh": {
+   "value": 1,
+   "n": 176,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.daterule": {
+   "value": 0,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.daterule.fresh": {
+   "value": 0,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.day": {
+   "value": 7,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.day.fresh": {
+   "value": 6,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.noday": {
+   "value": 8,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.noday.fresh": {
+   "value": 7,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.wordrule": {
+   "value": 1,
+   "n": 41,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.other.wordrule.fresh": {
+   "value": 0,
+   "n": 34,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.daterule": {
+   "value": 52,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.daterule.fresh": {
+   "value": 43,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.day": {
+   "value": 118,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.day.fresh": {
+   "value": 109,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.noday": {
+   "value": 116,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.noday.fresh": {
+   "value": 107,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.wordrule": {
+   "value": 15,
+   "n": 150,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrong.past.wordrule.fresh": {
+   "value": 13,
+   "n": 134,
+   "unit": "questions"
+  },
+  "m51.validmem.q8b.wrongshare.now.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 1.9515496903589644,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 2.136025199746376,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.day": {
+   "value": 4.1450777202072535,
+   "lo": 2.115095318144336,
+   "hi": 7.964823309801449,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.day.fresh": {
+   "value": 3.977272727272727,
+   "lo": 1.9397231257006893,
+   "hi": 7.980936433156771,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.noday": {
+   "value": 6.217616580310881,
+   "lo": 3.5921662061666395,
+   "hi": 10.55193689057256,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.noday.fresh": {
+   "value": 6.25,
+   "lo": 3.5254013640011497,
+   "hi": 10.843620685776928,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.wordrule": {
+   "value": 0.5181347150259067,
+   "lo": 0.09152212773281083,
+   "hi": 2.8760736798245063,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.now.wordrule.fresh": {
+   "value": 0.5681818181818182,
+   "lo": 0.10036855213231134,
+   "hi": 3.1477472703442193,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.daterule": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 8.566757142012449,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.daterule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 10.15145555922192,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.day": {
+   "value": 17.073170731707318,
+   "lo": 8.525251931242334,
+   "hi": 31.262612528131722,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.day.fresh": {
+   "value": 17.647058823529413,
+   "lo": 8.34896899667608,
+   "hi": 33.51373754164399,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.noday": {
+   "value": 19.51219512195122,
+   "lo": 10.23443733294441,
+   "hi": 34.01358531462416,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.noday.fresh": {
+   "value": 20.58823529411765,
+   "lo": 10.349526842851585,
+   "hi": 36.798388191984834,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.wordrule": {
+   "value": 2.4390243902439024,
+   "lo": 0.4318531521135866,
+   "hi": 12.595062178093375,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.other.wordrule.fresh": {
+   "value": 0.0,
+   "lo": 0.0,
+   "hi": 10.15145555922192,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.daterule": {
+   "value": 34.666666666666664,
+   "lo": 27.519508908647655,
+   "hi": 42.57957859708538,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.daterule.fresh": {
+   "value": 32.08955223880597,
+   "lo": 24.779659414979292,
+   "hi": 40.397725974320856,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.day": {
+   "value": 78.66666666666667,
+   "lo": 71.43794204732893,
+   "hi": 84.46376392021364,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.day.fresh": {
+   "value": 81.34328358208955,
+   "lo": 73.90804586312223,
+   "hi": 87.03152970560251,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.noday": {
+   "value": 77.33333333333333,
+   "lo": 69.99980600587085,
+   "hi": 83.30182061434415,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.noday.fresh": {
+   "value": 79.85074626865672,
+   "lo": 72.2711874705606,
+   "hi": 85.76650354727246,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.wordrule": {
+   "value": 10.0,
+   "lo": 6.1541383591512675,
+   "hi": 15.843481221021886,
+   "unit": "percent",
+   "how": "Wilson interval"
+  },
+  "m51.validmem.q8b.wrongshare.past.wordrule.fresh": {
+   "value": 9.701492537313433,
+   "lo": 5.7575001154517444,
+   "hi": 15.891617010473603,
+   "unit": "percent",
+   "how": "Wilson interval"
+  }
+ }
+}
