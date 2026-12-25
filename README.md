@@ -24,25 +24,32 @@ One person, five employers. A memory that closes the old note whenever a new one
 ## Installation and quick start
 
 ```bash
-pip install git+https://github.com/ilkimaydar/Eskir      # Python 3.10 or newer, needs numpy only
+# Python 3.10 or newer, needs numpy only
+pip install git+https://github.com/ilkimaydar/Eskir
 python -m eskir.selftest  # less than a second
 ```
 
 ```python
 from eskir import Rates, Reader, choose, foretell, may_close, may_mark, threshold
 
-# what one note costs the reading model, in shares of right answers (values of an example; measure yours on a few hundred controlled questions)
+# what one note costs the reading model, in shares of right answers (values of an example;
+# measure yours on a few hundred controlled questions)
 reader = Reader(b=0.18, c=0.57, c1=0.40, c0=0.50)
 print(f"hide an old note only if fewer than {threshold(reader):.0%} of the questions need it")
 
-# example: an old job still holds in 10 percent of the changes, and one question in five asks about the past
+# example: an old job still holds in 10 percent of the changes,
+# and one question in five asks about the past
 print("hide on arrival:", may_close(still_holds=0.10, reader=reader, past=0.20))
-print("mark, and use the mark for questions about the present:", may_mark(still_holds=0.10, reader=reader))
+print("mark, and use the mark for questions about the present:",
+      may_mark(still_holds=0.10, reader=reader))
 
-# two designs with their error rates (example; count yours on labelled questions). p1: outdated notes gone; p2, p3, p4: a needed note gone
-designs = {"close at once": Rates(p1=0.85, p2=0.05, p3=0.80, p4=0.01), "mark and route": Rates(p1=0.75, p2=0.05, p3=0.10, p4=0.01)}
+# two designs with their error rates (example; count yours on labelled questions)
+# p1: outdated notes gone; p2, p3, p4: a needed note gone
+designs = {"close at once": Rates(p1=0.85, p2=0.05, p3=0.80, p4=0.01),
+           "mark and route": Rates(p1=0.75, p2=0.05, p3=0.10, p4=0.01)}
 for name, rates in designs.items():
-    print(f"{name}: {100 * foretell(rates, reader, past=0.20, others=2):+.1f} points against showing all notes")
+    change = 100 * foretell(rates, reader, past=0.20, others=2)
+    print(f"{name}: {change:+.1f} points against showing all notes")
 print("choose:", choose(designs, reader, past=0.20, others=2).design)
 ```
 
@@ -75,7 +82,8 @@ You give `Memory` two functions, usually a call of a language model each: one sa
 ```python
 from eskir import Memory, Note
 
-m = Memory("mark and route",                                # or "close at once", "test when asked", ... see eskir.DESIGNS
+# or "close at once", "test when asked", ... see eskir.DESIGNS
+m = Memory("mark and route",
            replaces=lambda old, new, question: old.kind == new.kind,
            about_past=lambda question: "did" in question.split())
 m.arrive(Note("Ada works for the city library", valid=2019, kind="employer"))
@@ -139,8 +147,10 @@ No graphics processor was used. The language models are Qwen3 files of 1.7 and 4
 ```bash
 git clone https://github.com/ilkimaydar/Eskir && cd Eskir
 pip install ".[dev]"
-python verify_eskir_theory.py       # every statement behind the cost model, counted on random cases in exact fractions
-python verify_eskir_harness.py      # modules, stored predictions, unit tests, recount of the printed numbers, tables, figures
+# every statement behind the cost model, counted on random cases in exact fractions
+python verify_eskir_theory.py
+# modules, stored predictions, unit tests, recount of the printed numbers, tables, figures
+python verify_eskir_harness.py
 ```
 
 ### 2. The runs
