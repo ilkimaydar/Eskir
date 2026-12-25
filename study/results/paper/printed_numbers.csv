@@ -4,6 +4,17 @@ alarms.locomo,40.6,1,100,fraction,final,results/paper/closing_alarms.csv,
 alarms.locomo.mixed,17.9,1,100,fraction,final,results/paper/closing_alarms.csv,
 alarms.rumba,7.3,1,100,fraction,final,results/paper/closing_alarms.csv,
 alarms.rumba.mixed,1.2,1,100,fraction,final,results/paper/closing_alarms.csv,
+arrive.memora.lost,1,0,1,questions,final,results/paper/contrasts.json,questions of Memora about the present whose list loses the current note
+arrive.memora.met,0.06,2,1,notes,final,results/paper/contrasts.json,"later notes that the current note of a question about the present is compared with, mean"
+arrive.memora.yes,323,0,1,tests,final,results/paper/contrasts.json,
+arrive.memora.yes.of,330,0,1,tests,final,results/paper/contrasts.json,
+ask.memora.lost,16,0,1,questions,final,results/paper/contrasts.json,questions of Memora about the present whose list loses the current note
+ask.memora.lost.of,17,0,1,questions,final,results/paper/contrasts.json,
+ask.memora.met,2.4,1,1,notes,final,results/paper/contrasts.json,"later notes that the current note of a question about the present is compared with, mean"
+ask.memora.told.close.abs,58.3,1,1,points,final,results/paper/contrasts.json,"closing at once minus the test when asked of a memory that is told which questions concern the past, Memora, 17/78 past questions"
+ask.memora.told.close.abs.hi,81.1,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+ask.memora.told.close.abs.lo,31.8,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+ask.memora.yes.of,350,0,1,tests,final,results/paper/contrasts.json,
 case.jerusalem.years,12,0,1,years,final,results/paper/case.json,
 case.michigan.years,6,0,1,years,final,results/paper/case.json,
 choice.4o.abs.max,0.25,2,1,points,final,results/paper/regret_check.json,largest change of a mean if the three present questions about something never mentioned are left out as well
@@ -131,7 +142,6 @@ kw.need.rest,3.6,1,100,fraction,final,results/paper/closing_wikidata.csv,"larges
 kw.need.sports_team,10.3,1,100,fraction,final,results/paper/closing_wikidata.csv,questions that lose their fact divided by these plus the questions freed of every outdated fact that keep it
 kw.noend.max,14,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.noend.min,1,0,100,fraction,final,results/paper/closing_wikidata.csv,
-kw.over.employer,9,0,1,of ten changes,final,results/paper/closing_wikidata.csv,"changes of employer, of ten, in which the old fact no longer holds when the new one begins"
 kw.questions,"81,888",0,1,questions,final,results/facts/tables/figure4_need_two_readings.csv,
 kw.subjects,"23,735",0,1,subjects,final,results/facts/tables/figure4_need_two_readings.csv,
 lead.all,2.6,1,1,points,final,results/paper/revision.json,"show all minus chosen with losses from the development sets, all questions that were read"
@@ -299,9 +309,15 @@ read.validmem.other,7,0,1,questions,final,results/reading/final/extra.json,
 read.validmem.past,16,0,1,questions,final,results/reading/final/extra.json,
 real.open.past,5,0,1,questions,final,results/paper/revision.json,"questions of the real histories on employers, teams and positions"
 real.open.present,12,0,1,questions,final,results/paper/revision.json,"questions of the real histories on employers, teams and positions"
+router.memora.close,14.1,1,1,points,final,results/paper/contrasts.json,"marks set on arrival with the smaller model as router minus closing at once, 17/78 past questions; baselines/runs/R1/report.json has the same value"
+router.memora.close.hi,23.4,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+router.memora.close.lo,4.7,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
 router.memora.share,61,0,100,fraction,final,results/paper/revision.json,router.memora.aside divided by read.memora
 router.now.share,65,0,100,fraction,final,results/paper/revision.json,router.now.yes divided by router.now.n
 router.past.share,70,0,100,fraction,final,results/paper/revision.json,router.past.yes divided by router.past.n
+router.validmem.close,7.1,1,1,points,final,results/paper/contrasts.json,"marks set on arrival with the smaller model as router minus closing at once, 17/78 past questions; baselines/runs/R1/report.json has the same value"
+router.validmem.close.hi,23.5,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
+router.validmem.close.lo,0.0,1,1,points,final,results/paper/contrasts.json,end of the 95 percent interval
 rule.date.lme.present,1,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
 rule.date.memora.close,7.3,1,1,points,final,results/reading/MEM-R1/numbers.json,"marks with this rule as router minus closing at once, 17/78 past questions; results/router.json gives the same value"
 rule.date.memora.close.hi,13.9,1,1,points,final,results/reading/MEM-R1/numbers.json,end of the 95 percent interval
@@ -342,6 +358,7 @@ rules.notes.n.other,90,0,1,questions,final,results/published/MEM-18/table5.csv,
 rules.notes.n.past,55,0,1,questions,final,results/published/MEM-18/table5.csv,
 run.hours,15,0,1,hours,final,results/paper/runtime.json,"minutes of the runs behind the printed numbers, added up"
 run.memory,51,0,1,GB,final,results/paper/runtime.json,
+s4.choice.less.abs,0.1,1,1,points,final,results/paper/contrasts.json,"showing all notes minus the choice by the cost model, larger model on the real histories, mean over 21 shares of past questions"
 s4.error,7.8,1,1,points,final,results/reading/final_4b/numbers.json,
 s4.n,60,0,1,questions,final,results/reading/final_4b/eval_s4.json,present and past questions together
 s4.nothing,23.3,1,1,points,final,results/reading/final_4b/numbers.json,

@@ -58,6 +58,7 @@ results/paper/closing_by_kind.csv	result	e11e94feb91a37eefec7bb18c2ff39992e3f350
 results/paper/closing_questions.csv	result	20fe3fd1c8d8b20fd9e7104d8a1325b8301e9421e8cd8822cc27ac350f421418	unchanged
 results/paper/closing_tradeoff.csv	result	5fe58cd1d701e0c1f02a85cd49c15e33207e0e91829eb29137ea594df6f54520	unchanged
 results/paper/closing_wikidata.csv	result	24d1e97388a1432e721f2cb853544fab244cc31712b121457dd5b4739a6422cd	unchanged
+results/paper/contrasts.json	result	de1be4c06a4299d01ae9c23ba5091b94c1bea121b8851de8e0e84d6458730ae6	unchanged
 results/paper/dots.csv	result	30fd9400dad1476e08293b7ab1716727a319c9933f2d88439396388e5807f98b	unchanged
 results/paper/fact_kinds.csv	result	d84942eceea1a2729235cf0ce903398ee28602ecec2fa2a4fb092eecaacd4716	unchanged
 results/paper/figure_kinds.csv	result	e6da3585975075bdaeac08e9813904fb8667369b68cc489d7cd02ca01b2a9670	unchanged
@@ -166,6 +167,7 @@ results/reading/final_4b/eval_s4.json	result	747dd4e70c036b95774fda548c53d2b4f76
 results/reading/final_4b/numbers.json	result	b2574ea1364b3760d8409e565fa18acc4928b1a6056fe9dcf554119aa0b7ba81	unchanged
 results/reading/main_numbers.json	result	0386adc0b8ede8ee029dd1b60a796463e176ea4fde2b6f51d5e5152cc9e06aa2	unchanged
 results/theory/check_theory6.json	result	3e00f18f87722f023294c02e6a3b14f8cfbd3f049335a0abfbed123a0c1a210a	unchanged
+src/evaluation/contrasts.py	program	3fdf7636fe0a22882cca9c791f21ea02bb7230794da8b3e9ceefdb046bbfd3d6	changed: folders of this package; the same; the same; the same; the same, comments cleaned
 src/evaluation/eval_cpu.py	program	667612536e89e68e8362ad178dd9191484a8cabdfccd0256c4698b7b7eb450f6	changed: path of the shared modules, comments cleaned
 src/evaluation/eval_r1.py	program	969581547d05b180fa901d1546de3d83ff3f028f5be26a9717a5e120a79c16aa	changed: paths of this package; the same; the same; the same; the sentences for the text left out; the same; the same, comments cleaned
 src/evaluation/eval_s4.py	program	c236cb1897bbda558066a0578460bbcff534777ff4041603fa094294a8e7f03b	changed: paths of this package; the sentences for the text left out; the same; stored packed in this package; the same; the same, comments cleaned

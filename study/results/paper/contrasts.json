@@ -1,0 +1,218 @@
+{
+ "real: marks with the model as router minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 75
+ },
+ "real: test when asked minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 75
+ },
+ "real: test when asked, told, minus closing at once": {
+  "value": 6.9744,
+  "lo": 3.0062,
+  "hi": 10.8974,
+  "questions": 75
+ },
+ "real: test when asked, told, minus marks, told": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 75
+ },
+ "real: marks, told, minus closing at once": {
+  "value": 6.9744,
+  "lo": 3.0062,
+  "hi": 10.8974,
+  "questions": 75
+ },
+ "real: present questions that lose the note they need, test on arrival": {
+  "value": 0,
+  "of": 50
+ },
+ "real: present questions that lose the note they need, test when asked": {
+  "value": 0,
+  "of": 50
+ },
+ "real: choice by the cost model minus showing all notes, mean over 21 shares": {
+  "value": 8.0333,
+  "questions": 75,
+  "chosen": {
+   "A": 7,
+   "P": 14
+  }
+ },
+ "real4b: marks with the model as router minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 60
+ },
+ "real4b: test when asked minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 60
+ },
+ "real4b: test when asked, told, minus closing at once": {
+  "value": 9.4444,
+  "lo": 5.6499,
+  "hi": 13.4623,
+  "questions": 60
+ },
+ "real4b: test when asked, told, minus marks, told": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 60
+ },
+ "real4b: marks, told, minus closing at once": {
+  "value": 9.4444,
+  "lo": 5.6499,
+  "hi": 13.4623,
+  "questions": 60
+ },
+ "real4b: present questions that lose the note they need, test on arrival": {
+  "value": 0,
+  "of": 30
+ },
+ "real4b: present questions that lose the note they need, test when asked": {
+  "value": 0,
+  "of": 30
+ },
+ "real4b: choice by the cost model minus showing all notes, mean over 21 shares": {
+  "value": -0.1349,
+  "questions": 60,
+  "chosen": {
+   "A": 6,
+   "E": 1,
+   "P": 14
+  }
+ },
+ "validmem: marks with the model as router minus closing at once": {
+  "value": 7.1096,
+  "lo": 0.0,
+  "hi": 23.4615,
+  "questions": 27
+ },
+ "validmem: test when asked minus closing at once": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 27
+ },
+ "validmem: test when asked, told, minus closing at once": {
+  "value": 7.9254,
+  "lo": 1.9814,
+  "hi": 14.5299,
+  "questions": 27
+ },
+ "validmem: test when asked, told, minus marks, told": {
+  "value": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "questions": 27
+ },
+ "validmem: marks, told, minus closing at once": {
+  "value": 7.9254,
+  "lo": 1.9814,
+  "hi": 14.5299,
+  "questions": 27
+ },
+ "validmem: present questions that lose the note they need, test on arrival": {
+  "value": 4,
+  "of": 17
+ },
+ "validmem: present questions that lose the note they need, test when asked": {
+  "value": 5,
+  "of": 17
+ },
+ "validmem: tests on arrival that say yes": {
+  "value": 83,
+  "of": 83
+ },
+ "validmem: notes that the note a present question needs is compared with, on arrival, mean": {
+  "value": 0.2941,
+  "of": 17
+ },
+ "validmem: tests when asked that say yes": {
+  "value": 78,
+  "of": 78
+ },
+ "validmem: notes that the note a present question needs is compared with, when asked, mean": {
+  "value": 0.4,
+  "of": 15
+ },
+ "validmem: choice by the cost model minus showing all notes, mean over 21 shares": {
+  "value": 0.0,
+  "questions": 40,
+  "chosen": {
+   "P": 21
+  }
+ },
+ "memora: marks with the model as router minus closing at once": {
+  "value": 14.1444,
+  "lo": 4.6625,
+  "hi": 23.4361,
+  "questions": 29
+ },
+ "memora: test when asked minus closing at once": {
+  "value": -63.7559,
+  "lo": -82.3055,
+  "hi": -41.2648,
+  "questions": 29
+ },
+ "memora: test when asked, told, minus closing at once": {
+  "value": -58.3072,
+  "lo": -81.0622,
+  "hi": -31.8012,
+  "questions": 29
+ },
+ "memora: test when asked, told, minus marks, told": {
+  "value": -65.5721,
+  "lo": -85.6585,
+  "hi": -42.2121,
+  "questions": 29
+ },
+ "memora: marks, told, minus closing at once": {
+  "value": 7.265,
+  "lo": 1.8162,
+  "hi": 13.8695,
+  "questions": 29
+ },
+ "memora: present questions that lose the note they need, test on arrival": {
+  "value": 1,
+  "of": 17
+ },
+ "memora: present questions that lose the note they need, test when asked": {
+  "value": 16,
+  "of": 17
+ },
+ "memora: tests on arrival that say yes": {
+  "value": 323,
+  "of": 330
+ },
+ "memora: notes that the note a present question needs is compared with, on arrival, mean": {
+  "value": 0.0588,
+  "of": 17
+ },
+ "memora: tests when asked that say yes": {
+  "value": 350,
+  "of": 350
+ },
+ "memora: notes that the note a present question needs is compared with, when asked, mean": {
+  "value": 2.375,
+  "of": 16
+ },
+ "memora: choice by the cost model minus showing all notes, mean over 21 shares": {
+  "value": -0.3081,
+  "questions": 44,
+  "chosen": {
+   "B": 2,
+   "P": 19
+  }
+ }
+}
