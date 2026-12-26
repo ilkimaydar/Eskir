@@ -17,7 +17,7 @@ TEAL, OCHRE, GREY, BLUE = "#04a69a", fs.SLOTS[1]["color"], "#7a7a7a", fs.SLOTS[0
 LOOK = {"date rule": dict(marker="o", ms=4.8, color=TEAL, mfc=TEAL, mec=TEAL, mew=1.0), "model": dict(marker="o", ms=4.6, color=TEAL, mfc="white", mec=TEAL, mew=1.1),
         "show all": dict(marker="s", ms=4.2, color=GREY, mfc=GREY, mec=GREY, mew=0.8), "show all, marks printed": dict(marker="D", ms=4.2, color=BLUE, mfc=BLUE, mec=BLUE, mew=0.8)}
 OFF = {"date rule": 0.2, "model": -0.2, "": 0.0}
-fig, axs = fs.new("column", 2.8, 1, 2, sharey=True)
+fig, axs = fs.new("column", 2.62, 1, 2, sharey=True)
 LEFT = -24                                                 # values further left are drawn as arrows with their number
 for ax, (m, title), letter in zip(axs, MODELS, "ab"):
     y, ticks, heads = 0.0, [], []

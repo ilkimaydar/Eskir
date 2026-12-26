@@ -4,6 +4,7 @@ the printed numbers, tables and figures from the result files. About a minute.""
 import csv
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -89,6 +90,17 @@ def main():
         count = r[1].stdout.strip().split("\n")[-1]
         check("two larger models, and dates or places: evaluation, second count and tables made again from the stored answers", same == len(made) == 10 and count.endswith("differ: 0") and not any(x.returncode for x in r),
               f"{same} of {len(made)} files equal the stored ones, {count}" + "".join(x.stderr[-300:] for x in r))
+    with tempfile.TemporaryDirectory() as d:                              # needed notes that hiding lets into the list: three counts, each with lines of its own, from the stored candidate lists; no model runs
+        study, room = os.path.join(ROOT, "study"), "results/reading/MEM-53"
+        r = [run("src/evaluation/count_room.py", room, d, cwd=study), run("src/evaluation/second_count_53.py", room, "results/reading/MEM-51", cwd=study), run("src/evaluation/third_count_53.py", cwd=study)]
+        good, n = not any(x.returncode for x in r), 0
+        if good:
+            new, old = (read(os.path.join(f, "room.json")) for f in (d, f"{study}/results/paper"))
+            n = old["counts"]["memora"]["present"]["needed note comes into view once the outdated notes are hidden"]
+            with open(f"{study}/{room}/third_count.txt", encoding="utf-8") as f:
+                numbers = [[float(x) for x in re.findall(r"-?\d+(?:\.\d*)?", t)] for t in (r[2].stdout, f.read())]
+            good = new["counts"] == old["counts"] and new["check"] == old["check"] and near(read(f"{d}/room_questions.csv"), read(f"{study}/results/paper/room_questions.csv")) and len(numbers[0]) == len(numbers[1]) and all(abs(a - b) < 0.011 for a, b in zip(*numbers))
+        check("needed notes that hiding lets into the list, counted three times from the stored lists", good, f"{n} of 150 questions about the present" + "".join(x.stderr[-300:] for x in r))
     with tempfile.TemporaryDirectory() as d:
         r = run("export_eskir_tables.py", "--out", d)
         check("tables", r.returncode == 0 and os.path.getsize(os.path.join(d, "tables.md")) > 300, r.stdout.strip())

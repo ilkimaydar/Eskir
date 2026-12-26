@@ -10,7 +10,7 @@ import figstyle as fs                                       # noqa: E402
 
 R = list(csv.DictReader(open(os.path.join(HERE, "..", "results_eskir", "tables", "losses.csv"), encoding="utf-8")))
 GROUPS = [("turns of dialogues", "Dialogue turns"), ("whole sessions", "Whole sessions"), ("short facts", "Short facts"), ("one-line facts", "One-line facts")]
-fig, axs = fs.new("column", 2.95, 1, 2, sharey=True)
+fig, axs = fs.new("column", 2.78, 1, 2, sharey=True)
 BLUE = fs.SLOTS[0]["color"]
 y, ticks, heads = 0.0, [], []
 for g, name in GROUPS:                                      # from top to bottom: the head of a group, then its rows
@@ -23,6 +23,9 @@ for g, name in GROUPS:                                      # from top to bottom
             ax.plot([-9, 100], [y, y], color="#ededed", lw=0.6, zorder=0)
             ax.plot([lo, hi], [y, y], color=BLUE, lw=1.3, zorder=3)
             ax.plot([v], [y], marker="o", ms=5.0, color=BLUE, mfc=BLUE if d != "no" else "white", mec=BLUE, mew=1.1, zorder=4)
+        # which note is missing in (b): the older one of a changed pair (c), the only one (c0) or the current one (c1); the three losses share one axis
+        loss = r"$c_1$" if g == "one-line facts" else r"$c_0$" if m.startswith("gpt") and g == "short facts" else r"$c$"
+        axs[1].text(2.5, y, loss, ha="left", va="center", fontsize=8, color=fs.SOFT, zorder=5)
         ticks.append((y, m + ("" if g != "one-line facts" else ", year" if d == "year" else ", no date")))
         y -= 1.0
     y -= 0.15

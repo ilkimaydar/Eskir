@@ -186,6 +186,15 @@ Written by `export_eskir_tables.py` from the files in this folder.
 |  | test and route | 10 | 90 | 0 | 100 | 7 | 27 | 0 | 21 |
 |  | same, date rule | 10 | 90 | 0 | 100 | 19 | 81 | 0 | 95 |
 
+**Memora, each design against showing all notes, in points: on the questions that the two larger models read, and an estimate for all drawn questions, in which the eight about the present that get their needed note through hiding are answered as well as the others** (`room_table.csv`)
+
+| Design | Qwen3-8B: Read | Qwen3-8B: All drawn | phi-4: Read | phi-4: All drawn |
+|---|---|---|---|---|
+| close at once | -3.5 [-12.0, 4.5] | 2.9 [-1.3, 7.0] | -14.4 [-21.4, -8.3] | -1.3 [-6.6, 3.3] |
+| mark and route, date rule | -0.2 [-7.9, 6.8] | 4.3 [0.5, 8.0] | -5.8 [-11.2, -0.3] | 2.5 [-1.8, 6.5] |
+| by labels | 5.8 [-4.7, 15.6] | 7.5 [1.9, 14.3] | 4.6 [0.0, 12.0] | 8.1 [3.5, 14.1] |
+| marks printed, nothing hidden | 12.2 [4.2, 20.9] | 7.2 [2.5, 13.3] | 4.3 [-2.6, 12.2] | 2.4 [-1.1, 6.3] |
+
 **the small models, Qwen3 with 1.7 and 4 billion parameters: predicted and measured change against a list with all notes, in points** (`check_table.csv`)
 
 | Set and designs | Predicted, losses: dev. sets | Predicted, losses: own | Measured |

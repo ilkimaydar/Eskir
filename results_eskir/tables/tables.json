@@ -537,6 +537,69 @@
   "title": "Qwen3-8B and phi-4: what each design hid, percent of the questions"
  },
  {
+  "name": "room table",
+  "source": "room_table.csv",
+  "columns": [
+   {
+    "field": "design",
+    "head": "Design"
+   },
+   {
+    "field": "q8b.read",
+    "head": "Read",
+    "format": ".1f",
+    "interval": [
+     "q8b.read.lo",
+     "q8b.read.hi"
+    ]
+   },
+   {
+    "field": "q8b.same",
+    "head": "All drawn",
+    "format": ".1f",
+    "interval": [
+     "q8b.same.lo",
+     "q8b.same.hi"
+    ]
+   },
+   {
+    "field": "phi4.read",
+    "head": "Read",
+    "format": ".1f",
+    "interval": [
+     "phi4.read.lo",
+     "phi4.read.hi"
+    ]
+   },
+   {
+    "field": "phi4.same",
+    "head": "All drawn",
+    "format": ".1f",
+    "interval": [
+     "phi4.same.lo",
+     "phi4.same.hi"
+    ]
+   }
+  ],
+  "groups": [
+   {
+    "head": "Qwen3-8B",
+    "columns": [
+     "q8b.read",
+     "q8b.same"
+    ]
+   },
+   {
+    "head": "phi-4",
+    "columns": [
+     "phi4.read",
+     "phi4.same"
+    ]
+   }
+  ],
+  "title": "Memora, each design against showing all notes, in points: on the questions that the two larger models read, and an estimate for all drawn questions, in which the eight about the present that get their needed note through hiding are answered as well as the others"
+ },
+ {
   "name": "check table",
   "source": "check_table.csv",
   "columns": [

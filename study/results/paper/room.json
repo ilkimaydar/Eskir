@@ -1,0 +1,82 @@
+{
+ "source": {
+  "room_validmem.json": "a974ab57e94a0b9976e55cde60d867019ca919cf56c49ef9fd36a8abae2f2df1",
+  "room_memora.json": "7456c3cbe78fd374f80fe5ab403add2cc18ca059284f37fa948e378eeed215ed"
+ },
+ "check": {
+  "validmem": {
+   "read in the main run": 384,
+   "would be read here": 384,
+   "in both": 384,
+   "on one side only": 0,
+   "same 30 candidates in the same order": 384,
+   "same ten notes shown": 384
+  },
+  "memora": {
+   "read in the main run": 239,
+   "would be read here": 241,
+   "in both": 238,
+   "on one side only": 4,
+   "same 30 candidates in the same order": 82,
+   "same ten notes shown": 234
+  }
+ },
+ "counts": {
+  "validmem": {
+   "present": {
+    "drawn": 193,
+    "read": 193
+   },
+   "past": {
+    "drawn": 150,
+    "read": 150
+   },
+   "other": {
+    "drawn": 42,
+    "read": 41,
+    "left out": 1,
+    "needed note in view, but no outdated one beside it": 0,
+    "at the edge, needed note in view on the new list": 0,
+    "needed note not in view": 1,
+    "needed note among the 30 candidates": 1,
+    "needed note comes into view once the outdated notes are hidden": 0,
+    "needed note in view on a list of twelve": 1
+   }
+  },
+  "memora": {
+   "present": {
+    "drawn": 150,
+    "read": 102,
+    "left out": 48,
+    "needed note in view, but no outdated one beside it": 9,
+    "at the edge, needed note in view on the new list": 1,
+    "needed note not in view": 39,
+    "needed note among the 30 candidates": 25,
+    "needed note comes into view once the outdated notes are hidden": 8,
+    "needed note in view on a list of twelve": 8
+   },
+   "past": {
+    "drawn": 150,
+    "read": 80,
+    "left out": 70,
+    "needed note in view, but no outdated one beside it": 0,
+    "at the edge, needed note in view on the new list": 2,
+    "needed note not in view": 70,
+    "needed note among the 30 candidates": 31,
+    "needed note comes into view once the outdated notes are hidden": 7,
+    "needed note in view on a list of twelve": 7
+   },
+   "other": {
+    "drawn": 60,
+    "read": 57,
+    "left out": 3,
+    "needed note in view, but no outdated one beside it": 0,
+    "at the edge, needed note in view on the new list": 0,
+    "needed note not in view": 3,
+    "needed note among the 30 candidates": 3,
+    "needed note comes into view once the outdated notes are hidden": 0,
+    "needed note in view on a list of twelve": 1
+   }
+  }
+ }
+}

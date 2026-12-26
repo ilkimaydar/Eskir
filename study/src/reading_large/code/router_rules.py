@@ -1,4 +1,4 @@
-"""Routers without a model, written from the words of the second referee (a note of ours, supplement S2, new paragraph), not from his code. True: the question concerns the past.
+"""Routers without a model, written from the words of a blind reader of our text, not from his code. True: the question concerns the past.
 date rule   the question names a year, a month with a day or a year, or a full date
 word rule   the date rule, or one of the words was, were, did, had, used to, previous, previously, before, former, formerly, earlier, original, originally, initial, initially, first, last time"""
 import re

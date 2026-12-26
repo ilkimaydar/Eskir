@@ -84,7 +84,7 @@ def tempreason():
         for k in FINE:
             if k not in RATE: table(f"{h} | {k}", [p for p in S if tr.sort_of(*p) == k])
     R["table 1"] = T1
-    # referee (a): size; (b): length of the overlaps; (c): length of the gaps; all subjects
+    # (a): size; (b): length of the overlaps; (c): length of the gaps; all subjects
     Z = {}
     for r in ["all", *RATE, "P39 seat, then a post", "P39 seat, then next seat of the same house", "P54 club, then club", "P54 club, then national team"]:
         S = P if r == "all" else [p for p in P if (p[0]["rel"] if r in RATE else tr.sort_of(*p)) == r]

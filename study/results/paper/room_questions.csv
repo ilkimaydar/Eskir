@@ -1,0 +1,123 @@
+set,kind,question,unit,needed_in_view,edge,place_of_needed,outdated_among_candidates,outdated_in_view,enters,text
+validmem,other,TC-B-0152,TC-B-0152,0,0,2,0,0,0,What feedback exists for student about focusing on calculus revision?
+memora,present,monthly/business_executive/then/daily_steps/1,business_executive,1,0,1,1,0,0,What is my daily step goal?
+memora,present,quarterly/creative_designer/then/lunch/5,creative_designer,0,0,20,5,4,0,What is my weekly limit for lunch spending?
+memora,present,quarterly/sales_manager/then/lunch/3,sales_manager,0,0,15,2,1,0,What is my weekly limit for lunch spending?
+memora,present,quarterly/startup_founder/then/daily_steps/1,startup_founder,0,1,10,1,1,1,What is my daily step goal?
+memora,present,monthly/academic_researcher/then/daily_steps/2,academic_researcher,0,0,14,1,1,0,What is my daily step goal?
+memora,present,quarterly/business_executive/then/daily_steps/1,business_executive,1,0,1,1,0,0,What is my daily step goal?
+memora,present,quarterly/sales_manager/then/lunch/1,sales_manager,0,0,31,1,1,0,What is my weekly limit for lunch spending?
+memora,present,quarterly/business_executive/then/daily_steps/4,business_executive,0,0,39,2,2,0,What is my daily step goal?
+memora,present,quarterly/creative_designer/then/daily_steps/4,creative_designer,0,0,43,2,2,0,What is my daily step goal?
+memora,present,quarterly/software_engineer/then/daily_steps/7,software_engineer,0,0,39,4,4,0,What is my daily step goal?
+memora,present,quarterly/business_executive/then/daily_steps/9,business_executive,0,0,11,3,2,1,What is my daily step goal?
+memora,present,quarterly/creative_designer/then/daily_steps/12,creative_designer,0,0,46,6,6,0,What is my daily step goal?
+memora,present,monthly/marketing_manager/then/dinner/1,marketing_manager,1,0,1,1,0,0,What is my weekly limit for dinner spending?
+memora,present,quarterly/sales_manager/then/daily_steps/2,sales_manager,0,0,11,2,1,1,What is my daily step goal?
+memora,present,quarterly/software_engineer/then/daily_steps/2,software_engineer,0,0,24,2,0,0,What is my daily step goal?
+memora,present,quarterly/academic_researcher/then/daily_steps/7,academic_researcher,0,0,30,6,4,0,What is my daily step goal?
+memora,present,quarterly/management_consultant/then/daily_steps/10,management_consultant,0,0,33,7,6,0,What is my daily step goal?
+memora,present,quarterly/sales_manager/then/lunch/2,sales_manager,0,0,11,1,1,1,What is my weekly limit for lunch spending?
+memora,present,quarterly/software_engineer/then/daily_steps/3,software_engineer,1,0,1,0,0,0,What is my daily step goal?
+memora,present,quarterly/startup_founder/then/daily_steps/4,startup_founder,0,0,32,1,1,0,What is my daily step goal?
+memora,present,quarterly/academic_researcher/then/breakfast/3,academic_researcher,0,0,11,3,3,1,What is my weekly limit for breakfast spending?
+memora,present,quarterly/financial_analyst/then/daily_steps/4,financial_analyst,0,0,46,2,2,0,What is my daily step goal?
+memora,present,quarterly/business_executive/then/daily_steps/7,business_executive,0,0,38,2,2,0,What is my daily step goal?
+memora,present,quarterly/management_consultant/then/daily_steps/6,management_consultant,0,0,36,6,6,0,What is my daily step goal?
+memora,present,quarterly/startup_founder/then/dinner/2,startup_founder,0,0,14,2,2,0,What is my weekly limit for dinner spending?
+memora,present,quarterly/creative_designer/then/dinner/6,creative_designer,0,0,36,6,4,0,What is my weekly limit for dinner spending?
+memora,present,quarterly/management_consultant/then/breakfast/1,management_consultant,1,0,1,1,0,0,What is my weekly limit for breakfast spending?
+memora,present,quarterly/marketing_manager/then/daily_steps/7,marketing_manager,0,0,11,5,5,1,What is my daily step goal?
+memora,present,quarterly/creative_designer/then/daily_steps/1,creative_designer,0,0,17,1,1,0,What is my daily step goal?
+memora,present,quarterly/management_consultant/then/dinner/3,management_consultant,0,0,16,3,2,0,What is my weekly limit for dinner spending?
+memora,present,monthly/software_engineer/then/breakfast/1,software_engineer,1,0,1,1,0,0,What is my weekly limit for breakfast spending?
+memora,present,quarterly/startup_founder/then/daily_steps/3,startup_founder,0,0,42,2,1,0,What is my daily step goal?
+memora,present,quarterly/academic_researcher/then/daily_steps/9,academic_researcher,0,0,27,8,6,0,What is my daily step goal?
+memora,present,quarterly/business_executive/then/dinner/1,business_executive,0,0,16,1,1,0,What is my weekly limit for dinner spending?
+memora,present,quarterly/content_writer/then/lunch/2,content_writer,0,0,11,2,2,1,What is my weekly limit for lunch spending?
+memora,present,quarterly/creative_designer/then/dinner/3,creative_designer,0,0,12,3,3,1,What is my weekly limit for dinner spending?
+memora,present,quarterly/software_engineer/then/daily_steps/10,software_engineer,0,0,36,7,6,0,What is my daily step goal?
+memora,present,quarterly/startup_founder/then/daily_steps/6,startup_founder,0,0,36,4,2,0,What is my daily step goal?
+memora,present,quarterly/academic_researcher/then/lunch/1,academic_researcher,1,0,6,1,0,0,What is my weekly limit for lunch spending?
+memora,present,monthly/business_executive/then/daily_steps/2,business_executive,0,0,19,2,1,0,What is my daily step goal?
+memora,present,quarterly/content_writer/then/daily_steps/1,content_writer,0,0,13,1,1,0,What is my daily step goal?
+memora,present,quarterly/financial_analyst/then/dinner/4,financial_analyst,1,0,3,3,0,0,What is my weekly limit for dinner spending?
+memora,present,quarterly/startup_founder/then/lunch/2,startup_founder,0,0,15,2,2,0,What is my weekly limit for lunch spending?
+memora,present,monthly/academic_researcher/then/daily_steps/3,academic_researcher,0,0,17,3,2,0,What is my daily step goal?
+memora,present,quarterly/content_writer/then/breakfast/2,content_writer,0,0,14,2,1,0,What is my weekly limit for breakfast spending?
+memora,present,quarterly/creative_designer/then/breakfast/2,creative_designer,0,0,22,2,1,0,What is my weekly limit for breakfast spending?
+memora,present,monthly/management_consultant/then/daily_steps/2,management_consultant,0,0,13,2,1,0,What is my daily step goal?
+memora,present,quarterly/sales_manager/then/breakfast/3,sales_manager,1,0,1,2,0,0,What is my weekly limit for breakfast spending?
+memora,past,monthly/business_executive/asof/lunch/0,business_executive,0,0,31,0,0,0,What was my weekly limit for lunch spending on 15 June 2025?
+memora,past,quarterly/creative_designer/asof/daily_steps/7,creative_designer,0,0,35,3,3,0,What was my daily step goal on 23 July 2025?
+memora,past,quarterly/startup_founder/asof/daily_steps/1,startup_founder,0,0,32,1,1,0,What was my daily step goal on 11 June 2025?
+memora,past,quarterly/business_executive/asof/coffee/4,business_executive,0,1,9,4,4,1,What was my weekly limit for coffee spending on 20 August 2025?
+memora,past,quarterly/creative_designer/asof/lunch/1,creative_designer,0,0,45,1,1,0,What was my weekly limit for lunch spending on 20 July 2025?
+memora,past,quarterly/financial_analyst/asof/daily_steps/12,financial_analyst,0,0,,7,4,0,What was my daily step goal on 27 August 2025?
+memora,past,quarterly/marketing_manager/asof/daily_steps/7,marketing_manager,0,0,18,5,4,0,What was my daily step goal on 23 July 2025?
+memora,past,quarterly/startup_founder/asof/coffee/0,startup_founder,0,0,17,0,0,0,What was my weekly limit for coffee spending on 9 July 2025?
+memora,past,quarterly/academic_researcher/asof/lunch/1,academic_researcher,0,0,12,0,0,0,What was my weekly limit for lunch spending on 9 July 2025?
+memora,past,quarterly/business_executive/asof/daily_steps/10,business_executive,0,0,11,5,2,1,What was my daily step goal on 13 August 2025?
+memora,past,quarterly/content_writer/asof/daily_steps/1,content_writer,0,0,57,1,0,0,What was my daily step goal on 11 June 2025?
+memora,past,quarterly/marketing_manager/asof/breakfast/2,marketing_manager,0,0,21,2,2,0,What was my weekly limit for breakfast spending on 27 August 2025?
+memora,past,quarterly/sales_manager/asof/lunch/3,sales_manager,0,0,17,1,1,0,What was my weekly limit for lunch spending on 3 August 2025?
+memora,past,quarterly/academic_researcher/asof/daily_steps/10,academic_researcher,0,0,15,6,3,0,What was my daily step goal on 13 August 2025?
+memora,past,quarterly/content_writer/asof/dinner/2,content_writer,0,0,135,2,2,0,What was my weekly limit for dinner spending on 20 August 2025?
+memora,past,quarterly/financial_analyst/asof/daily_steps/2,financial_analyst,0,0,22,0,0,0,What was my daily step goal on 18 June 2025?
+memora,past,quarterly/sales_manager/asof/coffee/1,sales_manager,0,0,14,0,0,0,What was my weekly limit for coffee spending on 3 August 2025?
+memora,past,quarterly/software_engineer/asof/daily_steps/12,software_engineer,0,0,18,5,3,0,What was my daily step goal on 27 August 2025?
+memora,past,quarterly/startup_founder/asof/daily_steps/9,startup_founder,0,0,64,3,2,0,What was my daily step goal on 6 August 2025?
+memora,past,quarterly/business_executive/asof/breakfast/5,business_executive,0,0,13,5,5,1,What was my weekly limit for breakfast spending on 13 August 2025?
+memora,past,quarterly/content_writer/asof/grocery/4,content_writer,0,0,13,4,4,1,What was my weekly limit for grocery spending on 6 August 2025?
+memora,past,quarterly/content_writer/asof/daily_steps/0,content_writer,0,0,19,0,0,0,What was my daily step goal on 4 June 2025?
+memora,past,quarterly/marketing_manager/asof/daily_steps/1,marketing_manager,0,0,73,1,0,0,What was my daily step goal on 11 June 2025?
+memora,past,quarterly/software_engineer/asof/breakfast/0,software_engineer,0,0,36,0,0,0,What was my weekly limit for breakfast spending on 25 June 2025?
+memora,past,quarterly/startup_founder/asof/lunch/4,startup_founder,0,0,21,4,2,0,What was my weekly limit for lunch spending on 20 August 2025?
+memora,past,quarterly/content_writer/asof/daily_steps/7,content_writer,0,0,17,5,3,0,What was my daily step goal on 23 July 2025?
+memora,past,quarterly/marketing_manager/asof/dinner/2,marketing_manager,0,0,53,1,1,0,What was my weekly limit for dinner spending on 9 July 2025?
+memora,past,quarterly/sales_manager/asof/daily_steps/12,sales_manager,0,0,75,7,6,0,What was my daily step goal on 27 August 2025?
+memora,past,quarterly/software_engineer/asof/dinner/0,software_engineer,0,0,47,0,0,0,What was my weekly limit for dinner spending on 11 June 2025?
+memora,past,quarterly/startup_founder/asof/dinner/2,startup_founder,0,0,32,0,0,0,What was my weekly limit for dinner spending on 13 July 2025?
+memora,past,quarterly/academic_researcher/asof/dinner/3,academic_researcher,0,0,13,3,2,0,What was my weekly limit for dinner spending on 25 June 2025?
+memora,past,quarterly/management_consultant/asof/coffee/5,management_consultant,0,0,76,5,5,0,What was my weekly limit for coffee spending on 17 August 2025?
+memora,past,quarterly/marketing_manager/asof/daily_steps/8,marketing_manager,0,0,128,6,3,0,What was my daily step goal on 30 July 2025?
+memora,past,quarterly/academic_researcher/asof/breakfast/4,academic_researcher,0,0,40,4,3,0,What was my weekly limit for breakfast spending on 10 August 2025?
+memora,past,quarterly/business_executive/asof/daily_steps/11,business_executive,0,0,66,6,4,0,What was my daily step goal on 20 August 2025?
+memora,past,quarterly/creative_designer/asof/daily_steps/4,creative_designer,0,0,100,2,2,0,What was my daily step goal on 2 July 2025?
+memora,past,quarterly/financial_analyst/asof/daily_steps/3,financial_analyst,0,0,96,2,1,0,What was my daily step goal on 25 June 2025?
+memora,past,quarterly/marketing_manager/asof/lunch/1,marketing_manager,0,0,49,0,0,0,What was my weekly limit for lunch spending on 15 June 2025?
+memora,past,quarterly/sales_manager/asof/daily_steps/0,sales_manager,0,0,48,0,0,0,What was my daily step goal on 4 June 2025?
+memora,past,quarterly/software_engineer/asof/daily_steps/5,software_engineer,0,0,17,2,1,0,What was my daily step goal on 9 July 2025?
+memora,past,quarterly/financial_analyst/asof/daily_steps/11,financial_analyst,0,0,75,5,2,0,What was my daily step goal on 20 August 2025?
+memora,past,quarterly/management_consultant/asof/daily_steps/5,management_consultant,0,0,18,5,2,0,What was my daily step goal on 9 July 2025?
+memora,past,quarterly/marketing_manager/asof/daily_steps/2,marketing_manager,0,0,11,1,1,1,What was my daily step goal on 18 June 2025?
+memora,past,quarterly/startup_founder/asof/daily_steps/4,startup_founder,0,0,40,1,1,0,What was my daily step goal on 2 July 2025?
+memora,past,quarterly/academic_researcher/asof/breakfast/3,academic_researcher,0,0,14,3,3,0,What was my weekly limit for breakfast spending on 30 July 2025?
+memora,past,quarterly/content_writer/asof/daily_steps/4,content_writer,0,0,116,3,1,0,What was my daily step goal on 2 July 2025?
+memora,past,quarterly/management_consultant/asof/daily_steps/7,management_consultant,0,0,15,6,4,0,What was my daily step goal on 23 July 2025?
+memora,past,quarterly/sales_manager/asof/daily_steps/2,sales_manager,0,0,63,1,1,0,What was my daily step goal on 18 June 2025?
+memora,past,quarterly/software_engineer/asof/daily_steps/10,software_engineer,0,0,106,6,2,0,What was my daily step goal on 13 August 2025?
+memora,past,quarterly/startup_founder/asof/daily_steps/12,startup_founder,0,0,44,4,4,0,What was my daily step goal on 27 August 2025?
+memora,past,quarterly/academic_researcher/asof/lunch/4,academic_researcher,0,0,26,3,2,0,What was my weekly limit for lunch spending on 27 August 2025?
+memora,past,quarterly/content_writer/asof/breakfast/1,content_writer,0,0,19,1,1,0,What was my weekly limit for breakfast spending on 29 June 2025?
+memora,past,quarterly/creative_designer/asof/breakfast/2,creative_designer,0,0,38,1,1,0,What was my weekly limit for breakfast spending on 20 August 2025?
+memora,past,quarterly/management_consultant/asof/coffee/0,management_consultant,0,0,11,0,0,0,What was my weekly limit for coffee spending on 4 June 2025?
+memora,past,monthly/marketing_manager/asof/dinner/0,marketing_manager,0,0,15,0,0,0,What was my weekly limit for dinner spending on 8 June 2025?
+memora,past,quarterly/business_executive/asof/daily_steps/5,business_executive,0,0,38,1,0,0,What was my daily step goal on 9 July 2025?
+memora,past,quarterly/financial_analyst/asof/daily_steps/10,financial_analyst,0,0,24,5,2,0,What was my daily step goal on 13 August 2025?
+memora,past,quarterly/software_engineer/asof/dinner/1,software_engineer,0,0,18,1,0,0,What was my weekly limit for dinner spending on 18 June 2025?
+memora,past,quarterly/startup_founder/asof/daily_steps/7,startup_founder,0,0,68,2,2,0,What was my daily step goal on 23 July 2025?
+memora,past,quarterly/academic_researcher/asof/dinner/2,academic_researcher,0,0,32,2,2,0,What was my weekly limit for dinner spending on 18 June 2025?
+memora,past,quarterly/creative_designer/asof/daily_steps/3,creative_designer,0,0,11,2,2,1,What was my daily step goal on 25 June 2025?
+memora,past,quarterly/financial_analyst/asof/daily_steps/1,financial_analyst,0,0,98,1,1,0,What was my daily step goal on 11 June 2025?
+memora,past,quarterly/management_consultant/asof/dinner/5,management_consultant,0,0,84,4,2,0,What was my weekly limit for dinner spending on 30 July 2025?
+memora,past,quarterly/marketing_manager/asof/daily_steps/11,marketing_manager,0,0,84,6,1,0,What was my daily step goal on 20 August 2025?
+memora,past,quarterly/software_engineer/asof/lunch/1,software_engineer,0,0,53,1,1,0,What was my weekly limit for lunch spending on 18 June 2025?
+memora,past,quarterly/academic_researcher/asof/daily_steps/3,academic_researcher,0,0,41,2,2,0,What was my daily step goal on 25 June 2025?
+memora,past,quarterly/business_executive/asof/daily_steps/2,business_executive,0,0,82,1,0,0,What was my daily step goal on 18 June 2025?
+memora,past,quarterly/creative_designer/asof/coffee/5,creative_designer,0,0,28,4,2,0,What was my weekly limit for coffee spending on 3 August 2025?
+memora,past,quarterly/sales_manager/asof/breakfast/2,sales_manager,0,0,50,0,0,0,What was my weekly limit for breakfast spending on 9 July 2025?
+memora,past,monthly/software_engineer/asof/lunch/0,software_engineer,0,1,10,0,0,1,What was my weekly limit for lunch spending on 11 June 2025?
+memora,other,monthly/business_executive/then/lunch/0,business_executive,0,0,14,0,0,0,What is my weekly limit for lunch spending?
+memora,other,quarterly/creative_designer/then/lunch/1,creative_designer,0,0,12,1,1,0,What is my weekly limit for lunch spending?
+memora,other,quarterly/academic_researcher/then/lunch/0,academic_researcher,0,0,14,0,0,0,What is my weekly limit for lunch spending?

@@ -4,6 +4,17 @@ alarms.locomo,40.6,1,100,fraction,final,results/paper/closing_alarms.csv,
 alarms.locomo.mixed,17.9,1,100,fraction,final,results/paper/closing_alarms.csv,
 alarms.rumba,7.3,1,100,fraction,final,results/paper/closing_alarms.csv,
 alarms.rumba.mixed,1.2,1,100,fraction,final,results/paper/closing_alarms.csv,
+any.list.glm,0.6,1,1,points,final,results/paper/last.json,"the list minus closing every relation, any value that holds is a right answer"
+any.list.glm.hi,0.8,1,1,points,final,results/paper/last.json,end of the 95 percent interval
+any.list.glm.lo,0.4,1,1,points,final,results/paper/last.json,end of the 95 percent interval
+any.list.q25,1.0,1,1,points,final,results/paper/last.json,"the list minus closing every relation, any value that holds is a right answer"
+any.list.q25.hi,1.1,1,1,points,final,results/paper/last.json,end of the 95 percent interval
+any.list.q25.lo,0.7,1,1,points,final,results/paper/last.json,end of the 95 percent interval
+any.list.ratio,15,0,1,times,final,results/paper/last.json,
+any.lost.all,1.4,1,1,percent,final,results/paper/last.json,
+any.lost.all.strict,3.3,1,1,percent,final,results/paper/closing_questions.csv,
+any.lost.list,0.2,1,1,percent,final,results/paper/last.json,
+any.lost.list.strict,0.6,1,1,percent,final,results/paper/closing_questions.csv,
 arrive.memora.lost,1,0,1,questions,final,results/paper/contrasts.json,questions of Memora about the present whose list loses the current note
 arrive.memora.met,0.06,2,1,notes,final,results/paper/contrasts.json,"later notes that the current note of a question about the present is compared with, mean"
 arrive.memora.yes,323,0,1,tests,final,results/paper/contrasts.json,
@@ -156,6 +167,7 @@ kw.noend.max,14,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.noend.min,1,0,100,fraction,final,results/paper/closing_wikidata.csv,
 kw.questions,"81,888",0,1,questions,final,results/facts/tables/figure4_need_two_readings.csv,
 kw.subjects,"23,735",0,1,subjects,final,results/facts/tables/figure4_need_two_readings.csv,
+kw.worst.nine,22,0,100,fraction,final,results/paper/closing_wikidata.csv,largest share of the nine relations if every older fact without a stated end still held
 large.cases,6,0,1,cases,final,results/paper/large_contrasts.csv,"three sets, two models"
 large.drawn.memora,360,0,1,questions,setting,plans/PLAN_SEALED_AMENDMENT_3.md,drawn before any model had read them
 large.drawn.real,300,0,1,questions,setting,plans/PLAN_SEALED_AMENDMENT_3.md,drawn before any model had read them
@@ -207,7 +219,6 @@ large.q8b.dev.b,2,0,1,points,final,results/paper/large.json,
 large.q8b.limit,1.6,1,1,points,final,results/paper/large.json,"(1 - pi) b, the most that hiding can gain by the cost model, 17/78 past questions, losses of the development sets"
 large.q8b.memora.askclose.abs,58,0,1,points,final,results/paper/large_contrasts.csv,
 large.q8b.memora.asklost,90,0,1,percent,final,results/paper/large.json,present questions whose list loses the current note if the test is made only when asked
-large.q8b.memora.now.print,83,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.memora.now.show,72,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.memora.past.close,0,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
 large.q8b.memora.past.show,11,0,1,percent,final,results/paper/large.json,"right answers, all questions of the kind"
@@ -438,8 +449,30 @@ read.validmem.other,7,0,1,questions,final,results/reading/final/extra.json,
 read.validmem.past,16,0,1,questions,final,results/reading/final/extra.json,
 real.open.past,5,0,1,questions,final,results/paper/revision.json,"questions of the real histories on employers, teams and positions"
 real.open.present,12,0,1,questions,final,results/paper/revision.json,"questions of the real histories on employers, teams and positions"
+room.among30.now,25,0,1,questions,final,results/paper/last.json,
+room.beside.now,9,0,1,questions,final,results/paper/last.json,"needed note in view, no outdated one beside it"
+room.both,238,0,1,questions,final,results/paper/last.json,
+room.differ,4,0,1,questions,final,results/paper/last.json,questions that count on one of the two machines only
+room.drawn.all,"1,045",0,1,questions,final,results/paper/last.json,"questions drawn from the real histories, ValidMem and Memora"
+room.drawn.now,150,0,1,questions,final,results/paper/last.json,drawn questions of Memora of this kind
+room.enter.now,8,0,1,questions,final,results/paper/last.json,"left-out questions whose needed note comes into view once the outdated notes are hidden, counted twice (../room/count_room.py, second_count.py)"
+room.enter.past,7,0,1,questions,final,results/paper/last.json,"left-out questions whose needed note comes into view once the outdated notes are hidden, counted twice (../room/count_room.py, second_count.py)"
+room.left.all,122,0,1,questions,final,results/paper/last.json,drawn questions that the main run left out
+room.left.memora,121,0,1,questions,final,results/paper/last.json,
+room.left.now,48,0,1,questions,final,results/paper/last.json,of these left out
+room.left.past,70,0,1,questions,final,results/paper/last.json,of these left out
+room.not.now,39,0,1,questions,final,results/paper/last.json,needed note not in view
+room.phi4.mark,2,0,1,points,final,results/paper/last.json,"marks with the date rule minus showing all notes, all drawn questions of Memora, the questions with a note let in answered like the others"
+room.phi4.share,100,0,1,percent,final,results/paper/last.json,"present questions answered rightly without the outdated notes, by labels"
+room.q8b.every,5.5,1,1,points,final,results/paper/last.json,the same if every one of these questions were answered rightly
+room.q8b.every.hi,9.2,1,1,points,final,results/paper/last.json,end of the 95 percent interval
+room.q8b.every.lo,1.8,1,1,points,final,results/paper/last.json,end of the 95 percent interval
+room.q8b.mark,4,0,1,points,final,results/paper/last.json,"marks with the date rule minus showing all notes, all drawn questions of Memora, the questions with a note let in answered like the others"
+room.q8b.share,77,0,1,percent,final,results/paper/last.json,"present questions answered rightly without the outdated notes, by labels"
+room.same.ten,234,0,1,questions,final,results/paper/last.json,
 router.now.share,65,0,100,fraction,final,results/paper/revision.json,router.now.yes divided by router.now.n
 router.past.share,70,0,100,fraction,final,results/paper/revision.json,router.past.yes divided by router.past.n
+router.phi4.real.now.share,79,0,1,percent,final,results/reading/MEM-51/numbers.json,"present questions of the real histories that phi-4 as router takes for past ones, 158 of 200"
 rule.date.lme.present,1,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
 rule.date.validmem.past,7,0,1,questions,final,results/paper/router.json,questions of ValidMem about the past that the rule takes for such
 rule.word.gpt4o,65,0,1,answers,final,results/paper/router.json,right answers of gpt-4o if the word rule decides whether the older session is hidden
@@ -453,6 +486,11 @@ rule.word.lme.past,14,0,1,questions,final,results/paper/router.json,update quest
 rule.word.lme.present,14,0,1,questions,final,results/paper/router.json,update questions of LongMemEval that the rule takes for questions about the past
 rule.word.validmem.other,1,0,1,questions,final,results/paper/router.json,questions of ValidMem about other facts that the word rule takes for questions about the past
 rule.word.validmem.past,14,0,1,questions,final,results/paper/router.json,questions of ValidMem about the past that the rule takes for such
+rules.choice.meas.hi,0.4,1,1,points,final,results/paper/last.json,measured change of the chosen design
+rules.choice.meas.lo,-1.2,1,1,points,final,results/paper/last.json,measured change of the chosen design
+rules.choice.n,4,0,1,cases,final,results/paper/last.json,cases of the main run in which the largest predicted gain is above zero if date rule and word rule are among the routers
+rules.choice.pred.hi,3.7,1,1,points,final,results/paper/last.json,predicted change of the chosen design
+rules.choice.pred.lo,0.8,1,1,points,final,results/paper/last.json,predicted change of the chosen design
 rules.close.p1.hi,20,0,100,fraction,final,results/published/MEM-18/table5.csv,smallest and largest rate of the four rules that close on arrival
 rules.close.p3.hi,45,0,100,fraction,final,results/published/MEM-18/table5.csv,smallest and largest rate of the four rules that close on arrival
 rules.expect.all,7,0,1,expectations,final,results/published/MEM-18/T5_rates.json,
@@ -501,6 +539,9 @@ size.phi4,14,0,1,billion parameters,setting,results/paper/large.json,
 size.q8b,8,0,1,billion parameters,setting,results/paper/large.json,
 size.s4,4,0,1,billion parameters,setting,results/reading/final_4b/eval_s4.json,
 size.stale,14,0,1,billion parameters,setting,results/published/PUB2/published_account.json,
+small.bound.dev,10,0,1,points,final,results/paper/last.json,"(1 - 17/78) times the loss b on dialogues behind the prediction for the smallest Qwen3, 12.9 points"
+small.own.hi,15,0,1,questions,final,results/paper/losses_used.csv,"most questions behind an own loss of the small check, the loss b on the real histories"
+small.own.lo,2,0,1,questions,final,results/paper/losses_used.csv,fewest questions behind an own loss of the small check
 small.past.n,58,0,1,questions,final,results/paper/revision.json,
 small.past.own.ratio,0.56,2,1,ratio,final,results/paper/revision.json,"the same with own losses, on the questions that gave none"
 small.past.own.ratio.hi,1.41,2,1,ratio,final,results/paper/revision.json,end of the 95 percent interval
@@ -549,6 +590,10 @@ twinsd.test.arrive,177,0,1,pairs,final,results/paper/twins_dialogues.json,"test,
 twinsd.test.ask,162,0,1,pairs,final,results/paper/twins_dialogues.json,"test, ask, unrelated: says outdated"
 twinsd.test.n,182,0,1,pairs,final,results/paper/twins_dialogues.json,pairs
 twinsd.test.past,50,0,1,pairs,final,results/paper/twins_dialogues.json,"test, ask, past: says outdated"
+units.half,99,0,1,units,final,results/paper/last.json,"subjects, cases or persons that are drawn again for the intervals"
+units.memora,10,0,1,units,final,results/paper/last.json,"subjects, cases or persons that are drawn again for the intervals"
+units.real,297,0,1,units,final,results/paper/last.json,"subjects, cases or persons that are drawn again for the intervals"
+units.validmem,286,0,1,units,final,results/paper/last.json,"subjects, cases or persons that are drawn again for the intervals"
 used.real.b,12.9,1,1,points,final,results/reading/final/extra.json,
 used.real.b0,13,0,1,points,final,results/reading/final/extra.json,loss b of the stored prediction with losses from the development sets
 used.real.c,28.2,1,1,points,final,results/reading/final/extra.json,

@@ -1,0 +1,317 @@
+{
+ "room.q8b.share": {
+  "value": 77.451,
+  "of": 102
+ },
+ "room.q8b.A.none": {
+  "value": -1.324,
+  "lo": -5.7863,
+  "hi": 3.4549,
+  "questions": 280
+ },
+ "room.q8b.A.same": {
+  "value": 2.853,
+  "lo": -1.3054,
+  "hi": 7.0024,
+  "questions": 280
+ },
+ "room.q8b.A.every": {
+  "value": 4.069,
+  "lo": -0.0759,
+  "hi": 8.2353,
+  "questions": 280
+ },
+ "room.q8b.B|date rule.none": {
+  "value": 0.093,
+  "lo": -3.9664,
+  "hi": 4.6102,
+  "questions": 280
+ },
+ "room.q8b.B|date rule.same": {
+  "value": 4.27,
+  "lo": 0.5405,
+  "hi": 7.9939,
+  "questions": 280
+ },
+ "room.q8b.B|date rule.every": {
+  "value": 5.487,
+  "lo": 1.7751,
+  "hi": 9.2188,
+  "questions": 280
+ },
+ "room.q8b.L1.none": {
+  "value": 3.371,
+  "lo": -2.5641,
+  "hi": 10.0263,
+  "questions": 280
+ },
+ "room.q8b.L1.same": {
+  "value": 7.548,
+  "lo": 1.8583,
+  "hi": 14.2596,
+  "questions": 280
+ },
+ "room.q8b.L1.every": {
+  "value": 8.764,
+  "lo": 3.0789,
+  "hi": 15.641,
+  "questions": 280
+ },
+ "room.q8b.G.none": {
+  "value": 7.239,
+  "lo": 2.4723,
+  "hi": 13.2669,
+  "questions": 280
+ },
+ "room.q8b.G.same": {
+  "value": 7.239,
+  "lo": 2.4723,
+  "hi": 13.2669,
+  "questions": 280
+ },
+ "room.q8b.G.every": {
+  "value": 7.239,
+  "lo": 2.4723,
+  "hi": 13.2669,
+  "questions": 280
+ },
+ "room.phi4.share": {
+  "value": 100.0,
+  "of": 102
+ },
+ "room.phi4.A.none": {
+  "value": -6.65,
+  "lo": -10.5682,
+  "hi": -3.5288,
+  "questions": 280
+ },
+ "room.phi4.A.same": {
+  "value": -1.256,
+  "lo": -6.5928,
+  "hi": 3.3137,
+  "questions": 280
+ },
+ "room.phi4.A.every": {
+  "value": -1.256,
+  "lo": -6.5928,
+  "hi": 3.3137,
+  "questions": 280
+ },
+ "room.phi4.B|date rule.none": {
+  "value": -2.929,
+  "lo": -6.1267,
+  "hi": 0.0926,
+  "questions": 280
+ },
+ "room.phi4.B|date rule.same": {
+  "value": 2.465,
+  "lo": -1.8457,
+  "hi": 6.5237,
+  "questions": 280
+ },
+ "room.phi4.B|date rule.every": {
+  "value": 2.465,
+  "lo": -1.8457,
+  "hi": 6.5237,
+  "questions": 280
+ },
+ "room.phi4.L1.none": {
+  "value": 2.697,
+  "lo": 0.0,
+  "hi": 6.6842,
+  "questions": 280
+ },
+ "room.phi4.L1.same": {
+  "value": 8.09,
+  "lo": 3.4913,
+  "hi": 14.1026,
+  "questions": 280
+ },
+ "room.phi4.L1.every": {
+  "value": 8.09,
+  "lo": 3.4913,
+  "hi": 14.1026,
+  "questions": 280
+ },
+ "room.phi4.G.none": {
+  "value": 2.377,
+  "lo": -1.0719,
+  "hi": 6.2733,
+  "questions": 280
+ },
+ "room.phi4.G.same": {
+  "value": 2.377,
+  "lo": -1.0719,
+  "hi": 6.2733,
+  "questions": 280
+ },
+ "room.phi4.G.every": {
+  "value": 2.377,
+  "lo": -1.0719,
+  "hi": 6.2733,
+  "questions": 280
+ },
+ "room.enter.present": {
+  "value": 8,
+  "of": 48,
+  "drawn": 150
+ },
+ "room.not.present": {
+  "value": 39
+ },
+ "room.among30.present": {
+  "value": 25
+ },
+ "room.twelve.present": {
+  "value": 8
+ },
+ "room.enter.past": {
+  "value": 7,
+  "of": 70,
+  "drawn": 150
+ },
+ "room.not.past": {
+  "value": 70
+ },
+ "room.among30.past": {
+  "value": 31
+ },
+ "room.twelve.past": {
+  "value": 7
+ },
+ "room.enter.other": {
+  "value": 0,
+  "of": 3,
+  "drawn": 60
+ },
+ "room.not.other": {
+  "value": 3
+ },
+ "room.among30.other": {
+  "value": 3
+ },
+ "room.twelve.other": {
+  "value": 1
+ },
+ "room.beside.present": {
+  "value": 9
+ },
+ "room.edge": {
+  "value": 3
+ },
+ "room.left.memora": {
+  "value": 121
+ },
+ "room.left.all": {
+  "value": 122
+ },
+ "room.drawn.all": {
+  "value": 1045
+ },
+ "room.enter.validmem": {
+  "value": 0
+ },
+ "room.differ": {
+  "value": 4
+ },
+ "room.same.ten": {
+  "value": 234,
+  "of": 238
+ },
+ "any.lost.all": {
+  "value": 1.397
+ },
+ "any.lost.list": {
+  "value": 0.2186
+ },
+ "any.list.ratio": {
+  "value": 14.6497
+ },
+ "any.list.glm.year": {
+  "value": 0.6091,
+  "lo": 0.358,
+  "hi": 0.843,
+  "how": "the list minus closing every relation, any value that holds is a right answer"
+ },
+ "any.list.q25.year": {
+  "value": 1.022,
+  "lo": 0.7122,
+  "hi": 1.1306,
+  "how": "the list minus closing every relation, any value that holds is a right answer"
+ },
+ "rules.choice": {
+  "cases": [
+   {
+    "case": "real.q8b",
+    "design": "real|D|date rule",
+    "predicted": 1.548,
+    "measured": 0.391,
+    "lo": -2.852,
+    "hi": 3.555
+   },
+   {
+    "case": "real.phi4",
+    "design": "real|B|date rule",
+    "predicted": 3.74,
+    "measured": 0.391,
+    "lo": 0.0,
+    "hi": 1.241
+   },
+   {
+    "case": "validmem.q8b",
+    "design": "validmem|B|word rule",
+    "predicted": 0.775,
+    "measured": -1.043,
+    "lo": -2.692,
+    "hi": 0.0
+   },
+   {
+    "case": "validmem.phi4",
+    "design": "validmem|B|word rule",
+    "predicted": 3.719,
+    "measured": -1.212,
+    "lo": -3.149,
+    "hi": 0.0
+   },
+   {
+    "case": "memora.q8b",
+    "design": "memora|B|with the day",
+    "predicted": -3.753,
+    "measured": -0.179,
+    "lo": -7.928,
+    "hi": 6.792
+   },
+   {
+    "case": "memora.phi4",
+    "design": "memora|B|with the day",
+    "predicted": -2.403,
+    "measured": -4.779,
+    "lo": -7.917,
+    "hi": -1.793
+   }
+  ],
+  "value": 4,
+  "predicted": [
+   0.775,
+   3.74
+  ],
+  "measured": [
+   -1.212,
+   0.391
+  ]
+ },
+ "small.bound": {
+  "dev": 10.088,
+  "own": 5.24,
+  "losses": [
+   12.9,
+   6.7
+  ]
+ },
+ "units": {
+  "half": 99,
+  "real": 297,
+  "validmem": 286,
+  "memora": 10
+ }
+}

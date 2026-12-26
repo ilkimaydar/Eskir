@@ -1,0 +1,17 @@
+left out 121 | about the present 48 | needed note in view, nothing outdated beside it 9 | enters by hiding 7 | with twelve places 7 | the same questions True | near tie ['quarterly/startup_founder/then/daily_steps/1']
+qwen3-8b | marks with the date rule | eight | 4.27 [0.55 7.99] | 280 questions, 10 persons
+qwen3-8b | marks with the date rule | seven, without the near tie | 3.75 [-0.75  7.91] | 280 questions, 10 persons
+qwen3-8b | by labels | eight | 7.55 [ 1.87 14.19] | 280 questions, 10 persons
+qwen3-8b | by labels | seven, without the near tie | 7.03 [ 0.93 13.98] | 280 questions, 10 persons
+qwen3-8b | close at once | eight | 2.85 [-1.29  7.02] | 280 questions, 10 persons
+qwen3-8b | close at once | seven, without the near tie | 2.33 [-2.58  6.95] | 280 questions, 10 persons
+qwen3-8b | marks printed | eight | 7.24 [ 2.52 13.09] | 280 questions, 10 persons
+qwen3-8b | marks printed | seven, without the near tie | 7.24 [ 2.52 13.09] | 280 questions, 10 persons
+phi-4 | marks with the date rule | eight | 2.46 [-1.75  6.54] | 280 questions, 10 persons
+phi-4 | marks with the date rule | seven, without the near tie | 1.79 [-2.51  6.1 ] | 280 questions, 10 persons
+phi-4 | by labels | eight | 8.09 [ 3.49 14.22] | 280 questions, 10 persons
+phi-4 | by labels | seven, without the near tie | 7.42 [ 2.7 13.8] | 280 questions, 10 persons
+phi-4 | close at once | eight | -1.26 [-6.59  3.4 ] | 280 questions, 10 persons
+phi-4 | close at once | seven, without the near tie | -1.93 [-7.08  2.76] | 280 questions, 10 persons
+phi-4 | marks printed | eight | 2.38 [-1.06  6.36] | 280 questions, 10 persons
+phi-4 | marks printed | seven, without the near tie | 2.38 [-1.06  6.36] | 280 questions, 10 persons

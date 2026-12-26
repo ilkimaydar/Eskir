@@ -53,6 +53,12 @@
    "minutes": 212.5
   },
   {
+   "name": "MEM-53",
+   "what": "the candidate lists of all 745 drawn questions of ValidMem and Memora, also of those that the runs left out: which needed notes come into view once outdated ones are hidden (no reading model)",
+   "command": "cd src/reading; python3 list_room.py",
+   "minutes": 5.3
+  },
+  {
    "name": "MEM-S1",
    "what": "real histories: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads)",
    "command": "cd src/reading; python3 run_facts.py qwen3-1.7b 8 26 1/4",

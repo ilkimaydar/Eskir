@@ -1,0 +1,92 @@
+{
+ "name": "MEM-53_room",
+ "settings": {
+  "candidates": 30,
+  "depth": 20,
+  "shown": 10,
+  "budget": 1500,
+  "place of the needed note looked for among": 200,
+  "draw": {
+   "validmem": {
+    "now": 193,
+    "past": 150,
+    "other": 42
+   },
+   "memora": {
+    "now": 150,
+    "past": 150,
+    "other": 60
+   }
+  }
+ },
+ "sets": {
+  "validmem": {
+   "drawn": {
+    "now": 193,
+    "past": 150,
+    "other": 42
+   },
+   "read": {
+    "now": 193,
+    "past": 150,
+    "other": 41
+   },
+   "left out": {
+    "other": 1
+   },
+   "left out, needed note not in the list": {
+    "other": 1
+   },
+   "needed note among the 30 candidates": {
+    "other": 1
+   },
+   "needed note enters once the outdated notes are hidden": {}
+  },
+  "memora": {
+   "drawn": {
+    "now": 150,
+    "past": 150,
+    "other": 60
+   },
+   "read": {
+    "now": 103,
+    "past": 81,
+    "other": 57
+   },
+   "left out": {
+    "now": 47,
+    "past": 69,
+    "other": 3
+   },
+   "left out, needed note not in the list": {
+    "now": 38,
+    "past": 69,
+    "other": 3
+   },
+   "needed note among the 30 candidates": {
+    "now": 24,
+    "past": 30,
+    "other": 3
+   },
+   "needed note enters once the outdated notes are hidden": {
+    "now": 7,
+    "past": 6
+   }
+  }
+ },
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2@1110a243fd model_quint8_avx2.onnx sha256 b941bf19f1f1",
+ "numpy": "2.4.6",
+ "code": {
+  "list_room.py": "982797a48a5a043e",
+  "loaders.py": "b637efbbbd763640",
+  "memeval/answer.py": "856f5b6097fc5984",
+  "memeval/embed.py": "930d09918c96a56c",
+  "memeval/index.py": "982e77d2ef2fc581",
+  "memeval/scoring.py": "b41e750dd3d4da63",
+  "memeval/units.py": "36ea5f4474ebafa8",
+  "qtime/study.py": "984776320d63ac32",
+  "qtime/experiment.py": "35f3bdd7975c1876",
+  "qtime/sets.py": "b036a8fff5ac6e31",
+  "qtime/items.py": "44fe7b0a5cc6944f"
+ }
+}

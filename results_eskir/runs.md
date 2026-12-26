@@ -11,6 +11,7 @@
 | MEM-17f | lists of five memories of the seven rules of StaleBench | 0.8 | `` cd src/published; python3 run_stale_lists.py lists.json `` |
 | MEM-18 | published rules on the histories of LongMemEval | 294.6 | `` cd src/published_rules; python3 run_rules.py `` |
 | MEM-01 | what an outdated and what a missing note cost Qwen3-1.7B, with a first part for Qwen3-4B (three runs when we measured; the program makes them in one) | 212.5 | `` cd src/losses; python3 measure_losses.py qwen3-1.7b OUT `` |
+| MEM-53 | the candidate lists of all 745 drawn questions of ValidMem and Memora, also of those that the runs left out: which needed notes come into view once outdated ones are hidden (no reading model) | 5.3 | `` cd src/reading; python3 list_room.py `` |
 | MEM-S1 | real histories: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | 27.0 | `` cd src/reading; python3 run_facts.py qwen3-1.7b 8 26 1/4 `` |
 | MEM-S4 | real histories: tests, routes and answers of Qwen3-4B (GGUF file with 8 bits, llama.cpp on 8 threads) | 46.1 | `` cd src/reading; python3 run_facts.py qwen3-4b 8 53 1/4 24,16,0 120,120 `` |
 | MEM-S2 | ValidMem: tests, routes and answers of Qwen3-1.7B (GGUF file with 8 bits, llama.cpp on 8 threads) | 17.9 | `` cd src/reading; python3 run_dialogues.py validmem qwen3-1.7b 8 26 1/6 193,150,42 --plan $(cat PLAN_SEALED.md PLAN_SEALED_AMENDMENT_1.md \| sha256sum \| cut -c1-64) `` |
