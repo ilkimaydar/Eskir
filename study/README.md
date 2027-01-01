@@ -2,7 +2,7 @@
 
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
 
-**What we asked.** An assistant built on a language model keeps notes about its user. A new note ("she works at Bolt") can outdate an old one ("she works at Acme"). Should the memory hide the old note at once, or keep it and decide when a question comes? We answer with a small cost model: a rule that hides old notes gains on questions about the present and loses on questions about the past, and both can be counted beforehand. We count how often old facts still hold (Wikidata), we test the cost model on answers that others published, and we compare six designs with small open models.
+**What we asked.** An assistant built on a language model keeps notes about its user. A new note ("she works at Bolt") can outdate an old one ("she works at Acme"). Should the memory hide the old note at once, or keep it and decide when a question comes? We answer with a small cost model: a rule that hides old notes gains on questions about the present and loses on questions about the past, and both can be counted beforehand. We count how often old facts still hold (Wikidata), we test the cost model on answers that others published, and we compare the designs with open models of 1.7 to 14 billion parameters.
 
 ## Start here
 The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the main measurements and says PASS or FAIL for each number.
