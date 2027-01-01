@@ -44,7 +44,8 @@
   "arxiv": "",
   "doi_preprint": "",
   "doi_software": "",
-  "space": "https://huggingface.co/spaces/ilkimaydar/Eskir-demo"
+  "space": "https://huggingface.co/spaces/ilkimaydar/Eskir-demo",
+  "website": "https://ilkimaydar.github.io/Eskir/"
  },
  "tested": {
   "3.10": [

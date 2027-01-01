@@ -5,6 +5,7 @@
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
 <!-- project: badges -->
+[![Website](https://img.shields.io/badge/Website-open-1f4b7a)](https://ilkimaydar.github.io/Eskir/)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![verification](https://github.com/ilkimaydar/Eskir/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Eskir/actions/workflows/ci.yml)
 [![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Eskir/blob/main/Eskir_Quickstart.ipynb)
