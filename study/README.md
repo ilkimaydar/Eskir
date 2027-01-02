@@ -17,14 +17,15 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `src/facts/` | counts on Wikidata, TempReason, software versions and dialogues |
 | `src/published/` | the cost model on answers that others published (StaleBench, MemFSM on ValidMem, Fortunate Recall, Izgorodin and Timoshina) |
 | `src/evaluation/` | predicted against measured changes, regret, limits, from the stored answers: `final_own.py` runs `eval_cpu.py` and `numbers_main.py` without rounding in between; `own_dots.py` gives every single cell; `eval_s4.py` judges the run with the larger model by the rules that its plan fixed beforehand, and `eval_r1.py` the router with the day of asking (`second_count_r1.py` counts it again); `eval_51.py` judges the run with the two larger models by the rules of amendment 3, `second_count_51.py` counts what decides once more with lines of its own, and `large.py` gives the tables of this run; `order.py` does it for the run on dates and places; `count_room.py`, `second_count_53.py` and `third_count_53.py` count, each with lines of its own, which needed notes come into view once outdated ones are hidden, and `last.py` what they could add to the measured changes, beside a few other late counts; `router_rules.py` and `routers_without_model.py` hold two routers that need no model; `contrasts.py` counts differences between the designs that no table shows, `eager_lazy.py` the data of the figure that compares them; `twins.py` counts the run with exchanged dates (`results/reading/MEM-25a`); `intervals.py`, `revision.py`, `regret.py`, `threshold_published.py` and `need_once.py` give the intervals and the further counts that the text prints; `score_by_hand.py` compares the value match with a reading by hand |
+| `src/evaluation/upg_*.py`, `ref2_*.py`, `pick.py`, `second_pick.py`, `later_*.py` | counts made after the runs, from the stored answers; what each computes and how to run them stands on the front page of the repository, their plans in `plans/PLAN_UPG_MEM.md` and `plans/PLAN_REF2_MEM.md` |
 | `src/theory/` | a program that tests every statement behind the method on random small cases in exact fractions |
 | `src/tables/recount.py` | counts the main numbers again from the stored rows, with code of its own |
 | `src/fetch_public.py` | fetches the published answers with their checksums |
-| `results/` | what the runs wrote; `results/paper/printed_numbers.csv` lists every number of the text with its file; `results/figures/` holds the data behind each figure |
+| `results/` | what the runs wrote; `results/paper/printed_numbers.csv` lists the numbers of the text with their files, `printed_numbers_later.csv` those of the counts made after the runs; `results/figures/` holds the data behind each figure |
 | `plans/` | hypotheses, limits and settings that were fixed before the runs |
 | `tests/` | unit tests, and a test that repeats known results |
 
-`MANIFEST.tsv` lists every file with size and SHA-256. `PROVENANCE.tsv` gives for every program the SHA-256 of the file that ran, and says whether anything besides comments was changed for this archive.
+`MANIFEST.tsv` lists every file with size and SHA-256. `PROVENANCE.tsv` gives for every program the SHA-256 of the file that ran, and says whether anything besides comments was changed for this archive. For the counts made after the runs it gives a SHA-256 only where the public file is the one that we used.
 
 ## Which file, which program
 | numbers in | made by |
@@ -62,6 +63,7 @@ The notebook `Eskir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/order_table.csv` | `src/reading_order/`, then `src/evaluation/order.py` |
 | `results/paper/closing_alarms.csv` | `src/facts/alarms.py` |
 | `results/paper/alarms_all.csv` | `src/facts/alarms.py` |
+| `results/paper/upg*`, `ref2*`, `pick.json`, `printed_numbers_later.csv` | `src/evaluation/upg_*.py`, `ref2_*.py`, `pick.py`, `later_tables.py`, `later_numbers.py` (after the runs) |
 
 ## Runs, machine and time
 Machine of all runs but one: Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13. The run MEM-51 used a graphics processor, an NVIDIA A100 with 80 GB, for 33 minutes; it is not in the sum below, nor are the five minutes of MEM-53, which came last and has no reading model. The file `result.json` of MEM-53 counts 7 questions about the present that hiding would serve, `count_room.py` counts 8: one is a near tie, whose needed note takes the last place of the list built again even with nothing hidden, while the runs had not shown it. Times are the minutes from the first to the last cell of the run. "Beside other jobs" means that other programs ran on the same machine, so these times are upper values.
@@ -89,6 +91,8 @@ Machine of all runs but one: Google Colab, high-memory runtime without a graphic
 | MEM-52b | do the dates count or the place in the list: the same dated notes in order of time, shuffled, and without dates, read by Qwen3-8B (GGUF file with 4 bits, llama.cpp on 8 threads), part 2 of 2 | `cd src/reading_order; PYTHONPATH=../reading python3 order_read.py 2/2 47` | 46.8 | beside other jobs | `results/reading/MEM-52b` |
 
 Together about 17.6 hours. The runs with our own reading model that are in this archive: MEM-S1 (real histories), MEM-S4 (real histories), MEM-S2 (ValidMem), MEM-S3a (Memora), MEM-S3b (Memora), MEM-25a (exchanged dates), MEM-R1 (the router once more, with the day of asking in its prompt), MEM-51 (two larger models on a graphics processor, all three sets), MEM-52a (order of the notes), MEM-52b (order of the notes). The programs in `src/published/`, `src/evaluation/`, `src/theory/` and `src/tables/` need seconds to a few minutes each on two processors.
+
+The counts made after the runs are repeated by the commands on the front page of the repository.
 
 ## Data
 All data are public. Addresses, versions, sizes, SHA-256, licences and what may be passed on stand in `DATA_SOURCES.md` and `data_files.csv`. The programs fetch what they need from the official address and stop if a checksum differs. Wikidata is read live through its public query services, so counts made later differ a little from ours of December 2026; our counts per subject are stored.

@@ -1,0 +1,2928 @@
+{
+ "R1": {
+  "q8b.real.study.compared": {
+   "n": 100,
+   "date rule takes for past": 100,
+   "model reads as present": 78,
+   "right": {
+    "P": 49,
+    "A": 0,
+    "B|with the day": 12,
+    "B|date rule": 49,
+    "G": 50
+   }
+  },
+  "q8b.validmem.study.compared": {
+   "n": 98,
+   "date rule takes for past": 98,
+   "model reads as present": 98,
+   "right": {
+    "P": 43,
+    "A": 4,
+    "B|with the day": 4,
+    "B|date rule": 43,
+    "G": 49
+   }
+  },
+  "q8b.validmem.authors.compared": {
+   "n": 2,
+   "date rule takes for past": 0,
+   "model reads as present": 1,
+   "right": {
+    "P": 2,
+    "A": 0,
+    "B|with the day": 1,
+    "B|date rule": 0,
+    "G": 2
+   }
+  },
+  "q8b.validmem.authors.losses": {
+   "n": 50,
+   "date rule takes for past": 0,
+   "model reads as present": 19,
+   "right": {
+    "P": 36,
+    "A": 5,
+    "B|with the day": 32,
+    "B|date rule": 5,
+    "G": 34
+   }
+  },
+  "q8b.memora.study.compared": {
+   "n": 53,
+   "date rule takes for past": 53,
+   "model reads as present": 0,
+   "right": {
+    "P": 8,
+    "A": 0,
+    "B|with the day": 8,
+    "B|date rule": 8,
+    "G": 7
+   }
+  },
+  "q8b.memora.study.losses": {
+   "n": 27,
+   "date rule takes for past": 27,
+   "model reads as present": 0,
+   "right": {
+    "P": 1,
+    "A": 0,
+    "B|with the day": 1,
+    "B|date rule": 1,
+    "G": 2
+   }
+  },
+  "q8b.validmem.authors.all": {
+   "n": 52,
+   "date rule takes for past": 0,
+   "model reads as present": 20,
+   "right": {
+    "P": 38,
+    "A": 5,
+    "B|with the day": 33,
+    "B|date rule": 5,
+    "G": 36
+   }
+  },
+  "q8b.validmem.gain, compared past": {
+   "points": 8.5,
+   "past questions": 100
+  },
+  "q8b.validmem.gain, every past": {
+   "points": 5.666666666666667,
+   "past questions": 150
+  },
+  "phi4.real.study.compared": {
+   "n": 100,
+   "date rule takes for past": 100,
+   "model reads as present": 1,
+   "right": {
+    "P": 62,
+    "A": 0,
+    "B|with the day": 61,
+    "B|date rule": 62,
+    "G": 81
+   }
+  },
+  "phi4.validmem.study.compared": {
+   "n": 98,
+   "date rule takes for past": 98,
+   "model reads as present": 55,
+   "right": {
+    "P": 74,
+    "A": 5,
+    "B|with the day": 33,
+    "B|date rule": 74,
+    "G": 78
+   }
+  },
+  "phi4.validmem.authors.compared": {
+   "n": 2,
+   "date rule takes for past": 0,
+   "model reads as present": 0,
+   "right": {
+    "P": 2,
+    "A": 1,
+    "B|with the day": 2,
+    "B|date rule": 1,
+    "G": 2
+   }
+  },
+  "phi4.validmem.authors.losses": {
+   "n": 50,
+   "date rule takes for past": 0,
+   "model reads as present": 11,
+   "right": {
+    "P": 36,
+    "A": 5,
+    "B|with the day": 35,
+    "B|date rule": 5,
+    "G": 36
+   }
+  },
+  "phi4.memora.study.compared": {
+   "n": 53,
+   "date rule takes for past": 53,
+   "model reads as present": 0,
+   "right": {
+    "P": 24,
+    "A": 3,
+    "B|with the day": 24,
+    "B|date rule": 24,
+    "G": 26
+   }
+  },
+  "phi4.memora.study.losses": {
+   "n": 27,
+   "date rule takes for past": 27,
+   "model reads as present": 0,
+   "right": {
+    "P": 15,
+    "A": 1,
+    "B|with the day": 15,
+    "B|date rule": 15,
+    "G": 17
+   }
+  },
+  "phi4.validmem.authors.all": {
+   "n": 52,
+   "date rule takes for past": 0,
+   "model reads as present": 11,
+   "right": {
+    "P": 38,
+    "A": 6,
+    "B|with the day": 37,
+    "B|date rule": 6,
+    "G": 38
+   }
+  },
+  "phi4.validmem.gain, compared past": {
+   "points": 15.038461538461537,
+   "past questions": 100
+  },
+  "phi4.validmem.gain, every past": {
+   "points": 10.025641025641026,
+   "past questions": 150
+  },
+  "LongMemEval": {
+   "past questions": 17,
+   "date rule takes for past": 0.0
+  }
+ },
+ "R2": {
+  "close - show": {
+   "cases": [
+    {
+     "set": "real",
+     "model": "q8b",
+     "value": -10.288461538461538,
+     "lo": -14.027859450529517,
+     "hi": -6.408825214139789,
+     "p": 9.99990000099999e-06,
+     "p_holm": 5.999940000599994e-05
+    },
+    {
+     "set": "real",
+     "model": "phi4",
+     "value": -13.121794871794872,
+     "lo": -15.321325348933879,
+     "hi": -10.8805960254686,
+     "p": 9.99990000099999e-06,
+     "p_holm": 5.999940000599994e-05
+    },
+    {
+     "set": "validmem",
+     "model": "q8b",
+     "value": -9.978819962520582,
+     "lo": -12.66772640239264,
+     "hi": -7.4102281912615915,
+     "p": 9.99990000099999e-06,
+     "p_holm": 5.999940000599994e-05
+    },
+    {
+     "set": "validmem",
+     "model": "phi4",
+     "value": -16.4688928642417,
+     "lo": -19.225747669951602,
+     "hi": -14.040477279291425,
+     "p": 9.99990000099999e-06,
+     "p_holm": 5.999940000599994e-05
+    },
+    {
+     "set": "memora",
+     "model": "q8b",
+     "value": -3.468979982449864,
+     "lo": -12.015944358319725,
+     "hi": 4.501264086337261,
+     "p": 0.4521054789452105,
+     "p_holm": 0.4521054789452105
+    },
+    {
+     "set": "memora",
+     "model": "phi4",
+     "value": -14.420827885664936,
+     "lo": -21.381787084912087,
+     "hi": -8.26345242018368,
+     "p": 0.002159978400215998,
+     "p_holm": 0.004319956800431996
+    }
+   ],
+   "interval above zero": 0,
+   "interval below zero": 5,
+   "holm above": 0,
+   "holm below": 5
+  },
+  "marks model - show": {
+   "cases": [
+    {
+     "set": "real",
+     "model": "q8b",
+     "value": -7.6730769230769225,
+     "lo": -11.405130012562559,
+     "hi": -3.971569995514114,
+     "p": 0.00014999850001499985,
+     "p_holm": 0.0005999940000599994
+    },
+    {
+     "set": "real",
+     "model": "phi4",
+     "value": -0.21794871794871795,
+     "lo": -0.6957679988736953,
+     "hi": 0.0,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    {
+     "set": "validmem",
+     "model": "q8b",
+     "value": -9.760871244571865,
+     "lo": -12.3907558255462,
+     "hi": -7.196662088619833,
+     "p": 9.99990000099999e-06,
+     "p_holm": 5.999940000599994e-05
+    },
+    {
+     "set": "validmem",
+     "model": "phi4",
+     "value": -10.14838004372888,
+     "lo": -13.047756482156348,
+     "hi": -7.680038711288711,
+     "p": 9.99990000099999e-06,
+     "p_holm": 5.999940000599994e-05
+    },
+    {
+     "set": "memora",
+     "model": "q8b",
+     "value": -0.1791880134126126,
+     "lo": -7.927552200832736,
+     "hi": 6.791799459341195,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    {
+     "set": "memora",
+     "model": "phi4",
+     "value": -4.779489672537801,
+     "lo": -7.916743148017156,
+     "hi": -1.793322838777391,
+     "p": 0.06278937210627894,
+     "p_holm": 0.18836811631883682
+    }
+   ],
+   "interval above zero": 0,
+   "interval below zero": 4,
+   "holm above": 0,
+   "holm below": 3
+  },
+  "marks date rule - show": {
+   "cases": [
+    {
+     "set": "real",
+     "model": "q8b",
+     "value": 0.391025641025641,
+     "lo": -2.8516018299436166,
+     "hi": 3.555229668808347,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    {
+     "set": "real",
+     "model": "phi4",
+     "value": 0.391025641025641,
+     "lo": 0.0,
+     "hi": 1.2413512413512413,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    {
+     "set": "validmem",
+     "model": "q8b",
+     "value": -1.478819962520582,
+     "lo": -3.325279991009363,
+     "hi": -0.20757020757020758,
+     "p": 0.12613873861261388,
+     "p_holm": 0.6306936930630693
+    },
+    {
+     "set": "validmem",
+     "model": "phi4",
+     "value": -1.430431325780163,
+     "lo": -3.434543872499744,
+     "hi": 0.0,
+     "p": 0.24714752852471475,
+     "p_holm": 0.988590114098859
+    },
+    {
+     "set": "memora",
+     "model": "q8b",
+     "value": -0.1791880134126126,
+     "lo": -7.927552200832736,
+     "hi": 6.791799459341195,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    {
+     "set": "memora",
+     "model": "phi4",
+     "value": -5.785123966942149,
+     "lo": -11.207933921002104,
+     "hi": -0.34917834830893246,
+     "p": 0.0942390576094239,
+     "p_holm": 0.5654343456565434
+    }
+   ],
+   "interval above zero": 0,
+   "interval below zero": 2,
+   "holm above": 0,
+   "holm below": 0
+  },
+  "printed - show": {
+   "cases": [
+    {
+     "set": "real",
+     "model": "q8b",
+     "value": 3.7371794871794872,
+     "lo": 0.4510641621260604,
+     "hi": 7.171358111630139,
+     "p": 0.02911970880291197,
+     "p_holm": 0.11647883521164788
+    },
+    {
+     "set": "real",
+     "model": "phi4",
+     "value": 4.532051282051283,
+     "lo": 2.137721129000199,
+     "hi": 6.8027378323430945,
+     "p": 0.00026999730002699973,
+     "p_holm": 0.0016199838001619985
+    },
+    {
+     "set": "validmem",
+     "model": "q8b",
+     "value": 0.7014510037765851,
+     "lo": -1.3267331669764642,
+     "hi": 2.6423801138475023,
+     "p": 0.5036049639503605,
+     "p_holm": 1.0
+    },
+    {
+     "set": "validmem",
+     "model": "phi4",
+     "value": 0.8717948717948718,
+     "lo": -0.660619142762,
+     "hi": 2.4216524216524213,
+     "p": 0.42445575544244557,
+     "p_holm": 1.0
+    },
+    {
+     "set": "memora",
+     "model": "q8b",
+     "value": 12.239605566464611,
+     "lo": 4.159464734065983,
+     "hi": 20.941248583506038,
+     "p": 0.01989980100198998,
+     "p_holm": 0.0994990050099499
+    },
+    {
+     "set": "memora",
+     "model": "phi4",
+     "value": 4.272674236603205,
+     "lo": -2.565384615384615,
+     "hi": 12.2347119986571,
+     "p": 0.4049059509404906,
+     "p_holm": 1.0
+    }
+   ],
+   "interval above zero": 3,
+   "interval below zero": 0,
+   "holm above": 1,
+   "holm below": 0
+  },
+  "printed - marks date rule": {
+   "cases": [
+    {
+     "set": "real",
+     "model": "q8b",
+     "value": 3.346153846153846,
+     "lo": 0.13988677209956657,
+     "hi": 6.74870599157423,
+     "p": 0.05977940220597794,
+     "p_holm": 0.17933820661793382
+    },
+    {
+     "set": "real",
+     "model": "phi4",
+     "value": 4.141025641025641,
+     "lo": 1.8548827059465356,
+     "hi": 6.263604419043448,
+     "p": 0.0005699943000569994,
+     "p_holm": 0.0034199658003419963
+    },
+    {
+     "set": "validmem",
+     "model": "q8b",
+     "value": 2.180270966297167,
+     "lo": -0.26964553523491597,
+     "hi": 4.780584259407794,
+     "p": 0.09343906560934391,
+     "p_holm": 0.17933820661793382
+    },
+    {
+     "set": "validmem",
+     "model": "phi4",
+     "value": 2.302226197575035,
+     "lo": 0.2035068857498764,
+     "hi": 4.904398362832785,
+     "p": 0.07826921730782692,
+     "p_holm": 0.17933820661793382
+    },
+    {
+     "set": "memora",
+     "model": "q8b",
+     "value": 12.418793579877226,
+     "lo": 4.794313920843641,
+     "hi": 20.11104757503616,
+     "p": 0.022909770902290977,
+     "p_holm": 0.09163908360916391
+    },
+    {
+     "set": "memora",
+     "model": "phi4",
+     "value": 10.057798203545353,
+     "lo": 3.3609681419769584,
+     "hi": 16.343608823224802,
+     "p": 0.015749842501574983,
+     "p_holm": 0.07874921250787492
+    }
+   ],
+   "interval above zero": 5,
+   "interval below zero": 0,
+   "holm above": 1,
+   "holm below": 0
+  },
+  "mean gain over show all": {
+   "A": {
+    "mean over six cases": -11.291296184188916,
+    "cases": [
+     -10.288461538461538,
+     -13.121794871794872,
+     -9.978819962520582,
+     -16.4688928642417,
+     -3.468979982449864,
+     -14.420827885664936
+    ]
+   },
+   "B|with the day": {
+    "mean over six cases": -5.4598257692128,
+    "cases": [
+     -7.6730769230769225,
+     -0.21794871794871795,
+     -9.760871244571865,
+     -10.14838004372888,
+     -0.1791880134126126,
+     -4.779489672537801
+    ]
+   },
+   "B|date rule": {
+    "mean over six cases": -1.348585331100704,
+    "cases": [
+     0.391025641025641,
+     0.391025641025641,
+     -1.478819962520582,
+     -1.430431325780163,
+     -0.1791880134126126,
+     -5.785123966942149
+    ]
+   },
+   "C": {
+    "mean over six cases": -35.61116331637316,
+    "cases": [
+     -10.288461538461538,
+     -13.121794871794872,
+     -18.00590661045622,
+     -21.973453236223623,
+     -64.58406390300246,
+     -85.69329973830024
+    ]
+   },
+   "D|with the day": {
+    "mean over six cases": -20.44273870359702,
+    "cases": [
+     -7.6730769230769225,
+     -0.21794871794871795,
+     -17.181716588591776,
+     -12.015492592216468,
+     -61.70549593009487,
+     -23.86270146965334
+    ]
+   },
+   "D|date rule": {
+    "mean over six cases": -25.938489554076753,
+    "cases": [
+     0.391025641025641,
+     0.391025641025641,
+     -9.287957892507501,
+     -6.717042979813366,
+     -61.70549593009487,
+     -78.70249180409607
+    ]
+   },
+   "G": {
+    "mean over six cases": 4.392459407978341,
+    "cases": [
+     3.7371794871794872,
+     4.532051282051283,
+     0.7014510037765851,
+     0.8717948717948718,
+     12.239605566464611,
+     4.272674236603205
+    ]
+   },
+   "L1": {
+    "mean over six cases": 1.6533745678752518,
+    "cases": [
+     0.391025641025641,
+     0.391025641025641,
+     0.0,
+     -1.212482607831445,
+     5.750377073906486,
+     4.600301659125188
+    ]
+   }
+  }
+ },
+ "R3": {
+  "other sets.now.arrival": {
+   "cells": 16,
+   "measured": 0.562131717972163,
+   "error": 1.9022868542365134,
+   "ratio": 3.3840589196760384,
+   "signed error": -1.9022868542365134,
+   "losses": 2.055568249888135,
+   "covariance": 0.7505398427109181,
+   "other changes": 1.0416666666666667
+  },
+  "other sets.now.question": {
+   "cells": 12,
+   "measured": 19.978787801821937,
+   "error": 3.3087937959294247,
+   "ratio": 0.1656153430703981,
+   "signed error": -1.6841696129228894,
+   "losses": 3.6216206711653562,
+   "covariance": 1.8583796815599418,
+   "other changes": 0.0
+  },
+  "other sets.past.arrival": {
+   "cells": 16,
+   "measured": 29.416666666666664,
+   "error": 8.202135416666668,
+   "ratio": 0.27882613314447596,
+   "signed error": -6.067197916666666,
+   "losses": 9.656835937500002,
+   "covariance": 1.6524088541666668,
+   "other changes": 0.4375
+  },
+  "other sets.past.question": {
+   "cells": 12,
+   "measured": 29.402777777777782,
+   "error": 8.831655555555555,
+   "ratio": 0.3003680680207841,
+   "signed error": -5.716655555555556,
+   "losses": 10.038750462962964,
+   "covariance": 1.4286689814814804,
+   "other changes": 0.10416666666666667
+  },
+  "other sets.other.arrival": {
+   "cells": 8,
+   "measured": 5.2150192554557115,
+   "error": 2.9570892169448006,
+   "ratio": 0.5670332307692308,
+   "signed error": 1.8324721865639706,
+   "losses": 0.0,
+   "covariance": 2.9570892169448006,
+   "other changes": 0.0
+  },
+  "other sets.other.question": {
+   "cells": 8,
+   "measured": 33.81471972614463,
+   "error": 8.412728391099703,
+   "ratio": 0.2487889433723506,
+   "signed error": 2.8924577449721856,
+   "losses": 0.0,
+   "covariance": 8.412728391099703,
+   "other changes": 0.0
+  },
+  "other sets.all": {
+   "cells": 72,
+   "measured": 19.228853791141955,
+   "error": 5.532148464119815,
+   "ratio": 0.28770037591467246,
+   "signed error": -2.4794752625542085,
+   "losses": 4.879485008440972,
+   "covariance": 2.3451431107068674,
+   "other changes": 0.3460648148148148
+  },
+  "other sets.now": {
+   "cells": 28,
+   "measured": 8.88355575390778,
+   "error": 2.5050755435334753,
+   "ratio": 0.2819901864668908,
+   "signed error": -1.8088080365306747,
+   "losses": 2.7267335732926585,
+   "covariance": 1.2253283450747856,
+   "other changes": 0.5952380952380952
+  },
+  "own.now.arrival": {
+   "cells": 16,
+   "measured": 1.0296682626538987,
+   "error": 0.8778650653147716,
+   "ratio": 0.8525707717281051,
+   "signed error": -0.08115226254660557,
+   "losses": 1.2327693802218391,
+   "covariance": 0.670936948068711,
+   "other changes": 1.0110294117647058
+  },
+  "own.now.question": {
+   "cells": 12,
+   "measured": 19.420295637634897,
+   "error": 3.256136531790098,
+   "ratio": 0.1676666819366014,
+   "signed error": 2.0832521648650335,
+   "losses": 1.8275664198038,
+   "covariance": 1.4460701119862982,
+   "other changes": 0.0
+  },
+  "own.past.arrival": {
+   "cells": 16,
+   "measured": 30.607311320754718,
+   "error": 7.826998383997203,
+   "ratio": 0.25572316045577453,
+   "signed error": 4.088272842417888,
+   "losses": 6.8471981881979875,
+   "covariance": 1.3477242791028832,
+   "other changes": 0.2429245283018868
+  },
+  "own.past.question": {
+   "cells": 12,
+   "measured": 32.52358490566038,
+   "error": 7.71023206382483,
+   "ratio": 0.23706587346350458,
+   "signed error": 3.048758152806896,
+   "losses": 7.8813300227663285,
+   "covariance": 0.6141325501364651,
+   "other changes": 0.31446540880503143
+  },
+  "own.other.arrival": {
+   "cells": 8,
+   "measured": 6.189083820662768,
+   "error": 1.2056823344911989,
+   "ratio": 0.19480788585637324,
+   "signed error": 0.9411320699409342,
+   "losses": 0.0,
+   "covariance": 1.2056823344911989,
+   "other changes": 0.0
+  },
+  "own.other.question": {
+   "cells": 8,
+   "measured": 31.871345029239766,
+   "error": 3.3277638540796435,
+   "ratio": 0.10441240716470074,
+   "signed error": 3.3277638540796435,
+   "losses": 0.0,
+   "covariance": 3.3277638540796435,
+   "other changes": 0.0
+  },
+  "own.all": {
+   "cells": 72,
+   "measured": 19.91668987018474,
+   "error": 4.265858442290798,
+   "ratio": 0.2141851115870807,
+   "signed error": 2.2201280622523374,
+   "losses": 3.413697755632761,
+   "covariance": 1.2956747373442417,
+   "other changes": 0.33106733259341475
+  },
+  "own.now": {
+   "cells": 28,
+   "measured": 8.911365709074328,
+   "error": 1.8971242652327687,
+   "ratio": 0.21288816183370768,
+   "signed error": 0.8464496349155256,
+   "losses": 1.4876823971855369,
+   "covariance": 1.0031368754619625,
+   "other changes": 0.5777310924369747
+  }
+ },
+ "R3 cells": [
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 1.95,
+   "error": -1.45,
+   "losses": -1.4625,
+   "covariance": 0.012500000000000011,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "A",
+   "kind": "past",
+   "measured": -49.0,
+   "predicted": -24.1956,
+   "error": -24.804399999999998,
+   "losses": -24.314399999999996,
+   "covariance": 0.5099999999999993,
+   "other changes": -1.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "E",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 1.37,
+   "error": -0.8700000000000003,
+   "losses": -1.0275,
+   "covariance": 0.15749999999999995,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "E",
+   "kind": "past",
+   "measured": -30.0,
+   "predicted": -17.107999999999997,
+   "error": -12.892000000000001,
+   "losses": -17.192,
+   "covariance": 4.299999999999998,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "B",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 1.95,
+   "error": -1.45,
+   "losses": -1.4625,
+   "covariance": 0.012500000000000011,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "B",
+   "kind": "past",
+   "measured": -37.0,
+   "predicted": -19.063200000000002,
+   "error": -17.936799999999998,
+   "losses": -19.156799999999997,
+   "covariance": 1.2199999999999989,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "F",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 1.37,
+   "error": -0.8700000000000003,
+   "losses": -1.0275,
+   "covariance": 0.15749999999999995,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "F",
+   "kind": "past",
+   "measured": -21.0,
+   "predicted": -13.930799999999998,
+   "error": -7.0692,
+   "losses": -13.9992,
+   "covariance": 6.93,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "C",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 1.9800000000000002,
+   "error": -1.48,
+   "losses": -1.4850000000000003,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "C",
+   "kind": "past",
+   "measured": -49.0,
+   "predicted": -24.44,
+   "error": -24.56,
+   "losses": -24.56,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "D",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 1.9800000000000002,
+   "error": -1.48,
+   "losses": -1.4850000000000003,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "real",
+   "design": "D",
+   "kind": "past",
+   "measured": -37.0,
+   "predicted": -19.063200000000002,
+   "error": -17.936799999999998,
+   "losses": -19.156799999999997,
+   "covariance": 1.2199999999999989,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 1.2155440414507774,
+   "error": -1.2155440414507774,
+   "losses": -1.7175709415017857,
+   "covariance": 0.5020269000510081,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "A",
+   "kind": "past",
+   "measured": -48.0,
+   "predicted": -24.114133333333335,
+   "error": -23.885866666666665,
+   "losses": -23.903644444444446,
+   "covariance": 0.01777777777778322,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "A",
+   "kind": "other",
+   "measured": -2.4390243902439024,
+   "predicted": -1.7748780487804878,
+   "error": -0.6641463414634147,
+   "losses": 0.0,
+   "covariance": -0.6641463414634147,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "B",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 1.1326424870466323,
+   "error": -1.1326424870466323,
+   "losses": -1.6561464737308387,
+   "covariance": 0.5235039866842064,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "B",
+   "kind": "past",
+   "measured": -29.333333333333332,
+   "predicted": -18.900266666666667,
+   "error": -10.433066666666665,
+   "losses": -18.73528888888889,
+   "covariance": 8.302222222222222,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "B",
+   "kind": "other",
+   "measured": -2.4390243902439024,
+   "predicted": -1.7748780487804878,
+   "error": -0.6641463414634147,
+   "losses": 0.0,
+   "covariance": -0.6641463414634147,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "C",
+   "kind": "now",
+   "measured": -7.772020725388601,
+   "predicted": -4.491709844559585,
+   "error": -3.2803108808290156,
+   "losses": -3.615890359472737,
+   "covariance": 0.3355794786437216,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "C",
+   "kind": "past",
+   "measured": -48.66666666666667,
+   "predicted": -24.277066666666666,
+   "error": -24.3896,
+   "losses": -24.06515555555556,
+   "covariance": -0.32444444444444387,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "C",
+   "kind": "other",
+   "measured": -21.951219512195124,
+   "predicted": -17.748780487804876,
+   "error": -4.2024390243902445,
+   "losses": 0.0,
+   "covariance": -4.2024390243902445,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "D",
+   "kind": "now",
+   "measured": -7.253886010362693,
+   "predicted": -4.192746113989637,
+   "error": -3.0611398963730565,
+   "losses": -3.4289350049665765,
+   "covariance": 0.3677951085935202,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "D",
+   "kind": "past",
+   "measured": -30.0,
+   "predicted": -19.063200000000002,
+   "error": -10.936799999999996,
+   "losses": -18.896800000000002,
+   "covariance": 7.960000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "D",
+   "kind": "other",
+   "measured": -19.51219512195122,
+   "predicted": -15.973902439024389,
+   "error": -3.53829268292683,
+   "losses": 0.0,
+   "covariance": -3.53829268292683,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.9803921568627451,
+   "predicted": 1.2549019607843137,
+   "error": -0.2745098039215686,
+   "losses": 2.43598615916955,
+   "covariance": 4.1522491349480966,
+   "other changes": -6.862745098039216
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "A",
+   "kind": "past",
+   "measured": -11.25,
+   "predicted": -21.0795,
+   "error": 9.829500000000001,
+   "losses": 11.376375,
+   "covariance": -0.2968749999999992,
+   "other changes": -1.25
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "A",
+   "kind": "other",
+   "measured": -7.017543859649122,
+   "predicted": -16.596666666666664,
+   "error": 9.579122807017542,
+   "losses": 0.0,
+   "covariance": 9.579122807017542,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "B",
+   "kind": "now",
+   "measured": 0.9803921568627451,
+   "predicted": 1.2549019607843137,
+   "error": -0.2745098039215686,
+   "losses": 2.43598615916955,
+   "covariance": 4.1522491349480966,
+   "other changes": -6.862745098039216
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "B",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "B",
+   "kind": "other",
+   "measured": -7.017543859649122,
+   "predicted": -16.596666666666664,
+   "error": 9.579122807017542,
+   "losses": 0.0,
+   "covariance": 9.579122807017542,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "C",
+   "kind": "now",
+   "measured": -59.80392156862745,
+   "predicted": -64.47450980392156,
+   "error": 4.670588235294115,
+   "losses": 0.4991157247212552,
+   "covariance": 4.17147251057286,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "C",
+   "kind": "past",
+   "measured": -10.0,
+   "predicted": -24.44,
+   "error": 14.44,
+   "losses": 13.190000000000001,
+   "covariance": 1.2499999999999998,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "C",
+   "kind": "other",
+   "measured": -52.63157894736842,
+   "predicted": -72.77,
+   "error": 20.138421052631582,
+   "losses": 0.0,
+   "covariance": 20.138421052631582,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "D",
+   "kind": "now",
+   "measured": -59.80392156862745,
+   "predicted": -64.47450980392156,
+   "error": 4.670588235294115,
+   "losses": 0.4991157247212552,
+   "covariance": 4.17147251057286,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "D",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "q8b",
+   "set": "memora",
+   "design": "D",
+   "kind": "other",
+   "measured": -52.63157894736842,
+   "predicted": -72.77,
+   "error": 20.138421052631582,
+   "losses": 0.0,
+   "covariance": 20.138421052631582,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 4.781700000000001,
+   "error": -4.281700000000001,
+   "losses": -4.286700000000001,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "A",
+   "kind": "past",
+   "measured": -62.0,
+   "predicted": -59.4,
+   "error": -2.6000000000000023,
+   "losses": -1.980000000000004,
+   "covariance": 0.38000000000000256,
+   "other changes": -1.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "E",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 3.3327000000000004,
+   "error": -2.8327,
+   "losses": -2.9877000000000002,
+   "covariance": 0.15500000000000003,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "E",
+   "kind": "past",
+   "measured": -42.0,
+   "predicted": -42.0,
+   "error": 0.0,
+   "losses": -1.4000000000000012,
+   "covariance": 1.4000000000000012,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "B",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 1.0143000000000002,
+   "error": -1.0143000000000002,
+   "losses": -0.9093,
+   "covariance": -0.105,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "B",
+   "kind": "past",
+   "measured": -1.0,
+   "predicted": -0.6,
+   "error": -0.4,
+   "losses": -0.019999999999999966,
+   "covariance": -0.38000000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "F",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 0.9660000000000002,
+   "error": -0.9660000000000002,
+   "losses": -0.8660000000000001,
+   "covariance": -0.1,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "F",
+   "kind": "past",
+   "measured": -1.0,
+   "predicted": -0.6,
+   "error": -0.4,
+   "losses": -0.019999999999999966,
+   "covariance": -0.38000000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "C",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 4.781700000000001,
+   "error": -4.281700000000001,
+   "losses": -4.286700000000001,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "C",
+   "kind": "past",
+   "measured": -62.0,
+   "predicted": -60.0,
+   "error": -2.0000000000000018,
+   "losses": -2.0000000000000018,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "D",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 1.0143000000000002,
+   "error": -1.0143000000000002,
+   "losses": -0.9093,
+   "covariance": -0.105,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "real",
+   "design": "D",
+   "kind": "past",
+   "measured": -1.0,
+   "predicted": -0.6,
+   "error": -0.4,
+   "losses": -0.019999999999999966,
+   "covariance": -0.38000000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "A",
+   "kind": "now",
+   "measured": -1.0362694300518136,
+   "predicted": 4.333886010362694,
+   "error": -5.370155440414508,
+   "losses": -5.866813068807216,
+   "covariance": 0.49665762839270855,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "A",
+   "kind": "past",
+   "measured": -67.33333333333333,
+   "predicted": -57.199999999999996,
+   "error": -10.133333333333338,
+   "losses": -8.262222222222226,
+   "covariance": -1.8711111111111123,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "A",
+   "kind": "other",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "B",
+   "kind": "now",
+   "measured": -1.0362694300518136,
+   "predicted": 3.0531606217616583,
+   "error": -4.089430051813472,
+   "losses": -3.7082117640742043,
+   "covariance": -0.3812182877392682,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "B",
+   "kind": "past",
+   "measured": -28.000000000000004,
+   "predicted": -24.4,
+   "error": -3.600000000000003,
+   "losses": -3.5244444444444465,
+   "covariance": -0.07555555555555649,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "B",
+   "kind": "other",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "C",
+   "kind": "now",
+   "measured": -9.32642487046632,
+   "predicted": -2.7530569948186514,
+   "error": -6.57336787564767,
+   "losses": -6.908947354291392,
+   "covariance": 0.3355794786437216,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "C",
+   "kind": "past",
+   "measured": -54.0,
+   "predicted": -49.199999999999996,
+   "error": -4.80000000000001,
+   "losses": -7.1066666666666665,
+   "covariance": 2.306666666666657,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "C",
+   "kind": "other",
+   "measured": -7.317073170731707,
+   "predicted": -10.5,
+   "error": 3.182926829268293,
+   "losses": 0.0,
+   "covariance": 3.182926829268293,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "D",
+   "kind": "now",
+   "measured": -3.1088082901554404,
+   "predicted": 1.2939378238341965,
+   "error": -4.402746113989637,
+   "losses": -3.9839429246422724,
+   "covariance": -0.41880318934736477,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "D",
+   "kind": "past",
+   "measured": -28.666666666666668,
+   "predicted": -26.400000000000002,
+   "error": -2.2666666666666666,
+   "losses": -3.81333333333333,
+   "covariance": 1.5466666666666629,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "D",
+   "kind": "other",
+   "measured": -2.4390243902439024,
+   "predicted": -4.2,
+   "error": 1.7609756097560978,
+   "losses": 0.0,
+   "covariance": 1.7609756097560978,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 2.4706862745098044,
+   "error": -2.4706862745098044,
+   "losses": -0.7598058439061907,
+   "covariance": -0.7304882737408689,
+   "other changes": -0.9803921568627451
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "A",
+   "kind": "past",
+   "measured": -43.75,
+   "predicted": -51.0,
+   "error": 7.250000000000001,
+   "losses": 10.625000000000002,
+   "covariance": 0.37499999999999756,
+   "other changes": -3.75
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "A",
+   "kind": "other",
+   "measured": -17.543859649122805,
+   "predicted": -15.105263157894736,
+   "error": -2.4385964912280707,
+   "losses": 0.0,
+   "covariance": -2.4385964912280707,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "B",
+   "kind": "now",
+   "measured": -1.9607843137254901,
+   "predicted": -0.08637254901960782,
+   "error": -1.8744117647058824,
+   "losses": -0.27887158785082666,
+   "covariance": 0.3652441368704345,
+   "other changes": -1.9607843137254901
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "B",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "B",
+   "kind": "other",
+   "measured": -5.263157894736842,
+   "predicted": -4.531578947368421,
+   "error": -0.7315789473684213,
+   "losses": 0.0,
+   "covariance": -0.7315789473684213,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "C",
+   "kind": "now",
+   "measured": -69.6078431372549,
+   "predicted": -65.22362745098039,
+   "error": -4.384215686274507,
+   "losses": -12.227352941176473,
+   "covariance": 7.843137254901967,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "C",
+   "kind": "past",
+   "measured": -32.5,
+   "predicted": -36.75,
+   "error": 4.249999999999998,
+   "losses": 7.656249999999998,
+   "covariance": -2.1562499999999982,
+   "other changes": -1.25
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "C",
+   "kind": "other",
+   "measured": -92.98245614035088,
+   "predicted": -81.56842105263156,
+   "error": -11.41403508771931,
+   "losses": 0.0,
+   "covariance": -11.41403508771931,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "D",
+   "kind": "now",
+   "measured": -21.568627450980394,
+   "predicted": -21.975196078431374,
+   "error": 0.40656862745098166,
+   "losses": -4.130148019992308,
+   "covariance": 4.536716647443289,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "D",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "other sets",
+   "model": "phi4",
+   "set": "memora",
+   "design": "D",
+   "kind": "other",
+   "measured": -21.052631578947366,
+   "predicted": -18.126315789473683,
+   "error": -2.9263157894736853,
+   "losses": 0.0,
+   "covariance": -2.9263157894736853,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.4875,
+   "covariance": 0.012500000000000011,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "A",
+   "kind": "past",
+   "measured": -49.0,
+   "predicted": -56.92499999999999,
+   "error": 7.924999999999994,
+   "losses": 8.414999999999996,
+   "covariance": 0.5099999999999993,
+   "other changes": -1.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "E",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.3425,
+   "covariance": 0.15749999999999995,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "E",
+   "kind": "past",
+   "measured": -30.0,
+   "predicted": -40.25,
+   "error": 10.249999999999998,
+   "losses": 5.949999999999999,
+   "covariance": 4.299999999999998,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "B",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.4875,
+   "covariance": 0.012500000000000011,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "B",
+   "kind": "past",
+   "measured": -37.0,
+   "predicted": -44.849999999999994,
+   "error": 7.849999999999996,
+   "losses": 6.629999999999997,
+   "covariance": 1.2199999999999989,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "F",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.3425,
+   "covariance": 0.15749999999999995,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "F",
+   "kind": "past",
+   "measured": -21.0,
+   "predicted": -32.77499999999999,
+   "error": 11.774999999999993,
+   "losses": 4.8449999999999935,
+   "covariance": 6.93,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "C",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.49500000000000005,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "C",
+   "kind": "past",
+   "measured": -49.0,
+   "predicted": -57.49999999999999,
+   "error": 8.499999999999996,
+   "losses": 8.499999999999996,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "D",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.49500000000000005,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "real",
+   "design": "D",
+   "kind": "past",
+   "measured": -37.0,
+   "predicted": -44.849999999999994,
+   "error": 7.849999999999996,
+   "losses": 6.629999999999997,
+   "covariance": 1.2199999999999989,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "A",
+   "kind": "now",
+   "measured": -0.7751937984496124,
+   "predicted": 0.811531007751938,
+   "error": -1.5867248062015504,
+   "losses": -1.580715551950003,
+   "covariance": -0.006009254251547382,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "A",
+   "kind": "past",
+   "measured": -41.0,
+   "predicted": -60.760000000000005,
+   "error": 19.760000000000005,
+   "losses": 19.600000000000005,
+   "covariance": 0.15999999999999903,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "A",
+   "kind": "other",
+   "measured": -3.7037037037037033,
+   "predicted": -3.1746031746031744,
+   "error": -0.5291005291005291,
+   "losses": 0.0,
+   "covariance": -0.5291005291005291,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "B",
+   "kind": "now",
+   "measured": -0.7751937984496124,
+   "predicted": 0.7388565891472868,
+   "error": -1.5140503875968991,
+   "losses": -1.5080411333453518,
+   "covariance": -0.006009254251547382,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "B",
+   "kind": "past",
+   "measured": -40.0,
+   "predicted": -60.13999999999999,
+   "error": 20.13999999999999,
+   "losses": 19.399999999999995,
+   "covariance": 0.7399999999999962,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "B",
+   "kind": "other",
+   "measured": -3.7037037037037033,
+   "predicted": -3.1746031746031744,
+   "error": -0.5291005291005291,
+   "losses": 0.0,
+   "covariance": -0.5291005291005291,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "C",
+   "kind": "now",
+   "measured": -8.527131782945736,
+   "predicted": -6.564922480620155,
+   "error": -1.9622093023255807,
+   "losses": -1.89610750555856,
+   "covariance": -0.06610179676702077,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "C",
+   "kind": "past",
+   "measured": -42.0,
+   "predicted": -61.38,
+   "error": 19.380000000000003,
+   "losses": 19.8,
+   "covariance": -0.41999999999999815,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "C",
+   "kind": "other",
+   "measured": -18.51851851851852,
+   "predicted": -19.047619047619047,
+   "error": 0.5291005291005291,
+   "losses": 0.0,
+   "covariance": 0.5291005291005291,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "D",
+   "kind": "now",
+   "measured": -7.751937984496124,
+   "predicted": -5.89874031007752,
+   "error": -1.8531976744186038,
+   "losses": -1.7931051319031304,
+   "covariance": -0.0600925425154733,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "D",
+   "kind": "past",
+   "measured": -41.0,
+   "predicted": -60.760000000000005,
+   "error": 19.760000000000005,
+   "losses": 19.600000000000005,
+   "covariance": 0.15999999999999903,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "validmem",
+   "design": "D",
+   "kind": "other",
+   "measured": -18.51851851851852,
+   "predicted": -19.047619047619047,
+   "error": 0.5291005291005291,
+   "losses": 0.0,
+   "covariance": 0.5291005291005291,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "A",
+   "kind": "now",
+   "measured": 2.941176470588235,
+   "predicted": 1.9896193771626298,
+   "error": 0.9515570934256056,
+   "losses": 2.9844290657439454,
+   "covariance": 3.8494809688581313,
+   "other changes": -5.88235294117647
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "A",
+   "kind": "past",
+   "measured": -15.09433962264151,
+   "predicted": -3.2145352900069883,
+   "error": -11.87980433263452,
+   "losses": -9.886212307002625,
+   "covariance": -0.10679957280170793,
+   "other changes": -1.8867924528301887
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "A",
+   "kind": "other",
+   "measured": -7.894736842105263,
+   "predicted": -12.18836565096953,
+   "error": 4.293628808864266,
+   "losses": 0.0,
+   "covariance": 4.293628808864266,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "B",
+   "kind": "now",
+   "measured": 2.941176470588235,
+   "predicted": 1.9896193771626298,
+   "error": 0.9515570934256056,
+   "losses": 2.9844290657439454,
+   "covariance": 3.8494809688581313,
+   "other changes": -5.88235294117647
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "B",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "B",
+   "kind": "other",
+   "measured": -7.894736842105263,
+   "predicted": -12.18836565096953,
+   "error": 4.293628808864266,
+   "losses": 0.0,
+   "covariance": 4.293628808864266,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "C",
+   "kind": "now",
+   "measured": -58.82352941176471,
+   "predicted": -64.53287197231833,
+   "error": 5.709342560553631,
+   "losses": 3.114186851211076,
+   "covariance": 2.595155709342556,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "C",
+   "kind": "past",
+   "measured": -13.20754716981132,
+   "predicted": -3.7037037037037033,
+   "error": -9.503843466107616,
+   "losses": -11.390635918937805,
+   "covariance": 1.8867924528301883,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "C",
+   "kind": "other",
+   "measured": -50.0,
+   "predicted": -57.89473684210527,
+   "error": 7.8947368421052655,
+   "losses": 0.0,
+   "covariance": 7.8947368421052655,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "D",
+   "kind": "now",
+   "measured": -58.82352941176471,
+   "predicted": -64.53287197231833,
+   "error": 5.709342560553631,
+   "losses": 3.114186851211076,
+   "covariance": 2.595155709342556,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "D",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "q8b",
+   "set": "memora",
+   "design": "D",
+   "kind": "other",
+   "measured": -50.0,
+   "predicted": -57.89473684210527,
+   "error": 7.8947368421052655,
+   "losses": 0.0,
+   "covariance": 7.8947368421052655,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.49500000000000005,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "A",
+   "kind": "past",
+   "measured": -62.0,
+   "predicted": -66.825,
+   "error": 4.825000000000001,
+   "losses": 5.445,
+   "covariance": 0.38000000000000256,
+   "other changes": -1.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "E",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.345,
+   "covariance": 0.15500000000000003,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "E",
+   "kind": "past",
+   "measured": -42.0,
+   "predicted": -47.25,
+   "error": 5.249999999999999,
+   "losses": 3.849999999999998,
+   "covariance": 1.4000000000000012,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "B",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.105,
+   "covariance": -0.105,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "B",
+   "kind": "past",
+   "measured": -1.0,
+   "predicted": -0.675,
+   "error": -0.32499999999999996,
+   "losses": 0.055000000000000104,
+   "covariance": -0.38000000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "F",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.1,
+   "covariance": -0.1,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "F",
+   "kind": "past",
+   "measured": -1.0,
+   "predicted": -0.675,
+   "error": -0.32499999999999996,
+   "losses": 0.055000000000000104,
+   "covariance": -0.38000000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "C",
+   "kind": "now",
+   "measured": 0.5,
+   "predicted": 0.0,
+   "error": 0.5,
+   "losses": 0.49500000000000005,
+   "covariance": 0.00499999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "C",
+   "kind": "past",
+   "measured": -62.0,
+   "predicted": -67.5,
+   "error": 5.500000000000005,
+   "losses": 5.500000000000005,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "D",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.105,
+   "covariance": -0.105,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "real",
+   "design": "D",
+   "kind": "past",
+   "measured": -1.0,
+   "predicted": -0.675,
+   "error": -0.32499999999999996,
+   "losses": 0.055000000000000104,
+   "covariance": -0.38000000000000006,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "A",
+   "kind": "now",
+   "measured": -1.550387596899225,
+   "predicted": 0.0,
+   "error": -1.550387596899225,
+   "losses": -1.53836908839613,
+   "covariance": -0.012018508503094764,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "A",
+   "kind": "past",
+   "measured": -70.0,
+   "predicted": -60.13999999999999,
+   "error": -9.860000000000003,
+   "losses": -9.699999999999998,
+   "covariance": -0.16000000000000458,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "A",
+   "kind": "other",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "B",
+   "kind": "now",
+   "measured": -1.550387596899225,
+   "predicted": 0.0,
+   "error": -1.550387596899225,
+   "losses": -0.9734991887506761,
+   "covariance": -0.5768884081485487,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "B",
+   "kind": "past",
+   "measured": -41.0,
+   "predicted": -33.480000000000004,
+   "error": -7.519999999999993,
+   "losses": -5.3999999999999995,
+   "covariance": -2.119999999999994,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "B",
+   "kind": "other",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "C",
+   "kind": "now",
+   "measured": -7.751937984496124,
+   "predicted": -6.104651162790697,
+   "error": -1.6472868217054266,
+   "losses": -1.50306471966829,
+   "covariance": -0.14422210203713648,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "C",
+   "kind": "past",
+   "measured": -71.0,
+   "predicted": -60.760000000000005,
+   "error": -10.239999999999993,
+   "losses": -9.799999999999997,
+   "covariance": -0.43999999999999595,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "C",
+   "kind": "other",
+   "measured": -3.7037037037037033,
+   "predicted": -8.73015873015873,
+   "error": 5.026455026455026,
+   "losses": 0.0,
+   "covariance": 5.026455026455026,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "D",
+   "kind": "now",
+   "measured": -3.10077519379845,
+   "predicted": -1.5261627906976742,
+   "error": -1.574612403100775,
+   "losses": -0.961668469442942,
+   "covariance": -0.6129439336578332,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "D",
+   "kind": "past",
+   "measured": -42.0,
+   "predicted": -34.1,
+   "error": -7.899999999999996,
+   "losses": -5.499999999999999,
+   "covariance": -2.399999999999997,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "validmem",
+   "design": "D",
+   "kind": "other",
+   "measured": -3.7037037037037033,
+   "predicted": -5.82010582010582,
+   "error": 2.1164021164021163,
+   "losses": 0.0,
+   "covariance": 2.1164021164021163,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "A",
+   "kind": "now",
+   "measured": 0.0,
+   "predicted": -1.4705882352941175,
+   "error": 1.4705882352941175,
+   "losses": 4.325259515570934,
+   "covariance": -1.3840830449826986,
+   "other changes": -1.4705882352941175
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "A",
+   "kind": "past",
+   "measured": -39.62264150943396,
+   "predicted": -47.169811320754725,
+   "error": 7.547169811320758,
+   "losses": 10.323958704165188,
+   "covariance": -2.7767888928444284,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "A",
+   "kind": "other",
+   "measured": -18.421052631578945,
+   "predicted": -18.421052631578945,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "B",
+   "kind": "now",
+   "measured": -2.941176470588235,
+   "predicted": -1.4705882352941175,
+   "error": -1.4705882352941175,
+   "losses": 1.124567474048443,
+   "covariance": 0.34602076124567466,
+   "other changes": -2.941176470588235
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "B",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "B",
+   "kind": "other",
+   "measured": -7.894736842105263,
+   "predicted": -7.894736842105263,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "C",
+   "kind": "now",
+   "measured": -64.70588235294117,
+   "predicted": -77.94117647058823,
+   "error": 13.235294117647056,
+   "losses": 5.882352941176472,
+   "covariance": 7.352941176470584,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "C",
+   "kind": "past",
+   "measured": -32.075471698113205,
+   "predicted": -35.63941299790356,
+   "error": 3.5639412997903577,
+   "losses": 7.800324354258137,
+   "covariance": -0.4627981488074029,
+   "other changes": -3.7735849056603774
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "C",
+   "kind": "other",
+   "measured": -89.47368421052632,
+   "predicted": -92.10526315789474,
+   "error": 2.631578947368418,
+   "losses": 0.0,
+   "covariance": 2.631578947368418,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "D",
+   "kind": "now",
+   "measured": -22.058823529411764,
+   "predicted": -27.941176470588236,
+   "error": 5.882352941176472,
+   "losses": 2.0761245674740527,
+   "covariance": 3.806228373702419,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "D",
+   "kind": "past",
+   "measured": 0.0,
+   "predicted": 0.0,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  },
+  {
+   "from": "own",
+   "model": "phi4",
+   "set": "memora",
+   "design": "D",
+   "kind": "other",
+   "measured": -21.052631578947366,
+   "predicted": -21.052631578947366,
+   "error": 0.0,
+   "losses": 0.0,
+   "covariance": 0.0,
+   "other changes": 0.0
+  }
+ ],
+ "R4": {
+  "router condition, least share of past questions, percent": [
+   0.0,
+   0.0,
+   1.57,
+   0.0,
+   0.0,
+   0.0,
+   6.04,
+   0.0,
+   4.96,
+   0.0,
+   5.02,
+   0.0
+  ],
+  "compared": {
+   "real": 300,
+   "validmem": 256,
+   "memora": 159
+  },
+  "losses": {
+   "real": 0,
+   "validmem": 128,
+   "memora": 80
+  },
+  "b by labels, memora present, compared, q8b": {
+   "n": 68,
+   "points": 7.352941176470589,
+   "interval": [
+    -5.633802816901409,
+    20.588235294117645
+   ]
+  },
+  "b by labels, memora present, all read, q8b": {
+   "n": 102,
+   "points": 5.88235294117647,
+   "interval": [
+    -4.301075268817205,
+    16.0
+   ]
+  },
+  "b by labels, memora present, compared, phi4": {
+   "n": 68,
+   "points": 5.88235294117647,
+   "interval": [
+    0.0,
+    14.925373134328357
+   ]
+  },
+  "b by labels, memora present, all read, phi4": {
+   "n": 102,
+   "points": 3.9215686274509802,
+   "interval": [
+    0.0,
+    10.638297872340425
+   ]
+  },
+  "marked, q8b.validmem.arrive.current": 1.0,
+  "marked, q8b.validmem.arrive.unrelated": 2.4,
+  "marked, q8b.validmem.ask.current": 8.8,
+  "marked, q8b.validmem.ask.unrelated": 24.4,
+  "marked, phi4.validmem.arrive.current": 0.5,
+  "marked, phi4.validmem.arrive.unrelated": 0.0,
+  "marked, phi4.validmem.ask.current": 8.8,
+  "marked, phi4.validmem.ask.unrelated": 12.2,
+  "marked, q8b.memora.arrive.outdated": 83.5,
+  "marked, q8b.memora.arrive.current": 0.0,
+  "marked, q8b.memora.arrive.older": 86.2,
+  "marked, q8b.memora.arrive.unrelated": 22.8,
+  "marked, q8b.memora.ask.outdated": 100.0,
+  "marked, q8b.memora.ask.current": 90.2,
+  "marked, q8b.memora.ask.older": 100.0,
+  "marked, q8b.memora.ask.unrelated": 100.0,
+  "marked, phi4.memora.arrive.outdated": 85.3,
+  "marked, phi4.memora.arrive.current": 1.0,
+  "marked, phi4.memora.arrive.older": 85.0,
+  "marked, phi4.memora.arrive.unrelated": 17.5,
+  "marked, phi4.memora.ask.outdated": 94.6,
+  "marked, phi4.memora.ask.current": 81.4,
+  "marked, phi4.memora.ask.older": 61.3,
+  "marked, phi4.memora.ask.unrelated": 94.7,
+  "cost": {
+   "q8b": {
+    "limit with 60 tests at the question": 45.846645712495814
+   },
+   "phi4": {
+    "limit with 60 tests at the question": 45.99104680442863
+   }
+  }
+ },
+ "R7": {
+  "q8b.real": {
+   "present": 200,
+   "spoilt by an outdated note, percent": 4.5,
+   "helped, percent": 4.0,
+   "b by labels": 0.5,
+   "ceiling": 3.519230769230769,
+   "ceiling of G, (1-pi) b": 0.391025641025641,
+   "gains": {
+    "A": -10.288461538461538,
+    "B|with the day": -7.6730769230769225,
+    "B|date rule": 0.391025641025641,
+    "C": -10.288461538461538,
+    "D|with the day": -7.6730769230769225,
+    "D|date rule": 0.391025641025641,
+    "L1": 0.391025641025641,
+    "G": 3.7371794871794872
+   },
+   "hiding designs above the ceiling": [],
+   "printed above the ceiling": true
+  },
+  "phi4.real": {
+   "present": 200,
+   "spoilt by an outdated note, percent": 0.5,
+   "helped, percent": 0.0,
+   "b by labels": 0.5,
+   "ceiling": 0.391025641025641,
+   "ceiling of G, (1-pi) b": 0.391025641025641,
+   "gains": {
+    "A": -13.121794871794872,
+    "B|with the day": -0.21794871794871795,
+    "B|date rule": 0.391025641025641,
+    "C": -13.121794871794872,
+    "D|with the day": -0.21794871794871795,
+    "D|date rule": 0.391025641025641,
+    "L1": 0.391025641025641,
+    "G": 4.532051282051283
+   },
+   "hiding designs above the ceiling": [],
+   "printed above the ceiling": true
+  },
+  "q8b.validmem": {
+   "present": 129,
+   "spoilt by an outdated note, percent": 0.0,
+   "helped, percent": 0.0,
+   "b by labels": 0.0,
+   "ceiling": 0.0,
+   "ceiling of G, (1-pi) b": 0.0,
+   "gains": {
+    "A": -9.978819962520582,
+    "B|with the day": -9.760871244571865,
+    "B|date rule": -1.478819962520582,
+    "C": -18.00590661045622,
+    "D|with the day": -17.181716588591776,
+    "D|date rule": -9.287957892507501,
+    "L1": 0.0,
+    "G": 0.7014510037765851
+   },
+   "hiding designs above the ceiling": [],
+   "printed above the ceiling": true
+  },
+  "phi4.validmem": {
+   "present": 129,
+   "spoilt by an outdated note, percent": 0.0,
+   "helped, percent": 1.550387596899225,
+   "b by labels": -1.550387596899225,
+   "ceiling": 0.0,
+   "ceiling of G, (1-pi) b": -1.212482607831445,
+   "gains": {
+    "A": -16.4688928642417,
+    "B|with the day": -10.14838004372888,
+    "B|date rule": -1.430431325780163,
+    "C": -21.973453236223623,
+    "D|with the day": -12.015492592216468,
+    "D|date rule": -6.717042979813366,
+    "L1": -1.212482607831445,
+    "G": 0.8717948717948718
+   },
+   "hiding designs above the ceiling": [],
+   "printed above the ceiling": true
+  },
+  "q8b.memora": {
+   "present": 68,
+   "spoilt by an outdated note, percent": 17.647058823529413,
+   "helped, percent": 10.294117647058822,
+   "b by labels": 7.352941176470589,
+   "ceiling": 13.800904977375566,
+   "ceiling of G, (1-pi) b": 5.750377073906486,
+   "gains": {
+    "A": -3.468979982449864,
+    "B|with the day": -0.1791880134126126,
+    "B|date rule": -0.1791880134126126,
+    "C": -64.58406390300246,
+    "D|with the day": -61.70549593009487,
+    "D|date rule": -61.70549593009487,
+    "L1": 5.750377073906486,
+    "G": 12.239605566464611
+   },
+   "hiding designs above the ceiling": [],
+   "printed above the ceiling": false
+  },
+  "phi4.memora": {
+   "present": 68,
+   "spoilt by an outdated note, percent": 5.88235294117647,
+   "helped, percent": 0.0,
+   "b by labels": 5.88235294117647,
+   "ceiling": 4.600301659125188,
+   "ceiling of G, (1-pi) b": 4.600301659125188,
+   "gains": {
+    "A": -14.420827885664936,
+    "B|with the day": -4.779489672537801,
+    "B|date rule": -5.785123966942149,
+    "C": -85.69329973830024,
+    "D|with the day": -23.86270146965334,
+    "D|date rule": -78.70249180409607,
+    "L1": 4.600301659125188,
+    "G": 4.272674236603205
+   },
+   "hiding designs above the ceiling": [],
+   "printed above the ceiling": false
+  }
+ },
+ "R6": {
+  "ways": 45,
+  "facts": 139,
+  "distinct retrieval measures per fact, mean (lower bound of distinct lists)": 8.007194244604317,
+  "distinct, min": 4,
+  "distinct, max": 12,
+  "n": {
+   "12": {
+    "sample facts at equal answers": 3,
+    "cost model": 5.346795352902324,
+    "measured accuracy": 11.161428706427305,
+    "store everything": 48.23910559006227,
+    "cost model interval": [
+     3.9943937600346064,
+     9.523275454467637
+    ],
+    "measured accuracy interval": [
+     10.064954923980281,
+     14.473443896428178
+    ],
+    "difference": -5.814633353524981,
+    "difference interval": [
+     -8.090218479943625,
+     -2.922429296063289
+    ]
+   },
+   "24": {
+    "sample facts at equal answers": 6,
+    "cost model": 3.5315204409406977,
+    "measured accuracy": 8.071758326405577,
+    "store everything": 48.25189751552832,
+    "cost model interval": [
+     2.58576912989909,
+     7.941234516293811
+    ],
+    "measured accuracy interval": [
+     6.694062506299846,
+     11.689489647832106
+    ],
+    "difference": -4.5402378854648795,
+    "difference interval": [
+     -6.375510730743128,
+     -1.8029012077678799
+    ]
+   },
+   "48": {
+    "sample facts at equal answers": 12,
+    "cost model": 2.66686913387979,
+    "measured accuracy": 5.798328311130161,
+    "store everything": 48.2380869565222,
+    "cost model interval": [
+     1.8728356514856708,
+     6.744309324870448
+    ],
+    "measured accuracy interval": [
+     4.5297750860215364,
+     9.70435807429426
+    ],
+    "difference": -3.1314591772503713,
+    "difference interval": [
+     -5.4405639486299355,
+     -0.8386647242359392
+    ]
+   },
+   "69": {
+    "sample facts at equal answers": 17,
+    "cost model": 2.5813984133706906,
+    "measured accuracy": 4.738149809053728,
+    "store everything": 48.235812629399604,
+    "cost model interval": [
+     1.5504663563247887,
+     6.627167397438492
+    ],
+    "measured accuracy interval": [
+     3.8494486489817272,
+     8.673247722644593
+    ],
+    "difference": -2.1567513956830373,
+    "difference interval": [
+     -4.8885804369534736,
+     0.10442230355890293
+    ]
+   }
+  },
+  "verdict": "cheaper"
+ }
+}

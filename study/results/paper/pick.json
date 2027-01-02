@@ -1,0 +1,330 @@
+{
+ "cases": {
+  "q8b.validmem": {
+   "calibration": {
+    "present": 64,
+    "past": 50,
+    "other": 14
+   },
+   "scored": {
+    "other": 27,
+    "past": 100,
+    "present": 129
+   },
+   "plain": {
+    "picked over the shares": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    "picked at 17/78": "P",
+    "gain at 17/78": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "more": {
+    "picked over the shares": [
+     "A",
+     "Bw",
+     "Bw",
+     "Bw",
+     "Bw",
+     "Bw",
+     "Bw",
+     "Bw",
+     "Bw",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    "picked at 17/78": "Bw",
+    "gain at 17/78": -1.042922526623146,
+    "lo": -2.8131923914806682,
+    "hi": 0.0
+   }
+  },
+  "phi4.validmem": {
+   "calibration": {
+    "present": 64,
+    "past": 50,
+    "other": 14
+   },
+   "scored": {
+    "other": 27,
+    "past": 100,
+    "present": 129
+   },
+   "plain": {
+    "picked over the shares": [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    "picked at 17/78": "P",
+    "gain at 17/78": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "more": {
+    "picked over the shares": [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    "picked at 17/78": "P",
+    "gain at 17/78": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  },
+  "q8b.memora": {
+   "calibration": {
+    "present": 34,
+    "past": 27,
+    "other": 19
+   },
+   "scored": {
+    "other": 38,
+    "past": 53,
+    "present": 68
+   },
+   "plain": {
+    "picked over the shares": [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    "picked at 17/78": "P",
+    "gain at 17/78": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "more": {
+    "picked over the shares": [
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G"
+    ],
+    "picked at 17/78": "G",
+    "gain at 17/78": 12.239605566464611,
+    "lo": 3.9432789432789432,
+    "hi": 21.219004435023
+   }
+  },
+  "phi4.memora": {
+   "calibration": {
+    "present": 34,
+    "past": 27,
+    "other": 19
+   },
+   "scored": {
+    "other": 38,
+    "past": 53,
+    "present": 68
+   },
+   "plain": {
+    "picked over the shares": [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    "picked at 17/78": "P",
+    "gain at 17/78": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "more": {
+    "picked over the shares": [
+     "P",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G",
+     "G"
+    ],
+    "picked at 17/78": "G",
+    "gain at 17/78": 4.272674236603205,
+    "lo": -2.7243589743589745,
+    "hi": 11.783618736244309
+   }
+  }
+ },
+ "regret, mean over four cases and 21 shares": {
+  "rule.plain": 0.20928499421867766,
+  "rule.more": -2.632136937078456,
+  "account.own": 0.02591514988610316,
+  "account.other sets": 0.10357295719507338,
+  "show all": 0.011488066300900459,
+  "close at once": 22.824447331561608
+ },
+ "regret by case": {
+  "rule.plain": {
+   "q8b.validmem": 0.7911877116711088,
+   "phi4.validmem": 0.0,
+   "q8b.memora": 0.045952265203601836,
+   "phi4.memora": 0.0
+  },
+  "rule.more": {
+   "q8b.validmem": 0.45292982634304935,
+   "phi4.validmem": 0.0,
+   "q8b.memora": -7.098886802498952,
+   "phi4.memora": -3.8825907721579225
+  },
+  "account.own": {
+   "q8b.validmem": 0.05770833434081082,
+   "phi4.validmem": 0.0,
+   "q8b.memora": 0.045952265203601836,
+   "phi4.memora": 0.0
+  },
+  "account.other sets": {
+   "q8b.validmem": 0.05770833434081082,
+   "phi4.validmem": 0.3106312292358809,
+   "q8b.memora": 0.045952265203601836,
+   "phi4.memora": 0.0
+  },
+  "show all": {
+   "q8b.validmem": 0.0,
+   "phi4.validmem": 0.0,
+   "q8b.memora": 0.045952265203601836,
+   "phi4.memora": 0.0
+  },
+  "close at once": {
+   "q8b.validmem": 21.324278121932235,
+   "phi4.validmem": 35.775193798449614,
+   "q8b.memora": 8.601872684205446,
+   "phi4.memora": 25.596444721659132
+  }
+ }
+}

@@ -1,0 +1,64 @@
+key,printed,digits,scale,unit,state,file,how
+pick.close,23,0,1,points,final,results/paper/pick.json,"regret, mean over 21 shares of past questions, ValidMem and Memora, both models"
+pick.other,0.10,2,1,points,final,results/paper/pick.json,"regret, mean over 21 shares of past questions, ValidMem and Memora, both models"
+pick.own,0.03,2,1,points,final,results/paper/pick.json,"regret, mean over 21 shares of past questions, ValidMem and Memora, both models"
+pick.phi4.gain,4,0,1,points,final,results/paper/pick.json,the design that the sample picks minus showing all notes at 17/78 past questions
+pick.phi4.gain.hi,12,0,1,points,final,results/paper/pick.json,end of the 95 percent interval
+pick.phi4.gain.lo,-3,0,1,points,final,results/paper/pick.json,end of the 95 percent interval
+pick.q8b.gain,12,0,1,points,final,results/paper/pick.json,the design that the sample picks minus showing all notes at 17/78 past questions
+pick.q8b.gain.hi,21,0,1,points,final,results/paper/pick.json,end of the 95 percent interval
+pick.q8b.gain.lo,4,0,1,points,final,results/paper/pick.json,end of the 95 percent interval
+pick.rule,0.21,2,1,points,final,results/paper/pick.json,"regret, mean over 21 shares of past questions, ValidMem and Memora, both models"
+pick.show,0.01,2,1,points,final,results/paper/pick.json,"regret, mean over 21 shares of past questions, ValidMem and Memora, both models"
+pick.word.gain,-1.0,1,1,points,final,results/paper/pick.json,the design that the sample picks minus showing all notes at 17/78 past questions
+pick.word.gain.hi,0.0,1,1,points,final,results/paper/pick.json,end of the 95 percent interval
+pick.word.gain.lo,-2.8,1,1,points,final,results/paper/pick.json,end of the 95 percent interval
+ref.arrive.move,0.6,1,1,points,final,results/paper/ref2.json,mean size of the measured change on present questions under designs that act on arrival
+ref.arrive.move.own,1.0,1,1,points,final,results/paper/ref2.json,the same size over the questions not behind the own losses
+ref.arrive.ratio,3.4,1,1,ratio,final,results/paper/ref2.json,"error of the cost model over error of no change there, losses of the development sets"
+ref.arrive.ratio.own,0.85,2,1,ratio,final,results/paper/ref2.json,the same with own losses
+ref.below.date,2,0,1,cases,final,results/paper/ref2.json,pairs in which marks with the date rule are clearly below showing all
+ref.below.model,4,0,1,cases,final,results/paper/ref2.json,pairs in which marks with the model as router are clearly below showing all
+ref.below.model.holm,3,0,1,cases,final,results/paper/ref2.json,the same after Holm's correction
+ref.ceiling.memora,14,0,1,points,final,results/paper/ref2.json,largest (1 - pi) s on Memora
+ref.ceiling.other,3.5,1,1,points,final,results/paper/ref2.json,largest (1 - pi) s on the real histories and ValidMem
+ref.compared,715,0,1,questions,final,results/paper/ref2.json,"questions that compare the designs, calibration ones left out"
+ref.cond.most,6,0,1,percent,final,results/paper/ref2.json,largest least share of past questions that the router condition asks for in its twelve cells
+ref.equal.acc,5.8,1,1,points,final,results/paper/ref2.json,regret of choice by measured accuracy with the same number of answers
+ref.equal.cost,2.7,1,1,points,final,results/paper/ref2.json,regret of choice by the cost model with 48 facts
+ref.equal.lists,8,0,1,lists,final,results/paper/ref2.json,"mean number of different retrieval measures per fact over the 45 ways, a lower bound of the distinct lists"
+ref.equal.n,48,0,1,facts,final,results/paper/ref2.json,calibration facts of the cost model in the equal-answers reading that is printed
+ref.lists.ours,2,0,1,lists,final,results/paper/upg.json,"answers that choice by sample accuracy needs per question, seven designs, 96 questions, rounded"
+ref.past.ours,278,0,1,questions,final,results/paper/ref2.json,past questions written or derived by the study among those read
+ref.printrule.holm,1,0,1,cases,final,results/paper/ref2.json,pairs in which printed marks beat marks with the date rule after Holm's correction
+ref.setb.phi4,6,0,1,points,final,results/paper/ref2.json,"right answers to the compared present questions of Memora, outdated notes hidden by labels minus all notes"
+ref.setb.q8b,7,0,1,points,final,results/paper/ref2.json,"right answers to the compared present questions of Memora, outdated notes hidden by labels minus all notes"
+ref.vm.authors,52,0,1,questions,final,results/paper/ref2.json,past questions of ValidMem that its authors wrote
+ref.vm.authors.losses,50,0,1,questions,final,results/paper/ref2.json,"of these, the ones behind the own losses"
+ref.vm.phi4.close,6,0,1,questions,final,results/paper/ref2.json,"the same, close at once (and marks with the date rule)"
+ref.vm.phi4.model,37,0,1,questions,final,results/paper/ref2.json,"right answers on the authors' past questions, mark and route with the model"
+ref.vm.q8b.close,5,0,1,questions,final,results/paper/ref2.json,"the same, close at once (and marks with the date rule)"
+ref.vm.q8b.model,33,0,1,questions,final,results/paper/ref2.json,"right answers on the authors' past questions, mark and route with the model"
+ref.vm.show,38,0,1,questions,final,results/paper/ref2.json,"right answers on the authors' past questions with all notes shown, each model"
+upg.abl.ask.hi,25,0,1,points,final,results/paper/upg.json,"largest mean loss from testing when asked instead of on arrival, three routers"
+upg.abl.ask.lo,15,0,1,points,final,results/paper/upg.json,"least mean loss from testing when asked instead of on arrival, three routers"
+upg.abl.date,9.9,1,1,points,final,results/paper/upg.json,"mark and route minus close at once, mean over six cases"
+upg.abl.model,5.8,1,1,points,final,results/paper/upg.json,"mark and route minus close at once, mean over six cases"
+upg.budget.n96.answers,181,0,1,answers,final,results/paper/upg.json,reading-model answers that choice by the cost model uses with 96 questions
+upg.budget.n96.cost,0.46,2,1,points,final,results/paper/upg.json,"regret of choice by the cost model, 96 questions"
+upg.budget.n96.diff,0.02,2,1,points,final,results/paper/upg.json,regret of choice by the cost model minus choice by sample accuracy at an equal number of answers
+upg.budget.n96.diff.hi,0.25,2,1,points,final,results/paper/upg.json,end of the 95 percent interval
+upg.budget.n96.diff.lo,-0.19,2,1,points,final,results/paper/upg.json,end of the 95 percent interval
+upg.budget.show,0.19,2,1,points,final,results/paper/upg.json,"regret of always showing all notes against the best of the seven designs, same splits"
+upg.cost.limit,46,0,1,notes,final,results/paper/upg.json,"stored notes per question below which testing on arrival is cheaper, the smaller of two models"
+upg.holm.date,5,0,1,cases,final,results/paper/upg.json,"of six cases, above zero after Holm: marks with the date rule minus closing at once"
+upg.holm.print,1,0,1,cases,final,results/paper/upg.json,"of six cases, above zero after Holm: printed marks minus show all"
+upg.router.phi4.real.r1,79,0,1,percent,final,results/paper/upg.json,present questions of the real histories that phi-4 as router reads as past
+upg.router.q8b.real.r2,78,0,1,percent,final,results/paper/upg.json,past questions of the real histories that Qwen3-8B as router reads as present
+upg.test.current.arrive.hi,1,0,1,percent,final,results/paper/upg_test_kinds.json,"largest share of current needed notes marked by mistake, test at arrive, two models, two sets"
+upg.test.current.ask.hi,90,0,1,percent,final,results/paper/upg_test_kinds.json,"largest share of current needed notes marked by mistake, test at ask, two models, two sets"
+upg.test.outdated.hi,100,0,1,percent,final,results/paper/upg_test_kinds.json,largest share of the same
+upg.test.outdated.lo,83,0,1,percent,final,results/paper/upg_test_kinds.json,"least share of outdated notes marked over two models, two sets, two moments"
+upg.transfer.dev.max,0.50,2,1,ratio,final,results/paper/upg.json,"largest error over error of no change with losses of the development sets, six cases"
+upg.transfer.other.max,0.96,2,1,ratio,final,results/paper/upg.json,"the same with the losses of Memora on the real histories, Qwen3-8B, the largest"
+upg.up.labels,16,0,1,points,final,results/paper/upg.json,"largest upper end of the interval, hiding by labels minus showing all, six cases"

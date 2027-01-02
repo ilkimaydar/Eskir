@@ -1,0 +1,9 @@
+who,model,n,date,present,show,close,bmodel,bdate,print
+"Real histories, ours",Qwen3-8B,100,100,78,49,0,12,49,50
+"Real histories, ours",phi-4,100,100,1,62,0,61,62,81
+"ValidMem, ours",Qwen3-8B,98,98,98,43,4,4,43,49
+"ValidMem, ours",phi-4,98,98,55,74,5,33,74,78
+"ValidMem, its authors'",Qwen3-8B,52,0,20,38,5,33,5,36
+"ValidMem, its authors'",phi-4,52,0,11,38,6,37,6,38
+"Memora, ours",Qwen3-8B,80,80,0,9,0,9,9,9
+"Memora, ours",phi-4,80,80,0,39,4,39,39,43

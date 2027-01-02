@@ -1,0 +1,13 @@
+set,losses,q8b_error,q8b_ratio,phi4_error,phi4_ratio
+Real histories,development sets,9.4,0.50,1.7,0.12
+Real histories,real histories,4.8,0.25,1.5,0.11
+Real histories,ValidMem,6.8,0.36,0.4,0.03
+Real histories,Memora,18.1,0.96,1.6,0.11
+ValidMem,development sets,7.3,0.39,6.1,0.30
+ValidMem,real histories,8.9,0.47,2.7,0.13
+ValidMem,ValidMem,7.3,0.39,4.1,0.20
+ValidMem,Memora,15.0,0.79,6.0,0.30
+Memora,development sets,7.4,0.33,3.5,0.14
+Memora,real histories,20.7,0.93,15.7,0.63
+Memora,ValidMem,19.2,0.86,5.7,0.23
+Memora,Memora,4.9,0.22,3.0,0.12

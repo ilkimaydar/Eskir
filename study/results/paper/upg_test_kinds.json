@@ -1,0 +1,290 @@
+{
+ "q8b.validmem.arrive.outdated": {
+  "marked": 235,
+  "notes": 237,
+  "share": 0.9915611814345991,
+  "ci": [
+   0.9787234042553191,
+   1.0
+  ]
+ },
+ "q8b.validmem.arrive.current": {
+  "marked": 2,
+  "notes": 193,
+  "share": 0.010362694300518135,
+  "ci": [
+   0.0,
+   0.025906735751295335
+  ]
+ },
+ "q8b.validmem.arrive.older": {
+  "marked": 148,
+  "notes": 150,
+  "share": 0.9866666666666667,
+  "ci": [
+   0.9666666666666667,
+   1.0
+  ]
+ },
+ "q8b.validmem.arrive.unrelated": {
+  "marked": 1,
+  "notes": 41,
+  "share": 0.024390243902439025,
+  "ci": [
+   0.0,
+   0.07317073170731707
+  ]
+ },
+ "q8b.validmem.ask.outdated": {
+  "marked": 237,
+  "notes": 237,
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ]
+ },
+ "q8b.validmem.ask.current": {
+  "marked": 17,
+  "notes": 193,
+  "share": 0.08808290155440414,
+  "ci": [
+   0.05181347150259067,
+   0.12953367875647667
+  ]
+ },
+ "q8b.validmem.ask.older": {
+  "marked": 149,
+  "notes": 150,
+  "share": 0.9933333333333333,
+  "ci": [
+   0.98,
+   1.0
+  ]
+ },
+ "q8b.validmem.ask.unrelated": {
+  "marked": 10,
+  "notes": 41,
+  "share": 0.24390243902439024,
+  "ci": [
+   0.12195121951219512,
+   0.3902439024390244
+  ]
+ },
+ "phi4.validmem.arrive.outdated": {
+  "marked": 235,
+  "notes": 237,
+  "share": 0.9915611814345991,
+  "ci": [
+   0.9787234042553191,
+   1.0
+  ]
+ },
+ "phi4.validmem.arrive.current": {
+  "marked": 1,
+  "notes": 193,
+  "share": 0.0051813471502590676,
+  "ci": [
+   0.0,
+   0.015544041450777202
+  ]
+ },
+ "phi4.validmem.arrive.older": {
+  "marked": 143,
+  "notes": 150,
+  "share": 0.9533333333333334,
+  "ci": [
+   0.92,
+   0.9866666666666667
+  ]
+ },
+ "phi4.validmem.arrive.unrelated": {
+  "marked": 0,
+  "notes": 41,
+  "share": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "phi4.validmem.ask.outdated": {
+  "marked": 237,
+  "notes": 237,
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ]
+ },
+ "phi4.validmem.ask.current": {
+  "marked": 17,
+  "notes": 193,
+  "share": 0.08808290155440414,
+  "ci": [
+   0.05181347150259067,
+   0.12953367875647667
+  ]
+ },
+ "phi4.validmem.ask.older": {
+  "marked": 123,
+  "notes": 150,
+  "share": 0.82,
+  "ci": [
+   0.76,
+   0.88
+  ]
+ },
+ "phi4.validmem.ask.unrelated": {
+  "marked": 5,
+  "notes": 41,
+  "share": 0.12195121951219512,
+  "ci": [
+   0.024390243902439025,
+   0.24390243902439024
+  ]
+ },
+ "q8b.memora.arrive.outdated": {
+  "marked": 353,
+  "notes": 423,
+  "share": 0.83451536643026,
+  "ci": [
+   0.7932565117466803,
+   0.8743592964824121
+  ]
+ },
+ "q8b.memora.arrive.current": {
+  "marked": 0,
+  "notes": 102,
+  "share": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "q8b.memora.arrive.older": {
+  "marked": 69,
+  "notes": 80,
+  "share": 0.8625,
+  "ci": [
+   0.7777777777777778,
+   0.9340695488721805
+  ]
+ },
+ "q8b.memora.arrive.unrelated": {
+  "marked": 13,
+  "notes": 57,
+  "share": 0.22807017543859648,
+  "ci": [
+   0.1206896551724138,
+   0.3389830508474576
+  ]
+ },
+ "q8b.memora.ask.outdated": {
+  "marked": 423,
+  "notes": 423,
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ]
+ },
+ "q8b.memora.ask.current": {
+  "marked": 92,
+  "notes": 102,
+  "share": 0.9019607843137255,
+  "ci": [
+   0.8461538461538461,
+   0.9532710280373832
+  ]
+ },
+ "q8b.memora.ask.older": {
+  "marked": 80,
+  "notes": 80,
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ]
+ },
+ "q8b.memora.ask.unrelated": {
+  "marked": 57,
+  "notes": 57,
+  "share": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ]
+ },
+ "phi4.memora.arrive.outdated": {
+  "marked": 361,
+  "notes": 423,
+  "share": 0.8534278959810875,
+  "ci": [
+   0.8188065882777132,
+   0.8901380237746441
+  ]
+ },
+ "phi4.memora.arrive.current": {
+  "marked": 1,
+  "notes": 102,
+  "share": 0.00980392156862745,
+  "ci": [
+   0.0,
+   0.02857142857142857
+  ]
+ },
+ "phi4.memora.arrive.older": {
+  "marked": 68,
+  "notes": 80,
+  "share": 0.85,
+  "ci": [
+   0.7435810810810811,
+   0.9367088607594937
+  ]
+ },
+ "phi4.memora.arrive.unrelated": {
+  "marked": 10,
+  "notes": 57,
+  "share": 0.17543859649122806,
+  "ci": [
+   0.07407407407407407,
+   0.2777777777777778
+  ]
+ },
+ "phi4.memora.ask.outdated": {
+  "marked": 400,
+  "notes": 423,
+  "share": 0.9456264775413712,
+  "ci": [
+   0.9259213421342134,
+   0.965118806875632
+  ]
+ },
+ "phi4.memora.ask.current": {
+  "marked": 83,
+  "notes": 102,
+  "share": 0.8137254901960784,
+  "ci": [
+   0.7311827956989247,
+   0.8796296296296297
+  ]
+ },
+ "phi4.memora.ask.older": {
+  "marked": 49,
+  "notes": 80,
+  "share": 0.6125,
+  "ci": [
+   0.5,
+   0.7215533018148544
+  ]
+ },
+ "phi4.memora.ask.unrelated": {
+  "marked": 54,
+  "notes": 57,
+  "share": 0.9473684210526315,
+  "ci": [
+   0.896551724137931,
+   0.9837500000000015
+  ]
+ }
+}

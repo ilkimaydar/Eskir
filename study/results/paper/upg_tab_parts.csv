@@ -1,0 +1,7 @@
+set,model,outdated,current,unrelated,r1,r2
+Real,Qwen3-8B,--,--,--,0 / 0,78 / 0
+Real,phi-4,--,--,--,79 / 0,1 / 0
+ValidMem,Qwen3-8B,99 / 100,1 / 9,2 / 24,4 / 0,79 / 35
+ValidMem,phi-4,99 / 100,1 / 9,0 / 12,36 / 0,44 / 35
+Memora,Qwen3-8B,83 / 100,0 / 90,23 / 100,0 / 0,0 / 0
+Memora,phi-4,85 / 95,1 / 81,18 / 95,66 / 0,0 / 0

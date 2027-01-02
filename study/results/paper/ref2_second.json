@@ -1,0 +1,697 @@
+{
+ "checks": {
+  "R1 q8b authors' past n": [
+   52.0,
+   52.0,
+   true
+  ],
+  "R1 q8b authors' past losses": [
+   50.0,
+   50.0,
+   true
+  ],
+  "R1 q8b date rule takes for past": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R1 q8b model reads as present": [
+   20.0,
+   20.0,
+   true
+  ],
+  "R1 q8b right, P": [
+   38.0,
+   38.0,
+   true
+  ],
+  "R1 q8b right, A": [
+   5.0,
+   5.0,
+   true
+  ],
+  "R1 q8b right, B|with the day": [
+   33.0,
+   33.0,
+   true
+  ],
+  "R1 q8b right, B|date rule": [
+   5.0,
+   5.0,
+   true
+  ],
+  "R1 q8b right, G": [
+   36.0,
+   36.0,
+   true
+  ],
+  "R1 phi4 authors' past n": [
+   52.0,
+   52.0,
+   true
+  ],
+  "R1 phi4 authors' past losses": [
+   50.0,
+   50.0,
+   true
+  ],
+  "R1 phi4 date rule takes for past": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R1 phi4 model reads as present": [
+   11.0,
+   11.0,
+   true
+  ],
+  "R1 phi4 right, P": [
+   38.0,
+   38.0,
+   true
+  ],
+  "R1 phi4 right, A": [
+   6.0,
+   6.0,
+   true
+  ],
+  "R1 phi4 right, B|with the day": [
+   37.0,
+   37.0,
+   true
+  ],
+  "R1 phi4 right, B|date rule": [
+   6.0,
+   6.0,
+   true
+  ],
+  "R1 phi4 right, G": [
+   38.0,
+   38.0,
+   true
+  ],
+  "past, study": 278,
+  "past, authors": 52,
+  "R2 close - show, real q8b, points": [
+   -10.288461538461538,
+   -10.288461538461538,
+   true
+  ],
+  "R2 close - show, real phi4, points": [
+   -13.121794871794872,
+   -13.121794871794872,
+   true
+  ],
+  "R2 close - show, validmem q8b, points": [
+   -9.978819962520582,
+   -9.978819962520582,
+   true
+  ],
+  "R2 close - show, validmem phi4, points": [
+   -16.4688928642417,
+   -16.4688928642417,
+   true
+  ],
+  "R2 close - show, memora q8b, points": [
+   -3.468979982449864,
+   -3.468979982449864,
+   true
+  ],
+  "R2 close - show, memora phi4, points": [
+   -14.420827885664936,
+   -14.420827885664936,
+   true
+  ],
+  "R2 close - show, intervals above zero": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 close - show, intervals below zero": [
+   5.0,
+   5.0,
+   true
+  ],
+  "R2 close - show, Holm above": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 close - show, Holm below": [
+   5.0,
+   5.0,
+   true
+  ],
+  "R2 marks model - show, real q8b, points": [
+   -7.6730769230769225,
+   -7.6730769230769225,
+   true
+  ],
+  "R2 marks model - show, real phi4, points": [
+   -0.21794871794871795,
+   -0.21794871794871795,
+   true
+  ],
+  "R2 marks model - show, validmem q8b, points": [
+   -9.760871244571865,
+   -9.760871244571865,
+   true
+  ],
+  "R2 marks model - show, validmem phi4, points": [
+   -10.14838004372888,
+   -10.14838004372888,
+   true
+  ],
+  "R2 marks model - show, memora q8b, points": [
+   -0.1791880134126126,
+   -0.1791880134126126,
+   true
+  ],
+  "R2 marks model - show, memora phi4, points": [
+   -4.779489672537801,
+   -4.779489672537801,
+   true
+  ],
+  "R2 marks model - show, intervals above zero": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 marks model - show, intervals below zero": [
+   4.0,
+   4.0,
+   true
+  ],
+  "R2 marks model - show, Holm above": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 marks model - show, Holm below": [
+   3.0,
+   3.0,
+   true
+  ],
+  "R2 marks date rule - show, real q8b, points": [
+   0.391025641025641,
+   0.391025641025641,
+   true
+  ],
+  "R2 marks date rule - show, real phi4, points": [
+   0.391025641025641,
+   0.391025641025641,
+   true
+  ],
+  "R2 marks date rule - show, validmem q8b, points": [
+   -1.478819962520582,
+   -1.478819962520582,
+   true
+  ],
+  "R2 marks date rule - show, validmem phi4, points": [
+   -1.430431325780163,
+   -1.430431325780163,
+   true
+  ],
+  "R2 marks date rule - show, memora q8b, points": [
+   -0.1791880134126126,
+   -0.1791880134126126,
+   true
+  ],
+  "R2 marks date rule - show, memora phi4, points": [
+   -5.785123966942149,
+   -5.785123966942149,
+   true
+  ],
+  "R2 marks date rule - show, intervals above zero": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 marks date rule - show, intervals below zero": [
+   2.0,
+   2.0,
+   true
+  ],
+  "R2 marks date rule - show, Holm above": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 marks date rule - show, Holm below": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 printed - show, real q8b, points": [
+   3.7371794871794872,
+   3.7371794871794872,
+   true
+  ],
+  "R2 printed - show, real phi4, points": [
+   4.532051282051283,
+   4.532051282051283,
+   true
+  ],
+  "R2 printed - show, validmem q8b, points": [
+   0.7014510037765851,
+   0.7014510037765851,
+   true
+  ],
+  "R2 printed - show, validmem phi4, points": [
+   0.8717948717948718,
+   0.8717948717948718,
+   true
+  ],
+  "R2 printed - show, memora q8b, points": [
+   12.239605566464611,
+   12.239605566464611,
+   true
+  ],
+  "R2 printed - show, memora phi4, points": [
+   4.272674236603205,
+   4.272674236603205,
+   true
+  ],
+  "R2 printed - show, intervals above zero": [
+   3.0,
+   3.0,
+   true
+  ],
+  "R2 printed - show, intervals below zero": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 printed - show, Holm above": [
+   1.0,
+   1.0,
+   true
+  ],
+  "R2 printed - show, Holm below": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 printed - marks date rule, real q8b, points": [
+   3.346153846153846,
+   3.346153846153846,
+   true
+  ],
+  "R2 printed - marks date rule, real phi4, points": [
+   4.141025641025641,
+   4.141025641025641,
+   true
+  ],
+  "R2 printed - marks date rule, validmem q8b, points": [
+   2.180270966297167,
+   2.180270966297167,
+   true
+  ],
+  "R2 printed - marks date rule, validmem phi4, points": [
+   2.302226197575035,
+   2.302226197575035,
+   true
+  ],
+  "R2 printed - marks date rule, memora q8b, points": [
+   12.418793579877226,
+   12.418793579877226,
+   true
+  ],
+  "R2 printed - marks date rule, memora phi4, points": [
+   10.057798203545353,
+   10.057798203545353,
+   true
+  ],
+  "R2 printed - marks date rule, intervals above zero": [
+   5.0,
+   5.0,
+   true
+  ],
+  "R2 printed - marks date rule, intervals below zero": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R2 printed - marks date rule, Holm above": [
+   1.0,
+   1.0,
+   true
+  ],
+  "R2 printed - marks date rule, Holm below": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R3 other sets now arrival, cells": [
+   16.0,
+   16.0,
+   true
+  ],
+  "R3 other sets now arrival, measured": [
+   0.562131717972163,
+   0.562131717972163,
+   true
+  ],
+  "R3 other sets now arrival, error": [
+   1.9022868542365137,
+   1.9022868542365134,
+   true
+  ],
+  "R3 other sets now question, cells": [
+   12.0,
+   12.0,
+   true
+  ],
+  "R3 other sets now question, measured": [
+   19.978787801821937,
+   19.978787801821937,
+   true
+  ],
+  "R3 other sets now question, error": [
+   3.308793795929425,
+   3.3087937959294247,
+   true
+  ],
+  "R3 other sets past arrival, cells": [
+   16.0,
+   16.0,
+   true
+  ],
+  "R3 other sets past arrival, measured": [
+   29.416666666666664,
+   29.416666666666664,
+   true
+  ],
+  "R3 other sets past arrival, error": [
+   8.202135416666668,
+   8.202135416666668,
+   true
+  ],
+  "R3 other sets past question, cells": [
+   12.0,
+   12.0,
+   true
+  ],
+  "R3 other sets past question, measured": [
+   29.402777777777782,
+   29.402777777777782,
+   true
+  ],
+  "R3 other sets past question, error": [
+   8.831655555555555,
+   8.831655555555555,
+   true
+  ],
+  "R3 other sets other arrival, cells": [
+   8.0,
+   8.0,
+   true
+  ],
+  "R3 other sets other arrival, measured": [
+   5.2150192554557115,
+   5.2150192554557115,
+   true
+  ],
+  "R3 other sets other arrival, error": [
+   2.9570892169447998,
+   2.9570892169448006,
+   true
+  ],
+  "R3 other sets other question, cells": [
+   8.0,
+   8.0,
+   true
+  ],
+  "R3 other sets other question, measured": [
+   33.81471972614463,
+   33.81471972614463,
+   true
+  ],
+  "R3 other sets other question, error": [
+   8.412728391099703,
+   8.412728391099703,
+   true
+  ],
+  "R3 other sets all, ratio": [
+   0.28770037591467246,
+   0.28770037591467246,
+   true
+  ],
+  "R3 own now arrival, cells": [
+   16.0,
+   16.0,
+   true
+  ],
+  "R3 own now arrival, measured": [
+   1.0296682626538987,
+   1.0296682626538987,
+   true
+  ],
+  "R3 own now arrival, error": [
+   0.8778650653147716,
+   0.8778650653147716,
+   true
+  ],
+  "R3 own now question, cells": [
+   12.0,
+   12.0,
+   true
+  ],
+  "R3 own now question, measured": [
+   19.420295637634897,
+   19.420295637634897,
+   true
+  ],
+  "R3 own now question, error": [
+   3.2561365317900974,
+   3.256136531790098,
+   true
+  ],
+  "R3 own past arrival, cells": [
+   16.0,
+   16.0,
+   true
+  ],
+  "R3 own past arrival, measured": [
+   30.607311320754718,
+   30.607311320754718,
+   true
+  ],
+  "R3 own past arrival, error": [
+   7.8269983839972035,
+   7.826998383997203,
+   true
+  ],
+  "R3 own past question, cells": [
+   12.0,
+   12.0,
+   true
+  ],
+  "R3 own past question, measured": [
+   32.52358490566038,
+   32.52358490566038,
+   true
+  ],
+  "R3 own past question, error": [
+   7.710232063824829,
+   7.71023206382483,
+   true
+  ],
+  "R3 own other arrival, cells": [
+   8.0,
+   8.0,
+   true
+  ],
+  "R3 own other arrival, measured": [
+   6.189083820662768,
+   6.189083820662768,
+   true
+  ],
+  "R3 own other arrival, error": [
+   1.205682334491199,
+   1.2056823344911989,
+   true
+  ],
+  "R3 own other question, cells": [
+   8.0,
+   8.0,
+   true
+  ],
+  "R3 own other question, measured": [
+   31.871345029239766,
+   31.871345029239766,
+   true
+  ],
+  "R3 own other question, error": [
+   3.327763854079645,
+   3.3277638540796435,
+   true
+  ],
+  "R3 own all, ratio": [
+   0.2141851115870807,
+   0.2141851115870807,
+   true
+  ],
+  "R4 compared questions": [
+   715.0,
+   715.0,
+   true
+  ],
+  "R4 b by labels, memora present compared, q8b": [
+   7.352941176470589,
+   7.352941176470589,
+   true
+  ],
+  "R4 b by labels, memora present compared, phi4": [
+   5.88235294117647,
+   5.88235294117647,
+   true
+  ],
+  "R7 q8b real, s": [
+   4.5,
+   4.5,
+   true
+  ],
+  "R7 q8b real, ceiling": [
+   3.519230769230769,
+   3.519230769230769,
+   true
+  ],
+  "R7 q8b real, b": [
+   0.5,
+   0.5,
+   true
+  ],
+  "R7 phi4 real, s": [
+   0.5,
+   0.5,
+   true
+  ],
+  "R7 phi4 real, ceiling": [
+   0.391025641025641,
+   0.391025641025641,
+   true
+  ],
+  "R7 phi4 real, b": [
+   0.5,
+   0.5,
+   true
+  ],
+  "R7 q8b validmem, s": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R7 q8b validmem, ceiling": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R7 q8b validmem, b": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R7 phi4 validmem, s": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R7 phi4 validmem, ceiling": [
+   0.0,
+   0.0,
+   true
+  ],
+  "R7 phi4 validmem, b": [
+   -1.550387596899225,
+   -1.550387596899225,
+   true
+  ],
+  "R7 q8b memora, s": [
+   17.647058823529413,
+   17.647058823529413,
+   true
+  ],
+  "R7 q8b memora, ceiling": [
+   13.800904977375566,
+   13.800904977375566,
+   true
+  ],
+  "R7 q8b memora, b": [
+   7.352941176470589,
+   7.352941176470589,
+   true
+  ],
+  "R7 phi4 memora, s": [
+   5.88235294117647,
+   5.88235294117647,
+   true
+  ],
+  "R7 phi4 memora, ceiling": [
+   4.600301659125188,
+   4.600301659125188,
+   true
+  ],
+  "R7 phi4 memora, b": [
+   5.88235294117647,
+   5.88235294117647,
+   true
+  ],
+  "R6 ways": [
+   45.0,
+   45.0,
+   true
+  ],
+  "R6 facts": [
+   139.0,
+   139.0,
+   true
+  ],
+  "R6 distinct measures per fact": [
+   8.007194244604317,
+   8.007194244604317,
+   true
+  ],
+  "R6 n=12, cost model regret": [
+   5.449258656336973,
+   5.346795352902324,
+   true
+  ],
+  "R6 n=12, measured accuracy regret": [
+   11.198939610245649,
+   11.161428706427305,
+   true
+  ],
+  "R6 n=24, cost model regret": [
+   3.532760655436108,
+   3.5315204409406977,
+   true
+  ],
+  "R6 n=24, measured accuracy regret": [
+   7.992969182046398,
+   8.071758326405577,
+   true
+  ],
+  "R6 n=48, cost model regret": [
+   2.703302555744513,
+   2.66686913387979,
+   true
+  ],
+  "R6 n=48, measured accuracy regret": [
+   5.8790711917016685,
+   5.798328311130161,
+   true
+  ],
+  "R6 n=69, cost model regret": [
+   2.6269720626667343,
+   2.5813984133706906,
+   true
+  ],
+  "R6 n=69, measured accuracy regret": [
+   4.733790843223594,
+   4.738149809053728,
+   true
+  ]
+ },
+ "differences": []
+}
