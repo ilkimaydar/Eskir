@@ -1,6 +1,6 @@
 # Eskir
 
-**Should the memory of an AI agent overwrite an outdated fact at once, or keep both notes and decide when a question comes? Eskir predicts which of the two gives more right answers.**
+**Should the memory of an AI agent overwrite an outdated fact at once, or keep both notes and decide when a question comes? Eskir forecasts which of the two gives more right answers; the forecast can miss, above all for small differences.**
 
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
@@ -115,11 +115,13 @@ prints
 
 The first term is what a hidden outdated note wins back. With short forms it came closer by itself, though not clearly. The second one, the price of a current note that is lost, counts for designs that lose it often: one of ours did so in up to 90 percent of the questions about the present.
 
-**Marks against hiding.** Two models with open weights, Qwen3-8B and phi-4, answered 923 questions each from dated notes of three sources, 330 of them about the past. We asked only questions whose needed note stood in the list before anything was hidden. Hiding at once changed the answers about the present by about one point at most and wiped out nearly every right answer about the past. Marks that a plain rule switches off when a question names a date were 3 to 15 points better, at 22 percent of questions about the past. Still, on these questions nothing that hides notes clearly beat showing all of them. While the needed note stands in the list, hiding can win back only what an outdated note costs the reader, and these two readers lose only a few points to one.
+In our own runs, choosing a design by the cost model did no better than trying each design on labelled questions at the same number of answers; the two did about as well. Where notes are hidden or marked on arrival, the model was not reliably better than predicting no change for questions about the present. On the published answers of StaleBench, in a count made afterwards, its choice lost less than the choice by measured accuracy at an equal number of answers, though not clearly with all facts of a half.
+
+**Marks against hiding.** Two models with open weights, Qwen3-8B and phi-4, answered 923 questions each from dated notes of three sources, 330 of them about the past. We asked only questions whose needed note stood in the list before anything was hidden. Hiding at once changed the answers about the present by about one point at most and wiped out nearly every right answer about the past. Marks that a plain rule switches off when a question names a date were 3 to 15 points better, at 22 percent of questions about the past. After correcting for six comparisons this stays above zero in five of the six cases. All of the gain comes from past questions that we wrote or derived with a date. The rule finds none of the 52 past questions of ValidMem's authors, and there its marks do no better than hiding at once (rightly answered out of these 52: Qwen3-8B 5 and phi-4 6; with the model as router 33 and 37; with all notes shown 38 each). Still, on these questions no way of hiding was clearly better than a list with every note. In the cost model, while the needed note stands in the list, hiding can win back only what an outdated note costs the reader, and these two readers lose only a few points to one.
 
 **A hidden note makes room.** If a memory shows ten notes and hides an outdated one, the next in rank moves up, and that can be the one that the question needs. We counted this afterwards, without a reading model, on the questions that had been left out (run MEM-53). On Memora hiding the outdated notes would bring the needed one into view for 8 of 150 questions about the present, on the other two sources for none. Suppose the test found all outdated notes there and the models answered these questions as well as the others: marks with the plain rule would then gain 4 points on showing everything with Qwen3-8B (95 percent interval 1 to 8) and 2 with phi-4 (-2 to 7). One of the 8 is a near tie, and without it the first interval includes zero as well. No model has read these lists, and the cost model leaves the effect out. **A longer list does the same and hides nothing:** with twelve notes in place of ten, the same 8 questions have their note in view.
 
-**Best of all: hide nothing and print the mark.** With all notes in order of time and `(replaced on DATE)` behind each marked one, the answers were, at 22 percent of questions about the past, 1 to 12 points better than with the bare notes, beyond chance in three of the six cases. [TEM](https://arxiv.org/abs/2610.21900) and A-TMA mark replaced notes, too, without the date. In this package it is `Memory("print marks")`. The cost model has no forecast for it.
+**Ahead on average: hide nothing and print the mark.** With all notes in order of time and `(replaced on DATE)` behind each marked one, the answers were, at 22 percent of questions about the past, 1 to 12 points better than with the bare notes, beyond chance in three of the six cases by the 95 percent intervals, and in one after correcting for the six comparisons. [TEM](https://arxiv.org/abs/2610.21900) and A-TMA mark replaced notes, too, without the date. In this package it is `Memory("print marks")`. The cost model has no forecast for it.
 
 <p align="center"><img src="results_eskir/figures/eager.png" width="520" alt="Accuracy against hiding at once for Qwen3-8B and phi-4 on three sources of questions, in points with 95 percent intervals, at 22 percent of questions about the past. Marks set on arrival gain 3 to 15 points with a plain rule as router. A test that waits for the question loses 58 and 64 points on one source. Showing all notes gains 3 to 16 points, and printing the marks 11 to 19."></p>
 
@@ -130,10 +132,10 @@ All tables: [`results_eskir/tables/tables.md`](results_eskir/tables/tables.md).
 * **Outdated notes do no harm.** Measure the loss *b* of your reading model first, on lists as your memory will show them. If it is near zero, show all notes in order of time, in a list that is long enough for the needed one; there is nothing to choose. That was so for two readers of the published answers with years printed beside short facts: they lost only 3 and 1 points to an outdated note, and 96 and 95 to a missing current one. Other readers and lists lost more to an outdated note. Qwen3-8B and phi-4 lost only a few points to an outdated note while dated notes stood in order of time. With the losses of our own questions the cost model then says show all for nearly every mix of questions. With losses from other lists it advised hiding by a plain rule in four of six cases, at 22 percent of questions about the past, and accuracy hardly changed.
 * **The needed note is not in the list.** The cost model counts needed notes that hiding takes away, not those that move up into the free place. If your lists often miss the needed note, make them longer before you hide anything.
 * **Losses from other lists can promise too little.** In our runs only Qwen3 with 1.7 billion parameters, our smallest model, gained clearly by hiding, on one of three sources. Losses that we had measured on other lists allowed it a gain of 10 points at most, and closing at once gained 20.
-* **The order of the notes counts, too.** On 135 histories of real facts with the same dated notes shuffled, Qwen3-8B missed 23 points more of the questions about the present (95 percent interval 14 to 32); without dates, but in order, it missed 4 points more. We added this run once we had seen the main results, and [its plan](study/plans/PLAN_MEM52.md) was written before it started. `Memory.ask` returns the oldest note first.
+* **The order of the notes counts, too.** On 135 histories of real facts with the same dated notes shuffled, Qwen3-8B, the one model tried, missed 23 points more of the questions about the present (95 percent interval 14 to 32); without dates, but in order, it missed 4 points more. We added this run once we had seen the main results, and [its plan](study/plans/PLAN_MEM52.md) was written before it started. `Memory.ask` returns the oldest note first.
 * **With our two larger models the choice of a design did not beat showing all.** Averaged over all mixes of questions, the cost model's choice lost 0.13 points against the best design and always showing all notes 0.02 (with losses from other lists, among the designs without plain rules or printed marks).
 * **Many questions concern the past.** A memory that hides notes on arrival then loses more than it gains, whatever its test is worth.
-* **Marking needs something that recognises a question about the past.** On histories of real facts the two small models, Qwen3 with 1.7 and 4 billion parameters, took every such question for a present one, and their marks were worth no more than hiding. Qwen3-8B still did so with 78 of 100, phi-4 with 1. The plain rule made no error there, but our questions name a date, which people seldom do: in LongMemEval a rule that looks for dates found none of 17. We chose the rules after the answers of the small models and before the larger ones had read a question.
+* **Marking needs something that recognises a question about the past.** On histories of real facts the two small models, Qwen3 with 1.7 and 4 billion parameters, took every such question for a present one, and their marks were worth no more than hiding. Qwen3-8B still did so with 78 of 100, phi-4 with 1. The plain rule made no error there, but our questions name a date: in LongMemEval a rule that looks for dates found none of 17, and it finds none of the 52 of ValidMem's authors. We chose the rules after the answers of the small models and before the larger ones had read a question.
 * **A test that waits for the question can do far worse.** On one set of dialogues (Memora) it ended 62 and 73 points below marks set on arrival. At that moment later notes stand beside the right one, and 90 and 81 percent of the questions about the present lost the note that they needed. Timing is not all that sets the two apart. The later test is shown what was asked, and its instructions forbid calling the old note outdated where that concerns the past or a change, or calls for the two notes together.
 * **A small model hardly uses the dates of long notes.** We exchanged the two dates in 64 pairs of notes from real dialogues and left everything else in place. The smallest Qwen3 then gave the same answer word for word 53 times.
 * **Single memories can miss the forecast by far.** For Mem0 2.0.11 with short names the model foretold a change of -7.7 points, and +15.1 were measured.
@@ -179,11 +181,47 @@ python export_eskir_tables.py       # results_eskir/tables/tables.md
 python plot_eskir_figures.py        # results_eskir/figures/*.pdf and *.png
 ```
 
+## Counts made after the runs
+
+These counts use stored answers only; no language model runs. They were added once the main results were known, so they are exploratory. [`PLAN_UPG_MEM.md`](study/plans/PLAN_UPG_MEM.md) and [`PLAN_REF2_MEM.md`](study/plans/PLAN_REF2_MEM.md) are cleaned copies of the plans that fixed the measures before the counts were made; the choice by accuracy on a calibration sample has no plan file.
+
+| program in `study/src/evaluation/` | what it computes | stored result in `study/results/paper/` |
+|---|---|---|
+| `upg_analyses.py` | errors of the tests and routers; choice by the cost model against choice by accuracy at an equal number of answers; sign-flip tests with Holm's correction; gains by share of past questions; losses carried from one source to another; what each part of a design adds; running time from the stored timings | `upg.json`, `upg_*.csv` |
+| `upg_second.py` | second count of the errors of tests and routers, of the compared gains and of eight of the nine parts (point values), and of the running time | compares, writes nothing |
+| `upg_test_kinds.py` | the marks of the test by kind of question (added after the pooled counts were seen) | `upg_test_kinds.json`, `upg_test.csv` |
+| `upg_units.py` | one row per subject, case or person behind each sign-flip test | `upg_sign_units.csv` |
+| `ref2_counts.py` | who wrote the past questions; designs against showing all notes; error of the cost model by kind of question; a ceiling of what hiding can gain; the choice on StaleBench at an equal number of answers | `ref2.json` |
+| `ref2_second.py` | second count of point values (authorship, comparisons, errors of the cost model, ceiling, StaleBench choice), with its own loader and random draws | `ref2_second.json` |
+| `pick.py`, `second_pick.py` | choice of a design by its accuracy on a calibration sample, and a second count | `pick.json` |
+| `later_tables.py` | lays out the counts as tables | `upg_tab_*.csv`, `ref2_tab_*.csv` |
+| `later_numbers.py` | the numbers of the manuscript that rest on these counts, each with its file | `printed_numbers_later.csv` |
+
+They need numpy and a processor; `upg_analyses.py` takes about three minutes on two processors, the others seconds to a minute. The two `ref2` programs also need the published answers of StaleBench (52 MB), which `fetch_public.py` takes from their own address. To run all of them into new folders:
+
+```bash
+cd study
+E=src/evaluation; P=results/paper; S=public/stalebench
+python3 src/fetch_public.py public stalebench
+python3 -B $E/upg_analyses.py out/later
+python3 -B $E/upg_second.py out/later
+python3 -B $E/upg_test_kinds.py out/later
+python3 -B $E/upg_units.py out/later
+python3 -B $E/ref2_counts.py out/later $S        # reads router.json, upg.json and upg_test_kinds.json in results/paper
+python3 -B $E/ref2_second.py out/later $S
+python3 -B $E/pick.py out/later
+python3 -B $E/second_pick.py $P/large_rows.csv $P/large.json
+python3 -B $E/later_tables.py out/later out/later
+python3 -B $E/later_numbers.py out/later out/later
+```
+
+The counts rest on the answers that the run MEM-51 stored. Making new answers needs the two models and a graphics processor (`study/src/reading_large/run.sh`). In two stored files on ValidMem an invented e-mail address of the test set is masked in the answers; no count depends on it.
+
 ## Results in this repository
 
 * [`results_eskir/tables/`](results_eskir/tables): the numbers behind our tables and figures as CSV, `tables.json` (how each table is printed), `tables.md`.
 * [`results_eskir/figures/`](results_eskir/figures): our figures.
-* [`study/results/`](study/results): what every run wrote, one row per question where a model answered (not only means), with [`study/results/paper/printed_numbers.csv`](study/results/paper/printed_numbers.csv), which names the file behind each number that we give.
+* [`study/results/`](study/results): what every run wrote, one row per question where a model answered (not only means), with [`study/results/paper/printed_numbers.csv`](study/results/paper/printed_numbers.csv), which names the file behind each number that we give; [`printed_numbers_later.csv`](study/results/paper/printed_numbers_later.csv) does the same for the counts made after the runs.
 
 ## Structure
 
